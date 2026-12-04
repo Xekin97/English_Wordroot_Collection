@@ -37,7 +37,6 @@ r_2631aea62ab2dbd3,-adelic,-adelic,"Slang combining form creating adjectives exp
 r_9d77e637fcd9ef3d,-adelphous,-adelphous,having stamens united in groups,suffix,Greek adelphos brother,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page04-line00181",monadelphous
 r_09e6da7f25411539,-adenia,-adenia,gland disease or glandular condition,suffix,Greek aden gland plus -ia,wiktionary_sense: -adenia,lymphadenia
 r_dd4298dde78298f5,-adic,-adic,topology determined by powers of a specified ideal (algebra),suffix,mathematical extension of -adic,en--adic-en-suffix-qFMw4l1b,I-adic
-r_fd615b46b5718bf0,-adic,-adic,having a specified number of arguments (mathematics and logic),suffix,Greek -ad + -ic,en--adic-en-suffix-vMru4jbh,i-adic
 r_715ef9f6d176e4ae,-adol,-adol,analgesic drug names,suffix,international drug nomenclature,Wiktionary English suffix: -adol,tramadol
 r_4ef137a4d6bcc71c,-ae,-ae,plural ending of Latin-derived nouns,suffix,Latin first declension,-ae,exuviae | algae | vitae
 r_d340c791ec7579ce,-aemia,-aemia,blood; blood condition,suffix,Greek,"hem, hemo, hemat, hemato, hema, -emia, -aemia",anaemia | hyperaemia | hypoglycaemia | sapraemia | polycythaemia | erythraemia
@@ -178,13 +177,12 @@ r_71ac69f3786d128d,-blastic,-blastic,having a specified number or kind of format
 r_626ab4ae881e0222,-blr,-blr,Tumblr community or genre of posts,suffix,clipped from Tumblr,wiktionary_sense: -blr,studyblr
 r_bd04e2aef26dfc0c,-boo,-boo,"A person with an intense fixation on the referent, usually a foreign culture",suffix,"English, extracted from weeaboo",wiktionary_sense: -boo,teaboo
 r_8df16ee02de1813a,-booru,-booru,tag-organized imageboard name element (internet usage),suffix,booru; imageboard nomenclature,en--booru-en-suffix-15W35~7j,Derpibooru
-r_a3e97a93e891c602,-borne,-borne,carried or transported by,suffix,"English borne, past participle of bear",-borne,waterborne | airborne | seaborne | tickborne | spring-borne
-r_b20261125_borne_caused,-borne,-borne,caused by or arising from,suffix,"from borne, past participle of bear",-borne,fear-borne
+r_a3e97a93e891c602,-borne,-borne,carried or transported by,suffix,"English borne, past participle of bear",-borne,waterborne | airborne | seaborne | tickborne
 r_757f53fe59db8a3b,-boro,-boro,borough; town (place names),suffix,Old English burh,en--boro-en-suffix-CL3PzFdw,Edinboro
 r_a67f8bc75be0c1a7,-borough,-borough,fortified place (historical English place-name ending),suffix,"Old English burh, fortified place",-borough,Peterborough
 r_68cea0c2e817e710,-boulia,-boulia,condition of the will,combining_form,Greek boulē will,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page11-line01198",aboulia
-r_5e5c4ed2a8a0ec86,-bound,-bound,"bound, confined",suffix,English; Germanic bind,-bound,rockbound | snowbound | spellbound | stormbound | strikebound | weather-bound | brassbound | well-bound | potbound | rootbound | muscle-bound | fogbound | housebound | icebound | hidebound | earthbound | homebound | spell-bound
-r_d1ddb9d3067911a0,-bound,-bound,headed,suffix,English; Old Norse,-bound,southbound | upbound | westbound | outward-bound | downbound | northbound | homeward-bound | eastbound | inbound | outbound | earthbound | homebound
+r_5e5c4ed2a8a0ec86,-bound,-bound,"bound, confined",suffix,English; Germanic bind,-bound,rockbound | snowbound | spellbound | stormbound | strikebound | brassbound | potbound | rootbound | fogbound | housebound | icebound | hidebound | earthbound | homebound
+r_d1ddb9d3067911a0,-bound,-bound,headed,suffix,English; Old Norse,-bound,southbound | upbound | westbound | downbound | northbound | eastbound | inbound | outbound | earthbound | homebound
 r_81cc3d1b5ac14f51,-bradine,-bradine,heart-rate-lowering drug names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -bradine,ivabradine
 r_8920acf59a989613,-brough,-brough,fortified place; in English place names,suffix,Old English burh,Wiktionary: -brough,Middlesbrough
 r_a163a5492d57b9fd,-bulia,-bulia,condition of the will,combining_form,Greek boulē will,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page11-line01198",abulia
@@ -221,7 +219,6 @@ r_e4559aaa829fec86,-ceit,-ceit,"to take, catch",root,Latin,"cap1, cip, capt, cep
 r_93e60cce5a372039,-ceive,-ceive,"to take, catch",root,Latin,"cap1, cip, capt, cept, -ceive, -ceit",conceive | deceive | perceive | receive
 r_ce7e8eae50067446,-cele,-cele,"hernia, swelling, protrusion",suffix,Greek kele,-cele,galactocele | meningocele | myelomeningocele | laparocele | encephalocele | spermatocele | keratocele | sarcocele | cystocele | hydrocele | colpocele | hematocele | rectocele | oscheocele | paromphalocele | enterocele
 r_rem20261125_b_cele_cavity,-cele,-cele,cavity,suffix,"Greek koile, hollow; variant of -coel",-cele,blastocele
-r_9eff837205c56090,-celled,-celled,having a specified number or type of cells,suffix,English cell,Merriam-Webster combining forms: -celled,single-celled
 r_3a06be7e96339457,-cene,-cene,recent; names of geological epochs,suffix,Greek kainos,"Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, -cene",Eocene | Pleistocene
 r_4a4ee51a2ef469ab,-centesis,-centesis,surgical puncture,suffix,Greek kentesis,-centesis,celiocentesis | thoracentesis | thoracocentesis | arthrocentesis | paracentesis | abdominocentesis | pericardiocentesis | amniocentesis | enterocentesis
 r_e5220ee76c48ae8b,-centric,-centric,centered on; having a specified center,suffix,Greek kentron via Latin,-centric,egocentric | orthocentric | eccentric | acentric | technocentric | ecocentric | holocentric | anthropocentric | biocentric | metacentric | telocentric | monocentric | acrocentric
@@ -282,7 +279,7 @@ r_a9d8a99638a969b1,-cism,-cism,speech disorder involving a specified phoneme,suf
 r_c77fc2706b2b71e7,-cism,-cism,phonetic change toward the sound of the named Greek letter,suffix,English reanalysis of Greek,wiktionary_alternative_sense: -cism,iotacism
 r_c94f7bcbd5c3b981,-cism,-cism,excessive use of the sound named by a Greek letter,suffix,back-formation from iotacism,wiktionary_sense: -cism,iotacism
 r_71b64bed6edbff0b,-citabine,-citabine,cytarabine-related antiviral or antineoplastic nucleoside names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -citabine,gemcitabine
-r_c4e17e67d28128e8,-clad,-clad,covered or clothed with,suffix,"English clad, participle of clothe",-clad,ironclad | armour-clad | armor-clad | snow-clad | mail-clad | full-clad
+r_c4e17e67d28128e8,-clad,-clad,covered or clothed with,suffix,"English clad, participle of clothe",-clad,ironclad
 r_60b06635e509c366,-cladous,-cladous,having the specified kind of branches,suffix,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: -cladous",acanthocladous
 r_3113b80c88540db8,-clase,-clase,mineral with specified cleavage,suffix,"Greek klasis breaking, via French",-clase,periclase | plagioclase | orthoclase | anorthoclase
 r_da8d437cd026452b,-clasia,-clasia,"breaking, especially surgically",suffix,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: -clasia",arthroclasia
@@ -315,7 +312,6 @@ r_pending20261126_b_cola_inhabitant,-cola,-cola,inhabitant,suffix,"Latin -cola, 
 r_b8433cc057250da3,-cole,-cole,living or growing in or on,suffix,Greek or Latin; see reviewed source,Merriam-Webster combining forms: -cole,saxicole
 r_f4cabaa91c6529ba,-colous,-colous,living in or on a specified environment,suffix,"Latin -cola, from colere inhabit",-colous,lapidicolous | campicolous | humicolous | rupicolous | calcicolous | nidicolous | saxicolous | arenicolous
 r_a833ea13722b362a,-coma,-coma,"having specified hair, in names",suffix,Greek or Latin; see reviewed source,Merriam-Webster combining forms: -coma,Pycnocoma
-r_6448211cf049133b,-con,-con,forms names of conventions,suffix,clipping of convention,kaikki-suffix-01274-sense-01,Comic-Con
 r_76f36744ea062923,-conazole,-conazole,systemic antifungal drug names,suffix,international drug nomenclature,Wiktionary English suffix: -conazole,fluconazole
 r_4da054bfd4b03672,-corax,-corax,crow; raven,suffix,Greek or Latin; see reviewed source,Merriam-Webster combining forms: -corax,Phalacrocorax
 r_1aec3df7a7c7087f,-core,-core,"genre, movement, or aesthetic",suffix,back-formation from hardcore,kaikki-suffix-00650-sense-01,metalcore | mumblecore | cottagecore
@@ -352,7 +348,6 @@ r_232b1f50cef0f20d,-dactyly,-dactyly,condition of digits,suffix,Greek daktylos,M
 r_808b91ecdb166ff6,-dan,-dan,"cardiac stimulants, pimobendan derivatives",suffix,international nonproprietary drug-name stem,wiktionary_sense: -dan,adibendan
 r_3250b668655ed22c,-dar,-dar,Usually humorous noun-forming element denoting a supposed ability to detect something.,suffix,"reanalysis of radar, possibly mediated by gaydar",-dar,geekdar
 r_bae8c6f1d45d6bfa,-dazole,-dazole,anthelmintic or antibiotic drug names,suffix,international drug nomenclature,Wiktionary English suffix: -dazole,albendazole
-r_94b887e4e5fde584,-decker,-decker,"having (a specified number of) decks, layers, etc.",suffix,English deck + -er; word-final combining form,"Webster’s New World College Dictionary via Collins, -decker, adjective-forming sense",double-decker | single-decker | triple-decker
 r_60318dbd29ee19f3,-dectes,-dectes,biter; animal that bites,suffix,Greek dektes,Merriam-Webster combining forms: -dectes,Alveusdectes
 r_faf28a517f00bd40,-deic-,-deic-,point,root,"Greek deiknynai, via Latinized Greek",dec-,epideictic
 r_f32520e415ce0d71,-delphis,-delphis,"dolphin, in genus names",suffix,Greek delphis,Merriam-Webster combining forms: -delphis,Cyrtodelphis
@@ -417,7 +412,6 @@ r_2838436e71f9f174,-efy,-efy,"make, cause to be, become",suffix,Latin,"-fy, -ify
 r_1ba3183b4e1984f5,-ein,-ein,chemical compound suffix,suffix,variant of -in,Merriam-Webster combining forms: -ein,phthalein
 r_a5186d6d4c6eab02,-eine,-eine,chemical compound distinguished from one whose name ends in -ine; historically used especially for bases,suffix,alteration of -ine,-eine,nicoteine | cysteine
 r_18ba25a38686151b,-eity,-eity,state or quality of being,suffix,Latin,"-ty, -ity, -uity, -eity",spontaneity
-r_fe99ee13dda2dce5,-elect,-elect,chosen for an office but not yet serving,suffix,"English elect, ultimately Latin electus (chosen)",-elect,president-elect
 r_10b6eb22614aa062,-ella,-ella,small one; diminutive,suffix,Latin -ella,Merriam-Webster combining forms: -ella,Capsella
 r_b20261126_a_elle_names,-elle,-elle,forms feminine given names,suffix,French feminine name ending,pending_5b345bf08ecc3d38c946,Joelle
 r_fae9accc1740b679,-elle,-elle,"small, diminutive ending",suffix,Latin,-elle,amarelle | aquarelle | bagatelle | chanterelle | demoiselle | dentelle | fontanelle | cocozelle
@@ -511,7 +505,6 @@ r_pending20261126_c_ex_brand,-ex,-ex,brand-name forming suffix,suffix,commercial
 r_2a8151b4e1ef2bea,-exia,-exia,bodily condition,suffix,Greek via Latin,Wiktionary English suffix: -exia,cachexia
 r_1e48f9aa2cb35289,-ey,-ey,characterized by; full of; tending to,suffix,Old English,"-y1, -ey",gooey
 r_pending20261126_c_ey_diminutive,-ey,-ey,diminutive; affectionate form,suffix,orthographic variant of diminutive -y,-ey,lovey
-r_324b12838ac3fff1,-eyed,-eyed,having eyes of the specified type,combining_form,"English eye + adjectival -ed, in descriptive compound adjectives",-eyed,brown-eyed
 r_030e8cabc10c157c,-facient,-facient,making; causing,suffix,Latin facere,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02873",somnifacient
 r_692e7ea06b86c091,-faction,-faction,act or process of making or becoming,suffix,Latin,"-faction, -ification, -efaction",benefaction | calefaction | dissatisfaction | liquefaction | malefaction | olfaction | patefaction | petrifaction | satisfaction | stupefaction | tumefaction
 r_69c9483434615586,-facture,-facture,process of making or producing,suffix,clipped from manufacture,wiktionary_sense: -facture,biofacture
@@ -552,8 +545,6 @@ r_ddc24e1ebdeada12,-fos,-fos,organophosphorus pesticide name stem,suffix,interna
 r_12f1f909aec52cbd,-fosfamide,-fosfamide,cyclophosphamide-group alkylating agents,suffix,international drug nomenclature,wiktionary_sense: -fosfamide,ifosfamide
 r_19ff5eb84467a04c,-fosine,-fosine,phosphorus-containing cytostatic agents,suffix,international drug nomenclature,wiktionary_sense: -fosine,edelfosine
 r_a98f0c3fcfdbd889,-fovir,-fovir,phosphonic acid-derived antiviral in drug names,suffix,phosphonic acid plus antiviral stem -vir,wiktionary_sense: -fovir,tenofovir
-r_bnew20261125_free_without,-free,-free,free from; without,suffix,English free,-free,sugar-free
-r_301abcf817bc5273,-friendly,-friendly,suitable or easy to use for a specified person or purpose; not harmful to a specified part of nature,combining_form,"English adjective friendly, used as a final combining form",-friendly,user-friendly | eco-friendly | environment-friendly
 r_f2603e0ada8fefbd,-frine,-frine,phenethyl-derived sympathomimetics (drug nomenclature),suffix,epinephrine; norepinephrine,-frine,etilefrine
 r_ba85d84540fe1204,-fu,fu,skill or mastery in a specified activity,suffix,"English, extracted from kung fu",wiktionary_sense: fu,Google-fu
 r_08c3a1a04c97401c,-fugal,-fugal,flee,combining_form,,"fug-, fugit-",centrifugal
@@ -631,7 +622,7 @@ r_7205234065a3e70d,-graphy,-graphy,"writing, drawing, recording",root,Greek,"gra
 r_rem20261125_b_graphy_field,-graphy,-graphy,field of study,suffix,"Greek -graphia, writing or description",-graphy,geography
 r_pending20261126_c_grave_ruler,-grave,-grave,ruler or territorial official,suffix,German Graf count,-grave,landgrave
 r_58d077df352919f0,-grel,-grel,platelet aggregation inhibitor drug names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -grel,clopidogrel
-r_53b02a3b5b8e1891,-grown,-grown,grown; covered by growth in compounds,root,"English, past participle and adjective of grow",-grown,full-grown | homegrown | ingrown | moss-grown | overgrown
+r_53b02a3b5b8e1891,-grown,-grown,grown; covered by growth in compounds,root,"English, past participle and adjective of grow",-grown,homegrown | ingrown | overgrown
 r_pending20261126_c_guessr_game,-guessr,-guessr,name of a guessing game,suffix,generalization of GeoGuessr brand-name ending,-guessr,GameGuessr
 r_8b9de5de30fb4a48,-gynia,-gynia,plants having a specified number or kind of pistils in Linnaean botanical orders,suffix,"New Latin, from Greek",Merriam-Webster: -gynia,Digynia
 r_87c7c583b8669beb,-gynian,-gynian,of plants having such or so many pistils,suffix,New Latin -gynia,-gynian,digynian
@@ -641,7 +632,7 @@ r_8047bb9a27a6b225,-gyre,-gyre,turning; rotating,suffix,"Greek gyros circle, via
 r_ba2af4c8a7cb2aa5,-haemia,-haemia,condition of having such blood,suffix,"Greek haima, via New Latin",Merriam-Webster combining forms: -haemia,leukocythaemia
 r_18a54b81087386e9,-hale,-hale,breathe,root,Latin,corrected from heal,exhale | inhale
 r_de4fa7b6d97a355f,-ham,-ham,homestead; settlement in place names,suffix,Old English hām,Wiktionary English suffix: -ham,Nottingham
-r_05d53c252adcf753,-hand,-hand,hand; hand as final element in compounds,root,"English, from Old English hand",-hand,backhand | behindhand | firsthand | freehand | hand-to-hand
+r_05d53c252adcf753,-hand,-hand,hand; hand as final element in compounds,root,"English, from Old English hand",-hand,backhand | behindhand | firsthand | freehand
 r_e7c15c38a725e4e9,-handed,-handed,having or using the specified hand or hands,combining_form,"English hand + adjectival -ed, in compound-adjective formation",-handed,left-handed
 r_0bb4a40647e9227c,-head,-head,habitual user or enthusiast,suffix,"English head, person",kaikki-suffix-00081-sense-01,pothead | metalhead
 r_13bef5c841f0e7c3,-head,-head,forms disparaging terms for a person,suffix,English head,kaikki-suffix-00081-sense-03,blockhead
@@ -654,12 +645,11 @@ r_224dd95ef916a80e,-hend,-hend,grasp; take,root,Latin,hend / hend,apprehend
 r_0886d0dc1043631c,-henge,-henge,"sunrise or sunset alignment with a street, building or other human-made structure on a particular day of the year",suffix,Back-formation from Stonehenge,wiktionary_sense: -henge,Manhattanhenge
 r_b5cc4314383289f4,-henge,-henge,a creation or site modeled on Stonehenge,suffix,back-formation from Stonehenge,wiktionary_alternative_sense: -henge,Carhenge
 r_a600e48a74967524,-hens-,-hens-,grasp; take,root,Latin,hend,apprehensive | reprehensible
-r_aa52373534c0e8df,-hewn,-hewn,hewn; cut or shaped by hewing,root,"English hewn, past participle of hew",-hewn,hand-hewn | roughhewn | unhewn
+r_aa52373534c0e8df,-hewn,-hewn,hewn; cut or shaped by hewing,root,"English hewn, past participle of hew",-hewn,roughhewn | unhewn
 r_77ace2929f859e06,-hieric,-hieric,having a specified type of sacrum,suffix,Greek,Merriam-Webster combining forms: -hieric,platyhieric
 r_2e6d671b88683005,-hippus,-hippus,"horse, in generic names",combining_form,Greek hippos horse,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page26-line03524",Eohippus
 r_cc28ac12581d7e58,-holic,-holic,person excessively fond of or dependent on the specified thing,suffix,English combining form reanalysed from alcoholic; often humorous,-holic,chocoholic
 r_2ede950792ef5d35,-hood,-hood,"1. state, condition; 2.the whole group of",suffix,Old English,-hood,adulthood | boyhood | brotherhood | childhood | falsehood | girlhood | knighthood | likelihood | manhood | motherhood | neighborhood | womanhood | babyhood | fatherhood | priesthood | sainthood | sisterhood | spinsterhood
-r_ef85164417b7d299,-hot,-hot,hot; hot in final position of compounds,root,"English hot, from Old English hat",-hot,baking-hot | red-hot | white-hot
 r_6bf726baa7d27acf,-Hub,-Hub,humorous website name alluding to a content-sharing site,suffix,clipping of Pornhub,wiktionary_alternative_sense: -Hub,CornHub
 r_pending20261126_c_hyal_hyoid,-hyal,-hyal,component of the hyoid apparatus,suffix,Greek hyoeides hyoid,-hyal,ceratohyal
 r_bnew20261125_i_demonym,-i,-i,person or adjective of a place,suffix,Arabic nisba -iyy,-i,Iraqi | Hindi
@@ -766,7 +756,6 @@ r_5e440af5a5c5e4d8,-imus,-imus,"immunosuppressant names, excluding antineoplasti
 r_87ec16a08bf3b95e,-in,-in,"gathering of people, protest",suffix,"English, extracted from sit-in",-in,love-in | sleep-in | sit-in | teach-in
 r_bnew20261125_in_chemical,-in,-in,forms names of chemical substances,suffix,specialized modification of chemical -ine,-in,albumin | pepsin | penicillin
 r_pending20261126_c_in_en,-in,-in,alternative of adjectival -en,suffix,historical variant of English -en,-in,elfin
-r_404a7e3e8c591649,-in-law,-in-law,relationships by marriage,suffix,"English phrase in law, historically referring to relationship under canon law; alternatives include an independently used phrase or compound","Cambridge Dictionary: Siblings and in-laws, 2021",father-in-law
 r_60510269789cb5af,-ina,-ina,"ones related to or characterized by, in biological taxonomic names",suffix,"New Latin, from Latin neuter plural -ina",merriam_webster_source_entry: -ina,Acarina
 r_8af6e743af819998,-ina,-ina,forms feminine nouns and titles,suffix,Latin feminine -ina via Romance,kaikki-suffix-00357-sense-01,tsarina
 r_ccbf719d2a33b31a,-ina,-ina,musical instrument,suffix,Italian diminutive -ina,Merriam-Webster combining forms: -ina,concertina
@@ -885,7 +874,6 @@ r_b233db28b391a179,-le,-le,"diminutive, repetitive, or intensive action",suffix,
 r_ea186f1ebbf61233,-le,-le,inclined or liable to an action,suffix,"Old English -el, -ol, -ul, Germanic",kaikki-suffix-00781-sense-01,brittle
 r_ee374745307999a1,-le,-le,"appliance, tool",suffix,Old English,-le,handle | thimble | saddle | shuttle
 r_c30eee12f9dc35c3,-lect,-lect,variety of language,suffix,English; from Greek via dialect,"leg2, lect1, lig",ethnolect | idiolect | sociolect
-r_01891a0a5eb8551c,-legged,-legged,having the specified number or kind of legs,combining_form,"English leg + adjectival -ed, in descriptive compound adjectives",-legged,three-legged
 r_fc78dbfeae83eb2b,-leigh,-leigh,"meadow; clearing, in historical names",suffix,"Old English leah, woodland clearing",wiktionary_sense: -leigh,Hadleigh
 r_0df7429e487fb6c3,-lepis,-lepis,"scale, in genus names",suffix,Greek lepis,Merriam-Webster combining forms: -lepis,Bothriolepis
 r_b9cb4bb87d8ddfe0,-lepsia,-lepsia,taking; seizure,suffix,"Greek -lēpsia, taking or seizure",Merriam-Webster combining forms: -lepsia,androlepsia
@@ -996,6 +984,18 @@ r_9ccf04afa9b0aa16,-micin,-micin,Micromonospora aminoglycoside antibiotics,suffi
 r_5de31baeec22ad77,-mictic,-mictic,describing lake-water mixing and stratification regime (limnology),suffix,Greek mixis,-mictic,dimictic
 r_19f07b39b760fc87,-mifene,-mifene,clomifene-group estrogen receptor modulators,suffix,international drug nomenclature,wiktionary_sense: -mifene,enclomifene
 r_426ceae2c0565593,-mimus,-mimus,mimic; imitator,suffix,Latin mimus,Merriam-Webster combining forms: -mimus,Cetomimus
-r_a2bf6a6e81e27fc7,-minded,-minded,having the stated attitude or outlook,combining_form,"English mind + adjectival -ed, in compound-adjective formation",-minded,open-minded
 r_b84fc4d74f9940eb,-minx,-minx,twisty puzzle name element,suffix,puzzle naming,Wiktionary: -minx,Megaminx
 r_f623fb5163cb2820,-mise,-mise,"send, let go",root,Latin,"mit, mis1, mitt, miss, -mise",compromise | demise | premise | promise | promisee | surmise
+r_f001afdf3cd80906,-misia,-misia,hatred; aversion,suffix,Greek misos and English -ia,Wiktionary English suffix: -misia,transmisia
+r_de4d3833c2eddf48,-misic,-misic,hating or averse to something,suffix,"-misia or Greek misos, hatred, plus -ic",wiktionary_sense: -misic,transmisic
+r_a57d7875619e5724,-mixis,-mixis,intermingling in reproduction (biology),suffix,Greek mixis,mw-page36-line04936,apomixis
+r_8cabdc8742aaad0b,-mnesia,-mnesia,memory or memory condition,suffix,Greek mnēsis memory; -mnesia as a combining form,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line04946",amnesia | hypermnesia
+r_a1706c704dcd8e69,-mo,-mo,forms book format names based on the number of leaves per sheet,suffix,abstracted from Latin duodecimo,kaikki-suffix-00581-sense-01,twelvemo
+r_bffa9edcd5b7e20c,-mobile,-mobile,motorized vehicle; vehicle bringing services to the public,suffix,"English combining form extracted from automobile, ultimately Latin mobilis","Merriam-Webster, -mobile combining form, senses 1 and 2",snowmobile | bookmobile
+r_1dcdc0453d572252,-mog,-mog,dominate someone in a specified trait,suffix,"English mog, from AMOG",Wiktionary English suffix: -mog,heightmog
+r_f5e831454634510f,-monas,-monas,"simple organism, in genus names",suffix,Greek monas,Merriam-Webster combining forms: -monas,Chlamydomonas
+r_0856edacb0e00d2b,-monger,-monger,"dealer, trader",suffix,Old English,-monger,cheesemonger | costermonger | fishmonger | hatemonger | ironmonger | scandalmonger | scaremonger | wordmonger
+r_74801c86015ed49e,-more,-more,forms a comparative or further degree,suffix,Old and Middle English more,Wiktionary English suffix: -more,furthermore
+r_1e4b78d912151d02,-morelin,-morelin,growth hormone release-stimulating peptides,suffix,international drug nomenclature,wiktionary_sense: -morelin,tesamorelin
+r_d7e4947eae9b8ec7,-morpha,-morpha,"ones having a specified form, in taxonomic names",suffix,Greek morphe,Merriam-Webster combining forms: -morpha,Lagomorpha
+r_1b062b7167b668e6,-morphae,-morphae,"ones having such a form, in zoological taxa",suffix,New Latin feminine plural of -morphus,Merriam-Webster combining forms: -morphae,Psittacomorphae

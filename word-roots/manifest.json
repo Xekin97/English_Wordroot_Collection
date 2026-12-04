@@ -1,11 +1,11 @@
 {
   "schema_version": "3.0",
-  "source_roots_sha256": "41275ea93f36866ecaee3f1928dc76c6243f6641c79b549b16952ed3bc0e7036",
-  "word_count": 35645,
-  "relation_count": 51306,
-  "source_word_count": 35646,
-  "source_relation_count": 51306,
-  "root_count": 9191,
+  "source_roots_sha256": "9899544f6a31ffad16c70fdd08236f3bb1b7c9f4a141f8e5c4ede7e55091d033",
+  "word_count": 34804,
+  "relation_count": 50387,
+  "source_word_count": 34804,
+  "source_relation_count": 50387,
+  "root_count": 8923,
   "case_sensitive": true,
   "word_order": "Unicode code point",
   "record_fields": [
@@ -16,8 +16,8 @@
   ],
   "variants_file": {
     "file": "word-variants.json",
-    "group_count": 4,
-    "sha256": "ee272a65338a9b1b2a4ca5f23355a30237e2735e0d5c562aed03f7a22e1f2f48"
+    "group_count": 3,
+    "sha256": "2118f1dd41fc2e7ec68b79492b7bd6930546d023bda2f63296e2d25e55618df4"
   },
   "max_words_per_part": 1000,
   "parts": [
@@ -25,253 +25,246 @@
       "file": "word-roots-001.json",
       "count": 1000,
       "first_word": "8chan",
-      "last_word": "accountant",
-      "sha256": "79dd2e20ba1c803a81d12347327c0beae9bca801e760542522a241e028a24800"
+      "last_word": "acupuncturist",
+      "sha256": "5c8e3b3efe18af82ec3558ef8d6214a655e94bc237452c926512272b376dfcff"
     },
     {
       "file": "word-roots-002.json",
       "count": 1000,
-      "first_word": "accounting",
-      "last_word": "amentaceous",
-      "sha256": "21f9a1a8d74aff491597eb794b8ff1b08698948cce8b9beb655c538345e300d0"
+      "first_word": "acute",
+      "last_word": "androgyne",
+      "sha256": "bcf81b5e5a6d271fc79d4e1532472008b19ff75323c6aea32b094c71fd6547ab"
     },
     {
       "file": "word-roots-003.json",
       "count": 1000,
-      "first_word": "amentia",
-      "last_word": "armor",
-      "sha256": "0f107932132c996ecec33b31b0498ddf30e654ca503a9ac818a018c8f3240e8e"
+      "first_word": "androgynous",
+      "last_word": "assessment",
+      "sha256": "15353a06866aa490f4349e0e64fb49047c89160cee1f31b596489d40eda74311"
     },
     {
       "file": "word-roots-004.json",
       "count": 1000,
-      "first_word": "armor-clad",
-      "last_word": "bedeck",
-      "sha256": "f182a95210a5d1434447cf24302bf8df9c3ba22a1babe623dbcb1a17e2bd253b"
+      "first_word": "assessor",
+      "last_word": "bident",
+      "sha256": "01cf4b1e06b6489c535911efc691f4f3e17d058d4411e9f57d334cbb296f888b"
     },
     {
       "file": "word-roots-005.json",
       "count": 1000,
-      "first_word": "bedevil",
-      "last_word": "busted",
-      "sha256": "0205fd2ff5c8cdf28625b242ffa5be296080aa88878ec23632497e981390ede0"
+      "first_word": "bidental",
+      "last_word": "capped",
+      "sha256": "b3b44b54b55d191d33dedef2b694e3391b07e84f999ae068520339980b53c9f5"
     },
     {
       "file": "word-roots-006.json",
       "count": 1000,
-      "first_word": "busty",
-      "last_word": "chronophobia",
-      "sha256": "a3b48bccd0758740a1a487f4c675333995d8ead867d9b1b8dd4e399d82cbfd21"
+      "first_word": "capper",
+      "last_word": "climatological",
+      "sha256": "e2c1ecb4e506df13ea5394fdb0b67794918fb508fc7fc925beb8e8c1bd8021fc"
     },
     {
       "file": "word-roots-007.json",
       "count": 1000,
-      "first_word": "chronophotography",
-      "last_word": "confinement",
-      "sha256": "1cbdcda10cdf8b2aee8e02298b75c7a772927fbb188d3895bc202a9c4580e833"
+      "first_word": "climatologist",
+      "last_word": "contemptible",
+      "sha256": "c6d69df3d1f22013534433d49e2360a597ad3d5fd6ca86e47bd9b4ede4285774"
     },
     {
       "file": "word-roots-008.json",
       "count": 1000,
-      "first_word": "confining",
-      "last_word": "cryptobiotic",
-      "sha256": "4fdd361f87de6d67713b811730dc4436cd236bfec0e63f7b2a03aa12cd415b00"
+      "first_word": "contemptibly",
+      "last_word": "danceable",
+      "sha256": "b5b55c3d23531fe05e1e078b79e1b9a1ec4526f6e1475cb0479ef3af7a584d87"
     },
     {
       "file": "word-roots-009.json",
       "count": 1000,
-      "first_word": "cryptochrome",
-      "last_word": "desensitize",
-      "sha256": "27e0c3d90328fbb16f88d8b3274706c5db586364794dda9f03cecdbe8b81cb4f"
+      "first_word": "dancer",
+      "last_word": "diarial",
+      "sha256": "55eebc45932841244816267447d575e263ed28ee21826868f72d35cbb6054cb9"
     },
     {
       "file": "word-roots-010.json",
       "count": 1000,
-      "first_word": "desensitized",
-      "last_word": "ditheism",
-      "sha256": "aa534509b5bf3528d56af8364a5efc074eb7ed4389802584d1b59c11bb1cfd8d"
+      "first_word": "diarist",
+      "last_word": "drop",
+      "sha256": "3db62a40fe86fc72df35b486577f2b68baced9936de4dbbc50c218ea062aa4d4"
     },
     {
       "file": "word-roots-011.json",
       "count": 1000,
-      "first_word": "ditriglyph",
-      "last_word": "emulsion",
-      "sha256": "163010852f406aa1bfd7edac952e705c7630ff5814805d18a3505a5b09e74e7e"
+      "first_word": "dropped",
+      "last_word": "entertainer",
+      "sha256": "dd5fc1bcf0a57241705e8fbdc34c17186377ced90b2e5eed4f3c32c3d0b8543a"
     },
     {
       "file": "word-roots-012.json",
       "count": 1000,
-      "first_word": "enable",
-      "last_word": "exhaustion",
-      "sha256": "8489f5be30f5915af1733060797123e9a2190979a8c74e80852cac76719c1d88"
+      "first_word": "entertaining",
+      "last_word": "fabricate",
+      "sha256": "4b62e624613674bb2be0c6606bf4030a67bc40e579991b8f713da7d7ab384b5b"
     },
     {
       "file": "word-roots-013.json",
       "count": 1000,
-      "first_word": "exhaustive",
-      "last_word": "footed",
-      "sha256": "4140b96e37e32836aeb3261cf6eab7174ba3bc1836a8720a1af5b0731b84431b"
+      "first_word": "fabricated",
+      "last_word": "frustration",
+      "sha256": "d6f018698562a77e7c6b8900e1a8284146a4109b13c5382dbb37060bc9c425b7"
     },
     {
       "file": "word-roots-014.json",
       "count": 1000,
-      "first_word": "footer",
-      "last_word": "governance",
-      "sha256": "d2ece4105a1a18a2ecf3fb4b43ab3019366c638d98b44bdce14d5e68bd70d07d"
+      "first_word": "fruticolous",
+      "last_word": "hadron",
+      "sha256": "bcc6cb9a53f3f4a6e271a2e99b51df7f601c1ffa7e24fc2da2b42cdc9d26fa31"
     },
     {
       "file": "word-roots-015.json",
       "count": 1000,
-      "first_word": "governed",
-      "last_word": "heterodyne",
-      "sha256": "3395c3f618ce24d504d47dc669ecf1062bee7c80b5686acbed76ea9c74618177"
+      "first_word": "hadropithecus",
+      "last_word": "humankind",
+      "sha256": "7c3b3f055c66093ad36143af10ca54b06a6192a07259b666bfa2d28b3d8e6c50"
     },
     {
       "file": "word-roots-016.json",
       "count": 1000,
-      "first_word": "heteroecious",
-      "last_word": "imminent",
-      "sha256": "8e76f25bfe941614c3dd6c09ed12ee8a15cbb120cc116cc30a4b9d11cd9559e7"
+      "first_word": "humanlike",
+      "last_word": "incudomalleal",
+      "sha256": "7f006077d4076dd9b5ad5e171e20c47ab61b5eea68277b442ffeebdcfd45b2fd"
     },
     {
       "file": "word-roots-017.json",
       "count": 1000,
-      "first_word": "immiscibility",
-      "last_word": "instill",
-      "sha256": "184d4dfc045c12165579846875df0ba0a218ae6f138eeb5d099688bdb3098c43"
+      "first_word": "inculpable",
+      "last_word": "invaded",
+      "sha256": "9250487b388c3942c02548771a1d1e1eb1dbaec2a932a603c0abbe856391fdb5"
     },
     {
       "file": "word-roots-018.json",
       "count": 1000,
-      "first_word": "instillation",
-      "last_word": "knowingly",
-      "sha256": "4edde173a6e7b2aaa56f36d15b211e30b77f30d0310ea630755432dd40242ce9"
+      "first_word": "invader",
+      "last_word": "liaison",
+      "sha256": "8ccd922cdb15da0f658ad75a705b5f59f54aa50145d500e28b6465b221b6f21c"
     },
     {
       "file": "word-roots-019.json",
       "count": 1000,
-      "first_word": "knowledge",
-      "last_word": "macrochilia",
-      "sha256": "0fa5ba1688f2a2f4f1a55c65dde3fe006edda5494a6ad8e207a79afd40e9ed27"
+      "first_word": "liar",
+      "last_word": "megaton",
+      "sha256": "ca51dd3b2f6cbd19d60d499ac3ee0b7bbe484c88bfbba9b0ae244c68f987d943"
     },
     {
       "file": "word-roots-020.json",
       "count": 1000,
-      "first_word": "macrochiria",
-      "last_word": "mimicry",
-      "sha256": "71b9676a4084da8b32dc51ce44be2b2f476fae73fa847ed2e7018266a4c9432e"
+      "first_word": "megawatt",
+      "last_word": "morally",
+      "sha256": "d51297b1d3d470480576f6b41f8f3dbd01e46108cb48b245874614ad841ed09d"
     },
     {
       "file": "word-roots-021.json",
       "count": 1000,
-      "first_word": "mimotype",
-      "last_word": "near-blind",
-      "sha256": "a656d1b3fe3226522af4612dece2c0d78826bc321727aff70ed309829225cf68"
+      "first_word": "morbid",
+      "last_word": "nontitle",
+      "sha256": "379f3e8de28db9f3b7e7c08703bf2c6ce4c0d8dbd68712458b95224feac75236"
     },
     {
       "file": "word-roots-022.json",
       "count": 1000,
-      "first_word": "nearby",
-      "last_word": "olivette",
-      "sha256": "1aa100c6f009e2fa20b964d9c72cf37ef6161d4e14a0dca7bfd3fdc7e2d42248"
+      "first_word": "nontoxic",
+      "last_word": "ovariohysterectomy",
+      "sha256": "783bf9a4553c32d74655d2ed0a83399d4182fab383fd7c508ad1b7d4c23d79c9"
     },
     {
       "file": "word-roots-023.json",
       "count": 1000,
-      "first_word": "olivocerebellar",
-      "last_word": "paradoxical",
-      "sha256": "006708e2f1ff1c55174d87fb88d15da9969f78ffd06009b58994a67a8fb1ab79"
+      "first_word": "ovariole",
+      "last_word": "perfectionist",
+      "sha256": "da8421913b886a4ec5f41a146ae85e0dc45c6869cdf8642bfb89b72bbc6560e9"
     },
     {
       "file": "word-roots-024.json",
       "count": 1000,
-      "first_word": "paradoxically",
-      "last_word": "photosphere",
-      "sha256": "9ecd8e5b58ee673949eecb40c5fd3a7726cfe55a376cb475aa7b4a784875ecb2"
+      "first_word": "perfective",
+      "last_word": "polychromy",
+      "sha256": "d98d768baf2acc08075f57398a13e51869e27f299591a8d45949fb48567844ae"
     },
     {
       "file": "word-roots-025.json",
       "count": 1000,
-      "first_word": "photostat",
-      "last_word": "prejudge",
-      "sha256": "f196fbbccb7e63f15e9ef383d4243082660780bdc8977b2811873a8b1655afb1"
+      "first_word": "polyclinic",
+      "last_word": "prostatocystitis",
+      "sha256": "019c86ec01c1d69a11d37f977fed42795e2816a36f8c1d886e263a29165a668b"
     },
     {
       "file": "word-roots-026.json",
       "count": 1000,
-      "first_word": "prejudgment",
-      "last_word": "pyosis",
-      "sha256": "ce9cff358a10cb35955a12d5b24064bff1288892cd59f89daee419433252d8f9"
+      "first_word": "prosternum",
+      "last_word": "recant",
+      "sha256": "20148ba60619fddc0866c70227d4d31af1f49dd5c3651fa45abd696a7b5d6257"
     },
     {
       "file": "word-roots-027.json",
       "count": 1000,
-      "first_word": "pyoureter",
-      "last_word": "rejection",
-      "sha256": "7f64edb7d9993284ebfee868327d63c5a79d2e5a8f95a02a2ad53146e7c270c9"
+      "first_word": "recantation",
+      "last_word": "retrospection",
+      "sha256": "6ef5695eca67add2e5a18315f72802784069981289b7bc666a1223ddfbd01d28"
     },
     {
       "file": "word-roots-028.json",
       "count": 1000,
-      "first_word": "rejectionist",
-      "last_word": "ruminal",
-      "sha256": "806c91c40bd853855dfdbb701c92c50dfc3627b0b3a317564d3b31cba302da3b"
+      "first_word": "retrospective",
+      "last_word": "seedy",
+      "sha256": "91745b1cb9c4fd3d6103ce8ca9036df53a0ef6fa0ec4e6208a18dbfde6b059a0"
     },
     {
       "file": "word-roots-029.json",
       "count": 1000,
-      "first_word": "ruminant",
-      "last_word": "shallow",
-      "sha256": "fb20a45b59698be83ca5eab5f68611514f35d3d84197b58109383ec0c904372d"
+      "first_word": "seeing",
+      "last_word": "solve",
+      "sha256": "b0634131d1ce8c111ee5b7cc0d2b2cd2d4acd7dafcd13cc7c920ca6347e59478"
     },
     {
       "file": "word-roots-030.json",
       "count": 1000,
-      "first_word": "shallowly",
-      "last_word": "spiritual",
-      "sha256": "0cf7295827f7e6a4535b9e51a8e06b3d65d6313618bd60324f550943a399c374"
+      "first_word": "solved",
+      "last_word": "subjacent",
+      "sha256": "2eae9d5698604e914e3fed00f5895ddb13cb975819a8a16060b8d3d260c2b887"
     },
     {
       "file": "word-roots-031.json",
       "count": 1000,
-      "first_word": "spiritualism",
-      "last_word": "superconductivity",
-      "sha256": "24ad9f10632165c686f5cda0ce2f2e078119622d4913e93a76a967545d39739a"
+      "first_word": "subject",
+      "last_word": "telescoping",
+      "sha256": "ea246d530e014359895135284e17618e4df3d55ab6e66e6b03ba5a9383f69eed"
     },
     {
       "file": "word-roots-032.json",
       "count": 1000,
-      "first_word": "superconductor",
-      "last_word": "thenness",
-      "sha256": "0d760a339d686111c0b7e5f9af01d446770f1e3b51224c68b30e82b16e279a6b"
+      "first_word": "telescript",
+      "last_word": "triathlon",
+      "sha256": "fdb754215e1415db0bf3f4ec2b2a8c7b2169d8c68987db4aea51e09d52d77375"
     },
     {
       "file": "word-roots-033.json",
       "count": 1000,
-      "first_word": "theobromine",
-      "last_word": "tumbler",
-      "sha256": "49f1a27620cd70eb2b07eb72764e86615a2357329bc89025248220859e533482"
+      "first_word": "tribal",
+      "last_word": "uninstall",
+      "sha256": "5016ddcf22ddd9416ad5a5f4282820f193584452b6a74e0b201d051a5132fd3a"
     },
     {
       "file": "word-roots-034.json",
       "count": 1000,
-      "first_word": "tumbleweed",
-      "last_word": "unsalvageable",
-      "sha256": "517325956351e74554c76377c4f75c61c7fee1fd2fb74e2d4487b3d26c364308"
+      "first_word": "uninstalled",
+      "last_word": "virucide",
+      "sha256": "3d66891a1a0793a03bffa636a0ad8f0b884e0ad68ef933724736dea88c8b3ebd"
     },
     {
       "file": "word-roots-035.json",
-      "count": 1000,
-      "first_word": "unsanctioned",
-      "last_word": "waterproofness",
-      "sha256": "b2848397f7fcea3cead1f9d79fc4fde275bd7bd71d6f56901d5a2586d92352ee"
-    },
-    {
-      "file": "word-roots-036.json",
-      "count": 645,
-      "first_word": "watertight",
+      "count": 804,
+      "first_word": "virulence",
       "last_word": "émigré",
-      "sha256": "18a3a0c8375ab8576545c79e548ad03ce7f21c756bfe8b8b96cea87ae43a02a6"
+      "sha256": "5937084406ea41559295bda330aba6142bc95f8d7669b523e82d3067f8b3650d"
     }
   ]
 }

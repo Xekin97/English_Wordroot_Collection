@@ -1,17 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_f001afdf3cd80906,-misia,-misia,hatred; aversion,suffix,Greek misos and English -ia,Wiktionary English suffix: -misia,transmisia
-r_de4d3833c2eddf48,-misic,-misic,hating or averse to something,suffix,"-misia or Greek misos, hatred, plus -ic",wiktionary_sense: -misic,transmisic
-r_a57d7875619e5724,-mixis,-mixis,intermingling in reproduction (biology),suffix,Greek mixis,mw-page36-line04936,apomixis
-r_8cabdc8742aaad0b,-mnesia,-mnesia,memory or memory condition,suffix,Greek mnēsis memory; -mnesia as a combining form,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line04946",amnesia | hypermnesia
-r_a1706c704dcd8e69,-mo,-mo,forms book format names based on the number of leaves per sheet,suffix,abstracted from Latin duodecimo,kaikki-suffix-00581-sense-01,twelvemo
-r_bffa9edcd5b7e20c,-mobile,-mobile,motorized vehicle; vehicle bringing services to the public,suffix,"English combining form extracted from automobile, ultimately Latin mobilis","Merriam-Webster, -mobile combining form, senses 1 and 2",snowmobile | bookmobile
-r_1dcdc0453d572252,-mog,-mog,dominate someone in a specified trait,suffix,"English mog, from AMOG",Wiktionary English suffix: -mog,heightmog
-r_f5e831454634510f,-monas,-monas,"simple organism, in genus names",suffix,Greek monas,Merriam-Webster combining forms: -monas,Chlamydomonas
-r_0856edacb0e00d2b,-monger,-monger,"dealer, trader",suffix,Old English,-monger,cheesemonger | costermonger | fishmonger | hatemonger | ironmonger | scandalmonger | scaremonger | wordmonger
-r_74801c86015ed49e,-more,-more,forms a comparative or further degree,suffix,Old and Middle English more,Wiktionary English suffix: -more,furthermore
-r_1e4b78d912151d02,-morelin,-morelin,growth hormone release-stimulating peptides,suffix,international drug nomenclature,wiktionary_sense: -morelin,tesamorelin
-r_d7e4947eae9b8ec7,-morpha,-morpha,"ones having a specified form, in taxonomic names",suffix,Greek morphe,Merriam-Webster combining forms: -morpha,Lagomorpha
-r_1b062b7167b668e6,-morphae,-morphae,"ones having such a form, in zoological taxa",suffix,New Latin feminine plural of -morphus,Merriam-Webster combining forms: -morphae,Psittacomorphae
 r_7e0479e9f431bd26,-morphi,-morphi,ones having a specified form in fish taxa larger than a genus,suffix,"New Latin, from Greek",Merriam-Webster: -morphi,Halecomorphi
 r_8bb15eafcec420cd,-morphic,-morphic,form,suffix,Greek,morph/o,actinomorphic | allelomorphic | allomorphic | anamorphic | anthropomorphic | dimorphic | dysmorphic | ectomorphic | enantiomorphic | endomorphic | epimorphic | gynandromorphic | hemimorphic | holomorphic | hemimetamorphic
 r_92b79d8583f93719,-morphism,-morphism,state or quality of having a form,suffix,Greek morphe,Merriam-Webster combining forms: -morphism,isomorphism
@@ -215,7 +202,6 @@ r_c802bfb60996a1f0,-oyl,-oyl,acid-derived acyl group,suffix,chemical suffix,"Mer
 r_aed5d15b04b310fe,-pagus,-pagus,conjoined at a specified place,suffix,Greek pagos,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page42-line05817",craniopagus
 r_fb2ced52f5be3506,-palooza,-palooza,"variant of -a-palooza without the initial a, sometimes after a word ending in a vowel",suffix,"English, extracted from lollapalooza",wiktionary_sense: -palooza,PizzaPalooza
 r_7fee482f0ad5e405,-pamil,-pamil,verapamil-type calcium channel blockers,suffix,international drug nomenclature,wiktionary_sense: -pamil,verapamil
-r_e9d46fd45f94b1f3,-pants,-pants,"a person characterized by the specified trait, often teasingly",combining_form,English pants in expressive person-label constructions; later suffixoid analysis.,-pants,smarty-pants
 r_b72581a369d1af97,-parin,-parin,"names of heparin derivatives, including low-molecular-mass heparins",suffix,English heparin,wiktionary_sense: -parin,enoxaparin
 r_7aeca0640ea088bc,-parinux,-parinux,synthetic heparinoid drug names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -parinux,fondaparinux
 r_e006c8037666985e,-parous,-parous,bearing,suffix,Latin,par-,biparous | fissiparous | multiparous | oviparous
@@ -393,7 +379,7 @@ r_12937c662698b616,-prise,-prise,"take, grasp",root,Latin,"pris, -prise, prehens
 r_0a75db287dd5719e,-pristin,-pristin,pristinamycin-derived streptogramin protein-synthesis inhibitors,suffix,pristinamycin,-pristin,quinupristin
 r_ceb52c5cdbd6067c,-privic,-privic,having a deficiency of a specified thing or element,suffix,Latin,Merriam-Webster: -privic,parathyroprivic
 r_7d4118452325b98f,-profen,-profen,anti-inflammatory ibuprofen-related drug names,suffix,international drug nomenclature,Wiktionary English suffix: -profen,ibuprofen
-r_7798c4565bbb488d,-proof,-proof,proof,suffix,English,-proof,burglarproof | fireproof | flameproof | foolproof | greaseproof | ladder-proof | leakproof | mothproof | ovenproof | rainproof | runproof | shellproof | soundproof | splinterproof | stormproof | waterproof | windproof
+r_7798c4565bbb488d,-proof,-proof,proof,suffix,English,-proof,burglarproof | fireproof | flameproof | foolproof | greaseproof | leakproof | mothproof | ovenproof | rainproof | runproof | shellproof | soundproof | splinterproof | stormproof | waterproof | windproof
 r_397be24cb23c79ec,-prost,-prost,prostaglandin-related substances,suffix,international drug nomenclature,wiktionary_sense: -prost,carboprost
 r_c9df2f9d122915d8,-prostil,-prostil,antiulcer prostaglandin in drug names,suffix,pharmaceutical stem from prostaglandin,wiktionary_sense: -prostil,enprostil
 r_1781f96e41eb0a7e,-prove,-prove,"good; test, prove",root,Latin,"prob, prov, -prove",approve | disapprove | disprove | prove | reprove
@@ -433,7 +419,6 @@ r_86ea23023f42742c,-rhiza,-rhiza,root; rootlike structure,suffix,Greek rhiza,Mer
 r_b3cb9a29da05753a,-rhynchus,-rhynchus,"one having a specified snout, bill, or beak in zoological generic names",suffix,New Latin from Greek,Merriam-Webster combining forms: -rhynchus,Calyptorhynchus
 r_0076250ba72d8658,-ribine,-ribine,ribofuranyl derivative of the pyrazofurin type in drug names,suffix,ribosyl and -ine,wiktionary_sense: -ribine,azaribine
 r_ba3d6b893099c125,-ric,-ric,"office, jurisdiction, dominion",suffix,"Old English -rice, realm or dominion",-ric,bishopric | archbishopric
-r_fedca522219b1c31,-ridden,-ridden,full of something unpleasant or bad,suffix,"English combining form from the past participle ridden, with developed affliction sense; figurative combining form also analyzed as a compound","Cambridge Advanced Learner’s Dictionary, -ridden",guilt-ridden | crime-ridden
 r_b93fa4f3f8a26928,-rific,-rific,forms playful intensified adjectives from nouns or adjectives,suffix,extracted from terrific,-rific,mambo-rific
 r_9cd82b0ba23b3936,-rinone,-rinone,amrinone-derived cardiac stimulants (drug nomenclature),suffix,amrinone,-rinone,milrinone
 r_2a177dc54e8b6eeb,-ritide,-ritide,natriuretic peptide names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -ritide,nesiritide
@@ -471,7 +456,6 @@ r_719651d87e85b0c2,-scopic,-scopic,directing sight in a particular way; viewing 
 r_9b34e36a86688213,-scopus,-scopus,"watcher, in zoological generic names",suffix,Greek skopos,merriam_webster_source_entry: -scopus,Astroscopus
 r_40a110f4a37d4cfc,-scopy,-scopy,observation or examination; process of viewing,suffix,Greek,"scop, -scope, -scopy",cryoscopy | radioscopy
 r_7dbbacab12f3d06a,-se,-se,forms transitive verbs meaning make or render,suffix,Old English -sian verbal derivative,kaikki-suffix-00615-sense-01,cleanse
-r_aa5842c4e6bd09a6,-seater,-seater,having space for a specified number of people,combining_form,"English seat + -er, as a final combining form",-seater,two-seater
 r_6f187a82d2dda963,-self,-self,oneself,suffix,,self,herself | himself | itself | myself | oneself | yourself
 r_4ef59790a58e3402,-selves,-selves,plural reflexive or intensive,suffix,English self,Wiktionary English suffix: -selves,ourselves | yourselves
 r_f10a8d4b29bb947c,-semic,-semic,having an indicated number of prosodic time units,suffix,"Greek sēmeion, unit of time",-semic,decasemic
@@ -500,11 +484,8 @@ r_fd6dc5d2ec25a0ac,-somata,-somata,ones having a specified body in zoological ta
 r_9ccb9ce6adfec798,-somatous,-somatous,having such a body,suffix,"Greek sōmat-, sōma, body",Merriam-Webster combining forms: -somatous,macrosomatous
 r_06ed0b7a85e6e9a2,-some,-some,a group of a specified number,suffix,"English -some, from Old English sum",-some,threesome
 r_617cdd089031d7da,-some,-some,chromosome,suffix,"from chromosome; Greek sōma, body",kaikki-suffix-00233-sense-02,autosome
-r_b20261126_a_some_approx,-some,-some,an unspecified amount above a stated number,suffix,English some,pending_6da348591f13f9512771,twenty-some
 r_cf0607aa3dea3464,-some,-some,like; apt; tending to,suffix,Old English,-some,gruesome | lissome | lonesome
 r_f8297d0df0b4f158,-some,-some,body,suffix,"Greek sōma, body",kaikki-suffix-00233-sense-01,chromosome
-r_e3f7808e06ba53b3,-something,-something,(informal) approximate age within a named decade,suffix,"English something, reanalysed as a final word-forming element","Cambridge Advanced Learner’s Dictionary, -something suffix, age sense",thirty-something
-r_pending20261126_b_something_number,-something,-something,approximate numerical range,suffix,English something used as a final combining element,kaikki-suffix-00572-sense-01,twenty-something
 r_89d540f1de43ff79,-somia,-somia,condition of body size,suffix,Greek soma,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page52-line07345",nanosomia
 r_f1e76dadb5a2a9c0,-somic,-somic,having a specified number of chromosomes,suffix,Greek soma,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page52-line07347",monosomic
 r_a593ce66cdfff144,-somus,-somus,having a specified body,suffix,Greek sōma body,Merriam-Webster combining forms: -somus,Sebastosomus
@@ -524,7 +505,6 @@ r_b20261126_a_spermic_males,-spermic,-spermic,containing sperm from specified ma
 r_6ecfc10db20194a5,-sphere,-sphere,ecosystem around a particular object,suffix,"English sphere, from Greek sphaira",kaikki-suffix-00588-sense-05,phyllosphere
 r_9cbba380f124748e,-sphere,-sphere,global system or layer of the Earth or another planet,suffix,"English sphere, from Greek sphaira",kaikki-suffix-00588-sense-06,biosphere
 r_b20261126_c_sphere_cells,-sphere,-sphere,spherical cellular colony or organoid,suffix,sphere,pending_6ab55312d8e77d04e16c,mammosphere
-r_b20261126_c_sphere_dimension,-sphere,-sphere,sphere of specified mathematical dimensionality,suffix,sphere,pending_17048716d5a80ea60156,3-sphere
 r_d940c87122099820,-sphere,-sphere,ball,root,Greek,"spher, -sphere",atmosphere | bathysphere | biosphere | chromosphere | exosphere | hemisphere | hydrosphere | hypersphere | ionosphere | lithosphere | magnetosphere | mesosphere | ozonosphere | photosphere | planisphere | pseudosphere | stratosphere | thermosphere | trimetasphere | calcisphere
 r_f47b4b1aac7d667f,-sphere,-sphere,particular realm or interest of a group of people or objects,suffix,"English sphere, from Greek sphaira",kaikki-suffix-00588-sense-07,blogosphere
 r_af26e14b15dedd99,-spirone,-spirone,buspirone-type anxiolytic drug names,suffix,international drug nomenclature,Wiktionary English suffix: -spirone,buspirone
@@ -636,7 +616,6 @@ r_c58a4b6622337dad,-tion,-tion,"act, result, state, process",suffix,Latin via Fr
 r_55c554b05dcb40d5,-tirelin,-tirelin,thyrotropin-releasing hormone analogues,suffix,international drug nomenclature,wiktionary_sense: -tirelin,protirelin
 r_9c7b9cfb7104c0dc,-tive,-tive,tendency; disposition,suffix,"Latin -tivus, analogical expansion of adjectival -ivus; transmitted through French and learned English forms; historical analysis of sensitive; alternative modern analyses exist","-tive; Oxford Linguistics, Latin Suffixal Derivatives in English, §5.5",sensitive
 r_8105c93c93e0edea,-tizide,-tizide,diuretics of the chlorothiazide class,suffix,international drug nomenclature,wiktionary_sense: -tizide,altizide
-r_28673af99cd4e392,-to-be,-to-be,in the near future,suffix,English infinitival phrase to be used as a final combining element; alternatives include an independently used phrase or compound,"Cambridge English Dictionary, to-be suffix",bride-to-be
 r_7f6cad8b003b54d4,-toin,-toin,forms names of antiepileptic hydantoin derivatives (drug nomenclature),suffix,hydantoin,-toin,phenytoin
 r_8ec57f1ce4ccd31b,-Tok,-Tok,TikTok community or content topic,suffix,English TikTok,Wiktionary English suffix: -Tok,BookTok
 r_7eb085e76ade283d,-tokous,-tokous,producing specified offspring,suffix,Greek,Merriam-Webster combining forms: -tokous,deuterotokous
@@ -778,7 +757,7 @@ r_21ac070e74556424,-wise,-wise,in the matter of; with regard to,suffix,"English 
 r_a3ac768d8c08e708,-wise,-wise,in the manner of; in the direction of,suffix,"English, from Old English wīse manner",-wise,clockwise | likewise | otherwise
 r_e5c701e1be4aa7dd,-wise,-wise,one unit at a time,suffix,"English wise, manner",kaikki-suffix-00212-sense-04,dropwise
 r_8931747745eacafe,-work,-work,work or product made of a specified material or in a particular way,suffix,English compound-final form of work,-work,brickwork | brushwork | cabinetwork | casework | clockwork | coldwork | crewelwork | cutwork | drawnwork | artwork | bodywork | metalwork | ironwork
-r_4ee0fb5df74803d5,-worn,-worn,"worn, deteriorated or exhausted to a specified extent or by a specified cause",combining_form,"English, past participle of wear",-worn,careworn | shopworn | timeworn | travel-worn | war-worn | waterworn | weatherworn | well-worn
+r_4ee0fb5df74803d5,-worn,-worn,"worn, deteriorated or exhausted to a specified extent or by a specified cause",combining_form,"English, past participle of wear",-worn,careworn | shopworn | timeworn | waterworn | weatherworn
 r_b20261126_b_worth_quantity,-worth,-worth,quantity corresponding to stated value or amount,suffix,English worth value,pending_f44a93ce3b6c3bc69bf8,pennyworth
 r_099c3d23e5cc68d7,-worthy,-worthy,deserving of; fit for; suitable for,suffix,Old English,-worthy,airworthy | blameworthy | creditworthy | newsworthy | noteworthy | praiseworthy | seaworthy | trustworthy | unairworthy | unseaworthy | untrustworthy
 r_4425b2781f68115d,-wright,-wright,"a person who creates, builds, or repairs something specified",suffix,"Old English wryhta, worker or maker, historically related to work; historical free noun also used as final compound element","Collins English Dictionary, wright² in combination",playwright
@@ -833,7 +812,6 @@ r_ba22910bdc4b65be,abdomino,abdomino-,abdomen; abdominal,combining_form,"Latin a
 r_d192967408ec57cf,abet,abet,to encourage or assist wrongdoing,root,English from Old French,abet,abettor | abetter
 r_da47fb22c7ecf82b,abil,abil,"fit, qualified, able",root,"Anglo-Norman abil, variant of abile",abil,ability
 r_cc299632984ac103,abio,abio-,without life; nonliving,combining_form,Greek a- and bios,Merriam-Webster combining forms: abio-,abiogenesis
-r_7ccd0d3f41d2db84,Abkhazo,Abkhazo-,Abkhaz and (linguistics),combining_form,Abkhaz + -o-,en-Abkhazo--en-prefix-SZKWPWvZ,Abkhazo-Adyghean
 r_5579fc4c2d6d8c17,able,able,having the power or capacity to do something,root,Old French from Latin,able,enable | enablement | unable | disabled | disable | enabler | able
 r_62febe9fa5a8cd79,abol,abol-,destroy; abolish,historical_stem,"Latin abolere, pre-theme stem abol-",abol-,abolishable | abolitionist | abolitionary | abolish | abolitionism | abolition
 r_3633f98a1d3fa8d1,abolish,abolish,put an end to; annul,root,Latin abolere via Old French aboliss-,abolish,abolish | abolishment | abolition | abolitionism | abolitionist | abolitionize | abolishable
@@ -866,7 +844,6 @@ r_57ddfcd5292e29ef,acou,acou,"hearing, sound",root,Greek,acou,acoustic | acousti
 r_e8ff608a4c61837d,acouo,acouo-,hearing; listening,combining_form,Greek akouein,Merriam-Webster combining forms: acouo-,acouophonia
 r_bc9dfdca040d0545,acous,acous,"hearing, sound",root,Greek akouein,acous,acoustics | acoustic
 r_1318958147ee8b34,acoust,acoust-,"hearing, sound",root,Greek,acou,acoustic | acoustics
-r_a1738386a9a7d65f,acousto,acousto-,sound,combining_form,Greek akouein via acoustics,Wiktionary English prefix: acousto-,acousto-optic
 r_d3624f00782fe234,acr,acr,"sharp, bitter, sour",root,Latin,"ac, acr, acer",acrid | acridity | acrimonious | acrimony
 r_764a807d55c22808,acri,acri,"sharp, pungent, bitter",root,"Latin acris, acer",acri,acrid | acrimony | acrimonious
 r_ae75124729a12b87,acro,acro,"high, extremity, tip",root,Greek,acro,acrobat | acrobatics | acrochordon | acrogen | acromegalia | acromegaly | acromion | acronym | acrophobia | acropolis | acrostic | acroterion | acrotomophilia | acrocentric | acrocephaly | acrophase | acrophyte
@@ -882,8 +859,6 @@ r_132a9819938ef1c4,acu,acu-,needle,combining_form,"Latin acus, needle",acu- need
 r_d6846ea928d6e1cc,acu,acu,"sharp, pointed",root,Latin,"acu-, acut-",acupuncture | acute | acumen | acutifoliate
 r_d8fe6f09ef9a6f87,acut,acut,"sharp, pointed",root,Latin acutus,acut,acute | acutifoliate
 r_f547830e93955e48,acuti,acuti-,sharp-pointed,combining_form,Latin acutus sharp,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page04-line00142",acutifoliate
-r_3b9d3762be1172d6,acuto,acuto-,acute and,combining_form,Latin acutus via acute,Merriam-Webster combining forms: acuto-,acuto-grave
-r_pending20261126_c_acuto_acutely,acuto,acuto-,acutely,combining_form,Latin acutus via acute,acuto-,acuto-nodose
 r_50201d0688510151,ad,ad-,"to, toward",prefix,Latin,ad-,adherent | administrative | adopt | adjust | addict | adduce | addiction | adjective | adverb | adoption | admissible | advertise | advert | adjure | advertent | administer | adjacent | adjunct | adverse | adit | administrator | advent | adversary | add | admit | adapt | adequate | admission | adhere | advocate | adversity | admonish | adjourned | adventurous | inadvertent | adaxial | admix | adduction
 r_8c5328d91def5dd7,ad,ad-,near; alongside,prefix,Latin ad,kaikki-prefix-00214-sense-02,adrenal | adstratum
 r_c25f68bb5c2b7b79,add,add,join or put something with another; increase,root,Latin,add,additional | addition | addendum | adding | added | additionally | additive | addend | add
@@ -899,7 +874,6 @@ r_572adf15e4945778,adipo,adipo,fat,root,"Latin adeps, adip-",adipo,adipocellular
 r_cbee5dbedb310b06,adjust,adjust,"to fit, correct, or alter",root,English via French,adjust,adjust | readjustment | adjustability | adjustable | adjusted | adjuster | adjusting | adjustment | adjustor | maladjusted | maladjustment | readjust | unadjusted
 r_eaa8e189e970fb13,adren,adren,adrenal gland,root,Latin,adren-,adrenal | adrenalectomy | adrenarche | adrenergic | adrenocortical | adrenocorticotrophic | adrenosterone | adrenitis
 r_3696dd0a04f20a63,adreno,adreno,adrenal gland,root,Latin ad + ren,adreno,adrenocortical | adrenocorticotrophic | adrenosterone
-r_6081ec612578a996,Aegeo,Aegeo-,Aegean,combining_form,Aegean,kaikki-prefix-02097-sense-01,Aegeo-Anatolian
 r_210aaa3988c26e60,aelur,aelur-,cat,combining_form,Greek ailouros,Merriam-Webster combining forms: aelur-,aelurophobia
 r_98324a0dfb22a0d1,aeluro,aeluro-,cat,combining_form,Greek ailouros cat,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page04-line00241",aelurophobia
 r_35a7c5652ef4aa93,aeolo,aeolo-,forming names of musical instruments with vibrating reeds,combining_form,"Greek Aeolus, god of winds",wiktionary_alternative_sense: aeolo-,aeolodicon
@@ -917,7 +891,6 @@ r_874821efe5dc6a57,aeto,aeto-,eagle,combining_form,Greek aetos,Merriam-Webster c
 r_77bce479152d9233,aev,aev,"age, era",root,Latin,ev (aev),mediaeval
 r_d8deebc78b7b7df6,af,af-,"to, toward",prefix,Latin,af-,affliction | afferent | afflict | afflatus | affiliate | affiance | affix | affinity | affection | affluent | affront | affect | disaffect
 r_bea8943a59e4cfb9,affect,affect-,"influenced, strongly moved",historical_stem,"Latin afficere, past participle affectus",affect-,affectionately | affective | affection | affectingly | affectionateness | affectionate | affectional | affected | affecting | affected role
-r_pending20261126_b_afghano,Afghano,Afghano-,Afghan; Afghanistan,prefix,Afghan + combining vowel -o-,Afghano-,Afghano-Iranian
 r_28a85fd8f17b8c31,afore,afore-,previously,prefix,Old English,Wiktionary English prefix: afore-,aforementioned
 r_106c54c34262b4ff,afr,afr-,African,combining_form,"Latin Afer, African",Merriam-Webster combining forms: afr-,Aframerican
 r_e74060b9b040a668,Afro-,Afro-,relating to Africa,prefix,"Latin Afer, Afr- (African)",Afro,Afrocentric
@@ -951,7 +924,6 @@ r_38d27d62e3acc091,ailur,ailur,cat,root,Greek,ailur-,ailuromancy | ailurophile |
 r_2d757111f11dc5a3,ailuro,ailuro-,cat,combining_form,Greek ailouros cat,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page04-line00241",ailurophobia
 r_0ed66e4be3d9da5f,aim,aim,direct toward a target; purpose,root,Old French from Latin,aim,aimless | aimlessness | aimlessly | aim
 r_25dbfff4e3c26408,air,air,"air, atmosphere; expose to air",root,"English, from French and Latin aer, Greek aer",air,airing | airy | airily | airless | airiness | aired | air | airborne | airworthy | airport
-r_acfba34141cd2ae0,Akkado,Akkado-,Akkadian and,combining_form,Akkad; Akkadian,Dictionary and source evidence: Akkado-,Akkado-Sumerian
 r_pending20261126_c_akro_extremity,akro,akro-,top; extremity,combining_form,"Greek akros, variant transliteration of acro-",akro-,akroterion | akrocyanosis
 r_supp20261126_c_akro_height,akro,akro-,height,combining_form,"Greek akros, variant transliteration of acro-",akro-,akrophobia
 r_1bc6960695b3d6f8,al,al,"other, different",root,Latin historical root,al,alien | unalterable | alternate | alienate | alienness | alienated | unalienable | alternation | unaltered | inalienable | alternately | altered | alterable | alienation | alienating | alter | alternative | alienist | alienable | altering | alternatively | alteration | alternating
@@ -959,7 +931,6 @@ r_6e64e2fbdb025869,al,al-,"to, toward",prefix,Latin,al-,allocate | alliteration 
 r_b20261125_al_all,al,al-,all; wholly,prefix,Old English eall,al-,almighty
 r_fe1608e6c49b391f,alacr,alacr,"lively, swift",root,Latin,alacr,alacritous | alacrity
 r_7c94c970565238d0,alb,-alb-,"dull white, white",root,Latin,alb-,albedo | albino | albumen
-r_ac2b0ebb43201bc1,Albano,Albano-,Albania; Albanian,combining_form,Albania,wiktionary_sense: Albano-,Albano-Yugoslav
 r_48e9790355429404,albin,-albin-,"dull white, white",root,Latin,alb-,albino
 r_265ae80eb59f9d65,albo,albo-,white (botanical description),combining_form,Latin albus,mw-page04-line00251,albo-cinereous
 r_960321cfe2f7a6fc,albumin,albumin-,albumin; a soluble protein,combining_form,Latin albumen,Merriam-Webster albumin- or albumini- or albumino-,albuminuria
@@ -975,7 +946,6 @@ r_7306a526a88694ca,aletho,aletho-,truth,combining_form,Greek aletheia truth,kaik
 r_e074278a2d1bc3e2,aleuro,aleuro-,flour,combining_form,"Greek aleuron, flour",aleuro-,aleurone | aleuromancy | aleuronic
 r_dc530ccca61c82db,alg,alg,pain,root,Greek,"alg, algo, -algia",algology | analgesia | analgesic | arthralgia | coxalgia | myalgia | neuralgia | nostalgia | nostalgic | nostalgist | nostalgically | algesia
 r_69fc43b114724a4c,alge,alge,pain,root,Greek algos,alge,analgesic
-r_8ced30a0cef215ed,algebro,algebro-,algebraic and,combining_form,algebraic,Dictionary and source evidence: algebro-,algebro-geometric
 r_90d791e6868bf403,algi,algi,pain,root,"Greek algos, algia",algi,nostalgia | neuralgia | myalgia | arthralgia
 r_7b7dcda343bdde8f,algo,algo-,algae; seaweed,combining_form,Latin alga,kaikki-prefix-00715-sense-01,algotherapy
 r_a4919a6d6f499bbc,algo,algo,pain,root,Greek,"alg, algo, -algia",algology | algogenic
@@ -985,7 +955,6 @@ r_b20261125_alk,alk,alk-,an aliphatic hydrocarbon class,prefix,from German Alkoh
 r_pending20261126_b_alka,alka,alka-,alkane,combining_form,"chemical nomenclature, from alkane",mw-page05-line00292,alkadiyne
 r_dd50cd8bac03b627,alkyl,alkyl,alkyl chemical group,root,alk- alcohol + -yl,alkyl,alkylic
 r_896a982fc9d7718e,all,all,"other, different",root,Greek,"allo, all",allegory | allele | allelomorph | allergen | allergic | allergist | allergy | allogamy | allogenic | allograph | allomerism | allomorph | allopath | allopathy | allophone | allotrope | allotropy | parallactic | parallax | parallel | parallelism | parallelize | parallelogon | parallelogram | allergenicity | antiallergenic | nonallergenic | antiallergic | allergenic | aeroallergen
-r_b20261125_all_wholly,all,all-,all; wholly; throughout,prefix,"Old English eall, all",all-,all-powerful | all-around | All-America | All-India
 r_ac8df62df22bc5d1,allant,allant-,sausage,combining_form,"Greek allas, allant-",Merriam-Webster combining forms: allant-,allantiasis
 r_4e39d7b1b672bfac,allanto,allanto-,relating to the allantois,combining_form,Greek via New Latin,mw1807_27d4c221598b56df,allantochorion
 r_pending20261126_b_allanto_sausage,allanto,allanto-,sausage-shaped,combining_form,"Greek allas, allant- sausage",allanto-,allantospore
@@ -999,3 +968,34 @@ r_pending20261126_c_allo_allose,allo,allo-,allose configuration of four contiguo
 r_pending20261126_c_allo_isomer,allo,allo-,other isomeric form,combining_form,"Greek allos other, in chemical nomenclature",allo-,allocinnamic acid
 r_2e4247f380a9aa7a,allow,allow,permit; grant; approve,root,"English via Anglo-French alouer, ultimately Latin allocare and allaudare",independent lexicographical correction,allow | allowable | allowance | allowed | disallow
 r_b0766b3b175b408b,alloy,alloy,alloy; combine metals; a mixture of metals,root,"English, from Old French aloiier",alloy,alloy | microalloy | superalloy | unalloyed
+r_e02d801e4db92135,ally,ally,join; associate,root,"English from Old French alier, Latin alligare",independent lexicographical correction,ally | rally | rallying | allied
+r_5436f9124b975184,alpha,alpha,first Greek letter; first,root,Greek alpha,alpha,alphabet | alphanumeric | alphabetic
+r_rem20261125_b_alpha_alphabet,alpha-,alpha-,related to an alphabet or alphabetic characters,prefix,clipped from alphabet,alpha-,alphanumeric
+r_65ea52b88f970290,alphabet,alphabet,a set of letters in a customary order,word_base,Greek via Latin,alphabet,alphabetic | analphabetic | alphabetical | alphabetize | analphabet | alphabetically | alphabetized | panalphabetic | polyalphabetic | alphabet
+r_69b7b1dd60f2284d,alphit,alphit,barley meal,root,"Greek alphiton, alphitou",alphit,alphitomancy
+r_cf57218bc14a10c3,alt,alt,high,root,Latin,"alt, alti, alto",altimeter | altimetry | altissimo | altitude | altitudinal | alto | altocumulus | altoist | altostratus | contralto | exalt | exaltation | exalted
+r_c9224ac4f50c4ff3,alter,alter,other; change,root,Latin,"alter, altern, altr",alter | alter ego | alterant | alterative | altercate | altercation | alternate | alternation | alternative | alternator | subaltern | unalterable | unaltered | alteration | alterable | altered | alter-globalization
+r_2558975fbe66e7c1,altern,altern,other; change,root,Latin,"alter, altern, altr",alternate | alternation | alternative | alternator | subaltern | alternatively | alternating
+r_de5e11472e823bc0,alti,alti,high,root,Latin,"alt, alti, alto",altimeter | altitude | altissimo
+r_aeb2cf1e1eb979b5,alto,alto,high,root,Latin,"alt, alti, alto",alto | altocumulus | altoist | altostratus
+r_rem20261125_b_alto_cloud,alto-,alto-,relating to middle-level clouds,prefix,Latin altus high,alto-,altocumulus
+r_a54a15cb80fcb11f,altr,altr,other; change,root,Latin,"alter, altern, altr",altruism | altruistic
+r_4824d1970946c34c,alum,alum,"alum, a class of hydrated double sulfate salts",root,Latin alumen via French,alum,aluminous | aluminite | alumina | alum
+r_198cea134156da7b,alumin,alumin-,aluminum,combining_form,English aluminum,merriam_webster_source_entry: alumin-,aluminography
+r_pending20261126_b_alumin_alum,alumin,alumin-,alum,combining_form,"Latin alumen, alumin-",alumin-,aluminiferous | aluminiform
+r_1c62f344ee274db6,alumino,alumino-,aluminum,combining_form,Latin alumen alum,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00324",aluminosilicate
+r_73814126a70850ba,alveol,alveol-,alveolus (anatomy and dentistry),combining_form,Latin alveolus,mw-page05-line00327,alveolectomy
+r_77aa1b8626d9ec6f,alveolo,alveolo-,alveolus; alveolar (dentistry),combining_form,Latin alveolus,en-alveolo--en-prefix-nnpPrdlY,alveoloplasty
+r_176ad00551c2605d,am,am-,"both, on both sides, around",prefix,Latin,"ambi-, am-, amb-, ambo-, an-",ambidexterity | ambient | ambiguous | ambit | ambition | ambivalent | amputation
+r_2ed4886efd7c64c3,am,am,"love, friendship",root,Latin,"am, ama, amor",amateur | amateurish | amateurism | amatory | amiable | amicable | amity | amorist | amorous | amour | enamor | enamored | enamour | paramour
+r_ef0bc7d75a5703b5,ama,ama,"love, friendship",root,Latin,"am, ama, amor",amateur | amateurish | amatory
+r_018b1e85798df1b1,amat,amat,love,root,"Latin amare, amatus past-participle stem",amat,amatory | amateur
+r_1536653f99aeae6f,amb,amb-,"both, on both sides, around",prefix,Latin,"ambi-, am-, amb-, ambo-, an-",ambition | ambivalent | ambidexterity | ambiguous
+r_11c0c2c1ebd35777,ambi,ambi-,"around, surrounding",prefix,Latin,ambi-,ambience | ambiguity | ambiance | circumambient | ambient | ambition
+r_3392d54c47d4d96c,ambi,ambi-,"both, on both sides",prefix,Latin,"ambi-, am-, amb-, ambo-, an-",ambivalent | ambivalence | ambidextrous | ambidexterity | ambiguous | ambivert | ambitendency
+r_60b37d0f4b136eeb,ambl,ambl,walk,root,Latin,"amb, ambl, ambul",amble | preamble | ambler
+r_e2a66073aec32a12,ambly,ambly-,dull; dim,combining_form,Greek amblys,kaikki-prefix-02436-sense-01,amblyopia
+r_4b599cfadf8afba2,ambo,ambo-,both,prefix,Latin ambo,ambo-,amboceptor
+r_7a05856742af2a0a,ambul,ambul,walk,root,Latin,"amb, ambl, ambul",ambulance | ambulatory | funambulist | perambulate | perambulator | somnambulist | ambulant | ambulate | ambulation | circumambulate | circumambulation | preambulate
+r_af27ec55043c8770,ameb,ameb-,ameba; amoeba,combining_form,Greek via ameba,wiktionary_sense: ameb-,amebiasis
+r_f1016153325fd2a1,amebo,amebo-,amoeba; amoeboid movement or form,combining_form,Greek via ameba,wiktionary_sense: amebo-,amebocyte

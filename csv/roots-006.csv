@@ -1,158 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_e81d6b9d6b5bffa6,job,job,job; paid work,root,English,job,job | jobless | joblessness
-r_2d604f7564a035f5,joc,joc,"a jest, joke",root,Latin,joc,jocose | jocosity | jocular | jocularity
-r_f7735c0971383de4,join,join,join; connect,root,English from French and Latin,join,adjoin | adjoining | adjoint | conjoin | conjoint | disjoin | disjoint | disjointed | enjoin | enjoinder | enjoinment | join | joined | joiner | joinery | joining | nonjoinder | rejoin | rejoinder | sejoin | subjoin | subjoinder | disjointedly
-r_26dceaccdbbc1a70,joint,joint,joined; shared; connection,root,"Old French joint, Latin iungere",joint,joint | jointly
-r_65ab6ec4c2f1fcfd,jok,jok,joke; jest,root,"English joke, from Latin iocus",jok,joke | joker | jokester | jokey | joking | jokingly
-r_324c5f4ead00ce0a,Jordano,Jordano-,Jordan; Jordanian,combining_form,Jordan,Wiktionary: Jordano-,Jordano-Palestinian
-r_171ad0f20d04cf2a,journ,journ,day,root,Latin,"di, diurn, journ",adjourn | adjournment | journal | journaling | journalism | journalist | journalistic | journey | journeyman | photojournalism | photojournalist | sojourn | sojourner
-r_4b85a6883a6de632,joy,joy,joy; pleasure; delight,root,"Old French joie, Latin gaudium",joy,enjoy | enjoyable | enjoyably | enjoyment | joy | joyful | joyfully | joyfulness | joyless | joyous | joyously | overjoyed | joylessly
-r_5e69874b9426a7ba,jubil,jubil,shout of joy,historical_stem,"Latin iubilare / jubilare, to shout for joy",jubil,jubilation
-r_a5c812e6ee38228d,jud,jud,"justice, law; swear",root,Latin,"jud, jur, just",adjudicate | adjudication | adjudicative | adjudicator | extrajudicial | injudicious | judge | judgment | judgmental | judicial | judicially | judiciary | judicious | judiciously | misjudgment | nonjudgmental | prejudgment | prejudice | prejudiced | prejudicial | unprejudiced | adjudge | judged | judgeship | judging | misjudge | prejudge
-r_934c34782ada2660,Judaeo-,judaeo-,relating to Jews or Judaism; Jewish in combination,prefix,"Latin Judaeus Jewish, Jew; Judaeo- variant especially British","Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04223",Judaeo-Christian
-r_e622787a66f3c17d,Judeo-,judeo-,relating to Jews or Judaism; Jewish in combination,prefix,"Latin Judaeus Jewish, Jew; Judeo- especially North American","Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04223",Judeo-Christian | Judeophobia
-r_34991f091b7bd11b,judg,judg-,judge; judgment,root,"English judge, stem judg-, from Latin iudicare",morphemes judic- group,judge | judgement | judgment | judgmental
-r_17d5a327e4a59161,judge,-judge,judge,root,Latin,judic-,judge | judgement | prejudge | misjudge | judgeship
-r_77c4cb6a5273b6a1,judic,judic-,judge,root,Latin,judic-,adjudicate | adjudication | adjudicative | adjudicator | adjudicatory | extrajudicial | injudicious | judicable | judicative | judicator | judicatory | judicature | judicial | judiciary | judicious | nonjudicial | prejudice | prejudicial | quasijudicial | judicially | judiciously | prejudiced | unprejudiced
-r_f9925aa45155135c,judica,judica-,judge,root,Latin,judic-,adjudicate | adjudication | adjudicative | adjudicator | adjudicatory | judicable | judicative | judicator | judicatory | judicature
-r_e593ea92a140bd97,jug,jug-,"join, yoke",root,Latin,jug-,conjugal | conjugate | subjugate
-r_8ad24a5c2dac2f19,Jugo,Jugo-,South Slavic; Yugoslav in historical usage,combining_form,South Slavic jug south,wiktionary_sense: Jugo-,Jugo-Slav
-r_3115585b824726e7,jugulo,jugulo-,jugular vein,combining_form,"Latin jugulum, throat",Wiktionary English prefix: jugulo-,jugulodigastric
-r_6735c0a3d62bb0c9,juice,juice,"juice; liquid extracted from fruit, vegetables or other substances",root,English from Old French jus,engra juice,juice | juicer
-r_74b1f3723e494915,jump,jump,to leap,root,English,jump,jump | jumper | jumping | jumpy
-r_9465204548cdfa90,jun,jun,young,root,Latin,jun,junior
-r_3c1849d075b21d7f,junct,junct,join,root,Latin,junct,adjunct | adjunction | adjunctive | conjunct | conjunction | conjunctiva | conjunctive | conjunctivitis | disjunct | disjunction | disjunctive | injunction | injunctive | junction | junctional | juncture | nondisjunction | subjunctive | thermojunction
-r_de15f7407fabf06c,junior,junior,younger; of lower standing,root,English from Latin,junior-,junior | juniority
-r_a395df74ca56c2e9,junk,junk,narcotic drug (slang),root,English slang,junk,junkie
-r_ca365ad4cacbf08b,junk,junk,discarded or unwanted material; discard,root,English,junk,junk | junked | junker | junkman | junky | junkyard
-r_b5e9508011a13f8f,jur,jur,"justice, law; swear",root,Latin,"jud, jur, just",abjure | adjure | conjure | conjured | conjurer | conjuring | injure | injurious | injury | juridical | jurisdiction | jurisprudence | jurisprudent | jurisprudential | jurist | juristic | juror | jury | perjure | perjury
-r_cd02d8d622840d7b,jur,jur-,swear,root,Latin,"jud, jur, just",abjure | adjure | conjuration | conjure | conjured | conjurer | conjuring | juror | jury | perjure | perjury
-r_e1cecff5baf00e72,jur,jur-,"law, right",root,Latin,"jud, jur, just",injure | injured | injurious | injury | juridical | jurisdiction | jurisprudence | jurisprudent | jurisprudential | jurist | juristic | juristical | objurgate | uninjured
-r_9817a2919848d041,jure,-jure,swear,root,Latin,"jus-, jur-",abjure | conjure | perjure
-r_57059814c8246515,juridico,juridico-,law; legal,combining_form,"Latin juridicus, relating to law",wiktionary_sense: juridico-,juridico-political
-r_4df32f9572f4d3b2,jus,jus,law; right,root,Latin,"jus-, jur-",injustice | just | justice | justification | unjustly
-r_2cefa51e2e5f4897,just,just,"justice, law; swear",root,Latin,"jud, jur, just",injustice | just | justice | justifiable | justifiably | justification | justificative | justificatory | justified | justify | justifying | justly | justness | unjust | unjustifiable | unjustifiably | unjustified | unjustly
-r_f79e735f404c6583,jut,jut,help,root,Latin,"juv-, jut-",adjutant | adjutor | adjutory | adjutrix | coadjutant | coadjutor
-r_628933f78f452b6b,juven,juven-,"young, youth",root,Latin,juven-,juvenescence | juvenescent | juvenile | juvenilia | juvenility | rejuvenate | rejuvenated | rejuvenating | rejuvenation | rejuvenator | rejuvenesce | rejuvenescence | rejuvenescent
-r_pending20261126_b_juveno,juveno,juveno-,youth; young people,prefix,"Latin juvenis, young",kaikki-prefix-02190-sense-01,juvenocracy
-r_8eb5db41ad9dea00,juxta,juxta-,beside; near,prefix,Latin,juxta-,juxtaposition
-r_120aa8de76c98ec1,k,k-,extremely; intensifier in dated computer slang,prefix,English slang,wiktionary_alternative_sense: k-,k-rad
-r_330b3943acc1db84,K,K-,Korean popular culture,prefix,English clipping of Korean,Wiktionary English prefix: K-,K-pop
-r_e84179304dec1d6d,ka,ka-,expressive prefix used with sound words,prefix,English expressive form,wiktionary_sense: ka-,kaboom
-r_83199b3142ed4c55,kak,kak,bad,root,Greek,"cac-, kak-",kakistocracy | kakistocrat
-r_e402c5cf284018a3,kako,kako-,bad; poor,combining_form,Greek kakos,Wiktionary: kako-,kakoxene
-r_6175b044ba33bf52,Karelo,Karelo-,Karelia; Karelian,combining_form,Karelia plus combining vowel -o-,wiktionary_sense: Karelo-,Karelo-Finnish
-r_pending20261126_c_karto_georgian,Karto,Karto-,Georgian,combining_form,Kartvelian Georgian name,Karto-,Karto-Zan
-r_1d4534678aa975c2,Kartvelo,Kartvelo-,Georgian; Kartvelian,combining_form,Georgian,wiktionary_sense: Kartvelo-,Kartvelo-Indo-European
-r_4eecc44a831f232a,kary,kary-,nucleus of a cell,combining_form,"New Latin, from Greek",Merriam-Webster: kary-,karyenchyma
-r_400e57ffd9092d94,karyo,karyo-,cell nucleus,combining_form,Greek karyon,Merriam-Webster combining forms: karyo-,karyokinesis | karyogamy
-r_0f892388bacdc837,kata,kata-,down,prefix,"Greek kata-, down",Merriam-Webster combining forms: kata-,katabolism
-r_1ba28d6fc1cf9435,keep,keep,retain; maintain; hold,root,Old English cepan,keep,keep | keeper | keeping | upkeep
-r_pending20261126_b_ken,ken,ken-,empty,combining_form,Greek kenos,mw1807_05c470ce2f59b2e7,kenosis
-r_fb0efcc38bb84a9e,keno,keno-,empty,combining_form,"Greek kenos, empty",Merriam-Webster combining forms: keno-,kenotron
-r_3cd80d7ffde07b30,ker,ker-,expressive prefix in sound-imitating words,prefix,expressive origin,Merriam-Webster combining forms: ker-,kerplunk
-r_7622f7040570b596,kerat,kerat-,cornea,combining_form,"Greek keras, kerat-",Merriam-Webster combining forms: kerat-,keratitis
-r_b20261126_a_kerat_horn,kerat-,kerat-,horn; horny tissue,combining_form,"Greek keras, kerat-",pending_38ccb4fb8533ac6b297e,keratin
-r_9455173a228ddbe0,kerato,kerato-,cornea,root,Greek,kerato-,keratocele | keratoconjunctivitis | keratoconus | keratoiritis | keratomalacia | keratomycosis | keratoplasty | keratoscleritis | keratoscope | keratoscopy | keratonosus | keratalgia
-r_f8f32eecd27b40a4,kerato,kerato-,horn; horny tissue; keratin,combining_form,"Greek keras, kerat-",kerato,keratoacanthoma | keratoderma | keratohyalin | keratonosis | keratogenous
-r_c68f2e5878bf1b43,kerauno,kerauno-,thunder; thunderbolt; lightning,combining_form,Greek keraunos,Merriam-Webster combining forms: kerauno,keraunophobia | keraunoparalysis
-r_16e60d53c480f18c,kern,kern,grain; kernel; seed,root,English dialect / Germanic grain family,kern,kernel | kernelled
-r_304173c35c511c32,kero,kero-,wax; waxlike,combining_form,Greek keros,kaikki-prefix-02352-sense-01,kerosene
-r_49d270223a6c3041,ket,ket-,ketone; related to ketones,combining_form,English ketone,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04238",ketogenic | ketosis
-r_2a2c395e7ef5e84e,keto,keto-,ketone; related to ketones,combining_form,English ketone,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04238",ketogenic | ketogenesis
-r_1231e7c2245496af,key,key,key; locking or keyboard device,root,Old English cæg,key,key | keyhole | keypad | keystroke | keyless
-r_pending20261126_b_khmer,Khmer,Khmer-,Khmer; Cambodian,combining_form,Khmer,kaikki-prefix-02464-sense-01,Khmer-American
-r_def8e8653f4c441d,Khmero,Khmero-,Khmer; Cambodia,combining_form,Khmer,Wiktionary: Khmero-,Khmero-Thai
-r_f73ea20e4cb1f1a2,kibi,kibi-,multiply by 2 to the 10th power,prefix,binary prefix from kilo,Wiktionary English prefix: kibi-,kibibyte
-r_f8cd7c13bec99c23,kick,kick,strike with the foot; kick; thrill or fashionable style,root,"English, uncertain",kick,kick | kicker | kicking | kickoff | kicky
-r_1119b7fb94422943,kid,kid,child; young goat,root,"English from Scandinavian, originally young goat",engra kid,kid | kiddie | kidding | kiddy | kidnap | kidnapped | kidnapper | kidnapping
-r_955d950ab5d513e6,kill,kill,kill; cause death,root,"English, further origin uncertain",engra kill,kill | killer | killing | overkill
-r_752ea74333c797a4,kilo,kilo,thousand,root,Greek,kilo,kilobar | kilobyte | kilocycle | kilogram | kilohertz | kiloliter | kilometer | kiloton | kilovolt | kilowatt | kilowatt-hour
-r_rem20261125_b_kilo_binary,kilo-,kilo-,1024 in some computing contexts,prefix,extension of metric kilo in computing,kilo-,kilobyte
-r_462d0ef06da6a628,kindle,kindle,light or start a fire; arouse,root,English probably from Scandinavian; exact deeper origin uncertain,independent lexicographical correction,kindle | kindling | rekindle | rekindled | rekindling
-r_a676bdb47c5bffee,kine,kine,motion,root,Greek,"cine, kine, kinet, kinemat",akinesia | akinesis | akinete | akinetic | diakinesis | dyskinesia | dyskinetic | hyperkinesia | hyperkinesis | hyperkinetic | hypokinesia | hypokinesis | hypokinetic | kinematics | kinescope | kinesics | kinesiologist | kinesiology | kinesis | kinesthesia | kinesthetic | kinetic | kineticism | kinetics | kinetin | kinetochore | kinetophobia | photokinesis | psychokinesis | telekinesis | telekinetic | telekineticist
-r_pending20261126_b_kine_cytokine,kine,-kine,cytokine or signalling protein,suffix,"clipping of cytokine, from Greek kinesis",kaikki-suffix-01481-sense-01,adipokine
-r_8d7fb685b0625067,kinema,kinema,motion,root,Greek,"kine-, cine-",kinematics
-r_47dbefb4ee71ee6c,kinemat,kinemat,motion,root,Greek,"cine, kine, kinet, kinemat",kinematics
-r_029d73f42f3b628f,kines,kines-,movement; motion,root,Greek,"kine-, cine-",akinesia | akinesis | diakinesis | dyskinesia | hyperkinesia | hyperkinesis | hypokinesia | hypokinesis | kinesiologist | kinesiology | kinesis | kinesthetic | photokinesis | telekinesis
-r_0cbde227c972a419,kinesi,kinesi-,movement; motion,combining_form,Greek kinesis,Merriam-Webster combining forms: kinesi-,kinesimeter | kinesiatrics
-r_095656bd98db12c7,kinesio,kinesio-,movement; motion,root,Greek,"kine-, cine-",kinesiologist | kinesiology
-r_fcc2a99474c16cd3,kinesis,kinesis,movement; motion,root,English scientific noun from Greek kinēsis,independent lexicographical correction,kinesis | psychokinesis
-r_521c0546adec0725,kinet,kinet,motion,root,Greek,"cine, kine, kinet, kinemat",akinete | akinetic | dyskinetic | hyperkinetic | hypokinetic | kinetic | kineticism | kinetics | kinetin | kinetochore | kinetophobia
-r_3a075b5c3eee46bf,kinetic,kinetic,pertaining to movement,root,Greek,"kine-, cine-",kinetic | kineticism | kinetics
-r_30e451c31e5685e9,kineto,kineto-,motion,combining_form,Greek,"kine-, cine-",kinetochore | kinetophobia | kinetoscope
-r_a3b76d72c2bbf1eb,king,king,king; male monarch,root,Old English,king,king | kingdom | kingship | kingly | kinglike
-r_a5c96383c1cb90ca,kino,kino-,motion; action,combining_form,Greek,Merriam-Webster: kino-,kinoplasm
-r_6e97779804d2dd5f,kiss,kiss,kiss; touch with lips,root,Old English,kiss,kiss | kisser | kissing
-r_pending20261126_c_klado_open,klado,klado-,very open polyboron structure; historical nomenclature,prefix,Greek klados branch; chemical descriptor,klado-,klado-borane
-r_d1fc495e850b8b9e,klept,klept-,"steal, thieving",root,Greek,klept-,kleptocracy | kleptomania | kleptophobia | kleptoplasty
-r_a6e0ba6d1bc5cb05,klepto,klepto-,"steal, thieving",root,Greek,klept-,kleptocracy | kleptomania | kleptophobia | kleptoplasty | kleptomaniac
-r_3ef7b41c8abc189d,knee,knee,knee,root,Old English,knee,knee | kneel | kneeler | kneeling
-r_884ddb17ce220f31,knife,knife,knife; cutting instrument,root,Old English,knife,jackknife | knife | knifelike
-r_1051b41f2573285a,knight,knight,knight,root,Old English,knight,knight | knighthood | knightly
-r_d65e60f248ff4ee7,knit,knit,knit; join together,root,Old English,-knit,knit | knitted | knitter | knitting | knitwear | tight-knit | well-knit | circular-knit | close-knit
-r_1cddb7466092f388,knob,knob,rounded protuberance; knob,root,English,knob,doorknob | knob | knobby
-r_ec33ff5b24fd21f0,knock,knock,knock; strike; a blow,root,Old English cnocian,knock,knock | knocker | knocking
-r_931a78e08aa6b698,knot,knot,knot; tie in a knot,root,Old English cnotta,knot,knot | knotted | knotty | slipknot | unknot
-r_a9d7d005724b420a,know,know,know; recognize; understand,root,Old English cnawan,know,acknowledge | acknowledged | acknowledgment | foreknowledge | know | knowability | knowable | knower | knowing | knowledge | knowledgeable | knowledgeably | known | unacknowledged | unknowable | unknown | knowingly | foreknow
-r_477106cdd2581e1c,koilo,koilo-,hollow; concave,combining_form,Greek koilos,Wiktionary English prefix: koilo-,koilonychia
-r_cc39c7163ca473b7,koni,koni-,dust,combining_form,Greek konis,kaikki-prefix-02415-sense-01,konimeter
-r_bf18bb9f0d094912,konio,konio-,dust,combining_form,"Greek konis, dust",wiktionary_sense: konio-,koniometer
-r_6d6bc4888e711856,kreo,kreo-,flesh; meat,combining_form,"Greek kreas, flesh",Merriam-Webster combining forms: kreo-,kreotoxism | kreophagy
-r_86dc19f70b17d376,kudo,kudo,a single expression of praise,root,English back-formation from Greek kudos,kudo-,kudos
-r_7993a94d65ca30bb,Kurdo,Kurdo-,Kurdish,combining_form,Kurdish,wiktionary_sense: Kurdo-,Kurdo-Armenian
-r_b186bb4342107b83,Kushano,Kushano-,Kushan,combining_form,Kushan,Wiktionary: Kushano-,Kushano-Sasanian
-r_9cb5b0b31d1d189c,kymo,kymo-,wave,combining_form,Greek kyma,Merriam-Webster combining forms: kymo-,kymograph
-r_12c1a39425d80a71,kypho,kypho-,humped,combining_form,Greek,kypho-,kyphosis | kyphotic
-r_6ef9bb754aedcdd2,La,La-,used to form African-American female given names,prefix,African-American English name-forming prefix,kaikki-prefix-01243-sense-01,LaKisha
-r_0cae21b3adf2b246,lab,lab,to work,root,Latin,"labor, laborat, lab",belabor | collaborate | elaborate | labor | laboratory | laborer | laborious
-r_990889a67038852e,lab,lab-,"slide, slip",root,Latin,"lab-, laps-",labile
-r_eb8914e816d4302e,lab,lab-,"grasp, seize, take",root,Greek,"lab-, lep-",disyllabic | disyllable | monosyllabic | monosyllable | octosyllabic | polysyllabic | polysyllable | syllabary | syllabic | syllabism | syllable | syllabogram | trisyllabic | trisyllable
-r_3d831fc3470ce824,label,label,label; mark with a label,root,English,label,label | labelled | labelling | mislabel | unlabeled
-r_a0991291a2ee2752,labi,labi-,lip,root,Latin,labi-,bilabial | bilabiate | infralabial | labial | labiate | labium | sublabial | supralabial
-r_9cda0c7bda7b4d1d,labial,labial,relating to a lip or the lips,root,"English adjective from Latin labialis, from labium",independent lexicographical correction,labial | labially
-r_a9a4e5f3829c1b2a,labio,labio-,lip; labial,combining_form,Latin labium,Merriam-Webster combining forms: labio-,labiodental
-r_6b56ab4ffe5d6164,labor,labor,to work,root,Latin,"labor, laborat, lab",belabor | collaborate | collaborating | collaboration | collaborationist | collaborative | collaborator | elaborate | elaborated | elaborately | elaboration | elaborative | elaborator | labor | laboratory | labored | laborer | laboring | laborious | laboriously
-r_ca33b81123ee400a,laborat,laborat,to work,root,Latin,"labor, laborat, lab",collaborate | elaborate | laboratory
-r_15a94a925ec60bd9,lacer,lacer,"mangled, torn",root,Latin,lacer,lacerate | laceration
-r_a677004dac9b5f8f,lachrym,lachrym,tears,root,Latin,lachrym,lachrymal | lachrymose | lachrymosity
-r_d5bf5b0e9f951d92,lacrim,-lacrim-,"cry, tears, tear, tear duct",root,Latin,lacrim-,lacrimal | lacrimation | lacrimator | lacrimatory | lacrimous
-r_b4c02c9ed5c11dca,lact,lact,milk,root,Latin,lact-,ablactate | ablactation | lactary | lactase | lactate | lactation | lactational | lacteal | lacteous | lactescent | lactic | lactose | lactometer
-r_a20700d21157646c,lacta,lacta,milk,root,Latin,lact-,ablactate | ablactation | lactate | lactation | lactational
-r_e2371fa14d7783fc,lacte,lacte,milk,root,Latin,lact-,lacteal | lacteous | lactescent
-r_61bfc73dc14300dd,lacti,lacti-,milk (medical terminology),combining_form,"Latin lac, lactis",mw-page31-line04274,lactiferous
-r_72ccd15ce0659d70,lacto,lacto-,milk,combining_form,"Latin lac, lactis",mq2014-A-L346-C05,lactovegetarian
-r_ed1595f87478b761,laevo,laevo-,left; leftward optical rotation (chemistry),combining_form,Latin laevus,MorphoQuantics appendix A line 288 column 6,laevorotatory
-r_f1a83f8671f70fad,lag,lag,fall behind; move slowly,root,"English, ultimate origin uncertain",engra lag,lag | laggard | lagged | lagging
-r_d4dd2ae990339105,lago,lago-,hare,combining_form,Greek lagos,Merriam-Webster combining forms: lago-,lagophthalmos
-r_ec5f87ea0defedf7,lalo,lalo-,speech; speech organs,combining_form,Greek lalos,Merriam-Webster combining forms: lalo-,lalophobia | lalopathy
-r_80f9ce1437935828,lamell,lamell-,lamella; thin plate,combining_form,Latin lamella,mw-page31-line04291,lamelliform
-r_6271190bb29cd45d,lamelli,lamelli-,lamella; thin plate,combining_form,New Latin lamella,Merriam-Webster combining forms: lamelli-,lamellibranch
-r_cacbbdd08fa540cf,lamin,lamin,thin layer; slice,root,Latin,lamin-,bilaminar | laminate | lamination | laminose | laminous | multilaminar | trilaminar | unilaminar
-r_2f670a8fe1f9f356,lamini,lamini-,lamina,combining_form,Latin lamina,merriam_webster_source_entry: lamini-,laminiplantar
-r_9daab4af6819eb07,lamino,lamino-,thin layer; slice,root,Latin,lamino,laminose | laminous | laminography | lamino-alveolar
-r_232034a761411d6e,lamp,lamp,shine; torch,root,Greek,lamp-,lamp | lamplight
-r_458c1c07446a9d6d,lan,lan-,wool,prefix,"Latin lana wool; less frequent material name, historically Latin lana + oleum","Merriam-Webster A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04297",lanolin
-r_59fb4e2d954f520e,lanc,lanc,dish; pan of a balance,root,Latin,lanc,balance | balanced | balancer | balancing | counterbalance | imbalanced | overbalance | unbalance | unbalanced
-r_f6b698f660addd64,lance,lance,lance; spear,root,French and Latin,lance,freelance | freelancer | lance | lancer | lancet
-r_2af5cb7ec69d0504,land,land,land; ground; bring or come to land,root,Old English,land,backland | hinterland | inland | land | landed | lander | landing | landless | lowland | mainland | midland | overland | lowlander | landward
-r_83437cefe59227af,lane,lane,lane; narrow road or traffic strip,root,Old English,lane,dual-lane | four-lane | lane | multilane | single-lane | three-lane | two-lane
-r_6f8c7ce593e3f270,lang,lang,tongue; speech,root,"Old French, from Latin",lang,language
-r_d73e4911b7ae3e69,langu,langu,be weary,root,Latin,langu,languid | languish | languor
-r_78f946cf3cfb8583,lani,lani-,wool,combining_form,Latin,Merriam-Webster combining forms: lani-,laniferous
-r_8ce1dd7eb6c72544,laparo,laparo-,flank; side of abdomen,combining_form,Greek lapara,Wiktionary English prefix: laparo-,laparocele
-r_afb650b13b6e1814,lapid,lapid-,stone,root,Latin,lapid-,dilapidate | dilapidation | lapidary | lapidate | lapidation | lapidator | lapideous | lapidescence | lapidicolous | lapidification | lapidarian | lapidescent
-r_8ac8dfd6533ccfd9,laps,laps,"slip, fall back",root,Latin,laps,collapse | collapsed | collapsible | collapsing | elapse | elapsed | lapsable | lapse | lapsed | prolapse | relapse
-r_ecab258efd2c0d2f,larg,larg,large; generous,root,Latin,larg-,enlarge | enlargement | large | allargando | largamente | largando | largo | largess | largesse | largition
-r_fe90bc52b5a9ba40,large,-large,large,root,Latin,larg-,enlarge | enlarged | enlargement | enlarger | large | largely | largeness | overlarge
-r_15eb8cd9f420552b,lark,lark,lark; songbird,root,English,lark,lark | larkspur
-r_dd31639fb0ab5225,lark,lark,frolic; prank,root,English,lark,larking | larkish | larky
-r_ac41405a8428f3a6,larv,larv,"ghost, mask",root,Latin,larv-,larva | larvae | larval
-r_9bd7e9631040d382,larvi,larvi-,larva; larval,combining_form,New Latin larva,Merriam-Webster combining forms: larvi-,larviculture
-r_4a9a1bbea2bf5a72,laryng,laryng,larynx,combining_form,Greek,-laryng-,laryngeal | laryngectomy | laryngismus | laryngitis | laryngopharyngitis | laryngopharynx | laryngoscope | laryngospasm
-r_44b0229623fe20fc,laryngo,laryngo-,larynx,root,"New Latin, from Greek",laryngo-,laryngopharyngitis | laryngopharynx | laryngoscope | laryngospasm
-r_b2e12547ab42be37,lass,lass,"faint, weary",root,Latin,lass,lassitude
-r_0789163d9ab55e91,last,last,to continue; endure,root,English,last,everlasting | last | lasting | outlast
 r_e0deeca6c9757fe7,last,last,final; following all others,root,"English, from Old English superlative of late",engra last,lastly
 r_3ee554795f2f473a,lat,lat,"broad, wide",root,Latin,lat,dilatate | dilatation | dilate | dilated | dilation | dilator | laticlave | latifoliate | latifundium | latitude | latitudinal | latitudinarian | latitudinous | vasodilation
 r_597fce10c132816a,lat,lat2,"carry, bring",root,Latin,"fer, lat2, -late",ablate | ablation | collate | collation | correlate | dilatory | elate | elated | elation | legislative | prelate | relate | relation | relative | translate | translation
@@ -163,7 +9,6 @@ r_87e7169d04eebceb,lateri,lateri-,side; sideways,combining_form,"Latin latus, la
 r_8ea72ff73c2ceb04,latero,latero-,side; to one side,combining_form,"Latin latus, later-",Merriam-Webster combining forms: latero-,lateroversion
 r_8e93faba78760762,lati,lati-,broad; wide,combining_form,Latin latus,Merriam-Webster combining forms: lati-,latifundium
 r_7856170142c99391,Latin,Latin,Latin language or Roman; relating to Latin,root,"English proper language name, from Latin Latinus",engra Latin,Latin | Latinate | Latinization | Latinize
-r_pending20261126_b_latino_latin,Latino,Latino-,Latin language; Latin,combining_form,Latin Latinus,kaikki-prefix-01414-sense-01,Latino-Faliscan
 r_aad95c313aa924d2,laud,laud,praise,root,Latin,"laud-, laus-",cum laude | laud | laudable | laudation | lauds
 r_bf7cb47aa5a99743,laugh,laugh,laugh,root,"English, from Old English hlæhhan",engra laugh,laugh | laughable | laughably | laugher | laughing | laughingly | laughingstock | laughter
 r_efd8dfaeca04ab31,launch,launch,to set in motion; send forth,root,English via French,launch,launch | launcher | launching | relaunch
@@ -185,15 +30,14 @@ r_e5bfe02989ca8fde,leak,leak,leak; allow fluid or information to escape,root,Eng
 r_7189775fa9172ae2,lean,lean,thin; having little fat,root,English from Old English hlæne,engra lean,leanness
 r_a8cc5f20ad169905,lean,lean,incline; rest against,root,English from Old English hlinian,engra lean,lean | leaning
 r_3513ac0529bc99b2,learn,learn,acquire knowledge or skill,root,English from Old English leornian,engra learn,learn | learned | learner | learning
-r_5710e9e81c2de17c,leave,leave,to depart; let remain,root,English / see evidence,leav,leave | leave-behind
-r_59df7ea2017774cc,Lebano,Lebano-,Lebanon; Lebanese,combining_form,Lebanon,wiktionary_sense: Lebano-,Lebano-Syrian
+r_5710e9e81c2de17c,leave,leave,to depart; let remain,root,English / see evidence,leav,leave
 r_ee70f5df9b5f2d36,lecith,lecith,egg yolk,root,Greek,lecith-,lecithin
 r_a6c8880d852dd494,lecitho,lecitho-,egg yolk,combining_form,Greek lekithos,Merriam-Webster combining forms: lecitho-,lecithotrophic
 r_07f38888f169ad67,lect,lect1,gather; choose; read,root,Latin,"leg2, lect1, lig",anti-intellectual | anti-intellectualism | anti-intellectually | collect | collected | collectible | collection | collective | collectively | collectivism | collectivist | collectivistic | collectivity | collectivization | collectivize | collector | deselect | elect | electability | electable | electee | election | elective | elector | electoral | electorally | electorate | intellect | intellection | intellectual | intellectualism | intellectuality | intellectualization | intellectualize | intellectually | lectern | lectin | lection | lectionary | lector | lectorate | lecture | lecturer | lectureship | neglect | neglected | neglectful | nonelective | nonselective | postelection | predilect | predilection | preelection | prelect | prelection | prelector | preselect | recollect | recollected | recollection | reelect | reelection | reselect | select | selectance | selected | selectee | selection | selective | selectively | selectivity | selectman | selector | superselection | uncollected | uncollectible | unelectable | unelected | uniselector | unselected
 r_4a3d2f069d436f40,lect,lect,choose; gather,root,Greek,"lex, lect2",analects | eclectic | eclecticism
 r_5098756bd2fa6195,lect,lect2,"speak, speech, word",root,Greek,"lex, lect2",dialect | dialectal | dialectic | dialectical | dialectically | dialectician | dialectics | idiolect | dialectologist | dialectology
 r_49d35172f797570b,left,left,remaining; left behind,root,English / see evidence,left-,leftover
-r_a9522f674948ddce,left,left,left side; politically left,root,English / see evidence,left-,left | leftism | leftist | lefty | left-handed | left-of-center | left-slanting | left-wing | leftish
+r_a9522f674948ddce,left,left,left side; politically left,root,English / see evidence,left-,left | leftism | leftist | lefty | leftish
 r_0336333e192f5c41,leg,leg,depute; send with a commission; bequeath,root,Latin,leg-,allegation | allege | alleged | allegedly | college | collegial | collegiality | collegian | collegiate | collegium | delegable | delegacy | delegate | delegatee | delegation | delegator | delegatory | intercollegiate | legacy | legatary | legate | legatee | legatine | legation | nondelegate | relegate | relegation | superdelegate
 r_38637c0524c877e6,leg,leg1,law,root,Latin,leg1,delegitimation | extralegal | illegal | illegality | illegalization | illegalize | illegally | illegitimacy | illegitimate | illegitimately | legal | legalese | legalism | legalist | legalistic | legality | legalization | legalize | legally | legislate | legislation | legislative | legislator | legislature | legitimacy | legitimate | legitimately | legitimation | legitimization | legitimize | medicolegal | paralegal | privilege | privileged
 r_538481a93d3c73de,leg,leg,say; speak,root,Greek,leg- ,legomenon | prolegomenon
@@ -221,7 +65,6 @@ r_bnew20261125_lepto_lepton,lepto-,lepto-,lepton; relating to leptons,combining_
 r_a05fe0c3028d847c,les,les,hurt; strike,root,Latin,"led-, les-, -lid-, -lis-",illesive | lesion
 r_79ce575e705b20b6,lesbo,lesbo-,lesbian,combining_form,English lesbian,Wiktionary English prefix: lesbo-,lesbophobia
 r_ee60f54a8ac4af0b,letter,letter,written character; written message,root,"English from Old French letre, Latin littera",engra letter,letter | letterbox | lettered | letterhead | lettering | letterpress | unlettered
-r_2f667d7045e4783f,letto,letto-,Latvian; Lettish,combining_form,Lett,Merriam-Webster combining forms: letto-,Letto-Lithuanian
 r_4be1b03089cd7eb8,leuc,leuc,"white, colorless",root,Greek,"leuk, leuko, leuc, leuco",leucism | leucocyte | leucopenia | leucophore | leucoplast
 r_c44ed13a997103ea,leuco,leuco,"white, colorless",root,Greek,"leuk, leuko, leuc, leuco",leucocyte | leucopenia | leucophore | leucoplast
 r_pending20261126_b_leuco_cell,leuco,leuco-,white blood cell; leucocyte,combining_form,Greek leukos white; shortening of leucocyte,kaikki-prefix-00823-sense-01,leucopoiesis
@@ -234,7 +77,7 @@ r_112d5ac2cffc3965,leukocyt,leukocyt-,white blood cell,combining_form,leukocyte,
 r_a940d3b84c7822ed,leukocyto,leukocyto-,white blood cell,combining_form,leukocyte,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04373",leukocytopenia
 r_81433780082569a9,lev,lev,lift; light; raise,root,Latin,lev-,alleviate | alleviation | alleviatory | deleverage | elevate | elevated | elevation | elevator | elevatory | irrelevance | irrelevancy | irrelevant | irrelevantly | levade | levee | lever | leverage | leveraged | leveraging | leviable | levitate | levitation | levity | levy | levying | relevance | relevancy | relevant | relevantly | relevé | sublevation | superelevation
 r_4eb717921ce9bfcb,leva,leva,lift; raise,root,Latin,lev-,elevate | elevation | elevator | irrelevant | sublevation | superelevation | Levant
-r_3212d6407583e25a,level,level,horizontal plane; position or rank; make even,root,English,level,level | leveler | leveling | levelly | multilevel | unlevel | high-level | low-level | middle-level | sea-level | upper-level
+r_3212d6407583e25a,level,level,horizontal plane; position or rank; make even,root,English,level,level | leveler | leveling | levelly | multilevel | unlevel
 r_4a526e5a1cf334c8,levi,levi,light,root,Latin,lev-,alleviate | alleviation | levitate | levitation | levity
 r_b3fb5278b1d0c207,levo,levo-,left,combining_form,Latin,laevo-,levofloxacin | levorotatory
 r_6d22a973a8f61d37,lex,lex,"speak, speech, word",root,Greek,"lex, lect2",alexia | alexithymia | dyslexia | dyslexic | lexeme | lexical | lexicography | lexicology | lexicon | lexigram | lexis | lexicographer
@@ -246,8 +89,6 @@ r_93e3bcc730a9acb4,liber,liber2,"balance, weight",root,Latin,"libra, liber2",del
 r_c140a84cdb2fb04f,libr,libr,book,root,Latin,libr,interlibrary | librarian | library | libretto
 r_0dca006fc3ec2b06,libra,libra,"balance, weight",root,Latin,"libra, liber2",equilibrant | equilibrate
 r_5249b2a3d8ad0b02,libro,libro-,book (rare formations),prefix,Latin liber,libro-,librophile
-r_9f958852688b2e49,Libyco,Libyco-,Combining form of Libya and Libyan.,combining_form,Latin Libycus,wiktionary_sense: Libyco-,Libyco-Punic
-r_1df45524c0f57995,libyo,libyo-,Libyan and,combining_form,Libya,merriam_webster_source_entry: libyo-,Libyo-Phoenician
 r_2a93ca276458a6c0,lic,-lic-,"permissible, unrestrained",root,Latin,-lic-,illicit | license | licensed | licensee | licenser | licensing | licensure | licentious | unlicensed
 r_1ef38e4f83957cb8,licheno,licheno-,lichen,combining_form,lichen + -o-,kaikki-prefix-02473-sense-01,lichenology
 r_84fde2e65911f347,licit,licit,permissible,root,Latin,-lic-,illicit
@@ -259,7 +100,7 @@ r_9a446c4b225a170e,lieno,lieno-,spleen,combining_form,Latin lien,wiktionary_sens
 r_68272986ea64f37e,liev,liev-,trust; believe,root,Old English,liev,believability | believable | believably | believe | believer | believing | disbelieve | disbelieving | disbelievingly | unbelievable | unbelievably | unbelieving
 r_8f26d45b54708677,liev,liev,lift; raise; lighten; relieve,root,Latin via Old French,liev,relievable | relieve | relieved | reliever | unrelieved
 r_be5aaccbd348159d,lif,lif,life; living existence,root,Old English,lif,life | lifeless | lifelessly | lifelong | lifestyle | midlife | wildlife
-r_285286e4bb4bf0ae,life,life,life; living existence,root,Old English,life,life-giving | life-size | life-sized | life-sustaining | life-threatening | lifeless | lifelike | lifelong | lifesize | alive | aliveness | livelihood | liveliness | lively | lifelessly | lifelessness
+r_285286e4bb4bf0ae,life,life,life; living existence,root,Old English,life,lifeless | lifelike | lifelong | lifesize | alive | aliveness | livelihood | liveliness | lively | lifelessly | lifelessness
 r_0595d36f1984a013,lift,lift,raise; move upward,root,English from Old Norse lypta,engra lift,lift | lifter | lifting | uplift | uplifted | uplifting
 r_0fc60c665fb07624,lig,lig,bind; tie,root,Latin,lig-,ligament | ligamentous | ligature | obligate | obligated | obligation | obligatory | oblige | obliged | obligee | obliger | obliging | obligingly
 r_e1cf31db131a7826,lig,lig,gather; choose; read,root,Latin,"leg2, lect1, lig",counterintelligence | diligence | diligent | eligibility | eligible | ineligible | intelligence | intelligent | intelligentsia | negligee | negligence | negligent | negligible | nonnegligible
@@ -269,7 +110,6 @@ r_bae0da2664dc8358,lign,-lign-,wood,root,Latin,-lign-,ligneous | lignify | ligni
 r_e41cdcf47bf988ab,ligni,ligni,wood,root,Latin,-lign-,lignify | lignin | lignite
 r_6078f8b3da80743e,ligno,ligno-,wood,combining_form,Latin lignum,Merriam-Webster combining forms: ligno-,lignocellulose
 r_712143d111be27bc,liguli,liguli-,ligule; strap-shaped structure,combining_form,Latin ligula,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04387",liguliflorous
-r_pending20261126_c_liguro_ligurian,Liguro,Liguro-,Liguria; Ligurian,combining_form,geographic combining form,Liguro-,Liguro-Provençal
 r_440b33eea27b0bf9,like,like,find pleasing; enjoy,root,Old English,like,dislike | liked
 r_985b610dd9bd2f46,like,like,similar; resembling,root,Old English,like,alike | like | likelihood | likely | unalike | unlike | unlikely | likeness | likewise
 r_391e05a6e0e7e7f5,limac,limac,slug,root,Latin,limac-,limacine | limacoid | limacon
@@ -278,7 +118,7 @@ r_7bd81c008c08f04e,limit,limit,limit; boundary; restrict,root,Latin via French,l
 r_584d5de8793376b5,limn,limn-,fresh water,root,Greek,limn,limnic | limnology
 r_9667a751436007ad,limni,limni-,lake; freshwater,combining_form,Greek limne,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04390",limnimeter
 r_a30e060fbed60a5f,limno,limno-,fresh water,root,Greek,limn,limnology | limnophilous
-r_3bfc88fb286b1640,limousine,limousine,limousine; chauffeured passenger car,root,French,limousine,limousine | limousine-like
+r_3bfc88fb286b1640,limousine,limousine,limousine; chauffeured passenger car,root,French,limousine,limousine
 r_a8030f411f33e0ea,lin,lin,flax,root,Latin,lin,crinoline | linen | lining | linseed
 r_fbe217d63b9effba,lin,lin,line; thread,root,Latin,lin,collinear | collinearity | delineate | delineated | delineation | interlinear | interlineation | line | lineal | linear | linearity | linearly | lined | liner | nonlinear | nonlinearity | outline | outlined | streamline | streamlined | streamliner | streamlining | underline | underlined | unlined
 r_e36a7ccbdd707cef,line,line,line; thread; mark; draw lines,root,Latin via Old French and Old English,line,delineate | lineal | linear | linearly
@@ -333,7 +173,6 @@ r_99ce16d49fe13da3,log,log,"reason, thought",root,Greek,log,ideologue | illogic 
 r_d0bb03f7e95f78c9,log,log,meaning,root,Greek,"log-, -logy",logotherapy
 r_dd3c2cf43d4d6e27,log,log,"reckon, count",root,Greek,log,catalog | cataloger | cataloging | catalogue
 r_e5b6e25c8b25774c,log,log,"ratio, proportion",root,Greek,log,analog | analogical | analogize | analogous | analogously | analogue | analogy | logarithm | logistic | logistical | logistics
-r_95b50507a7c54403,logico,logico-,logical and,combining_form,logic and logical,Merriam-Webster combining forms: logico-,logico-mathematical
 r_f5664f49d5d87c8c,logo,logo-,meaning,prefix,Greek,"log-, -logy",logotherapy
 r_fd02d882f6e8c723,logo,logo,"word, speech, written work",root,Greek,"log, logo, -logue",logo | logogram | logogriph | logomachy | logopaedics | logophile | logorrhea | logotype
 r_pending20261126_b_logue_correspondent,logue,-logue,corresponding or homologous entity,suffix,"Greek logos, adapted from homologue",kaikki-suffix-00511-sense-01,paralogue
@@ -360,8 +199,8 @@ r_c201e441c0c0c9ff,lot,lot,lot; share; portion distributed,root,Germanic via Fre
 r_77d0c04bbc02a779,loud,loud,loud; making or expressing a strong sound,root,Old English,loud,aloud | loud | loudly | loudmouth | loudness
 r_a48236642816e3d6,lov,lov,love; affection,root,"Middle English, from Old English",lov,beloved | lovable | love | loveable | loved | loveless | loveliness | lovelorn | lovely | lover | lovesick | lovesome | loving | unloved | unlovely
 r_60aa6f724e7a126e,love,love,love; affection,root,Old English,love,loveable | loveless | lovelorn | lovesick | lovesome
-r_68fda39345031828,low,low,low; below a usual level or amount,root,English from Old Norse lagr,morphemes low-,low-altitude | low-backed | low-cal | low-ceilinged | low-class | low-cost | low-cut | low-down | low-grade | low-key | low-keyed | low-level | low-lying | low-necked | low-pitched | low-pressure | low-priced | low-resolution | low-rise | low-set | low-spirited | low-sudsing | low-tech | low-tension | low-toned | low-voltage | lowborn | lowbred | lowbrow | lowbrowed | lowland | lowly | lower-class | lower-middle-class | lower-ranking | lowered | lowermost | lowlander
-r_d15668732ff0daed,lower,lower,lower; below in position or degree; make or become lower,root,English comparative and verb from low,lower,lower-class | lower-middle-class | lower-ranking | lowered | lowermost
+r_68fda39345031828,low,low,low; below a usual level or amount,root,English from Old Norse lagr,morphemes low-,lowborn | lowbred | lowbrow | lowbrowed | lowland | lowly | lowered | lowermost | lowlander
+r_d15668732ff0daed,lower,lower,lower; below in position or degree; make or become lower,root,English comparative and verb from low,lower,lowered | lowermost
 r_6f3cd35ec90df649,lox,lox-,oblique,combining_form,Greek loxos,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04481",loxodrome
 r_3a72bc08ef053628,loxo,loxo-,oblique,combining_form,Greek loxos,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04481",loxodrome
 r_e6022a6badab2b3f,loy,loy,bind; tie; join,root,"Old French variant of lier/liier, ultimately Latin ligare",loy,alloy | microalloy | superalloy | unalloyed
@@ -393,7 +232,6 @@ r_21f82b230dffdcee,luni,luni,moon,root,Latin,"lun, luni, luna",luniform | luniso
 r_61aa46a5a1388b5c,luno,luno-,lunate bone,combining_form,Latin luna via lunate,kaikki-prefix-02476-sense-01,lunotriquetral
 r_a095f7db6a7bfef7,lure,lure,entice; a device or attraction used to entice,root,"English from Old French loirre, of Germanic origin",engra lure,allure | allurement | lure
 r_544aae90bc89ba68,lus,lus,to play,root,Latin,"lud, lus",allusion | allusive | collusion | delusion | delusional | delusive | disillusion | disillusionary | disillusioned | disillusionment | elusive | elusively | elusiveness | elusory | illusion | illusionary | illusionism | illusionist | illusionistic | illusive | illusory | lusory | prolusion
-r_eb46bfdc14535c87,Luso,Luso-,Portuguese and,combining_form,Portuguese lusitano,Merriam-Webster combining forms: Luso-,Luso-Brazilian
 r_856c576521796803,lustr,lustr,shine,root,Latin,lustr,illustrate | illustration | illustrious | lustrous | lackluster
 r_55bd37e008eebf47,lut,lut,mud; clay,root,Latin,lut,lutaceous | lutite
 r_fe9b04a622380168,lut,lut-,wash,root,Latin,"lu-, luv-, lut-",ablution | dilute | dilution | dilutive | elute | elution
@@ -410,7 +248,6 @@ r_73bf48d5a6a3bb81,lymphangio,lymphangio-,lymphatic vessels,combining_form,lymph
 r_4a98944e2b47a6b8,lymphato,lymphato-,lymphatic tissue,combining_form,lymphatic plus connecting vowel,Merriam-Webster combining forms: lymphato-,lymphatovenous
 r_9e070dc1862e07cc,lympho,lympho-,lymph; lymphatic tissue,combining_form,Latin lympha lymph,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04512",lymphocyte
 r_53133eeb89c81124,lyo,lyo-,dissolving,prefix,Greek,"ly-, lysi-, lyt-",lyophilised | lyophilize
-r_pending20261126_b_lyo_freezedry,lyo,lyo-,freeze-drying; lyophilization,combining_form,clipping of lyophilization,kaikki-prefix-01295-sense-01,lyo-cycle
 r_faff4e973ec33ca4,lys,lys,"break down, disintegrate",root,Greek,"lys, lyt, -lyze",analysand | analysis | analyst | catalyst | cryptanalyst | dialysis | electrolysis | hydrolysis | lysis | paralysis | reanalysis
 r_0039337673fdbaa8,lysi,lysi,dissolving,root,Greek,"ly-, lysi-, lyt-",analysis | autolysis | catalysis | cytolysis | dialysis | electrolysis | hydrolysis | lysis | meta-analysis | paralysis | plasmolysis | proteolysis | lysigeny | lysine
 r_dad9a6d0607e2ac0,lysis,lysis,loosening; dissolution; breakdown,root,Greek lysis,lysis,lysis | hemolysis
@@ -421,9 +258,8 @@ r_b508ebad1766eae0,lyxo,lyxo-,related to lyxose,combining_form,lyxose,"Merriam-W
 r_198215affa0a4132,lyz,lyz,"break down, disintegrate",root,Greek,lyz,analyzable | analyze | analyzer | paralyze | paralyzed | paralyzing
 r_6988ed90a486f405,m,m-,"meta- positional abbreviation in chemical names, as in 1,3-substitution on benzene",prefix,abbreviation of meta-,m-,m-xylene
 r_7980d26d28303a6c,Mac,Mac-,son of (Irish or Scottish patronymic surnames),prefix,Irish and Scottish Gaelic mac,Mac-,Macdonald
-r_780416c5ad264bce,Macedo,Macedo-,Macedonia; Macedonian,combining_form,Macedonia plus combining vowel -o-,wiktionary_sense: Macedo-,Macedo-Bulgarian
 r_6368f525b94437d1,machin,machin,machine; device,root,Latin,machin,machine | machined | machinery | machining | machinist
-r_a8ff802bf03ad76b,machine,machine,machine; mechanical device,root,English,machine,machine-readable | machine | machined | machinery | machine-accessible | machine-controlled | machine-driven | machine-made | machinelike | machinist
+r_a8ff802bf03ad76b,machine,machine,machine; mechanical device,root,English,machine,machine | machined | machinery | machinelike | machinist
 r_220e022e437ec650,macr,macr,long,root,Greek,macr,macrobiotic | macron
 r_d884a336ab4e485d,macr,-macr-,"large, great",root,Greek,macro-,macrencephaly | macrocosm | macroeconomics | macrophage
 r_8b685ca51f3ed005,macro,macro-,"large, long",prefix,Greek,macro-,macrobiotics | macrocephaly | macroclimate | macrocosm | macroeconomics | macroinstruction | macromolecule | macrophage | macroscopic | macro | macrobiotic | macronucleus | macronutrient
@@ -432,7 +268,6 @@ r_59df9c38babc4f01,macul,macul-,spot; blotch,historical_stem,"Latin macula, spot
 r_6346dc50ab466ec5,maculo,maculo-,macular and,combining_form,Latin macula,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04556",maculopapular
 r_ed1f617c6775a2b2,mad,mad,angry; frenzied; mentally disordered,root,Old English,engra mad,mad | madden | maddened | maddening | maddeningly | madding | madly | madness
 r_c1e26add317c0f9e,magi,magi,magic; magician,root,"Greek magos/magikos, from Old Persian magus",engra magi,magic | magical | magically | magician
-r_bd4d172e53e49a3d,magico,magico-,magical; magic,combining_form,Latin magicus,Wiktionary English prefix: magico-,magico-religious
 r_619415c073892d2a,magn,magn,"great, large",root,Latin,"magn, magna, magni, maj",magnanimity | magnanimous | magnate | magnifiable | magnific | magnification | magnificence | magnificent | magnificently | magnifico | magnified | magnifier | magnify | magnifying | magniloquent | magnitude | magnum
 r_9791a3c0f4ef8df0,magna,magna,"great, large",root,Latin,"magn, magna, magni, maj",magnanimity | magnanimous | magnate
 r_335a3d48b01e18d8,magnesia,magnesia,magnesia; magnesium oxide,root,"medieval Latin magnesia, ultimately a Magnesia place-name",independent lexicographical correction,magnesia | magnesian
@@ -441,8 +276,6 @@ r_a9bb0084d3dd70b3,magnet,magnet,magnet; magnetic attraction or fields,root,"Gre
 r_953fab95066964a9,magneto,magneto-,"magnetic, magnetism",prefix,Greek,magnet-,magnetobiology | magnetometer | magnetosome | magnetologist
 r_fa80370bec76f2b5,magni,magni,"great, large",root,Latin,"magn, magna, magni, maj",magnificent | magnify | magniloquent | magnitude
 r_e91b7a9210d1af24,magno,magno-,magnesia,prefix,magnesia,magno-,magnochromite
-r_pending20261126_b_magno_magnesium,magno,magno-,magnesium,combining_form,magnesium; magnesia,mw1807_40ac4d1f9bc6871d,magno-ferrite
-r_pending20261126_c_magyaro_hungarian,Magyaro,Magyaro-,Hungarian; Hungary,combining_form,Hungarian magyar,Magyaro-,Magyaro-Bavarian
 r_faf33f0b1ce78772,maid,maid,maid; young woman; female servant,root,Middle English from Old English maiden family,maid,maid | maiden | mermaid
 r_91782f90bf4a14bb,mail,mail,rent; tribute; payment,root,historical Scots and northern English,mail,blackmail | blackmailer
 r_08bb3fc830c1c1ec,main,main,hand,root,Latin,"man, mani, manu, main",mainour | maintain | maintenance | mortmain
@@ -455,7 +288,6 @@ r_645636f9921245fa,malaco,malaco-,mollusc,combining_form,"Greek malakos soft, by
 r_99a7dab25a1e46b8,malaco,malaco,soft,root,Greek,malaco-,malacologist | malacology | malacoderm
 r_186d9b5927aa5b2f,malari,malari-,malaria,combining_form,English malaria,Merriam-Webster combining forms: malari-,malariology
 r_5e096c20ef7bbc75,malario,malario-,malaria,combining_form,malaria,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04582",malariology
-r_1bc52537d6c9c593,Malayo,Malayo-,Malay; Malay-related,combining_form,Malay,MorphoQuantics source Malayo-,Malayo-Polynesian
 r_78cd573c78f5ba71,male,male,"bad, evil, ill",root,Latin,"mal, male",malediction | malefaction | malefactor | malefic | maleficence | maleficent | malevolent | malevolently
 r_00328f3db9b55468,malto,malto-,maltose or maltose-related glucose linkage (biochemistry),prefix,maltose,malto-,maltotriose
 r_efdf377f8b47cb22,mamm,-mamm-,breast,root,Latin,mamm-,mammal | mammalian | mammalogy | mammary | mammectomy
@@ -474,7 +306,6 @@ r_52a2a81f2ca82e64,mangan,mangan-,manganese (chemistry),combining_form,German fr
 r_dbda5172b2fff589,mangani,mangani-,manganese,combining_form,manganese,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04596",manganiferous
 r_fd5425375486a97a,mangani,mangani-,manganic; containing manganese in the +3 oxidation state,combining_form,from manganese,kaikki-prefix-00376-sense-01,manganicyanide
 r_696f26c43f6244df,mangano,mangano-,manganese; manganese and,combining_form,French manganese,Merriam-Webster combining forms: mangano-,manganochromite | manganomanganic
-r_d312d96f024759e9,manganoso,manganoso-,manganous,combining_form,mangan- plus -oso-,merriam_webster_source_entry: manganoso-,manganoso-manganic oxide
 r_be9a644ff1438c60,mani,mani,hand,root,Latin,"man, mani, manu, main",manicure | maniform | maniple | manipulate | manipulation | manipulative | maniraptoran | maniraptoriform
 r_bnew20261125_mani_many,mani-,mani-,many,combining_form,"Old English manig, many",mani-,manifold
 r_3386ea5b4bfd9672,mania,mania,excessive desire; madness or frenzy (historical),root,Greek,mania,bibliomania | cleptomania | decalcomania | dipsomania | egomania | erotomania | kleptomania | megalomania | monomania | mythomania | nymphomania | nymphomaniac | pyromania | oniomaniac | egomaniac | maniac | mania | sophomaniac | kleptomaniac | maniacal | megalomaniac | monomaniac | pyromaniac
@@ -510,8 +341,6 @@ r_8919c48a31042a22,match,match,match; pair; equal; correspond,root,Old English m
 r_6b3d48a2ff997d8d,mate,mate,companion; associate; partner; pair,root,Germanic,mate,housemate | inmate | mate | mated | roommate | schoolmate | teammate | workmate
 r_1e344b43840bfd94,mater,mater,"substance, stuff, matter",root,Latin,mater,dematerialization | dematerialize | immaterial | immateriality | material | materialism | materialist | materialistic | materiality | materialization | materialize | materially | metamaterial | nonmaterial
 r_b4a99df328719bb9,mater,mater,mother,root,Latin,"matr, matri, mater",mater | maternal | maternally | maternity
-r_a50fd03b37ff4920,materno,materno-,mother; maternal,combining_form,Latin,wiktionary_sense: materno-,materno-fetal
-r_e0bdd659a3d738a0,mathematico,mathematico-,mathematical and,combining_form,Latin mathematicus,Merriam-Webster combining forms: mathematico-,mathematico-physical | mathematico-deductive
 r_1e2b5d39923f0c1a,matr,matr,mother,root,Latin,"matr, matri, mater",matriarch | matriarchy | matricide | matriculate | matrilineal | matrimonial | matrimony | matrix | matron | matronage | matronly | matronym
 r_91366e798e60b1c6,matri,matri,mother,root,Latin,"matr, matri, mater",matriarch | matricide | matriculate | matrilineal | matrimony | matrix | matriarchy
 r_3c488025c845ad02,matro,matro,mother,prefix,Latin mater,matro,matron
@@ -537,7 +366,6 @@ r_19003d2c42580cf8,meat,meat,animal flesh used as food; food,root,Old English me
 r_238cc14bae73da52,meato,meato-,meatus,combining_form,Latin meatus,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page34-line04648",meatotomy | meatoscope
 r_217a23419a31829c,mebi,mebi-,multiply by 2 to the 20th power,prefix,binary prefix from mega,Wiktionary English prefix: mebi-,mebibyte
 r_4dd11a7994259343,mechan,mechan,machine; means,root,Greek,mechan,mechanic | mechanical | mechanically | mechanics | mechanism | mechanist | mechanistic | mechanization | mechanize | mechanized | mechanobiology | mechanophilia | mechanophobia
-r_pending20261126_b_mechanico,mechanico,mechanico-,mechanical; mechanical and,combining_form,"mechanic, ultimately Greek mekhane",mq2014-A-L314-C06,mechanico-chemical
 r_f5f96f3582176888,mechano,mechano,"machine, instrument",root,Greek,mechan-,mechanobiology | mechanophilia | mechanophobia | mechanotherapy
 r_876d88068e25ff9d,meco,meco-,length; long,combining_form,"Greek mēkos, length",Merriam-Webster combining forms: meco-,mecometer
 r_8ea13031bb1d5e41,med,med,middle,root,Latin,medi,hypermedia | immediacy | immediate | immediately | intermediary | intermediate | intermediation | media | mediacy | medial | medially | median | mediate | mediated | mediating | mediation | mediational | mediator | medieval | medievalism | medievalist | mediocre | mediocrity | mediterranean | medium | multimedia | unmediated
@@ -547,7 +375,6 @@ r_5732d0c44f2db386,medic,medic,heal; physician,historical_stem,"Latin medicus ph
 r_3b51138d0890a3e6,medico,medico-,medical; medical and,combining_form,Latin medicus physician,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page34-line04668",medicolegal
 r_bef5ec40265b4c80,medio,medio,middle,root,Latin,"medi-, -midi-",mediocre | mediolateral
 r_cd2a995099495068,medit,medit,"ponder, contemplate",root,Latin,medit,meditate | meditation | premeditate
-r_b25e6527c8ceb0f9,Medo,Medo-,Medes; ancient Media,combining_form,Latin Medus,MorphoQuantics source Medo-,Medo-Persian
 r_624089230b4372b6,medullo,medullo-,medulla oblongata,combining_form,Latin medulla,kaikki-prefix-02265-sense-02,medullopontine
 r_b608be29a44410f0,medullo,medullo-,bone marrow,combining_form,Latin medulla,kaikki-prefix-02265-sense-01,medulloculture
 r_c3e9ab9d2eba9c5a,medullo,medullo-,renal medulla,combining_form,Latin medulla,kaikki-prefix-02265-sense-04,medullorenal
@@ -672,15 +499,14 @@ r_6336bf0bf534e7c6,metro,metro-,uterus; uterine,combining_form,"Greek mētra wom
 r_d2b19d87682be162,metro,metro,mother,root,Greek,metro,metropolis | metropolitan | metropolitanize
 r_ddee35addca342bc,metro,metro-,poetic meter; verse,combining_form,"Greek metron measure, poetic meter",kaikki-prefix-00187-sense-01,metromania
 r_f5368bc260dd1d1a,metro,metro-,capital city,prefix,English,metro-,metrocentric | metroplex | metropolis
-r_pending20261126_b_mexico,Mexico,Mexico-,Mexico; Mexican,combining_form,place name Mexico,kaikki-prefix-02496-sense-01,Mexico-Guatemala
 r_ec8253710c8f222a,mic,mic,grain,root,Latin,mic-,mica | micelle
 r_4be9bb070bd6484b,micri,micri-,multiply by 10 to the minus 14th power,prefix,obsolete metric nomenclature,Wiktionary English prefix: micri-,micrierg
 r_142e420844504e02,micro,micro-,small,prefix,Greek,micro-,antimicrobial | microbe | microbial | microbiology | microcephaly | microclimate | micrococcus | microcosm | microeconomics | microelectronics | microevolution | microfiche | microfilm | microgram | micrograph | micrometer | micron | micronucleus | micronutrient | microorganism | microphone | microphotograph | microprocessor | microscope | microscopic | microscopical | microscopically | microscopist | microscopy | microsurgery | microwave | microwaveable | microwaved | millimicron | photomicrograph | submicroscopic
 r_2d1d94a0ac9192ca,micro,micro-,one millionth; 10^-6,combining_form,Greek mikros small; SI prefix,kaikki-prefix-00063-sense-02,microgram
 r_b143e66acba8b8ed,micromicro,micromicro-,"one trillionth, 10⁻¹² (historical compound prefix; replaced by SI pico-)",prefix,micro- plus micro-,micromicro-,micromicrofarad
 r_825b8e1282ed8191,micto,micto-,mixed,combining_form,"Greek miktos, mixed",wiktionary_sense: micto-,mictomagnet
-r_e2b7e4b14fd6dc87,mid,mid,middle,prefix,Old English,mid,midlife | midriff | midstream | midsummer | midterm | midway | midweek | midbrain | midgut | mid-flight
-r_cfaa44f4f8c77a1b,midi,midi,middle,root,Latin,"medi-, -midi-",dimidiation | midi-length
+r_e2b7e4b14fd6dc87,mid,mid,middle,prefix,Old English,mid,midlife | midriff | midstream | midsummer | midterm | midway | midweek | midbrain | midgut
+r_cfaa44f4f8c77a1b,midi,midi,middle,root,Latin,"medi-, -midi-",dimidiation
 r_d1df51bcac511455,might,might,might; strength; power,root,Old English miht,might,almightiness | almighty | might | mightily | mightiness | mighty
 r_2d495d78871c5900,migr,-migr-,wander,root,Latin,migra-,countermigration | emigrant | emigrate | emigration | immigrant | immigrate | immigration | intermigration | migrant | migrate | migrating | migration | migrational | migratory | nonmigratory | remigrant | remigrate | remigration | transmigrant | transmigrate | transmigration | transmigrator | transmigratory | émigré
 r_50b5957e9fecb63e,migra,migra,wander,root,Latin,migra-,countermigration | emigrant | emigrate | emigration | immigrant | immigrate | immigration | migrant | migrate | migration | migrational | migratory | nonmigratory | remigrant | remigrate | remigration | transmigrant | transmigrate | transmigration | transmigratory
@@ -738,7 +564,6 @@ r_aa1891e1befd4611,mogi,mogi-,with difficulty,combining_form,Greek mogis,Merriam
 r_6e8e666c28f7dab8,mol,mol,grind; mill,root,Latin mola millstone,mol,molar
 r_c5cabea6c9801056,mol,mol,"heap, mass",root,Latin,mol-,demolish | mole | molecule | molar
 r_f25e387d71881f03,mold,mold,mold; form; shape,root,French modle from Latin modulus,mold,mold | moldable
-r_2eee26f818b81dcc,moldo,moldo-,Moldavian,combining_form,Moldavian,Merriam-Webster: moldo-,Moldo-Wallachian
 r_b3904934a6a2afd5,molecular,molecular,relating to molecules,root,molecule,molecular,bimolecular | intermolecular | macromolecular
 r_9e8dee6179f4c7c1,molecule,molecule,molecule; small group of atoms,root,Latin molecula via French,molecule,molecule | supermolecule
 r_7833416401be16ba,moll,moll,soft,root,Latin,moll-,emollience | emollient | mollescence | mollescent | mollient | mollification | mollify | mollitude | mollusc | molluscicide | molluscivore | mollusk
@@ -747,10 +572,8 @@ r_58e4105cb15799de,molybdo,molybdo-,molybdenum,combining_form,New Latin molybden
 r_05888cfb34d420be,mon,mon,"advise, warn",root,Latin,mon,admonish | admonishment | admonition | admonitor | admonitory | demonstrability | demonstrable | demonstrably | demonstrate | demonstrated | demonstration | demonstrationist | demonstrative | demonstratively | demonstrator | monition | monitor | monitored | monitorial | monitoring | monitory | monitress | monster | monstrosity | monstrous | monstrously | monument | monumental | monumentality | monumentally | premonition | premonitor | premonitory | resummon | resummons | summon | summoner | summoning | summons | unsummoned
 r_be9560ddd045ba12,mon,mon,"one, single, alone",root,Greek,"mon, mono",monachism | monad | monadic | monandrous | monandry | monarch | monarchal | monarchic | monarchical | monarchism | monarchist | monarchy | monastery | monastic | monasticism | monaural | monaxial | monk | monkish | monocarpic | monochord | monochromatic | monochrome | monocle | monocline | monoclinous | monocular | monody | monoecious | monogamy | monogenesis | monogenism | monogram | monograph | monolingual | monolith | monolithic | monologue | monomania | monomer | monomial | monomorphic | mononuclear | mononucleosis | monoplane | monopolism | monopolist | monopolistic | monopolization | monopolize | monopolized | monopoly | monopsony | monorail | monosaccharide | monostich | monosyllabic | monotheism | monotone | monotonous | monotreme | monotypic | monoxide
 r_cc9ccd240c1be937,monadi,monadi-,monad,combining_form,English and Latin,Merriam-Webster: monadi-,monadigerous
-r_7f20b56cba748193,monarcho,monarcho-,monarchy; monarchist (politics),combining_form,monarch,en-monarcho--en-prefix-GYdUIzYL,monarcho-fascism
 r_a7c09477e2c848ae,monet,monet,money; currency,root,"Latin moneta coin, mint",monet,monetarily | monetarism | monetarist | monetary | monetization | monetize
 r_8bee84c88e18b458,money,money,money; currency,root,"Old French monoie, Latin moneta",money,money | moneybag | moneyed | moneylender | moneymaker | moneyman
-r_b362c63b284edd1b,mongolo,mongolo-,Mongolian and,combining_form,Mongol,merriam_webster_source_entry: mongolo-,Mongolo-Tatar | Mongolo-Chinese | Mongolo-Tibetan
 r_0b54086614b45bd9,monil,monil,string of beads,root,Latin,monil-,moniliform | monilifer | Moniliformida
 r_c329e1c976ff3ee2,monit,monit,"advise, remind, warn",root,Latin,mon,admonition | monition | monitor | premonition
 r_d2cabd031de8d0e7,mono,mono,"one, single, alone",root,Greek,"mon, mono",monocarpic | monochord | monochromat | monochromatic | monochrome | monocle | monocline | monoclinous | monocular | monody | monoecious | monogamy | monogenesis | monogenism | monogram | monograph | monolingual | monolith | monologue | monomania | monomer | monomial | monomorphic | mononuclear | mononucleosis | monoplane | monopoly | monopsony | monorail | monosaccharide | monostich | monosyllabic | monotheism | monotone | monotonous | monotreme | monotypic | monoxide
@@ -759,9 +582,8 @@ r_e433a9fa30b378d8,monstra,monstra,"show, point out",root,Latin,monstra-,counter
 r_7b4a5a5952492808,mont,mont-,mountain,root,Latin,mont-,cismontane | intermontane | montage | montan | montane | montant | monticule | montiform | montigenous | nonremontant | piedmont | remontancy | remontant | remontoire | submontane | tramontana | tramontane | transmontane | ultramontane | Montana | Vermont | Belmont | Monticello
 r_3191363c3ab24c28,mony,-mony,"action, state, condition, function, or personal quality",suffix,"English noun ending from Latin -monium / -monia, primarily found in historical borrowings",-mony,testimony | patrimony | sanctimony
 r_5ef061020575540f,mood,mood,"state of mind, emotional condition",root,English,mood,mood | moodily | moodiness | moody
-r_fd2883a3905465fc,moon,moon,moon; lunar month,root,English,moon,moon | moon-faced | moonbeam | moonless | moonlet | moonlike | moonlit | moonrise | moonstruck | moonwalk | moony | honeymoon | moon-round | moon-splashed
+r_fd2883a3905465fc,moon,moon,moon; lunar month,root,English,moon,moon | moonbeam | moonless | moonlet | moonlike | moonlit | moonrise | moonstruck | moonwalk | moony | honeymoon
 r_046409ea6d11b4a6,mor,mor,"custom, disposition",root,Latin,mor-,amoral | amorality | demoralization | demoralize | demoralized | demoralizing | immoral | immorality | immorally | moral | morale | moralism | moralist | moralistic | morality | moralization | moralize | moralizing | morally | mores | morigerous | morose | morosity
-r_40c6188f78bbae96,Moravo,Moravo-,Moravia; Moravian,combining_form,Moravia,wiktionary_sense: Moravo-,Moravo-Silesian
 r_bf5f966b51bd6bbd,morb,morb,disease,root,Latin,morb,comorbid | comorbidity | morbid | morbidity | morbidly
 r_3872d108fac8d48b,mord,mord,bite,root,Latin,mord-,mordacious | mordacity | mordancy | mordant | mordent | mordente | mordicancy | mordicant | mordication | mordicative
 r_bd19b63f799969ee,mori,mori,die,root,Latin,mori,moribund
@@ -851,9 +673,7 @@ r_a2fd6440a5427ccc,myrmeco,myrmeco,ant,root,Greek,myrmec-,myrmecochory | myrmeco
 r_878f4baf2ba64b49,mys,mys,uncleanness,root,Greek,mys-,mysophilia | mysophobia
 r_bb9b98e0d11f5e72,myso,myso-,dirt; filth,prefix,Greek mysos,myso-,mysophobia
 r_620dad69f3d5194f,myst,myst,"secret, mystic, connected with the mysteries",root,Greek,myst,demystification | demystify | mysterious | mysteriously | mystery | mystic | mystical | mystically | mysticism | mystification | mystified | mystify | mystifying | mystique
-r_42631723c6b2fb52,mystico,mystico-,mystical and,combining_form,mystic,MorphoQuantics source mystico-,mystico-theological
 r_7e26297e9cbb9925,myth,myth-,"myth, story",root,Greek,myth-,demythologize | myth | mythic | mythical | mythologic | mythological | mythologist | mythologize | mythology | mythomania | mythopoeia | mythos
-r_6eb8e883b6e26696,mythico,mythico-,mythical and,combining_form,mythic + -o-,mq2014-A-L292-C07,mythico-religious
 r_4f7c544d09205894,mytho,mytho,myth,root,Greek,myth-,mythology | mythomania | mythopoeia | mythos
 r_24ccd3fbf5d98e29,myx,myx-,mucus; slime,combining_form,Greek myxa via New Latin,mw1807_353d58d90029b15c,myxoma
 r_74bc7d656aa2c967,myxo,myxo-,"slime, mucus",root,Greek,myx-,myxoedema | myxogastrid | myxomycetes | myxovirus
@@ -894,7 +714,6 @@ r_cf39955f9186bc23,natro,natro-,natron; sodium,combining_form,"French natron, ul
 r_8a42fb09755a95c2,nau,nau,"sailor, ship",root,Greek,nau,astronaut | nausea | nauseate | nautical
 r_e33abdacce435e27,naut,naut,ship; sailor,root,Greek,naut,aeronautic | aeronautics | aquanaut | argonaut | astronaut | astronautess | astronautic | astronautical | astronautics | cosmonaut | nautical | nautilus
 r_d7f9464ee44c04a9,nav,nav,ship,root,Latin,nav,antenave | astronavigation | circumnavigate | circumnavigation | circumnavigator | naval | nave | navicular | navigable | navigate | navigation | navigational | navigator | navy | nonnavigable
-r_ee44586312dc9a59,Navarro,Navarro-,Navarre; Navarrese,combining_form,Navarre,Wiktionary English prefix: Navarro-,Navarro-Aragonese
 r_126a7c4f12ed015d,ne,ne,spin,root,Greek,ne-,axoneme | diplonema | leptonema | nematocyst | nematocyte | nematode | nematology | pachynema | synnema | treponema | zygonema
 r_61ef4bb1b4913390,ne,ne,new,root,Greek,"ne-, neo-",neolithic | neologism | neon | neonate | neophyte
 r_08f11b79f1adff18,near,near,"close in space, time, or degree",root,English,near,near | nearby | nearer | nearest | nearly | nearness
@@ -924,7 +743,6 @@ r_bc3bd2362faa362b,nemo,nemo-,thread,combining_form,"New Latin, from Greek",Merr
 r_b0d9444e68a1e398,nemor,nemor,"grove, woods",root,Latin,nemor-,nemoral | nemorous
 r_685a3679aff1ec2d,neo,neo,"new, recent",root,Greek,neo,neoclassic | neocolonialism | neodymium | neolithic | neologism | neon | neonate | neophyte | neoplasm | neo-Victorian | neoarsphenamine | neopenis
 r_e56e05b017c3f34c,neo,neo-,having the branched carbon structure exemplified by neopentane,prefix,"Greek neos new, specialized chemical nomenclature",kaikki-prefix-00119-sense-03,neopentane
-r_3894679e69d5ac62,Nepalo,Nepalo-,Nepal or Nepalese,combining_form,Nepal + -o-,kaikki-prefix-02497-sense-01,Nepalo-Tibetan
 r_1ef225256ba5f2ef,nephel,nephel-,cloud; cloudiness,combining_form,Greek nephelē cloud,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page37-line05200",nephelometer
 r_d42a75c71cc60035,nephelo,nephelo-,cloud; cloudiness,combining_form,Greek nephelē cloud,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page37-line05200",nephelometer
 r_8fff9c00690d11e3,nepho,nepho,cloud,root,Greek,nepho-,nephology | nephoscope
@@ -952,22 +770,17 @@ r_59d4d362191d37ec,news,news,reports of recent events,root,English,news,news | n
 r_208893968aa29e3f,nex,nex-,"bind, join, tie",root,Latin,"nect, nex",annex | annexation | annexed | annexion | annexment | nexus | reannex | adnexum
 r_6ddcb69a87b5d9c7,nic,nic,death,root,Latin,nic,pernicious
 r_77fbc96945556ffe,nice,nice,"pleasant; precise, subtle",root,English,nice,nice | nicely | niceness | nicety
-r_ea0d30440fed2ec6,niceno,niceno-,Nicene and,combining_form,Nicene plus -o-,merriam_webster_source_entry: niceno-,Niceno-Constantinopolitan
 r_e5fc965b3332eea0,nickel,nickel,a metallic chemical element,root,English,nickel,nickel | nickelic | nickeliferous | nickelize | nickelous
 r_ebf24e725d602900,nicotin,nicotin-,nicotine; tobacco,combining_form,English nicotine,Merriam-Webster combining forms: nicotin-,nicotinism
 r_0a2b04aa651b95e4,nicotino,nicotino-,nicotinic acid,combining_form,nicotinic plus -o-,merriam_webster_source_entry: nicotino-,nicotinonitrile
 r_27b9f0adda264a09,nict,nict,"beckon, wink",root,Latin,nict-,nictate | nictation | nictitate | nictitation
 r_0c1fb91f5f03742d,nido,nido-,nest-like open cluster structure (borane nomenclature),prefix,Latin nidus,nido-,nido-pentaborane
 r_2b13a6eceba3186c,nifur,nifur-,5-nitrofuran derivative in drug names,prefix,contraction of nitrofuran,wiktionary_sense: nifur-,nifurtimox
-r_96e789157423064f,Nigerio,Nigerio-,Nigeria or Nigerian (geographic compounds),prefix,Nigeria,Nigerio-,Nigerio-Cameroon-Gabon
 r_6d2cab315afad67f,night,night,nighttime; darkness between days,root,English,night,midnight | night | nightclub | nightly | nightmare | nightmarish | overnight | tonight | nightmarishly
 r_00c327814c9a4203,nigr,nigr,black,root,Latin,nigr-,denigrate | denigration | denigrative | denigrator | nigrescence | nigrescent | nigrification | nigrify | nigrine | nigrities | nigritude
 r_c2a3c8b3e9582ba0,nihil,nihil-,nothing,root,Latin,nihil-,annihilate | annihilation | annihilator | nihilism | nihilist | nihilistic | nihility
 r_pending20261126_b_nil_zero,nil,nil-,zero; nothing,combining_form,"Latin nihil, nothing",kaikki-prefix-02015-sense-01,nilpotent
-r_f826b22d086a5d30,Nilo,Nilo-,Of or pertaining to the Nile.,prefix,Nile,Nilo-,Nilo-Saharan
-r_21e9ba08486995b5,Niloto,Niloto-,Nilotic; relating to Nilotic peoples or languages,combining_form,Nilotic plus combining vowel,wiktionary_sense: Niloto-,Niloto-Hamitic
 r_ab39f6c1d6b1e3ee,nimbo,nimbo-,rain cloud,combining_form,Latin via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: nimbo-",nimbostratus
-r_55fda1d559cd247b,Nippo,Nippo-,Alternative form of Nippono-.,prefix,"Japanese Nippon, Japan",Nippo-,Nippo-Brazilian
 r_64d4ab308ba4774b,Nippono,Nippono-,Japan or Japanese,combining_form,Japanese Nippon,kaikki-prefix-02197-sense-01,Nipponophile
 r_41db4118f0e324c1,nitr,nitr,"nitrogen, nitrate, or nitric acid",root,Greek,nitr,nitrogen | nitrogenous | nitramine
 r_2698c11d4473910d,nitro,nitro-,nitro group,combining_form,French or Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: nitro-",nitrobenzene
@@ -988,7 +801,6 @@ r_ed4bdae3dfd6d39a,nom,nom2,"law, system of laws",root,Greek,"nom2, nomo, -nomy"
 r_442bf0f637420de6,nomad,nomad-,"nomadic wandering; a person who moves from place to place, historically a pastoral wanderer",root,Greek,nomad-,nomad | nomadic | nomadism | nomadize
 r_7af7a85eca7c4c24,nomen,nomen,name,root,Latin,"nom1, nomin, nomen",agnomen | binomen | cognomen | nomenclator | nomenclature | praenomen | trinomen
 r_448316014672e047,nomin,nomin,name,root,Latin,"nom1, nomin, nomen",agnominal | agnomination | binominal | denominate | denomination | denominational | denominative | denominator | ignominious | ignominy | innominate | interdenominational | multidenominational | multinominal | nominal | nominalism | nominally | nominate | nominated | nomination | nominative | nominator | nominee | nondenominational | postnominal | prenominal | pronominal | redenomination | renominate | surnominal | trinominal | innomine
-r_pending20261126_b_nomino_case,nomino,nomino-,nominative case,combining_form,"Latin nominativus, from nomen name",kaikki-prefix-00385-sense-01,nomino-accusative
 r_714155187aa1fd07,nomo,nomo,"law, system of laws",root,Greek,"nom2, nomo, -nomy",autonomous | nomology
 r_1c871eec94ecadde,non,non,nine,root,Latin,"non, nona",nonagenarian | nonagon | nonet | nonillion
 r_4494d87dedc7c23a,non,non-,not,prefix,Latin,non,nonchalant | noncombatant | noncommittal | nonconforming | nonconformist | nondairy | nondescript | nonembedded | nonentity | nonessential | nonexistent | nonfiction | nonpartisan | nonprofit | nonsense | nonstop | nonpayment | nonabrasive | nonacceptance
@@ -998,4 +810,192 @@ r_c67d22e41436b7ee,nonadeca,nonadeca-,nineteen,prefix,nona- and deca-,nonadeca-,
 r_ba189d5e01b0b449,noo,noo-,mind; intellect,combining_form,"Greek nous, noos mind","Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page38-line05273",noosphere
 r_c8ae02d245958728,noon,noon,noon; midday,root,Old English,noon,afternoon | noon | noonday | noontime
 r_0f0739f26f59b38c,norm,norm-,"average, normal",root,Latin,norm-,abnormal | abnormalist | abnormality | abnormally | abnormity | binormal | denormal | enormity | enormous | enormously | nonnormal | nonnormative | norm | normable | normal | normality | normalization | normalize | normative | normotensive | quasinorm | seminorm | seminormable | seminormal | subnormal | subnormality | supernormal | circumnormal | paranormal
-r_bdc08e18505d4b1a,Normanno,Normanno-,Norman language or people; Normandy,prefix,Norman,Normanno-,Normanno-Picard
+r_72d7698f70059311,normo,normo-,"average, normal",prefix,Latin,norm-,normotensive | normoglycemia
+r_c77272cb40c11605,north,north,north; northern direction,root,Old English,north,north | northbound | northerly | northern | northmost | northwesterly | northward | northerner
+r_56ab483c6375ea1b,nos,nos,nose,root,"Middle English nos, nose",nos,nose | nosebleed | noseless | nosy
+r_28056bbaddb784af,noso,noso-,sickness,prefix,Greek,noso-,nosology | nosophobia
+r_95daa8ad64b6ce20,nost,nost-,return home,root,Greek,nost,nostalgia
+r_2cbdd3a552db7b8c,not,not,mark,root,Latin,not,annotate | annotation | annotator | connotation | connotational | connotative | connote | denotation | denotational | denotative | denotatum | denote | endnote | footnote | headnote | keynote | keynoter | nondenotative | nonnotable | nonnotational | notability | notable | notably | notarial | notarize | notary | notate | notation | notational | note | notebook | noted | notepad | notepaper | noteworthy | notariat
+r_844a58833f584478,not,not,know,root,Latin,not,notice | noticeable | notify | notion | notional | notionality | notoriety | notorious
+r_ee8bd9b772f1543c,nota,nota,mark,root,Latin,not-,annotate | annotation | annotator | connotation | connotational | connotative | denotation | denotational | denotative | denotatum | nondenotative | nonnotable | nonnotational | notability | notable | notarial | notary | notate | notation | notational | notariat
+r_42339ff970decb31,note,note-,"letter, mark, note, know",root,Latin,not,notebook | noteworthy
+r_b376fbe5b4d7978e,noth,noth-,spurious,prefix,Greek,noth-,nothogenus
+r_a6b86642d453c012,notho,notho-,hybrid,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: notho-,nothospecies
+r_900e2b0327bacc0c,noto,noto-,back; back part,combining_form,"Greek nōtos, back","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page38-line05287",notochord
+r_b20261125_noto_south,noto,noto-,south; southern,combining_form,"Greek notos, south wind and south",noto-,Nototherium
+r_7d4bd75af3ca775d,noun,noun,a grammatical noun,root,English,noun,noun | pronoun
+r_1e1de0a3eb90e114,nounc,-nounc-,"declare, tell",root,"Latin, through French",nounc,announce | announced | announcement | announcer | denounce | denouncement | denouncer | enounce | enouncement | mispronounce | obnounce | pronounce | pronounceable | pronounced | pronouncement | renounce | renouncement | unannounced | unpronounceable
+r_c8924371a8a7ec42,nounce,nounce,"declare, announce",lookup_alias,"Latin nuntiare, through French, reflected in the English teaching form nounce; teaching lookup spelling",nounce,pronounce
+r_0009a68735a0e480,nov,nov,new,root,Latin,nov,innovate | innovation | innovational | innovative | innovator | innovatory | nova | novation | novel | novelette | novelist | novelistic | novelization | novelize | novella | novelty | novice | noviciate | novitiate | renovatable | renovate | renovated | renovation | renovative | renovator | supernova
+r_0b9f5f324264a3eb,novem,novem,ninth,root,Latin,"novem, noven",november
+r_1ce8f7b4b681299a,noven,noven,ninth,root,Latin,"novem, noven",novena | novenary
+r_cd2020de41e78cfe,novo,novo-,new,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: novo-,novobiocin
+r_162e2c9f54e1bfa9,nox,nox-,"harm, hurt",root,Latin,nox,noxious | noxiousness | obnoxious | obnoxiously
+r_9c1ae179aab3ceff,nox,nox,night,root,Latin,"nox, noct, noctu",equinox
+r_345409df2db9d97d,nu,nu,nod,root,Latin,nu-,circumnutate | circumnutation | counternutation | innuendo | innuent | numen | numinous | nutant | nutation
+r_b0f8508f2d88fe82,nub,nub-,"to marry, to wed",root,Latin,"nub-, nupt-",connubial | connubiality | nubile
+r_f28298468b6da9b2,nub,nub-,cloud,root,Latin,"neb-, nub-",nubilous | obnubilate
+r_dc98c48d2d28626e,nuc,nuc-,nut,root,Latin,nuc-,binuclear | denuclearization | denuclearize | enucleate | enucleation | extranuclear | internuclear | intranuclear | mononuclear | multinucleate | nucament | nucellar | nucellus | nuciferous | nuciform | nucivorous | nuclear | nuclearization | nuclearize | nucleate | nucleated | nucleation | nucleic | nucleolar | nucleolate | nucleolus | nucleon | nucleus | pronuclear | pronucleus | supranuclear | thermonuclear | nuciferine
+r_cf170f39216cd97a,nuch,nuch,back of neck,root,Medieval Latin,nuch-,nuchal cord
+r_2f1e1125a38249b9,nuci,nuci,nut,root,Latin,nuc-,nuciferous | nuciform | nucivorous | nuciferine
+r_aa3ac319797e5c9f,nucle,nucle-,nucleus; nuclear,root,"French nuclé- / New Latin nucleus, ultimately Latin nucleus; English surface analysis and historical derivation may differ","Merriam-Webster Dictionary of Prefixes, Suffixes and Combining Forms, p.38, nucle- entry, nucleus sense",nuclear
+r_b1765c38c8579253,nuclear,nuclear,of or relating to a nucleus,root,English,nuclear,binuclear | extranuclear | internuclear | intranuclear | mononuclear | nuclear | supranuclear | thermonuclear | pronuclear
+r_82bd6dda3b9dd168,nuclei,nuclei-,nucleus; nuclear,combining_form,"French, from New Latin nucleus",mw1807_ac884aab3937240c,nucleiform
+r_31f273366da672b7,nucleo,nucleo-,nucleus; nucleic acid,combining_form,New Latin nucleus,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page38-line05303",nucleoplasm | nucleoprotein | nucleosynthesis
+r_9213d71f0426d5ab,nucleolo,nucleolo-,nucleolus,combining_form,New Latin nucleolus,Merriam-Webster combining forms: nucleolo-,nucleolonema
+r_290d764d5c3c7bbf,nud,nud,naked,root,Latin,nud-,denudation | denude | nonnude | nude | nudist | nudity | seminude | seminudity
+r_5cf4423e3754dd65,nude,nude,"naked, bare",root,English,nude,nonnude | nude | seminude | denude
+r_4e99bdc3f921471d,nudi-,nudi-,naked,prefix,Latin nudus,nud-,nudicaul
+r_cf063131c53d6f15,nudity,nudity,state of being naked,root,English,nudity,nudity | seminudity
+r_7d45c6340761d39a,null,-null-,"none, nothing",root,Latin,null-,nullification | nullify
+r_8ead1ca8ce576267,nulli,nulli,"none, nothing",root,Latin,null-,nullification | nullify | nulliparous
+r_f7203c2583a4d820,number,number,number; count,root,Latin numerus via French nombre,number,number | numbered | numbering | numberless
+r_352e446a17c6a6e0,numer,numer,number,root,Latin,numer,denumerable | enumerable | enumerate | enumeration | enumerative | enumerator | equinumerant | equinumerous | innumerable | innumeracy | innumerate | innumerous | nonenumerative | numerable | numeracy | numeral | numerary | numerate | numeration | numerative | numerator | numerical | numero | numerosity | numerous | renumerate | supernumerary
+r_6bc7d3624f90c9da,numera,numera,number,root,Latin,numer-,denumerable | enumerable | enumerate | enumeration | enumerative | enumerator | equinumerant | innumerable | nonenumerative | numerable | numerate | numeration | numerative | numerator | renumerate | numerary | innumeracy | supernumerary | numeracy | numeral | innumerate
+r_60a123c1af716c00,numero,numero-,number,root,Latin numerus with combining vowel,numero,equinumerous | innumerous | numerosity | numerous | numerology
+r_5f34b195415066ed,numisma,numisma-,coin,root,"Latin numisma, Greek nomisma",numisma,numismatics
+r_8fbe52de083cc26d,nunc,nunc,declare,root,Latin,"noun, nunc",annunciation | denunciation | enunciable | enunciate | enunciation | enunciative | internuncial | internuncio | nunciature | nuncio | pronunciation | renunciation
+r_98e8a338873c7e4c,nunci,nunci,"bring tidings, declare, tell",root,Latin and later French/Italian spelling,nunci,annunciate | annunciation | annunciator | denunciation | enunciable | enunciate | enunciation | enunciative | internuncial | internuncio | mispronunciation | nunciature | nuncio | pronunciation | renunciation
+r_49ebde27dd010f0b,nupt,nupt,"to marry, to wed",root,Latin,"nub-, nupt-",nuptial | postnuptial | prenuptial
+r_367a761a8942df83,nurs,nurs-,nurse; nourish; care,root,"Middle English nurs, Old French nourrice",nurs,nursery | nurse | nursemaid | nursing
+r_c3fc8564e6798e32,nurse,nurse,nurse; care for; nourish,root,"Middle English norice, nurs, from Old French norrice",nurse,nurse | nursemaid | nursing
+r_d1c0c352bee3bc80,nurt,nurt-,nurture; nourish; raise,root,"Old French norture, Late Latin nutritura",nurt,nurturance | nurturant | nurture | nurturer | nurturing
+r_a86b129b4382cf89,nurture,nurture,rear; nourish; care for,root,"Middle English nurture, from Old French nourreture",nurture,nurturance | nurturant | nurture | nurturer | nurturing
+r_20a66758088a1b2f,nut,nut,nut; hard seed; associated senses,root,Old English hnutu,nut,nut | nuts | nutter | nutty
+r_56a53ac421c59eb2,nutr,nutr,"feed, nourish",root,Latin,nutr,nutriment | nutritious | nutritive
+r_049886e3cbca6db4,nutri,nutri-,nourish,root,Latin,nutri-,innutrition | innutritious | malnutrition | nonnutritional | nutrient | nutriment | nutrimental | nutriology | nutrition | nutritional | nutritionally | nutritionist | nutritious | nutritiously | nutritive | phytonutrient
+r_7d9c261a392e4999,nyct,nyct,night,root,Greek,nyct-,nyctalgia | nyctanthous | nyctinasty | nyctophilia | nyctophobia
+r_2ea2d943d14356bc,nycti,nycti-,night,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: nycti-",nyctinasty
+r_fac8748f4d6a1429,nycto,nycto-,night,root,Greek,nyct-,nyctophilia | nyctophobia
+r_cd146740d8730fdb,nym,nym,name,root,Greek,onym,acronym | antonym | eponym | pseudonym | synonym | pseudonymous | synonymous | synonymously | synonymy
+r_5aa955b64802d1cf,nymph,nymph-,labia minora,combining_form,Latin nympha,mw1807_5c4f80e4e43da5f5,nymphitis
+r_6b58f2b73de0fe8d,nympho,nympho-,young woman (historical psychiatric terminology),combining_form,"Latin nympha, Greek nymphē",en-nympho--en-prefix-YuEXGD2V,nymphomania
+r_be04adf618bf89ce,nympho,nympho-,labia minora (historical anatomical term),combining_form,"Latin nympha, Greek nymphē",en-nympho--en-prefix-un0~md2Q,nymphotomy
+r_f19b33ebc86e0864,nympho,nympho-,nymph (mythology),combining_form,"Latin nympha, Greek nymphē",mw-page38-line05318,nympholepsy
+r_9dd2dfc708da5dd8,nyst,nyst-,nod,root,Greek,nyst-,electronystagmography | nystagmic | nystagmus
+r_f1cc6811b172db83,o,o,towards; against; away,prefix,Latin,o-,omission | omit | obsolete
+r_pending20261126_b_o_error,o,-o,error in the action of the base,suffix,reanalysis of typo,kaikki-suffix-00154-sense-01,thinko
+r_68ee828a0b64b14a,ob,ob-,reversed or inverted in shape,prefix,"Latin ob- against, extended botanical sense",kaikki-prefix-00276-sense-02,obovate
+r_705c5cec241d4a81,ob,ob-,obligatory on-topic reference in a Usenet post,prefix,clipping of English obligatory,kaikki-prefix-00277-sense-01,Objoke
+r_8d1ef03e3347255d,ob,ob,towards; against; away,prefix,Latin,ob-,obduracy | obdurate | obduration | obfuscate | object | obliterate | obloquy | obstacle | obstinacy | obstinate | obstreperous | obtrude | obtuse | obsolete
+r_2b399ac8f8be3555,obel,obel-,"spit, nail",root,Greek,obel-,metobelus | obelisk | obelism | obelus
+r_5735cfa2c41f7fc4,obol,obol,ancient Greek coin or unit of weight,root,English,obol,obol | obolus
+r_31e2ad4c7b15f863,obscene,obscene,offensive to modesty or decency,root,English,obscene,obscene | obscenely
+r_e4bcc349f68e23c4,obtusi,obtusi-,obtusely,combining_form,"New Latin, from Latin obtusus",merriam_webster_source_entry: obtusi-,obtusifolious
+r_6a54359b567a90e7,oc,oc,towards; against; away,prefix,Latin,oc-,occasion | occidental | occlude | occluded | occur | occurrence
+r_2fe963ded5179bea,occipit,occipit-,occiput; back of head,combining_form,"Latin occiput, occipit-",mw1807_2ec07828dfd05a7c,occipital
+r_3de8d5a97ff2373f,occipito,occipito-,occipital and another part,combining_form,Latin via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: occipito-",occipitofrontal
+r_7f613ea892f010df,occlus,occlus-,occlusion,historical_stem,"Latin occlusus, from occludere","Merriam-Webster dictionary, occlus- / occluso-",occlusive | occlusion
+r_ef54f5cd59bc56e0,occluso,occluso-,occlusal and,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: occluso-,occlusogingival
+r_e8c199fce81df360,ocean,ocean,"ocean, large body of salt water",root,English,ocean,ocean | oceanarium | oceanic | transoceanic | Oceania | oceanography
+r_328a660f7488aacf,ochl,ochl,"crowd, mob",root,Greek,ochl-,ochlocracy | ochlophobia
+r_59dd684bdecc0803,ochlo,ochlo-,crowd; mob,combining_form,Greek via French,Wiktionary English prefix: ochlo-,ochlocracy
+r_2a3b5864042615a6,oct,oct,eight,root,Latin,oct,octogesimal | octennial | octillion | unbioctium
+r_94fd35d2ecd657aa,oct,oct,eight,root,Greek,"oct, octo, octa",octagon | octane | octangular | octant | octave | octavo | octennial | octet | octillion | october | octogenarian | octogenary | octonary | octopede | octopod | octopus | octoroon | octosyllabic | octovir | octuple
+r_6605a98f456af6f0,octa,octa,eight,root,Greek,"oct, octo, octa",octagon | octane
+r_1b7e7ed9021dec9f,octadec,octadec-,"eighteen, before a vowel (chemistry)",combining_form,Greek octadeca,en-octadec--en-prefix-SsKiPWni,octadecane
+r_6cd87e744a827943,octadeca,octadeca-,eighteen,prefix,Greek,wiktionary_sense: octadeca-,octadecagon
+r_734967029173a7ad,octakis,octakis-,eightfold multiplier of another geometric component,prefix,Greek,wiktionary_alternative_sense: octakis-,octakishexahedron
+r_78422a07a82daa1d,octakis,octakis-,"A variant of octo-, used for substitutions of eight complex rather than simple units",prefix,Greek oktakis (eight times),wiktionary_sense: octakis-,octakis(dimethylamino)porphyrazine
+r_092a8eb543b04a60,octav,octav,"eighth, eight",root,Latin,octav-,octaval | octave
+r_002df96dace141e3,octo,octo,eight,root,Greek,"oct, octo, octa",october | octogenarian | octogenary | octonary | octopede | octopod | octopus | octoroon | octosyllabic | octovir
+r_a1675c775bff61cd,octo,octo,eight,root,Latin,octo,octogesimal
+r_21e9dc6b215cabf1,octogen,octogen-,eighty each,root,Latin,octogen-,octogenarian | octogenary
+r_53b1295ef98d9c19,octogesim,octogesim,eighty; eightieth,root,Latin,octogesim,octogesimal
+r_908e5b147d68cc81,octon,octon,eight each,root,Latin,octon-,octonary
+r_705b067dda1a9adb,ocul,ocul,eye,root,Latin,ocul,binocular | binoculars | inoculant | inoculate | inoculated | inoculation | inoculum | monocular | ocular | oculist | oculomotor | oculonasal | oculus
+r_1b26479f8a26166f,oculo,oculo-,"eye, sense of vision",root,Latin,ocul-,oculomotor | oculonasal
+r_f7cd7973fd1f8d5a,od,od,"way, path",root,Greek,od,exodus | odometer | parodos | period | periodic | periodical | periodically | periodicity | periodization | periodize | synod
+r_2a138b9ce2431d12,odi,odi,"hate, ill-will",root,Latin,odi,odious | odium
+r_4c9f8e6dd86d8653,odo,odo-,road; way,prefix,Greek hodos,odo-,odometer
+r_72bc0c849fd9d4a3,odon,-odon-,tooth,root,Greek,odont-,odontophore | cynodont | conodont | acrodont | macrodontia | anodontia | odontoid | pedodontics | dicynodont | dysodontiasis | orthodontics | odontology | orthodontist | periodontal
+r_711f6d8fc9bd9e67,odont,odont,"tooth, teeth",root,Greek,"dont, odont, odonto, -odon",acrodont | anodontia | conodont | cynodont | dicynodont | dysodontiasis | endodontics | macrodontia | odontoid | odontology | odontophore | orthodontics | orthodontist | pedodontics | periodontal | periodontics
+r_4ef2e879122ff2ca,odonto,odonto,"tooth, teeth",root,Greek,"dont, odont, odonto, -odon",odontology | odontophore | odontoid
+r_2b8844cbb67a7fdd,odor,odor-,"fragrant, smell, scent",root,Latin,odor-,malodorous | odoriferous | odorous
+r_765c01e17eb22fbe,odyn,odyn,pain,root,Greek,odyn-,allodynia | anodyne | glossodynia | mastodynia | pleurodynia | urodynia
+r_e1631fc6d5dad02b,odynia,-odynia,pain,root,Greek,odyn-,allodynia | glossodynia | mastodynia | pleurodynia | urodynia
+r_25b29457dd18b24f,oec,oec,house,root,Greek,oec-,autoecious | autoecism | dioecious | dioecy | gynomonoecy | heteroecious | heteroecism | heteroecy | homoecious | monoecious | monoecy | oecology | oeconomus | oecumenic | paroecious | perioeci | trioecious
+r_13b32b6d5af01d78,oeco,oeco-,environment; habitat,combining_form,Greek,Merriam-Webster combining forms: oeco-,oecology
+r_fbcb73dbf8d4d602,oed,oed-,"swell, swollen",root,Greek,"oed-, ed-",oedema | oedematous
+r_a643635fc2ecfeb1,oeno,oeno,wine,root,Greek,oen-,oenochoe | oenocyanin | oenologist | oenology | oenophile | oenophilia
+r_11a1eb50f86fb100,oesophag,oesophag-,gullet,root,Greek,oesophag-,oesophagectomy | oesophagitis | oesophagus
+r_c54b5e7435c34f26,oesophago,oesophago-,esophagus,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: oesophago-,oesophagojejunostomy
+r_cdc263f46731b865,oestr,oestr-,"gadfly, sting",root,Greek via Latin,oestr-,anoestrus | oestrone | oestrus
+r_f800c613cf3db464,of,of-,towards; against; away,prefix,Latin,of-,offend
+r_30ae9254f802414e,off,off,"away, apart; departing from normal",root,English,off,offish | offset | offshoot
+r_045a84662a1cb687,ogdo,ogdo-,eighth,root,Greek,ogdo-,ogdoad
+r_pending20261126_b_ogdo_eight,ogdo,ogdo-,eight,combining_form,Greek ogdoos eighth and ogdoas group of eight,kaikki-prefix-02248-sense-01,ogdoad
+r_4ecf2fa5a2b6f71e,oiko,oiko-,house; household,combining_form,Greek oikos house,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page18-line02311",oikophobia
+r_baf398623565b5d2,oil,oil,greasy liquid; apply oil,root,English,oil,oil | oiled | oiler | oiliness | oily | unoiled
+r_d4c5b89cebec4236,ol,ol,"grow, nourish",root,Latin,ol,adolescence | adolescent
+r_2bf25c5366f1b256,ole,ole,oil,root,Latin,ole-,oleophilic | oleophobic | oleoresin | oleosity
+r_5e3fb45cf5745af2,olecran,olecran,skull of elbow,root,Latin from Greek,olecran-,olecranon
+r_e7b9e7cb166a8b44,olei,olei-,oil,combining_form,Latin oleum,Merriam-Webster combining forms: olei-,oleiferous
+r_069fa7239e959c3b,oleo,oleo-,oil,root,Latin,ole-,oleophilic | oleophobic | oleoresin | oleosity
+r_2794492bd229c9ae,olfacto,olfacto-,smell,prefix,Latin olfactus,olfacto-,olfactometer
+r_ebb66b49617d9352,olig,olig,few; deficiency,root,Greek,"olig, oligo",oligarchy | oligopoly | oligopsony | oligosaccharide | oligotrophic | oliguria
+r_87a47d18596acb06,oligo,oligo,few; deficiency,root,Greek,"olig, oligo",oligopoly | oligopsony | oligosaccharide | oligotrophic | Oligocene
+r_b6c13a2aeb496154,oliv,oliv,olive,root,Latin,oliv-,olivaceous | olivary | olivette
+r_3f4ca595c18153c3,olivo,olivo-,olivary body of the brainstem,combining_form,"Latin oliva, olive, applied to olive-shaped brain structure",wiktionary_sense: olivo-,olivocerebellar
+r_c762f6bf48d48edd,om,om-,shoulder,root,Greek,om-,acromion | omohyoid | omophorion | omalgia
+r_5103444a476b6d40,omal,omal,"one, same",root,Greek,"homo, homeo, omal",anomalous | anomaly
+r_d54ad73551118452,omas,omas,paunch,root,Latin,omas-,abomasum | omasum
+r_cb1ff292bdfa7824,ombr,ombr,rain,root,Greek,ombr-,ombrogenous | ombrology | ombrometer | ombrophilous | ombrophobe | ombrotrophic
+r_dcb06ac81f5e15ad,ombr,ombr,shade,root,Latin via Romance,ombr,sombrero
+r_30a6f8158e6f87b9,ombro,ombro,rain,root,Greek,ombr-,ombrogenous | ombrology | ombrometer | ombrophilous | ombrophobe | ombrotrophic | Ombrophila
+r_3fbe06d8e82d4bae,oment,oment,fat skin,root,Latin,oment-,omental
+r_ab8d170e272a0f94,omento,omento-,omentum,combining_form,Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: omento-",omentopexy
+r_b86d82e931edb3a6,omin,omin-,omen; presage,root,"Latin omen, ominis",omin,ominous | abominable
+r_7809752eca4d870a,ommat,ommat-,eye,root,Greek,ommat-,ommatidium | ommatophore
+r_356b7a9f8be5eb8b,omn,omn-,all,historical_stem,Latin omnis,"Merriam-Webster dictionary, omn- / omni-",omnipresent | omniscient | omnibus
+r_469cb1caea645305,omni,omni-,all,prefix,Latin,omni-,omnibus | omnidirectional | omnificent | omnipotence | omnipotent | omnipresent | omniscient | omnium-gatherum | omnivore | omnivorous
+r_a71a986734205a4a,omo,omo-,shoulder,combining_form,Greek omos shoulder,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page39-line05461",omohyoid
+r_eae5ce0076ca0e60,omo,omo-,raw; uncooked,combining_form,Greek ōmos raw,kaikki-prefix-00401-sense-01,omophagia
+r_32d72e272a1c60fb,omphal,omphal,navel,root,Greek,omphal-,omphalectomy | omphalic | omphalopagus | omphalophobia | paromphalocele
+r_ed138299c040dd75,omphalo,omphalo-,navel,combining_form,Greek omphalos,Merriam-Webster combining forms: omphalo-,omphaloskepsis
+r_pending20261126_c_omphalo_coordinate,omphalo,omphalo-,umbilical and,combining_form,Greek omphalos navel,omphalo-,omphalomesenteric
+r_82ddc295f35eb5a6,on,on-,on; forward; approaching,prefix,Old English on,on,oncoming | ongoing | onlook | onset
+r_f55aeb0077b1af32,onc,onc-,bulk,root,Greek,onc-,oncocyte | oncocytoma | oncogenesis | oncologist | oncology
+r_219ec733e4e315d4,onch,onch-,hook,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: onch-,Onchocerca
+r_86225f9d34467078,oncho,oncho-,hook,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: oncho-,Onchocerca
+r_46bb7f2933515c78,onco,onco,"tumor, mass",root,Greek,onco,oncologist | oncology
+r_a0159995e3dd1de7,one,one,one; single; alone,root,Old English,one,alone | aloneness | lone | loneliness | lonely | loner | lonesome | none | nonetheless | one | onetime | oneness | oneself
+r_4b536e0113d0a123,oneir,oneir-,dream,root,Greek,oneir-,oneiric | oneirism | oneirocritic | oneirogen | oneirogenic | oneiroid | oneirology | oneiromancy | oneironaut | oneironautics | oneirophobia | oneirophrenia | oneiroscopy | Oneirocritica
+r_9def7a4fae276f24,oneiro,oneiro,"dream, dreaming",root,Greek,oneir-,oneirocritic | oneirogen | oneirogenic | oneiroid | oneirology | oneiromancy | oneironaut | oneironautics | oneirophobia | oneirophrenia | oneiroscopy | Oneirocritica
+r_0f8c2aab22edaf39,oner,oner,burden,root,Latin,oner,exonerate | exoneration | onerous
+r_b6de1e034f7d30a1,oni,oni-,price,root,Greek,oni-,oniochalasia | oniomania | oniomaniac
+r_4d0a0ccb68f2b452,onion,onion,onion; onion plant or bulb,root,English via Old French and Latin,onion,onion | onionskin
+r_1ae2340be802c312,onir,onir-,dream,combining_form,"Greek oneiros, dream",merriam_webster_source_entry: onir-,oniric
+r_e3440dd8d5d262d5,oniro,oniro-,dream,combining_form,Greek oneiros (dream),merriam_webster_source_entry: oniro-,oniromancy
+r_9d843a69e81118cb,onom,onom,name,root,Greek,onomat-,antonomasia | onomasiology | onomastic | onomasticon | onomastics | onomatology | onomatophore | onomatopoeia
+r_4fd500c5b5a513d9,onomas,onomas,name,root,Greek,"onomas, onomat",antonomasia | onomastic | onomastics
+r_b0c17c2d97a42f0d,onomat,onomat,name,root,Greek,"onomas, onomat",onomatology | onomatophore | onomatopoeia
+r_879c25af70d8de32,onomato,onomato-,name; word,historical_stem,"Late Latin via Greek onomat-, onoma",onomato,onomatopoeia
+r_239e49afbdf3e9d8,ont,ont,"being, existence",root,Greek,"ont, onto",dysontogenesis | ontic | ontogenesis | ontogenetic | ontogeny | ontology | paleontology | gamont
+r_23785176324ba313,onto,onto,"being, existence",root,Greek,"ont, onto",dysontogenesis | ontogenesis | ontogenetic | ontogeny | ontology | paleontology
+r_150295fb4a1266c9,onych,onych,"claw, nail",root,Greek,onych-,hapalonychia | mesonychid | onychectomy | onycholysis | onychomancy | onychomycosis | onychophagia | onychophagy | onychorrhexis | paronychia | Mesonychia | onychia
+r_f4f40858f907ee2e,onycho,onycho-,fingernail or toenail,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: onycho-",onychophagia
+r_pending20261126_c_onycho_claw,onycho,onycho-,claw,combining_form,Greek onyx claw,onycho-,Onychophora
+r_32e0bc618c8a0dcc,onym,onym,"name, word",root,Greek,onym,acronym | allonym | anonym | anonymity | anonymous | anonymously | antonym | autonym | caconym | cryptonym | eponym | eponymous | eponymy | euonym | heteronym | homonym | homonymous | hyperonym | hyponym | hyponymy | matronymic | meronym | meronymy | metonym | metonymy | metronymic | onymous | paronym | paronymous | patronymic | pseudonym | pseudonymity | pseudonymous | synonym | synonymic | synonymity | synonymous | synonymously | synonymy | tautonym | tautonymous | tautonymy | toponym | toponymy | troponym | troponymy | xenonym | xenonymy
+r_1b5d01296e5ec583,oo,oo,egg,root,Greek,oo-,dioon | epoophoron | ooblast | oocyst | oocyte | oocytogenesis | oogamete | oogamous | oogamy | oogenesis | oogonium | ooid | oolite | oolith | oology | oomancy | oophagy | oophorectomy | oophoron | ootheca | ootid | ootidogenesis | paroophoron
+r_9364051dffd72470,oophor,oophor-,ovary,combining_form,Greek via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: oophor-",oophorectomy
+r_2376205bab390591,oophoro,oophoro-,ovary,combining_form,Greek via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: oophoro-",oophoropexy
+r_0221f697b46a2160,op,op,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",ametropia | autopsy | biopsy | coreopsis | cyclops | diopter | hemeralopia | hypermetropia | hyperopia | metopic | myopia | nyctalopia | optic | optical | optician | optics | optometrist | optometry | photopia | rhodopsin | scotopia | synopsis
+r_0d5ba5f6521b273d,op,op,hole,root,Greek,op-,metope | opaion
+r_e4b988314557cf8c,op,op,towards; against; away,prefix,Latin,op,opponent | opposable | oppose | opposite | opposition | oppress | oppugn
+r_f2d512ac77b2fc26,op,op,"riches, wealth, work",root,Latin,op,copied | copier | copious | copiously | copiousness | copy | copycat | copying | copyist | recopy
+r_cb011a560ccb8cc0,opac,opac,shady,root,Latin,opac-,opacity | opacus
+r_pending20261126_b_opamine_antihypertensive,opamine,-opamine,dopaminergic agents investigated for antihypertensive effects,suffix,drug stem from dopamine,-opamine,fosopamine
+r_pending20261126_b_opamine_diuretic,opamine,-opamine,dopaminergic agents investigated for diuretic effects,suffix,drug stem from dopamine,kaikki-suffix-01133-sense-01,ibopamine
+r_4e2443d19c585a8f,open,open,not closed; make or become open,root,English,open,open | opened | opener | opening | openly | openness | reopen | reopened | reopening | unopened
+r_33d4a704db1744de,oper,oper,cover,root,Latin,oper-,interoperculum | opercular | operculiform | operculum
+r_8f661030a55ba078,oper,oper,work,root,Latin,oper,cooperate | cooperating | cooperation | cooperative | cooperatively | cooperativeness | cooperator | inoperable | inoperative | interoperability | interoperable | intraoperative | opera | operability | operable | operate | operatic | operating | operation | operational | operationalization | operationalize | operationally | operative | operator | operose | perioperative | postoperative | postoperatively | preoperative | uncooperative
+r_ba5a526c46da3029,operculi,operculi-,operculum,combining_form,New Latin,Merriam-Webster: operculi-,operculiferous
+r_eb2f363cd4630343,ophi,ophi,snake,root,Greek,ophi-,ophicephalous | ophidiophobia | ophiolite | ophiologist | ophiology | ophiophagous | ophiophagy | ophiophobia | ophitic | Ophiophagus
+r_12e5baac872c1853,ophid,ophid-,snake,combining_form,Greek,Wiktionary English prefix: ophid-,ophidian
+r_1f0012fb4443c930,ophidio,ophidio-,snake; serpent,combining_form,Greek ophis,Wiktionary: ophidio-,ophidiophobia
+r_f2a02933fee5234a,ophio,ophio-,snake,root,Greek,ophi-,ophiolite | ophiologist | ophiology | ophiophagous | ophiophagy | ophiophobia | Ophiophagus
+r_6472e3ce4abdbc6e,ophthalm,ophthalm,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",exophthalmic | exophthalmos | microphthalmia | ophthalmia | ophthalmic | ophthalmologic | ophthalmologist | ophthalmology | ophthalmoparesis | ophthalmoplegia | ophthalmoscope | ophthalmoscopy | parophthalmia | xerophthalmia
+r_26415edf950d9919,ophthalmo,ophthalmo,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",ophthalmologic | ophthalmologist | ophthalmology | ophthalmoparesis | ophthalmoplegia | ophthalmoscope | ophthalmoscopy | exophthalmos
+r_27bc29a8b7238dbc,opin-,opin,suppose; think,root,"Latin opinari think, suppose; historical/teaching stem","Kennedy 1890, p. 145, Opin = suppose; Membean opin = think, suppose",opinion
+r_92a1062304497990,opio,opio-,opium,combining_form,Greek opion,opio-,opiomania

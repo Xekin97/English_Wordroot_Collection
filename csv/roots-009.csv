@@ -1,245 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_9233ac558a3dde2d,steat,steat-,"fat, tallow",combining_form,Greek,steat-,steatolysis | steatosis | steatolytic
-r_9e88a57cc7cd0bdd,steato,steato-,fat; tallow,combining_form,"Greek steatos, fat","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page53-line07555",steatorrhea
-r_25f56b0b5f5ee4ce,steel,steel,steel; iron alloy; harden,root,English steel,steel,steel | steeliness | steelmaker | steelwork | steelworker | steely
-r_02782d8fcf46a973,steer,steer,steer; guide or direct a course,root,English steer,steer,steer | steerable | steerage | steerer | steering | steers | understeer
-r_15f63b42bcfc1915,stegan,stegan-,covered; concealed,combining_form,Greek steganos,stegan,steganography | steganopod
-r_e242522e4614bca8,stego,stego-,"cover, covered, hidden",combining_form,Greek,steg-,stegosaur
-r_867b06a58ea63f5b,stell,stell,star,root,Latin,stell,constellate | constellation | constellatory | interstellar | stellar | stellate | stelliferous | stelliform | stellify | stellular
-r_81b079bee9014eaa,stello,stello-,star,combining_form,Latin stella,Wiktionary English prefix: stello-,stellocentric
-r_578de89aeff2540c,stem,stem,plant stalk or a slender supporting part,root,English,stem,stem | stemmed | stemware
-r_3759e8011735defd,sten,sten-,narrow,combining_form,Greek,sten-,stenosis | stenography
-r_290e459eee4698d8,steno,steno-,narrow,root,Greek,sten-,stenography | stenosis
-r_d980399f6d207ca1,step,step-,family; relation; remarriage,prefix,Old English,step,stepdaughter | stepfather | stepparent | stepsister | stepson | stepbrother | stepmother
-r_dc07af70cb9734ba,step,step,step; move or walk by steps,root,English step,step,step | stepped | stepper | stepping | overstep
-r_577ef7bf3e481a9d,stephan,stephan-,crown; halo,combining_form,Greek stephanos,Merriam-Webster combining forms: stephan-,stephanome
-r_45a73b0bdc30cef8,stephano,stephano-,crown; halo,combining_form,Greek,Merriam-Webster combining forms: stephano-,Stephanofilaria
-r_00807f2d599dae7a,stereo,stereo-,"solid, multidimensional",root,Greek,stere-,stereochemistry | stereochromy | stereographic | stereography | stereoisomer | stereometry | stereophonic | stereopsis | stereoscope | stereoscopy | stereotaxis | stereotomy | stereotype | stereotypic
-r_554e69d023977019,stern,stern-,breastbone,combining_form,Greek,stern-,metasternum | prosternum | sternum | sternectomy
-r_5ac851b2839198e7,stern,stern,spread; strew; stretch; level; layer,root,Latin,"stern-, strat-",consternation
-r_909fc6ee91396ca4,stern,stern,the rear part of a ship,root,"English, from Scandinavian steering word",stern,astern
-r_a7e07117e41cd686,stern,stern,"strict, severe, or forbidding",root,"English, Old English styrne",stern,sternly | sternness
-r_19d7c695ebaa22e6,sterno,sterno-,sternum; breastbone,combining_form,Greek sternon,Merriam-Webster combining forms: sterno-,sternoclavicular
-r_ed479ae533bb5ead,steth,steth-,chest,combining_form,Greek,steth-,stethoscope | stetharteritis
-r_000989bab8a7ca42,stetho,stetho-,chest; breast,combining_form,Greek stethos,Merriam-Webster combining forms: stetho-,stethoscope
-r_0b52b574b115e0a5,sthen,sthen,"strength, force",combining_form,Greek sthenos,sthen,asthenia | asthenosphere | callisthenics | hyposthenia | sthenia
-r_69ebb8f7149192ad,stib,stib-,antimony,combining_form,Latin stibium,Merriam-Webster combining forms: stib-,stibine
-r_cb40a52393ce4bd2,stibio,stibio-,antimony,combining_form,"New Latin, from stibium",Merriam-Webster: stibio-,stibiocolumbite
-r_6eeeea499e3b899f,stibo,stibo-,antimony,combining_form,New Latin,Merriam-Webster combining forms: stibo-,stibophen
-r_8a54d86a1c945766,stich,stich,tunic,historical_stem,"Greek stichē, a tunic",stich,sticharion
-r_9721bf997cb3eee1,sticho,sticho-,line or verse,combining_form,"Greek stikhos, line",Wiktionary English prefix: sticho-,stichomythia
-r_3ec8605479c9807a,stichous,-stichous,row,combining_form,Greek,-stichous,distichous | haplostichous | monostichous | polystichous
-r_0b4cfe1cb266a93c,stick,stick,"to adhere, attach, or pierce",root,"English, Old English stician",stick,nonstick | stick | sticker | sticky
-r_1de1335c7eb52127,stiff,stiff,rigid or difficult to bend,root,"English, Old English stif",stiff,stiff | stiffen | stiffened | stiffness
-r_89976094ea41e1ea,stig,stig,to prick or pierce; a mark; to urge on as if pricking,historical_stem,"Proto-Indo-European, Greek and Latin",stig,instigate | instigation | instigator | stigma | stigmata | stigmatism | stigmatization | stigmatize | stigmatized | stigmatizing
-r_be791880a41f2d6e,stigma,stigma-,"brand, mark, prick, puncture",root,Greek,stigma-,anastigmatic | astigmatic | astigmatism | stigma | stigmatic | stigmatize
-r_3ced0038fb9ebbde,still,still-,drip,root,Latin,still-,distillation | instill | instillation | instillator | instillment
-r_be5ab6122b2036be,still,still,"motionless, quiet; to make quiet",root,English,still,still | stillborn | stillness
-r_133e91a9b54ef49e,stimul,stimul-,"goad, rouse, excite",root,Latin,stimul-,stimulant | stimulate | stimulation | stimulated | stimulating | stimulative | stimulator | stimulatory | stimulus
-r_fbff010d70f61e90,stin,-stin-,stand; make firm; establish,historical_stem,Latin bound -stin- from -stinare,stin,destine | destined | destiny | destination
-r_97977f7ecdbca650,stinct,stinct,mark; brand,root,Latin,"stingu-, stinct-",contradistinction | distinct | distinction | distinctive | distinctively | distinctiveness | distinctly | distinctness | indistinct | indistinctly | instinct | instinctive | instinctively | instinctual
-r_7d3e2c2e6c049fb1,sting,sting,sting; prick; sharp pain,root,English sting,sting,sting | stinger | stinging | stingless | stingiest | stingy | stinginess
-r_91e3b7175dbdcb7d,stingu,stingu,prick,root,Latin,"stingu-, stinct-",distinguish | distinguishable
-r_71f1bd49260ef99d,stingy,stingy,stingy; miserly; ungenerous,root,"English stingy, origin uncertain",stingy,stingiest | stinginess | stingy
-r_96aabf507c84ced4,stir,stir,stir; move; mix; arouse,root,English stir,stir,astir | bestir | stir | stirrer | stirring | stirringly
-r_09a1c66ad5d4497b,stit,stit,stand; remain standing,historical_stem,"Latin -stit- (superstes, oblique superstit-) from stat- / stare",stit,superstition | superstitionist | superstitious | superstitiously | superstitiousness
-r_431e0ac3de16db60,stitu,stitu,"set, place, establish",root,Latin,"statu-, -stitu-",institution | constitute | destitute | institute | substitute | constituency | constituent | constitution | constitutional | constitutionalism | constitutionalist | constitutionality | constitutionally | constitutive | destitution | institutional | institutionalism | institutionalization | institutionalize | institutionalized | institutionally | prostitute | prostitution | reconstitute | reconstituted | reconstitution | reinstitute | reinstitution | substitutability | substitutable | substituted | substituting | substitution | substitutionary | substitutive | unconstitutional | unconstitutionality | unconstitutionally
-r_9b50b34d17f0afbe,stoch,stoch,"aim, target; conjecture",historical_stem,"Greek stokhos aim, target, guess",stoch,stochastic
-r_7c9b669d82aec037,stock,stock,supply of goods or other material held for use or sale,root,"English stock, Old English stocc",stock,overstock | overstocked | restock | restocking | stock | stockpile | stockpiled | stockpiling | stockist
-r_1330949141e1626b,stoic,stoic,a member of the Stoic philosophical school; enduring hardship without complaint,root,Greek via Latin and English,stoic,stoic | stoical | stoically | stoicism
-r_3e27ab8b988870d9,stol,stol,"to set or arrange, to draw together or apart; to equip or clothe",historical_stem,Greek,stol,diastole | eusystole | hypodiastole | peristole | stole | systole
-r_760dcd5842cc9f0b,stol,stol,send,root,Greek,stol-,epistolic | epistolize | epistolography
-r_8edff22953e423d1,stom,"stom-, -stom-",mouth; opening,combining_form,Greek,stom,stomacher | stomachic | stomatal | stomatalgia | stomate | stomatic | stomatitis | stomatoplasty | stomatopod | stomatous | tracheostomy | vasovasostomy | anastomosis | anastomotic | monostomous | physostomous
-r_46f4a8f48946859f,stoma,stoma-,mouth; opening,combining_form,Greek stoma,stoma,stomach | stomachal | stomacher | stomachic | stomatal | stomatalgia | stomate | stomatic | stomatitis | stomatoplasty | stomatopod | stomatous
-r_0020139510bc0100,stomat,stomat-,"mouth, opening",combining_form,Greek,stom-,stomatitis | stomatal | stomatalgia | stomate | stomatic | stomatoplasty | stomatopod | stomatous
-r_9595b4ebc04a212f,stomato,stomato,mouth; opening,combining_form,Greek stomat- from stoma,stomato,stomatoplasty | stomatopod
-r_279914dd3752953a,stome,stome,mouth or mouthlike opening; organism having such an opening,combining_form,Greek stoma via New Latin -stoma,stome,deuterostome | protostome
-r_335c03cfcfc62ca0,stomous,stomous,having a specified mouth or opening,combining_form,Greek -stomos from stoma,stomous,monostomous | physostomous
-r_464b5d4990a25f3e,stomp,stomp,to tread or stamp heavily,root,"English stomp, variant of stamp",stomp,stomp | stomping
-r_786a66893370a55f,ston,ston,stone; a piece of rock,historical_stem,"Middle English ston, historical spelling of stone",ston,limestone | milestone | stone
-r_bae2cc8b0f944ff2,stone,stone,hard mineral material or a piece of rock,root,"English, Old English stān",stone,limestone | milestone | stone
-r_1cf8ea03b4bee9ae,stop,stop,stop; cease; obstruct,root,English; Old English -stoppian,stop,stop | stoppage | stopped | stopper | stopping | nonstop
-r_c655e93073607791,storm,storm,storm; tempest; attack violently,root,English; Old English storm,storm,storm | storming | stormy | stormbound
-r_23998a8354baa92c,story,story,story; narrative; account,root,"English; Old French estorie, Latin historia",story,backstory | story | storyboard | storybook | storyline | storyteller | storytelling
-r_1caff219e1c3d14c,straight,straight,straight; direct; not curved,root,English; Old English streht,straight,straight | straighten | straightening | straightforward | straightforwardly | straightforwardness | straightness
-r_4ee071a0c01f4de1,strain,strain,"bind, tighten",root,Latin,"strict, string, strain",constrain | constrained | constrainedly | constraining | constraint | restrain | restrained | restraining | restraint | strain | strained | strainer | straining | unconstrained | unconstraint | unrestrained
-r_817fe518907e89aa,strang,strang,"twist, bind tightly, choke",historical_stem,"Greek strangos twisted, strangalē noose; Latin strangulare",strang,strangle | strangled | stranglehold | strangler | strangulation
-r_be072b0d9aadfbe7,strange,strange,"unfamiliar, foreign, unusual",root,"English strange, Old French estrange, Latin extraneus",strange,strange | strangely | strangeness | stranger
-r_9b8916a2d383f6ce,strat,strat,"spread, strew, stretch, level, layer",root,Latin,"stern-, strat-",prostrate | stratify | stratum | stratus | substratum | superstratum | stratosphere | substrate
-r_fe37aaaa534d474f,strat,strat,army,root,Greek,strat-,stratagem | strategic | strategist | strategus | strategy | stratocracy | stratonic | stratography
-r_97d62fab836941f5,strateg,strateg,"general, army commander",root,Greek,strateg,strategic | strategical | strategically | strategist | strategize | strategy
-r_b20261126_c_strato_layers,strato-,strato-,layers; strata,combining_form,Latin stratum layer,pending_735c0840f31946478272,stratovolcano
-r_d8ba96a4cfdcf026,strato-,strato-,stratus and,prefix,New Latin stratus,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page54-line07651",stratocumulus
-r_e48e68ef2194af0f,stream,stream,stream; current; flow continuously,root,English; Old English stream,stream,airstream | bloodstream | downstream | mainstream | mainstreamed | mainstreaming | midstream | slipstream | stream | streambed | streamer | streaming | streamline | streamlined | streamliner | streamlining | upstream
-r_f1052b6b28981bae,street,street,street; road in a town or city,root,English; Old English stræt,street,street | streetcar | streetlamp | streetlight | streetscape | streetwise
-r_efb35a42453fc64b,streng,streng,"strength, power, vigor",historical_stem,"Old English streng, strengu, related to strengþu and strong",streng,strengthen | strengthened | strengthener | strengthening | strength
-r_0e5dddd412fdd629,strength,strength,"power, force, or capacity to resist",root,"English strength, Old English strengþu",strength,strengthen | strengthened | strengthener | strengthening | strength
-r_f37510300c3efc99,streper,streper,noise,lookup_alias,Latin,streper-,obstreperous
-r_eefce5517096f794,strepsi,strepsi-,turned; twisted,combining_form,New Latin from Greek,Merriam-Webster combining forms: strepsi-,strepsitene
-r_7e523ea88f5b7dbf,strepto,strepto-,"twisted, twisted chain",combining_form,Greek,strept-,streptococcus | streptomyces | streptomycin
-r_8a91067ddef7da4d,strepto,strepto-,streptococcus,combining_form,Greek,strept-,streptolysin
-r_57615c15697bed22,stress,stress,"pressure, strain, or emphasis",root,"English stress, from distress and Old French estrece",stress,distress | distressed | distressful | distressing | distressingly | overstress | stress | stressed | stressful | stressor | unstressed
-r_01c9b336f8989aee,stretch,stretch,to extend or draw out,root,"English, Old English streccan",stretch,overstretch | overstretched | stretch | stretchable | stretched | stretcher | stretching | stretchy
-r_bb717721bbe65437,striato,striato-,striatum,combining_form,striatum plus combining vowel -o-,wiktionary_sense: striato-,striatopallidal
-r_d6c74664b16491e9,strict,strict,"bind, tighten",root,Latin,"strict, string, strain",constrict | constricted | constriction | constrictive | constrictor | district | redistrict | restrict | restricted | restriction | restrictive | restrictively | strict | strictly | strictness | stricture | unrestricted | vasoconstriction | vasoconstrictor | unrestrictedly | boa-constrictor
-r_e77b11428e146934,strid,strid,"creak, screech",root,Latin,strid,stridency | strident | stridently
-r_5c94a8a1b1b5cae6,stride,stride,to walk with long steps; to straddle,root,Old English,stride,astride | bestride | stride
-r_609d17f48385a2fd,striga,striga,a short stiff bristle or hair,historical_stem,"New Latin striga, Latin furrow",striga,strigose
-r_1e9e5c530544bbc8,strike,strike,to hit or make a forceful impact,root,"English, Old English strican",strike,strike | striker
-r_7d73a8f1c1876400,string,string,a slender cord or thread; to thread or tie,root,"English, Old English streng",string,bowstring | drawstring | hamstring | shoestring | string | stringed | stringer | stringy | superstring
-r_d44796f6abd6d28a,string,string,"bind, tighten",root,Latin,"strict, string, strain",astringent | stringency | stringent | stringently | constringe
-r_47de9f405bb45a92,strive,strive,to make an effort or contend,root,"English, Anglo-French estriver",strive,strive | striver
-r_c6c80085bef226ed,strobo,strobo-,whirling; rapid periodic motion,combining_form,Greek strobos,en-strobo--en-prefix-Yrb3opyy,stroboscope
-r_d0540c564a2e10e6,stroll,stroll,to walk in a leisurely way,root,"English stroll, ultimate origin uncertain",stroll,stroll | stroller
-r_ef3d5b166f35e76e,strong,strong,strong; powerful; firm,root,English; Old English strang,strong,strong | strongly | stronger
-r_371f9d0982850b69,stroph,stroph-,turn,combining_form,Greek,"streph-, stroph-, strob-, stromb-",anastrophe | antistrophe | apostrophe | boustrophedon | catastrophe | catastrophic | catastrophically | catastrophism | catastrophist | ecocatastrophe | epistrophe | monostrophe | monostrophic | strophe | strophic
-r_5e25d4b5f3d1743c,strophe,-strophe,a turning; turn,historical_stem,Greek strophē,strophe,anastrophe | antistrophe | apostrophe | catastrophe | epistrophe | monostrophe
-r_b20261126_a_stropho_turn,stropho-,stropho-,twisting; turning,combining_form,Greek strephein to turn,pending_3ed2d402d57e464bc260,strophocephaly
-r_be5d9fe0c519d23f,stru,stru,"arrange, build",root,Latin,stru,construct | construction | construe | destruct | instruct | instrument | instrumental | instrumentalism | instrumentalist | instrumentality | instrumentalization | instrumentally | instrumentarium | instrumentation | instrumented | obstruct | structure | destroy | destroyed | destroyer
-r_ebf9b532385c8f6c,struck,-struck,affected strongly; struck,combining_form,"English, adjective from past participle of strike",struck,awestruck | dumbstruck | horror-struck | moonstruck | panic-struck | stage-struck | sunstruck | terror-struck | thunderstruck | wonder-struck
-r_c33119567054d182,struct,struct,build,root,Latin,struct,construct | construction | constructionist | constructive | constructively | constructivism | constructivist | constructor | deconstruct | deconstructed | deconstruction | deconstructionism | deconstructive | destruct | destruction | destructive | indestructible | instruct | instruction | instructional | instructive | instructor | obstruct | obstructed | obstruction | obstructionism | obstructionist | obstructive | reconstruct | reconstructed | reconstructing | reconstruction | reconstructionist | reconstructive | structure | unobstructed | unreconstructed | infrastructure | superstructure
-r_dc7b68d34d23d9aa,struggle,struggle,struggle; strive; contend,root,"English; Middle English, deeper origin uncertain",struggle,struggle | struggler
-r_c186f24bb6038003,strung,strung,strung; in a state of tension,root,"English, adjective from past participle of string",strung,high-strung | overstrung | highly strung
-r_8a0375e156f50081,stub,stub,a short remaining part; to strike or remove a projecting part,root,Old English,stub,stub | stubbed | stubby
-r_1c54e8f99c95b982,stubble,stubble,short stalks after harvest; short growth of hair,root,Latin via Old French and English,stubble,stubble | stubbled | stubbly
-r_aef90fd7337f3a38,stubborn,stubborn,obstinately refusing to change,root,Middle English; deeper etymology uncertain,stubborn,stubborn | stubbornly | stubbornness
-r_0761c1fea78f4970,stud,stud-,dedication,root,Latin,stud-,student | studied | studious | studiously | study | studying | understudied | understudy | unstudied
-r_f1cfba4f813436af,stuff,stuff,material; to fill or pack tightly,root,English via Old French,stuff,overstuff | overstuffed | stuff | stuffed | stuffer | stuffiness | stuffing | stuffless | stuffy | unstuffed
-r_a9d452c47b57d825,stun,stun,"to daze, shock or amaze",root,English,stun,stunning | stunningly
-r_ec3897405408cfa0,stup,stup-,wonder,root,Latin,stup-,stupefy | stupendous | stupid | stupidity | stupidly | stupor
-r_2aa065c564ff3459,sturdy,sturdy,strong and solidly built,root,English via Old French,sturdy,sturdily | sturdy
-r_07625c3ac3072ade,styg,styg,Styx,root,Greek,styg-,stygian
-r_889651c7fb1d36f6,stygo,stygo-,"underground water or cave habitat, associated with the underworld",combining_form,Greek Styx,wiktionary_sense: stygo-,stygobite
-r_5830165d5184b662,styl,styl-,column; pillar,combining_form,Greek,styl-,amphiprostyle | anastylosis | araeostyle | araeosystyle | blastostyle | diastyle | epistyle | eustyle | hexastyle | hypostyle | octastyle | orthostyle | peristyle | prostyle | pycnostyle | stylite | stylobate | systyle
-r_9d592a9ca20ea938,styl,styl-,style; styloid process; pointed instrument,combining_form,Latin,styl-,monostylous | styloid | styling | stylish | stylishly | stylishness | stylist | stylistic | stylistically | stylistics | stylization | stylize | stylized
-r_433d7b095cc42e51,style,style,a manner or distinctive way of doing or presenting something,root,"English style, Latin stilus writing instrument",style,freestyle | restyle | style
-r_62883176c3ea2615,style,-style,structure with columns; pillar-like animal part,combining_form,Greek,styl-,amphiprostyle | araeostyle | araeosystyle | blastostyle | diastyle | epistyle | eustyle | hexastyle | hypostyle | octastyle | orthostyle | peristyle | prostyle | pycnostyle | systyle | tetrastyle
-r_298280150cd4d3c1,stylo,stylo-,pillar; column (architecture),combining_form,Greek stylos,mw-page54-line07664,stylobate
-r_a982f5fd41526e5b,stylo,stylo-,styloid process and (anatomy),combining_form,Latin stilus,mw-page54-line07666,stylomastoid
-r_ac4de8c9eca43242,stylo,stylo-,writing stylus; style,combining_form,Latin stilus,en-stylo--en-prefix-en:stylus,stylographic | stylography
-r_641b2e24ca794222,su,su-,sew; stitch,historical_stem,Latin present stem of suere,su,suture
-r_8d1e583b59efc270,su,su,"follow, pursue; seek or bring legal proceedings",historical_stem,"Middle English su, historic spelling of sue; Old French suir from Latin sequi",su,ensue | ensuing | jumpsuit | lawsuit | pursuance | pursuant | pursue | pursued | pursuer | pursuing | pursuit | snowsuit | spacesuit | sue | suit | suitability | suitable | suitably | suitcase | suite | suited | suiter | suitor | sweatsuit | swimsuit | unsuitability | unsuitable | unsuited | wetsuit
-r_b166a679a28bef49,su,su-,under; below; up to,prefix,Latin,su-,suspect | suspicious
-r_c5c335f1ac59446e,suad,suad,"persuade, recommend",root,Latin,suad,dissuade | persuadable | persuade | persuader
-r_ab35c3382b1dca58,suas,suas,persuade; recommend; urge,root,Latin,"suad-, suas-",dissuasion | dissuasive | persuasion | persuasive | persuasible | persuasively | persuasiveness | unpersuasive
-r_188cc55cf0482c04,suav,suav,sweet,root,Latin,suav,suave | suavity
-r_2a392c4738f76e0d,sub,sub-,under; below,prefix,Latin,sub-,subaqueous | subcategory | subclass | subcompact | subconscious | subcontract | subcontractor | subdivide | subdivision | subdue | subgroup | subject | subjugate | sublease | submission | subordinate | subscribe | subscript | subscription | substance | substandard | subterranean | subtopic | subversive | subway | submarine | submerge
-r_1bc9196118e17051,sub-,sub-,almost; nearly,prefix,"Latin sub, under",kaikki-prefix-00262-sense-03,subtropical
-r_af52f2b56e98f231,sub-,sub-,subsidiary; secondary,prefix,"Latin sub, under",kaikki-prefix-00262-sense-02,subplot
-r_273eb3f78eb887f8,sublim,sublim,lofty; elevated; raise,root,Latin,sublim,sublimate | sublimated | sublimation | sublime | sublimely | sublimity
-r_aa04401b127bccb3,subter,subter-,under; secretly,prefix,Latin,subter-,subterfuge
-r_0601e4629d7ac713,suc,suc-,"under, below",prefix,Latin,suc,succeed | succumb
-r_c5fed8da4ec79a7a,succ,succ,juice,root,"Latin succus / sucus, juice or sap",Kennedy p.195: Succ — juice; succulent (full of juice). L. succus.,succulent
-r_44252da704c3c53f,succin,succin-,succinic acid; derived from succinic acid,combining_form,"Latin succinum, amber, via succinic acid",succin-; chemical derivative sense,succinyl | succinonitrile
-r_75af2b1047c6c9fb,succin,succin-,amber,combining_form,"Latin succinum, amber","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page54-line07712",succinic
-r_08f77632ee37a35d,sucr,sucr-,sugar,combining_form,French,sucr-,sucrose
-r_2335365940c817a5,sud,sud,sweat,historical_stem,Latin,sud-,sudarium | sudoriferous
-r_745e3dd065ee81ea,sudano,sudano-,Sudanese; Sudanese and,combining_form,Sudan,merriam_webster_source_entry: sudano-,Sudano-Guinean
-r_7f3ada228b7e0b49,sudano,sudano-,Sudan dye,combining_form,Sudan dye,MW combining form: sudano- (Sudan dye sense),sudanophil
-r_cbb4a594b97e63c3,sudden,sudden,happening unexpectedly or quickly,root,English via Old French,sudden,sudden | suddenly | suddenness
-r_b0c40b2174937fdb,sue,sue,pursue legal action; petition,root,English from Anglo-French suer,sue,sue | sueable
-r_201fd443c2610016,suf,suf-,"under, below",prefix,Latin,suf-,suffer | suffice | sufficient | suffix | suffocate | suffuse
-r_e77dd5806bdf6616,sug,sug-,below,prefix,Latin,"sub-, su-, suf-, sug-, sup-, sus-",suggest
-r_04b11d2c7d221823,sugar,sugar,sweet crystalline substance; to add sugar,root,English via Old French and other languages,sugar,sugar | sugarcane | sugared | sugarless | sugary
-r_fd5491c127a59c39,sui,sui,of oneself,historical_stem,Latin,sui,suicide
-r_663c361aed8ddf75,suit,suit,a matched set of clothing; a legal proceeding,root,"English suit, Old French suite from Latin sequi",suit,jumpsuit | lawsuit | snowsuit | spacesuit | suit | suitability | suitable | suitably | suitcase | suite | suited | sweatsuit | swimsuit | unsuitability | unsuitable | unsuited | wetsuit
-r_2f470ce3a0ec1acd,sulc,sulc,furrow,historical_stem,Latin,sulc-,sulcus
-r_4289bb2638de143c,sulf,sulf-,sulfur,combining_form,Latin sulfur,Merriam-Webster combining forms: sulf-,sulfhydryl | sulfacetamide
-r_d7d8dbd3bc7caa90,sulfa,sulfa-,sulfanilamide-derived drug,combining_form,International scientific vocabulary,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: sulfa-",sulfadiazine
-r_3e63e91b94b21c54,sulfo,sulfo-,sulfur,combining_form,Latin sulfur,Dictionary and source evidence: sulfo-,sulfosalt
-r_e97a4e24ab2d5861,sulfo,sulfo-,sulfonic acid group,combining_form,"sulfonic acid, ultimately sulfur",Dictionary and source evidence: sulfo-,sulfobenzoic acid
-r_f41f7c2e28a5d7b0,sulfon,sulfon-,sulfonyl; sulfonic acid,combining_form,"sulfonic acid, ultimately sulfur","Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page54-line07735",sulfonamide
-r_b20261125_sulph_drug,sulph,sulph-,sulfanilamide-derived compound,combining_form,"variant of sulfa-, from sulfanilamide",sulph-,sulphacetamide
-r_f2c4527a5bc0d804,sulph,sulph-,sulfur,combining_form,Latin sulfur,Merriam-Webster combining forms: sulph-,sulphide
-r_a95208e28c31768a,sulpha,sulpha-,sulfonamide drug,prefix,British spelling of sulfa- from sulfonamide,wiktionary_alternative_sense: sulpha-,sulphadiazine
-r_4afb1cb25dc0e802,sulpho,sulpho-,sulfur,combining_form,"English sulphur, from Latin sulfur",Merriam-Webster combining forms: sulpho-,sulphocyanic
-r_596003e888aa7360,sulphon,sulphon-,sulfonyl; sulfonic acid,combining_form,English sulfonic acid; British sulphon- spelling,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page54-line07735",sulphonamide
-r_c21b02869c52a1e6,sulphureo,sulphureo-,sulphureous and having another property,combining_form,sulphureous,wiktionary_sense: sulphureo-,sulphureo-saline
-r_c7028a8330917218,sult,sult,"leap, spring forward",lookup_alias,Latin,sult,desultory | insult | insulted | insulting | insultingly | result | resultant | resulting
-r_2363d92a278e80ef,sum,sum-,"under, below; secretly",prefix,Latin,sum-,summon
-r_ae83c2f5571ddd36,sum,sum,highest,root,Latin,"sum, summ",consummate | consummately | consummation | consummator | consummatory | sum | summa | summarily | summarize | summary | summation | summative | summit | summiteer | summitry | unconsummated | summarization
-r_f27dbbf0ca997936,sum,sum,take,historical_stem,Latin,sum,assume | assumed | assuming | assumption | consumable | consume | consumed | consumer | consumerism | consuming | consumption | consumptive | overconsumption | presumable | presumably | presume | presumed | presuming | presumption | presumptive | presumptively | presumptuous | reassume | resume | resumption | subsume | subsumption | unassuming
-r_74d44035ba0bc1d7,sume,-sume,take,root,Latin,sumpt-,assume | consume | subsume | consumer
-r_ea40cfd70b6b9fcb,Sumero,Sumero-,Sumerian,combining_form,Sumerian,kaikki-prefix-02059-sense-01,Sumero-Akkadian
-r_484466b393eba9c8,summ,summ,highest,root,Latin,"sum, summ",consummate | consummation | summary | summation | summit
-r_828bb447ffd68378,summer,summer,the warmest season of the year,root,"English, Old English sumor",summer,midsummer | summer | summery
-r_2f3d83bcf96e1e63,sumpt,sumpt,take,historical_stem,Latin,sumpt-,assumption | consumption | presumption
-r_737bd2aa18b33aa8,sumptu,sumptu,expense,lookup_alias,Latin,sumptu,sumptuary | sumptuous
-r_ddae5fc122bd49d7,sun,sun,the star at the center of the solar system; its light or heat,root,"English, Old English sunne",sun,sun | sunburn | sunburned | sunburnt | sundown | sunny | sunrise | sunset | sunshine | sunshiny | sunup | sunless
-r_2e9a53494fcd8f32,sup,sup-,"under, below",prefix,Latin,sup-,supplant | supply | support | suppress | unsupportable
-r_417376e041af188a,super,super,excellent; extremely good,root,"English super adjective, from super- prefix",super,super | super-duper
-r_86f2998346cd9ce9,super,super-,supersymmetric; relating to supersymmetry,prefix,"clipped from supersymmetry, ultimately Latin super",kaikki-prefix-00219-sense-09,superpartner
-r_c9dd594b3db3e85e,super,super-,"above, over",prefix,Latin,"super-, supra-, sur-2",insuperable | superable | superannuated | superb | superbly | superfluous | superimpose | superior | superiority | superiorly | superlative | supernal | supernatural | superscript | supersede | superstition | superstructure | supervene | supervise | supervisor | supercilious | supercomputer | superficial | supermarket | supernova | superposition | superpower | supersonic | superglacial | superfamily | superhuman | supersaturated | supervolcano | superbright
-r_0dc21edc315cf4c3,supero,supero-,situated above,combining_form,Latin superus,Merriam-Webster combining forms: supero-,superomedial
-r_f04b0d3c8fd70c0f,supin,supin,lying back,historical_stem,Latin,supin-,supine | supination
-r_53ac4cd905d257ee,supple,supple,flexible; pliant,root,Old French souple from Latin supplex,supple,supple | supplely | suppleness
-r_abdcedddc7ebff5e,suppose,suppose,to assume or believe for the sake of argument,root,English,suppose,presuppose | supposed | supposing
-r_d47ae3281c206217,supra,supra-,"above, over",prefix,Latin,"super-, supra-, sur-2",supraliminal | supranational | supranationalism | supraorbital
-r_0370ae392ae91ec5,suprem,suprem,highest; most elevated,historical_stem,Latin supremus from super,suprem,supremacy | supreme
-r_17be156b6cf1d6f8,sur,sur-,"under, below",prefix,Latin,"sub-, su-, suf-, sug-, sup-, sus-",surreptitious | surrogate
-r_1ae39de623d8db1e,sur,sur,"sure, certain, secure",historical_stem,"Middle English sur, historical form of sure, Old French sur, Latin securus",sur,assurance | assure | assured | assuredly | ensure | insurable | insurance | insurant | insure | insured | insurer | reassurance | reassure | reassured | reassuring | reassuringly | reinsurance | reinsure | sure | surely | sureness | surety | uninsurable | uninsured | unsure
-r_5a6cfd8604e844ea,sur,sur-,"above, over",prefix,French,sur,surface | surfeit | surmount | surpass | surplus | surround | survey | survival | survive | survivor | surname | surreal
-r_aeb82807893abf92,surd,surd,deaf,historical_stem,Latin,surd-,absurdity
-r_e93a81496ba9ec8e,sure,sure,"certain, confident, or safe",root,"English sure, Old French seur/sur, Latin securus",sure,assurance | assure | assured | assuredly | reassure
-r_e04c5c03380bc087,surg,surg,rise,root,Latin,"surg, surr",counterinsurgency | insurgence | insurgency | insurgent | resurgent | surge | surgeless | surgent | surging | surgy
-r_0a2670b792a27197,surmount,surmount,"rise above, overcome",root,English,surmount,insurmountable | surmount | surmountable
-r_22afb38fe53b9943,surrect,-surrect-,rise,root,Latin,"surg, surr",insurrection | resurrection | resurrect | insurrectionist
-r_2bbf0fa025cd7d41,surrection,surrection,rising; uprising,historical_stem,Latin,surrection,insurrection | resurrection
-r_8732468a825561a3,sursum,sursum-,upward,combining_form,Latin,Merriam-Webster combining forms: sursum-,sursumvergence
-r_d36c4edabd834c33,sus,sus-,under; up from under,prefix,Latin,sus-,susceptible | suspect | suspend | sustain
-r_729315370f60accc,sut,sut,sew,root,Latin,"su-, sut-",suture
-r_42050c914f4fb9b0,swallow,swallow,to cause to pass down the throat; to ingest,root,Old English,swallow,swallow | swallowed | swallowing
-r_11d8fd8835e528ee,sway,sway,to swing or move; to influence,root,Middle English; deeper origin uncertain,sway,sway | swaying | unswayable | unswayed
-r_aa96f0ea5e4d4294,swear,swear,to make an oath; to use profane language,root,Old English,swear,swear | swearing | swearword
-r_2624af81edb356eb,sweat,sweat,perspiration; to produce perspiration,root,"English, Old English swāt",sweat,sweat | sweatband | sweater | sweating | sweatshirt | sweatshop | sweatsuit | sweaty
-r_96691fdcaf614889,Swedo,Swedo-,Sweden; Swedish,combining_form,Swedish,wiktionary_sense: Swedo-,Swedo-Finnish
-r_0224a433439d8042,sweep,sweep,"to clean, clear, or move with a broad motion",root,"English, Old English swāpan",sweep,minesweeper | sweep | sweeper | sweeping | sweepingly
-r_739f6a8ac317afe9,sweet,sweet,"having a sugary taste; pleasant, kind, or fragrant",root,"English, Old English swēte",sweet,sweet | sweeten | sweetened | sweetener | sweetening | sweetheart | sweetie | sweet-faced | sweet-flavored | sweet-scented | sweet-smelling | sweetish | sweetly | sweetness | unsweetened
-r_cc12b4ed36d17860,swer,swer,"to speak, swear, answer",historical_stem,Proto-Indo-European (reconstructed),swer,answer | answerable | answered | answering | unanswerable | unanswered
-r_c7367a32984e0c97,swim,swim,to move through or float in water,root,Old English,swim,swim | swimmer | swimming | swimmingly | swimsuit | swimwear
-r_a7c4302b5825437c,swing,swing,to move back and forth or around; a swinging motion,root,"English, of Germanic origin",swing,backswing | downswing | swing | swinger | swinging | swingy | upswing
-r_00a159cec83c5980,swipe,swipe,swipe; strike or move with a sweeping motion,root,English,swipe,sideswipe | swipe
-r_b39555ab5277b382,switch,switch,switch; change; operate a switch,root,English,switch,switch | switchable | switched | switcher | switching
-r_d3e6870ac139112a,swoon,swoon,swoon; faint,root,English; Old English geswōgen,swoon,aswoon | swoon | swooning
-r_a04862b7f4321c52,swoop,swoop,swoop; move swiftly downward,root,English,swoop,swoop | swooping
-r_1ccfbcaaba4dc9f4,sy,-sy,"form informal nouns or adjectives, often diminutive or jocular",suffix,English,sy,antsy | cutesy | footsy
-r_801e39ded92e136f,sy,sy-,"with, together",prefix,Greek,"syn-, sy-, syg-, syl-, sym-, sys-",systaltic | system | syzygy | symmetry | sympathy | synchronous | synonym
-r_2eed4bba2b0f3823,sybar,sybar,Sybaris,root,Greek,sybar-,sybarite | sybaritic | sybaritism
-r_03f7079a6e241b2c,syc,syc,fig,lookup_alias,Greek,syc-,sycomancy | sycophant | sycomore
-r_5a1a81bc0ca8886e,syco,syco,fig,lookup_alias,Greek,syc-,sycomancy | sycophant | sycomore
-r_04755c7aa85787c5,syl,syl-,"with, together",prefix,Greek,syl-,decasyllable | disyllable | polysyllable | syllabary | syllabify | syllable | syllogism | trisyllable
-r_8605789fdd00d47c,sym,sym-,"with, together with",prefix,Greek,sym-,asymmetry | asymptote | symbiosis | symbol | symbology | symmetrical | symmetry | sympathetic | sympathize | sympathy | symphonette | symphonic | symphonious | symphonism | symphony | symphysis | symposium | symptom | symptomatology
-r_b7822a8c6933d84b,symbio,symbio-,symbiosis,combining_form,symbiosis,Independently reviewed source: symbio-,symbiogenesis
-r_8f2369bf47cf3d5b,symbolo,symbolo-,sign; symbol,combining_form,Greek,Merriam-Webster: symbolo-,symbololatry
-r_64a013580a8735df,symmetro,symmetro-,Combining form of symmetry.,prefix,symmetry plus -o-,symmetro-,symmetrophobia
-r_ab359821985ca27e,sympathetico,sympathetico-,sympathetic and,combining_form,English,Merriam-Webster combining forms: sympathetico-,sympatheticoadrenal
-r_d0f93ce9c6fd24c9,sympathico,sympathico-,sympathetic,combining_form,New Latin,Merriam-Webster: sympathico-,sympathicotonia
-r_8f4adad0c937f761,sympatho,sympatho-,sympathetic nervous system,combining_form,Greek via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: sympatho-",sympatholytic
-r_6bbb1ea8d16c0ece,syn,syn-,"with, together with",prefix,Greek,syn-,photosynthesis | synaesthesia | synagogue | synapse | synapsis | synchromesh | synchronic | synchronize | synchronous | synchroscope | syncline | syncopation | syncope | syncretism | syndic | syndicalism | syndicate | syndrome | synecdoche | syneresis | synergism | synergy | synesthesia | synod | synonym | synonymous | synopsis | syntactics | syntax | synthesis | synthesize | synthesizer | synthetic
-r_d43308d19daffbf1,synapto,synapto-,chromosomal synapsis or pairing during meiosis,combining_form,Greek,wiktionary_alternative_sense: synapto-,synaptonemal
-r_dd84c169dd330640,synapto,synapto-,synapse,combining_form,Greek,Wiktionary English prefix: synapto-,synaptogenesis
-r_1791839a6d8ac0e1,synchro,synchro-,synchronous,combining_form,Greek,synchro-,synchrocyclotron | synchroflash | synchromesh
-r_6541dbeafa8aac6f,synchron,synchron,occurring at the same time,historical_stem,"Greek synchronos, from syn- together + chronos time",synchron,synchronal | synchronic | synchronised | synchronism | synchronization | synchronize | synchronous
-r_8f0a7eaca060c9a2,syndesm,syndesm-,ligament,combining_form,Greek syndesmos ligament,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page55-line07800",syndesmosis
-r_e894c4b2927b0796,syndesmo,syndesmo-,ligament,combining_form,Greek syndesmos ligament,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page55-line07800",syndesmography
-r_1ea85fc0de1576fc,synovio,synovio-,synovial membrane,combining_form,synovium + -o-,kaikki-prefix-02269-sense-01,synoviocyte
-r_4d31763053105328,syphilo,syphilo-,syphilis,combining_form,syphilis plus connecting vowel -o-,wiktionary_sense: syphilo-,syphiloderm
-r_2267d3ce38f66641,syring,syring-,pipe,combining_form,Greek,syring-,syringe | syringoma | syringomyelia | Syringodea
-r_301686d9250c22c6,syringo,syringo-,tube; fistula,combining_form,Greek syrinx,Merriam-Webster combining forms: syringo-,syringomyelia | syringotomy
-r_a7d4ff8efa8fb2f3,Syro,syro-,Syria; Syrian,combining_form,Latin Syrus from Greek Syros,mw1807_b77e610eb5ebf8df,Syro-Egyptian
-r_b20261126_b_syro_syriac,Syro,syro-,Syriac language; Syriac and,combining_form,Syriac; usually capitalized,pending_b037e14271d6ac0b55d1,Syro-Aramaic
-r_f7787e2a9dee06da,sys,sys,"with, together",prefix,Greek syn- assimilated before s,sys,systaltic | system | systole
-r_e8f3c87f2a2d8c46,table,table,a flat surface on supports; a board or an arrangement of data,root,"English table, Latin tabula board",table,table | tablespoon | tablespoonful | tablet | tabletop
-r_db900fe29dcc8a14,tabo,tabo-,progressive wasting; tabes,combining_form,New Latin from Latin tabes,merriam_webster_source_entry: tabo-,tabophobia
-r_5f138b2b6034295c,tabul-,tabul-,list; board; table,root,Latin,"Peter Smith, Greek and Latin Roots: Part I – Latin, Chapter 11, §77, table row: tabula (“list”) | tabulare, tabulatus | tabulate | tabulation",tabulate
-r_9fbbf05dfabe9667,tac,tac,be silent,root,Latin,tac,tacit | taciturn
-r_55fcdb22a4dcb7ba,tach,tach-,swift; fast; speed,combining_form,Greek,tach,tachometer | tachycardia | tachyrhythmia | tachytelic
-r_7381cc8fac5f15db,tach,tach,"a nail, buckle or clasp; to fasten",historical_stem,Old French and historical English,tach,attach | attached | attachment | detach | detachable | detached | detachment | unattached
-r_2d827c54c2526ac6,tacho,tacho-,swift; fast; speed,combining_form,Greek,tach-,tachometer
-r_6d7ff94818d85c3f,tachy,tachy-,swift; fast; speed,combining_form,Greek,tach-,tachycardia | tachyrhythmia | tachytelic
-r_549a3afbf36af0c5,tack,tack,a small nail or fastening; to fasten temporarily; adhesive quality,root,English via northern French,tack,tack | tacking | thumbtack | attack | attacked | attacker | attacking | counterattack | cyberattack | tackiness | tacky
-r_dcbafb2b703e17c5,tack,tack,"food, especially bread or biscuit",root,English; earlier origin uncertain,tack,hardtack
-r_704ef3babea7532d,tact,tact,touch,root,Latin,"tact, tang, ting, tig",contact | intact | intactness | tact | tactful | tactfully | tactile | tactility | tactless | tactual
 r_8b111b047265fa42,tact,tact,arrange; order,root,Greek,tact,syntactic | syntactical | syntactically | tactic | tactical | tactically | tactician | tactics | metasyntactic | phonotactic | phonotactics
 r_f673e92bb8f387a6,taen,taen-,tapeworm,combining_form,"Latin taenia, tapeworm","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page55-line07820",taeniasis
 r_66d71ba80cf591f3,taeni,taeni-,ribbon; tapeworm,combining_form,Greek,taeni-,taenia | taenidia | taenidium | taeniodont | Taeniolabis
@@ -286,7 +45,6 @@ r_704f590fad5bed5c,tartro,tartro-,tartaric acid,prefix,French tartre,tartro-,tar
 r_6ed9a1934dd405cf,task,task,a piece of work; to assign a piece of work,root,English,task,multitasking | task
 r_f1888bf759de4150,tast,tast,touch; the act of tasting or sampling; flavor,lookup_alias,French,tast,distasteful | tasteless | aftertaste | distaste | distastefully | foretaste | taste | tasteful | tastefully | tastemaker | taster | tasting | tasty
 r_3c76779a70716a29,taste,taste,to perceive flavor; flavor or aesthetic judgment,root,English,taste,aftertaste | distaste | distastefully | foretaste | taste | tasteful | tastefully | tastemaker | taster | tasting | tasty | tasteless | distasteful | tastefulness
-r_15adf541344fbd61,Tataro,Tataro-,Tatar (historical ethnonym in compounds),prefix,Tatar plus -o-,Tataro-,Tataro-Mongolian
 r_8995c911ec0bec43,taur,taur-,"bull, ox",combining_form,Latin,taur-,taurobolium | taurocholic | tauromachy | Taurus
 r_0c6373d747d3b6a5,tauri,tauri-,bull,combining_form,Latin taurus,Merriam-Webster combining forms: tauri-,tauricide
 r_2af8cac210e180db,tauro,tauro-,"bull, ox",root,Greek,taur-,taurobolium | taurocholic | tauromachy
@@ -302,7 +60,7 @@ r_80679d3224f53c1e,taxy,-taxy,"arrangement, ordering",combining_form,Greek,tax/o
 r_4fa40f189cb38677,teach,teach,to instruct; to help someone learn,root,English,teach,teach | teachable | teacher | teacherly | teaching | unteachable
 r_efa199f1db1e0e8d,team,team,a group working together; to join in a team,root,English,team,team | teaming | teamster | teammate
 r_02fb9ec627327abd,tear,tear,to pull apart or rend; a rip,root,"Old English teran, meaning to rend",tear,tear | tearing
-r_f24199aecf59277f,tear,tear,a drop of fluid from the eye; to produce tears,root,English,tear,tear | tearfully | tearing | teary-eyed | tearful | tearless | teary
+r_f24199aecf59277f,tear,tear,a drop of fluid from the eye; to produce tears,root,English,tear,tear | tearfully | tearing | tearful | tearless | teary
 r_29284b6115404dbe,tebi,tebi-,multiply by 2 to the 40th power,prefix,binary prefix from tera,Wiktionary English prefix: tebi-,tebibyte
 r_356e7a75804894c4,techn,techn,art; skill; technique,root,Greek,techn- (ΤΕΚ),biotechnological | biotechnology | nanotechnology | polytechnic | pyrotechnics | techne | technical | technique | technocracy | technocrat | technologic | technological | technologically | technologist | technology | technophilia | technophobia | technogaianism
 r_ea34d46363b898f0,techni,techni-,of or relating to the technicolor model in particle physics,combining_form,abbreviation of technicolor,kaikki-prefix-01374-sense-01,technipion
@@ -373,7 +131,7 @@ r_32f979ddb52fb0f2,terato,terato-,abnormal development; malformation,combining_f
 r_7be4b0110d66a59e,tere,tere,guard,historical_stem,Greek,tere-,synteresis
 r_7eed075eaeea9360,teret,teret,rounded; cylindrical,root,"Latin teres, genitive teretis",teret,subterete | teretial
 r_55f55adcddbfde26,terg,terg,wipe,historical_stem,Latin,"terg-, ters-",absterge | deterge | abstergent | detergency | detergent
-r_37bad28d025c84d8,term,term,"end, boundary",root,Latin,term,coterminous | determine | exterminate | interminable | midterm | term | terminal | terminate | termination | terminology | terminus | terms | full-term | long-term
+r_37bad28d025c84d8,term,term,"end, boundary",root,Latin,term,coterminous | determine | exterminate | interminable | midterm | term | terminal | terminate | termination | terminology | terminus | terms
 r_0f9ac5cb3562e063,termin,termin-,"boundary, limit, end",root,Latin,term,determinable | determinacy | determinant | determinate | determination | determinative | determine | determined | determinedly | determiner | determining | determinism | determinist | deterministic | exterminate | exterminated | exterminating | extermination | indeterminable | indeterminacy | indeterminate | interminable | predeterminate | predetermine | predetermined | terminal | terminally | terminate | terminated | terminating | termination | terminative | undetermined | exterminator | terminator | terminology
 r_195718dfdc2c83c2,termina,termina-,mark a boundary; bring to an end,historical_stem,Latin terminare,termina,termination
 r_9227449a66ad9a35,termito,termito-,termite,combining_form,New Latin Termes,Merriam-Webster combining forms: termito-,termitophagous
@@ -409,7 +167,6 @@ r_44116db667eb3668,tetrakaideca,tetrakaideca-,fourteen,prefix,Greek tessareskaid
 r_1fda80be0ff77ef9,tetrakaideka,tetrakaideka-,fourteen,prefix,Greek tessareskaideka,tetrakaideka-,tetrakaidekahedron
 r_7312461dbf5415b6,tetrakis,tetrakis-,four times another number or geometric component,prefix,"Greek tetrakis, four times",wiktionary_alternative_sense: tetrakis-,tetrakishexahedron
 r_9e53b9fd38d5596b,tetrakis,tetrakis-,four complex chemical groups,prefix,"Greek tetrakis, four times",wiktionary_alternative_sense: tetrakis-,tetrakis(trimethylsilyl)silane
-r_46cf51f01cc328c8,Teuto,Teuto-,Teuton or Teutonic (especially historical compounds),prefix,Teuton plus -o-,Teuto-,Teuto-Celtic | Teuto-Bulgarian
 r_f1eaab836c47d31b,tex,tex,weave; present stem of Latin texere,historical_stem,Latin,tex,context | pretext | text | textile | texture
 r_194a5c08fe85bedf,text,text,written or printed words; a written message,root,"English, ultimately Latin textus",text,text | textless | textual
 r_52de135da25ed7d1,text,text,weave,root,Latin,text,context | contextual | contextualization | contextualize | contextually | decontextualization | decontextualize | decontextualized | hypertext | subtext | text | textile | textual | textuality | textural | texture | textured | pretext
@@ -457,7 +214,7 @@ r_6e825dfee02a9415,thet,-thet-,placed; put; set,historical_stem,"Greek thetos pl
 r_d5740b01e7f4015c,thetic,-thetic,"arrangement, in order, put, place",root,Greek,-thesis,epenthetic | nomothetic | oligosynthetic | polysynthetic | prosthetic | antithetic | enthetic | parenthetic | prothetic | synthetic
 r_a28f4e179bc1197d,thi,thi-,sulfur; sulfur replacing oxygen,combining_form,"Greek theion, sulfur",wiktionary_sense: thi-,thiirane
 r_19a195b73b0ebe6a,thia,thia-,sulfur replacing a carbon in a heterocyclic ring,combining_form,chemical nomenclature thia-,Merriam-Webster combining forms: thia-,thiacyclohexane
-r_6f60da2a2089915f,thick,thick,having substantial thickness; dense,root,"English thick, Old English þicce",thick,thick | thick-skinned | thick-skulled | thicken | thickened | thickener | thickening | thickheaded | thickly | thickness | thickset
+r_6f60da2a2089915f,thick,thick,having substantial thickness; dense,root,"English thick, Old English þicce",thick,thick | thicken | thickened | thickener | thickening | thickheaded | thickly | thickness | thickset
 r_6769ae36857970f8,thief,thief,a person who steals,root,Old English,thief,thief | thiefdom
 r_dfd3a0108d8e19f3,thig,thig,touch,historical_stem,Greek,thig,thigmonasty | thigmotaxis
 r_cc910990c76f5b95,thigmo,thigmo,touch,root,Greek,thig- (ΘΙΓ),thigmonasty | thigmotaxis | thigmotropism
@@ -476,9 +233,8 @@ r_9a063d3b1fdd8db0,thorough,thorough,"complete, exhaustive",root,English,thoroug
 r_6fb837b9f43e9e1c,thorough-,thorough-,through; passing via,prefix,"Old English þurh-, through",kaikki-prefix-02135-sense-01,thoroughfare
 r_ca8c7036e27b2139,thought,thought,product of thinking,root,"English noun thought, historically connected with think, Old English þōht",thought,thoughtful
 r_55311d132484e4e4,thousand,thousand,number 1000,root,English,thousand,thousand | thousandfold | thousandth
-r_eed83e22fa25fb9d,Thraco,Thraco-,Thracian (historical ethnonym in compounds),prefix,Thrace or Thracian plus -o-,Thraco-,Thraco-Illyrian
 r_caff06affebaac87,threat,threat,"menace, warning of harm",root,English,threat,threat | threaten | threatened | threatening | threateningly
-r_0f4a8b8e5b657e3f,three,three,the numeral 3,root,English,three,three-fold | three-hundredth | three-lane | three-legged | three-lobed | three-party | three-ply | three-sided | three-way | three-wheel | three-wheeled | threefold | threepenny | threescore | three-cornered | three-dimensional | three-figure | three-D
+r_0f4a8b8e5b657e3f,three,three,the numeral 3,root,English,three,threefold | threepenny | threescore
 r_ceba6e508ac7ce63,threo,threo-,threose,combining_form,threose,Independently reviewed source: threo-,threofuranose
 r_0ada51d23bbbd03c,thrif,thrif,prosperity; thrift,historical_stem,Old Norse þrif; Middle English thrive family,thrif,spendthrift | thrift | thriftiness | thrifty
 r_c6186c0a9e5513d6,thrill,thrill,cause or feel excitement; thrill,root,English thrill,thrill,thrill | thrilled | thriller | thrilling | thrillingly
@@ -498,7 +254,6 @@ r_f1fed11888600d4d,thyreo,thyreo-,thyroid and,combining_form,International Scien
 r_fec86e534aababd8,thyro,thyro-,thyroid and,combining_form,English thyroid,Merriam-Webster combining forms: thyro-,thyroarytenoid
 r_ca390d05a5c303e7,thysan,thysan-,fringe; tassel,combining_form,"New Latin, from Greek",Merriam-Webster: thysan-,Thysanura
 r_8b500a37fd8dd000,thysano,thysano-,fringe; tassel,combining_form,Greek thysanos,Merriam-Webster combining forms: thysano-,Thysanoptera
-r_1855876e966e9429,Tibeto,Tibeto-,Tibetan and,combining_form,Tibet + -o-,mw-page57-line08056,Tibeto-Himalayan
 r_79fcf4b3dae16b66,tibio,tibio-,tibia; shinbone,combining_form,Latin tibia shinbone,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page57-line08058",tibiotarsus | tibiocalcaneal
 r_62536d506c10acc3,tic,tic,silent,historical_stem,Latin,"tac-, -tic-",reticence | reticent
 r_092048c819309510,ticket,ticket,a document or authorization for admission or travel; to issue a ticket,root,English,ticket,ticket | ticketed | ticketing | ticketless
@@ -507,11 +262,11 @@ r_d2f040a409234f69,tidal,tidal,relating to tides,root,English,tidal,intertidal
 r_fd8c84a0e5c03dca,tide,tide,"time, season; recurrent rise and fall of the sea",root,English,tide,tide | tideless
 r_70d98f25d8567293,tie,tie,"to bind, fasten",root,English,tie,untie | untied | tie | tied
 r_efabe6c0e8aa89bb,tig,tig,touch,root,Latin,"tact, tang, ting, tig",contiguity | contiguous
-r_5f6d6a7002645ac1,tight,-tight,not letting the specified substance pass through,combining_form,English,"string-, strict-",air-tight | airtight | gas-tight | watertight
-r_8e1971c05753271d,tight,tight,firm; close-fitting; tightly,root,"English tight, from Scandinavian",tight,skin-tight | skintight | tight-fitting | tight-knit | tight-laced | tightfisted | tightfitting | tightlipped | uptight | tighten | tightening | tightly | tightness
+r_5f6d6a7002645ac1,tight,-tight,not letting the specified substance pass through,combining_form,English,"string-, strict-",airtight | watertight
+r_8e1971c05753271d,tight,tight,firm; close-fitting; tightly,root,"English tight, from Scandinavian",tight,skintight | tightfisted | tightfitting | tightlipped | uptight | tighten | tightening | tightly | tightness
 r_36d911a340d0e247,tim,tim,"afraid, fear",historical_stem,Latin,tim,intimidate | timid | timidity | timorous
 r_fffbdfe256d5b76e,tim,tim,time; period,historical_stem,"Middle English tim, Old English tíma",tim,anytime | sometime | sometimes | time | timed | timeless | timelessly | timelessness | timeliness | timely | timer
-r_1bcf2bcd3d328953,time,time,a measured or measurable period,root,Old English,time,all-time | full-time | good-time | half-time | old-time | part-time | small-time | untimed | untimely | anytime | sometime | sometimes | time | timed | timeless | timelessly | timelessness | timeliness | timely | timer
+r_1bcf2bcd3d328953,time,time,a measured or measurable period,root,Old English,time,untimed | untimely | anytime | sometime | sometimes | time | timed | timeless | timelessly | timelessness | timeliness | timely | timer
 r_5d7a4cdba21cc495,tin,tin,to hold,root,Latin,"ten, tin, tain",abstinence | continent | continental | continual | continually | continuation | continuative | continue | continued | continuing | continuity | continuous | continuously | continuum | discontinuance | discontinuation | discontinue | discontinued | discontinuity | discontinuous | impertinence | impertinent | incontinent | intercontinental | pertinacious | pertinacity | pertinence | pertinent | pertinently | retinue | subcontinent | supercontinent | transcontinental | abstinent | appertinent | continence | continuance | continuant | detinue | equicontinuity | equicontinuous | incontinence | subcontinental
 r_34b66144a35a763d,tinct,tinct-,dye; color,historical_stem,Latin tinctus participle of tingere,tinct,tinct | tinctorial | tincture
 r_488d0c0c84251dee,ting,ting,"dye, moisten",historical_stem,Latin,"ting-, tinct- (TING)",tinge | tingent
@@ -565,7 +320,6 @@ r_c85ee270528d20ca,torqu,torqu,twist,root,Latin,"torqu-, tort-",torque
 r_de6d10856c592e08,torr,torr,parch; burn; dry,root,Latin,torri,torrent | torrential | torrid | torridly
 r_cfa3e1877beafec6,tort,tort,twist,root,Latin,tort,contort | contorted | contortion | contortionist | distort | distorted | distorting | distortion | distortionist | distortive | extort | extortion | extortioner | retort | retortion | tort | tortile | tortious | tortuosity | tortuous | torture | tortured | torturer | torturing | torturous | undistorted
 r_184c8b2799418853,tortoise,tortoise,a terrestrial turtle,root,"English, from Old French and medieval Latin; deeper etymology disputed",tortoise,tortoiseshell
-r_a82318df74c02afd,Tosco,Tosco-,Tuscany or Tuscan (geographic and historical),prefix,Tuscan,Tosco-,Tosco-Emilian
 r_457e72487cf94e23,toss,toss,throw; fling; toss,root,English toss,toss,toss | tosser | tossing
 r_ef4d89df76ab3f56,tot,tot,"all, whole",root,Latin,tot-,subtotal | total | totalitarian | totalitarianism | totality | totalization | totalize | totalizing | totally
 r_1a5cc5b6ab4f3d49,toti,toti-,whole; all,combining_form,Latin totus,mw1807_b8a24827693aaba5,totipalmate
@@ -623,11 +377,11 @@ r_800a60074bfc1cc4,treat,treat,"to deal with, handle, discuss, or act toward",ro
 r_f7492db4be8d165f,trecent,trecent,three hundred; Latin numeral stem,root,Latin,trecent,trecentillion
 r_d782b29e11e0e0f3,treche,treche,"to cheat, deceive (historical)",historical_stem,Middle English via Old French trechier,treche,treacherous | treacherously | treachery
 r_775a43cee6607b11,tredec,tredec,thirteen,prefix,Latin,tredec,tredecimal
-r_e0888beeb0f8e2dd,tree,tree,a perennial woody plant with trunk and branches,root,English,tree,tree | tree-living | tree-shaped | treed | treehouse | treeless | treelike | treeline | treetop
+r_e0888beeb0f8e2dd,tree,tree,a perennial woody plant with trunk and branches,root,English,tree,tree | treed | treehouse | treeless | treelike | treeline | treetop
 r_fb9459d0596d6780,treg,treg-,one million million; 10¹² (historical unit nomenclature),prefix,trillion plus -eg- as in meg-,treg-,tregerg
 r_410c92f5f181e084,trem,trem-,tremble,root,Latin,trem-,tremble | trembler | trembling | trembly | tremor | tremendous | tremendously
 r_acc19b4a67884b09,trema,trema-,hole,root,Greek,trema,trema | trematode | monotrematous
-r_8f466d443d460b4e,trench,trench,cut; ditch,root,"English, from Old French trenchier to cut",trench,entrench | entrenched | entrenchment | trench | trencher | trench-plough
+r_8f466d443d460b4e,trench,trench,cut; ditch,root,"English, from Old French trenchier to cut",trench,entrench | entrenched | entrenchment | trench | trencher
 r_40e0e83e7220a1a9,trend,trend,direction; tendency,root,English,trend,trend | trendiness | trendy
 r_2e9ad988e1677a48,trep,trep,turn,historical_stem,Greek,"trep-, trop-",protreptic | treponematosis | treponeme | treponemiasis | protrepsis
 r_a5fb5582eab07b43,trepid,trepid-,tremble,root,Latin,trepid-,intrepid | trepid | trepidation
@@ -718,13 +472,6 @@ r_97a5cd47435d6efc,turb,turb,"spinning top, whirl",historical_stem,Latin,turb,tu
 r_f7e8226cb3f13e81,turb,turb,confusion,root,Latin,turb,disturb | disturbance | disturbed | disturber | disturbing | imperturbable | perturb | turbid | turbidity | turbulence | turbulent | disturbingly | nonperturbative | perturbance | perturbation | perturbative | undisturbed
 r_f56860ce159fa0bd,turbin,turbin,spinning top; whirl,historical_stem,"Latin turbo, oblique stem turbin-",turbin,turbinate | turbine
 r_0121a06bc24a833a,turbo,turbo-,turbine,combining_form,English turbine,Wiktionary English prefix: turbo-,turboprop
-r_e13972092bd1507a,turbo,turbo-,accelerated or intensified,prefix,"figurative use of turbo, from turbine",wiktionary_alternative_sense: turbo-,turbo-capitalism
-r_58c439e967626762,turco,turco-,Turkish and,combining_form,Medieval Latin Turcus (Turk),merriam_webster_source_entry: turco-,Turco-Greek
-r_b20261126_a_turco_turkic,Turco-,turco-,Turkic languages and peoples,combining_form,Turkic ethnonym,pending_17acae76cfd2970dcd6c,Turco-Mongolic
-r_49fbd46a330971af,Turkmeno,Turkmeno-,Turkmenistan; Turkmen and,combining_form,Turkmen plus -o-,wiktionary_sense: Turkmeno-,Turkmeno-Afghan
-r_01e74743f0bf5c73,Turko,Turko-,Ottoman Empire and (dated historical use),combining_form,Turk + -o-,en-Turko--en-prefix-YbQOr524,Turko-Russian
-r_0ce1fb0401806745,Turko,Turko-,Turkey and (geography and cultural relations),combining_form,Turk + -o-,MorphoQuantics appendix A line 308 column 10,Turko-Greek
-r_ae9aff226777e86e,Turko,Turko-,Turkic peoples and (historical and cultural compounds),combining_form,Turk + -o-,en-Turko--en-prefix-jYRUNClp,Turko-Mongol
 r_3f888d9ee66b99e8,turn,turn,"turn, rotate, change direction",root,English,turn,overturn | overturned | overturning | return | returnable | returnee | returner | turn | turned | turning | unreturned | unturned
 r_ce3c54ffcf2b281c,tus,tus,"strike, beat",historical_stem,Latin,tus,contusion | obtuse
 r_7f135bb5d169adb8,tuss,tuss-,cough,root,Latin,tuss-,pertussis | tussive
@@ -750,12 +497,7 @@ r_3dd8fba0813754fa,tyrann,tyrann-,tyrant,root,Greek,tyrann-,tyrannize | tyrannos
 r_af18684874431938,tyranno,tyranno-,tyranny; tyrannical rule,combining_form,Greek,wiktionary_sense: tyranno-,tyrannophobia
 r_3d33e17460bfa904,tyro,tyro-,cheese,combining_form,Greek tyros cheese,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page58-line08310",tyromancy
 r_feb180f715ad215f,uber,uber,"fruitful, udder",root,Latin,uber-,exuberance | exuberant | exuberate | uberous | uberty
-r_rem20261125_b_uber_intensive,uber-,uber-,super; really; mega-,prefix,"German über, over",uber-,uber-fan
 r_96cf865ae0f86ad8,udi,udi-,udic soil moisture regime,prefix,"soil taxonomy, from udic",wiktionary_sense: udi-,Udifluvent
-r_5aa91e9799f9da80,Ugando,Ugando-,Uganda; Ugandan and,combining_form,Uganda plus -o-,wiktionary_sense: Ugando-,Ugando-Rwandan
-r_8dedbb5fbf2164f7,Ugro,Ugro-,Ugric; Ugrian,combining_form,Ugric,Independently reviewed source: Ugro-,Ugro-Finnic
-r_cecc780ce5c91236,Ukraino,Ukraino-,Ukrainian (historical and linguistic compounds),prefix,Ukraine,Ukraino-,Ukraino-Russian
-r_7a16196596df7917,Ukro,Ukro-,Ukrainian; relating to Ukraine,combining_form,clipping of Ukraine plus -o-,wiktionary_sense: Ukro-,Ukro-Russian
 r_724a5c416a987312,ul,ul,woolly; curly,root,Greek,ul-,ulotrichi
 r_56e0621924c6c584,ulcero,ulcero-,ulcer,combining_form,"Latin ulcus, ulcer-",Merriam-Webster combining forms: ulcero-,ulcerogenic | ulceromembranous
 r_ff2bfb06e9c4b1f1,uligin,uligin,moisture; marshy ground,root,Latin,uligin-,uliginous
@@ -774,10 +516,8 @@ r_ed45d55d395e1b7c,umbell,umbell-,umbel; umbellate,combining_form,Latin umbella,
 r_ef43262dfc4f0ef4,umbelli,umbelli-,umbel; umbellate,combining_form,Latin umbella,Merriam-Webster combining forms: umbelli-,umbelliferous
 r_f1afdc5ff7b91de9,umber,umber-,"shadow, shade; to shade or darken (historical)",root,"Middle English, from French, ultimately Latin umbra",umber,umber | umbered
 r_80c94a99d2394eaa,umbilic,umbilic,navel,root,Latin,umbilic-,umbilical | umbilicate | umbilication
-r_3df8ac80a1800e30,umbilico,umbilico-,of or relating to the umbilicus,combining_form,"Latin umbilicus, navel",wiktionary_sense: umbilico-,umbilico-mesenteric
 r_988008d0d5874e9b,umbr,-umbr-,"shade, shadow",root,Latin,umbr-,adumbrate | adumbrative | penumbra | umbrage | umbrageous | umbrella
 r_fc242197ffb9ab9c,umbra,umbra-,"shade, shadow",root,Latin,umbr-,adumbrant | adumbrate | adumbration | adumbrative | antumbra | inumbrate | obumbrate | penumbra | penumbral | umbra | umbraculum | umbral | adumbral | obumbrant | obumbration | umbrage | umbrageous
-r_3edbafcc2321a304,Umbro,Umbro-,Umbria; Umbrian,combining_form,Umbria plus combining vowel -o-,wiktionary_sense: Umbro-,Umbro-Sabellian
 r_4b456661e31c298d,un,un,"one, single",root,Latin,un,adunation | biunique | coadunate | coadunation | disunite | disunity | malunion | nonuniform | nonuniformity | nonunion | nonunique | nonunity | reunification | reunion | reunite | triune | universe | university | unanimous | unbiunium
 r_a34a1813e0a54393,un,un-,"reverse, undo, deprive",prefix,Old English,un-neg,undo | unlock | untie | undress | uncage | unloose
 r_e0a950274f702ff5,un,un-,"not, opposite of",prefix,Old English,un-1,unable | unarmed | unattractive | unaware | unbeaten | unbelievable | uncertain | uncivil | unclear | uncomfortable | uncommon | unconscious | unconstitutional | uncooperative | undecided | undue | uneasy | unemployed | unequal | unequivocal | uneven | unexceptionable | unexceptional | unfair | unfamiliar | unfashionable | unfinished | unfortunate | unfriendly | unhappy | unhealthy | unimportant | uninhabited | uninterested | unkempt | unkind | unknown | unlawful | unlike | unlimited | unlucky | unnatural | unnecessary | unorthodox | unpleasant | unpopular | unpredictable | unreasonable | unreliable | unsafe | unsatisfactory | unsteady | unsuitable | untidy | untrue | unusual | unwell | unworthy | undone | unstable | uneducated | unconformity | unconference
@@ -796,7 +536,6 @@ r_f6b7298cf4598334,unsym,unsym-,unsymmetrical,combining_form,English unsymmetric
 r_efcc38284dc87169,up,up-,upward; higher; improve,prefix,Old English,up,upgrade | uplift | upright
 r_5a69fa2f3ae6cd8a,ur,ur-,urine; urinary tract,combining_form,Greek ouron urine,ur,uremic | uresiesthesia | uresis | ureter | ureteroscopy | urethra | urology | uremia | uraemia | urea
 r_rem20261125_b_ur_original,ur-,ur-,"proto-, primitive, original",prefix,"German ur-, original",ur-,urtext
-r_a751c19f45065f67,Uralo,Uralo-,pertaining to the Uralic languages,combining_form,Ural plus -o-,wiktionary_sense: Uralo-,Uralo-Altaic
 r_cec44e66dbe60e95,uran,uran,"heaven, sky",root,Greek,uran,uraninite | uranium | uranography | uranology | uranometry | uranophobia | Uranus
 r_a146034c681439e0,urano,urano-,"heaven, sky",root,Greek,uran-,uranography | uranology | uranometry | uranophobia
 r_b20261126_b_urano_planet,urano,urano-,planet Uranus,combining_form,"Uranus, planet",pending_d229f0ea49e625ed3f40,uranocentric
@@ -820,7 +559,6 @@ r_aa89c3f95480072c,ut,ut,use,historical_stem,Latin,"ut-, us-",utensil | utilitar
 r_f92ef6629b8a0bee,uter,uter,"uterus, womb",historical_stem,Latin,uter-,uterine | uterus
 r_2b469796c9c60605,utero,utero-,uterus,combining_form,Latin uterus,Wiktionary English prefix: utero-,uterovaginal
 r_684655a0ef4deb84,util,util-,"use, useful, utility",root,Latin,"ut-, us-",utilitarian | utility | utilize | utilitarianism
-r_294fff28f3328f72,Uto,Uto-,Ute and,combining_form,Ute + -o-,kaikki-prefix-02083-sense-01,Uto-Aztecan
 r_d740deab877e0762,utricul,utricul-,utricle; small sac,combining_form,Latin utriculus,Merriam-Webster combining forms: utricul-,utricular
 r_d0cf5f5f92ca1aa1,utriculo,utriculo-,utricular and,combining_form,Latin,Merriam-Webster combining forms: utriculo-,utriculosaccular
 r_e1149eee361a2a63,uv,uv,grape,historical_stem,Latin,uv-,uvea
@@ -828,8 +566,6 @@ r_830d73598306ea0a,uveo,uveo-,uvea,combining_form,Latin,Wiktionary English prefi
 r_0694d24283923c9e,uvul,uvul-,uvula,combining_form,"Latin uvula, little grape",wiktionary_sense: uvul-,uvulectomy
 r_2828d39775f93a6e,uvulo,uvulo-,uvula,combining_form,Latin uvula,Wiktionary English prefix: uvulo-,uvulopalatoplasty
 r_6708417084dae043,uxor,-uxor-,wife,root,Latin,uxor-,uxoricide
-r_3bd2bd938dbf6a22,V,V-,V-shaped internal-combustion engine cylinder configuration,prefix,shape of the letter V,wiktionary_sense: V-,V-engine
-r_8416747df26016df,V,V-,Vietnamese popular culture,prefix,clipping of Vietnamese,wiktionary_alternative_sense: V-,V-pop
 r_9ddae9cb269881cf,vac,vac,empty,root,Latin,vac,evacuate | evacuation | evacuee | vacancy | vacant | vacantly | vacate | vacation | vacationer | vacuity | vacuous | vacuum | vacuumize | vac | vacationist
 r_aae6f333874f9f05,vacc,vacc,cow,historical_stem,Latin,vacc-,vaccary | vaccinal | vaccinate | vaccinated | vaccination | vaccinator | vaccine | vaccinee | vaccinia
 r_1fa01d6d9dea46e9,vacci,vacci-,cow,combining_form,"Latin vacca, cow",wiktionary_sense: vacci-,vaccimulgence
@@ -871,7 +607,6 @@ r_5b3aa213d2dbe731,vas,vas-,vessel; duct,combining_form,Latin,vas-,avascular | i
 r_a75e7bdb1a611dc8,vas,vas,to go,root,Latin,"vad, vas",evasion | evasive | evasively | evasiveness | invasion | invasive | invasiveness | noninvasive | pervasion | pervasive | pervasively | pervasiveness
 r_b20261126_a_vas_deferens,vas-,vas-,vas deferens,combining_form,Latin vas vessel,pending_fb862cdd6edaadd80ec9,vasectomy
 r_d615231b3d134b69,vasc,vasc-,blood vessel,root,Latin,vas-,vascular | vascularity | vascularization | vascularize | vasculitis
-r_5eb7d1b5b91513e3,Vasco,Vasco-,Basque,combining_form,Latin Vasco Basque,kaikki-prefix-02101-sense-01,Vasco-Iberian
 r_a0c3d1fb7adb3e0f,vascul,vascul-,vessel; especially blood vessel,root,"New Latin, from Latin vasculum, small vessel, diminutive of vas",vascul,cardiovascular | vasculitis
 r_fdd8907eac6b60e3,vasculo,vasculo-,vessel; especially blood vessel,combining_form,Latin vasculum,Merriam-Webster combining forms: vasculo-,vasculogenesis | lymphvasculogenesis
 r_7f124743b0c81822,vasi,vasi-,vessel; duct; channel,combining_form,New Latin from Latin,Merriam-Webster combining forms: vasi-,vasicentric
@@ -883,7 +618,6 @@ r_df31d70f56252f7f,vault,vault,leap; jump,root,"English from French and Italian,
 r_0bed206af2bde05a,vect,vect,carry; convey,root,Latin,"veh-, vect-",invective | vector
 r_0403ebb62246f632,veg,veg,be lively; grow,root,Latin,veg,vegetable | vegetal | vegetarian | vegetarianism | vegetate | vegetated | vegetation | vegetative
 r_346239546eef206a,veget-,veget-,"animating, enlivening; vigorous, active; growing",historical_stem,"Latin vegetus vigorous, vegetare to enliven; English educational/historical form veget","Word Information, veget-, vege- (Latin: animating, enlivening; vigorous, active; a quickening action of growing)",vegetable | vegetation
-r_d7f533ad5fd9c7bf,vegeto,vegeto-,vegetable; plant-related (historical scientific formations),prefix,Latin veget-,vegeto-,vegeto-animal
 r_7ddb29974398203a,veh,veh,carry; convey,root,Latin,"veh-, vect-",vehicle
 r_1994a4a0402e61b0,veil,veil,a covering; to cover or conceal,root,"English, from French and Latin",veil,enveil | unveil | unveiled | unveiling | veil | veiled | veiling
 r_589a98e256215c28,vein,vein,blood vessel; a similar streak or channel,root,"English, from French and Latin",vein,vein | veined | veiny
@@ -999,3 +733,192 @@ r_a41dfebdf5adcb9a,viti,viti,fault,root,Latin,viti-,vitiate
 r_37fbc17d9bca7be0,vitr,vitr-,"glass, glassy",root,Latin,vitr-,vitrectomy | vitreous | vitrification | vitriol
 r_a357552692f65ba9,vitreo,vitreo-,vitreous humor of the eye,combining_form,Latin vitreus via medical English,Wiktionary English prefix: vitreo-,vitreoretinal
 r_9368541ed3b89cab,vitro,vitro-,glass,combining_form,Latin vitrum,mq2014-A-L326-C10,vitroceramic | vitrophyre
+r_26b64c5d830cfa06,viv,viv,"life, living, live",root,Latin,"viv, vivi, vit",convivial | redivivus | revival | revivalism | revivalist | revive | revived | revivify | reviving | survivability | survivable | survival | survivalist | survive | surviving | survivor | viva | vivace | vivacious | vivacity | vivarium | vive | vivid | vividly | vividness | vivify | vivisection
+r_160f8fd254b4d23c,viva,viva,"living, alive",historical_form,Latin,viva,vivacious | vivacity
+r_f259a2c75b50d871,vive,-vive,"life, live",root,Latin,"viv, vivi, vit",revive | survive
+r_6f4fc70fdfc84948,vivi,vivi,"life, living, live",root,Latin,"viv, vivi, vit",vivify | vivisection
+r_e3d72842ecc1c6a0,voc,voc,"voice, to call",root,Latin,"voc, -voke",advocacy | advocate | advocator | advocatory | avocation | avocational | convocation | equivocal | equivocality | equivocate | equivocation | evocation | evocative | invocation | irrevocable | multivocal | provocation | provocative | provocator | revocable | revocation | unequivocal | vocable | vocabulary | vocal | vocalic | vocalism | vocalist | vocalization | vocalize | vocally | vocation | vocational | vocationally | vocative | vociferous | evocatively | irrevocably | provocatively | invocative | invocator | prevocational | provocate | provocateur | unequivocally
+r_a929a52d43d55ba7,voca,voca,"call, voice",root,Latin,voc-,advocacy | advocate | advocation | advocator | advocatory | avocation | convocate | convocation | convocator | equivocate | equivocation | evocable | evocation | evocative | evocator | invocable | invocate | invocation | invocative | invocator | prevocational | provocate | provocateur | provocation | provocative | provocator | revocable | revocation | vocabulary | vocation | vocational | vocative
+r_26c0b08ce4f88e77,voi,voi,"road, way",historical_form,"Anglo-Norman, from Latin",voi,invoice
+r_e4d0d5a83b8ce50e,voic,voic,"voice, vocal sound",historical_form,"Scots / English, from French",voic,unvoiced | voice | voiced | voiceless | voicemail | voicing
+r_046e416c2a50ddef,void,void,empty,root,Latin,void,avoid | avoidable | avoidance | avoided | avoiding | devoid | void | voidable | voidage | voidance | voided | voiding
+r_993fa2c7dbb1b8ac,vol,vol,"wish, intention, will",root,Latin,vol,benevolence | benevolent | benevolently | involuntary | malevolence | malevolent | omnibenevolence | volition | volitional | volitive | voluntarily | voluntary | volunteer | volitient | voluntaryism | malevolently
+r_5bba8f445a18d429,volcan,volcan-,fire,root,Latin,volcan,volcano
+r_b20261126_a_volcan_volcano,volcan-,volcan-,volcano; volcanology,combining_form,"French volcan, volcano",pending_f24c015d220177a24af1,volcanology
+r_6483ac0f37e3cc57,volt,volt,"turn, circular movement",historical_lookup,"English volt horse turn from French volte, Italian volta",volt,revolt | revolted | revolting
+r_58be864942481239,volu,volu,to wish; to will,historical_stem,Latin,volu,involuntary | voluntary | voluntaryism | volunteer
+r_6996df0696c34702,volu,volu,"roll, turn",root,Latin,"volv, volu, volut",convoluted | convolution | counterrevolution | evolution | evolutionism | evolutionist | involucre | involute | microevolution | revolution | revolutionary | revolutionist | revolutionize | voluble | volume | volumetric | voluminous | voluminously | volute | coevolution | coevolutionary | devolution | evolutional | evolutionarily | evolutionary | circumvolution | convolute | revolutionized
+r_e080698508ba6662,volunt,volunt,"will, desire, willingness",historical_form,Latin,volunt,involuntarily | involuntary | voluntarily | voluntariness | voluntarism | voluntary | volunteer | volunteerism
+r_91bc202eee97cb4b,volut,volut,"roll, turn",root,Latin,"volv, volu, volut",convoluted | convolution | evolution | involute | microevolution | revolution | volute
+r_5585dfe1db7065ff,volv,volv,"roll, turn",root,Latin,"volv, volu, volut",convolve | convolvulus | devolve | evolve | evolved | evolving | involve | involved | involvement | revolve | revolver | revolving | volvulus | intervolve | uninvolved | volva | volvox
+r_564727ebf1df2ec1,vom,vom-,"vomit, spew forth, discharge",historical_stem,Latin vomere to vomit or discharge,vom,vomit | vomition | vomitory | vomitus
+r_c50bff7fdb0490f3,vomero,vomero-,vomerine and,combining_form,New Latin vomer,Merriam-Webster combining forms: vomero-,vomeropalatine
+r_e5039fa3d616be34,vor,vor,to eat,root,Latin,vor,carnivore | carnivorous | granivorous | herbivore | herbivorous | insectivore | insectivorous | omnivore | omnivorous | piscivorous | voracious | voracity | devoré | granivore | locavore | mellivorous | nucivorous | panivorous | voraginous
+r_b8e09757ecf6dc95,vorac,vorac-,"eat, swallow, feeding",root,Latin,vor,voracious | voracity | voraciously
+r_e9acd64faf3a9ddb,vore,-vore,one that eats the specified thing,combining_form,Latin via French,"vor-, vorac-",detritivore | locavore | carnivore | granivore | omnivore
+r_2b899ada015b14cd,vorous,-vorous,"eating, feeding on",combining_form,Latin,"vor-, vorac-",carnivorous | herbivorous | mellivorous | omnivorous | piscivorous
+r_8565cc1e9ba1d96c,vot,-vot-,"vow, wish",root,Latin,"vov-, vot-",devoted | devotedly | devotee | devotional | outvote | revote | votary | vote | voting | votive
+r_e34c2bd6b679c2c5,vouch,vouch,"affirm, guarantee; summon as witness",root,English via French and Latin,vouch,vouch | voucher | vouchsafe
+r_1342377cc5ec14fc,vour,vour,eat,root,Latin via Old French,vour,devour | devourer | devouring
+r_da8fdf972d57c2b0,vov,vov,"vow, wish",historical_stem,Latin,"vov-, vot-",devove
+r_be9226c26c71d3c8,voy,voy,way,root,Latin via Old French,voy,convoy | envoy | voyage | voyager | voyageur
+r_7ec2fbb7185d4c8a,vulcan,Vulcan,"Vulcan, Roman god of fire and metalworking",proper_name_base,"Latin Vulcanus, also Volcanus",vulcan,vulcanize
+r_486132602c178e64,vulg,vulg,"crowd, common people",historical_stem,Latin,vulg-,divulge | vulgar | vulgarity | vulgarization | vulgarly | vulgate
+r_6d0bca6bffea5bcf,vulga,vulga,"make common, make public",historical_stem,Latin vulgāre from vulgus common people,vulga,vulgarity | vulgate
+r_4ff6a49fe0834e4c,vuln,vuln,wound,word_base,English heraldic vuln from Latin vulnerare wound,vuln,invulnerability | invulnerable | vulnerability | vulnerable
+r_927e94e025faf6e6,vulner,vulner,wound,historical_stem,Latin,vulner-,vulnerable
+r_26dc3efde5cbda72,vuls,vuls,"pluck, tear",root,Latin,vuls,convulse | convulsion | revulsion
+r_b12d9021918aa26a,vulvo,vulvo-,vulva,combining_form,Latin,Wiktionary English prefix: vulvo-,vulvovaginitis
+r_b9986a84edf77080,wad,wad,"go, wade",historical_stem,Old English,wad,waddle | wade | wadeable | wader | wading
+r_dc6c9a69b8493bc0,wag,wag,move back and forth,word_base,English wag from Old English wagian; related Germanic movement family,wag,wag | wagging | waggle
+r_e55e8453a20e3f42,wait,wait,to remain in expectation; attend or serve,root,English via Old North French waitier,wait,await | awaited | awaiting | waiter | waiting | waitress | waitstaff | wait
+r_8731bd81e1ec4864,wak,wak,awake; watch; become or remain awake,historical_form,"Middle English and Scots wak, historical form of wake",wak,awake | awaken | awakened | awakening | reawaken | reawakening | wake | wakeful | wakefulness | waken
+r_0a272168fb2391d2,walk,walk,to move on foot,root,"English, from Old English wealcan and wealcian",walk,walkable | walker | walking | walk | crosswalk
+r_0904c0253ff93894,wall,wall,an enclosing structure; to enclose with a wall,root,"English, from Old English weall, Latin vallum",wall,walled | wall
+r_96e7a04883904781,wan,wan-,bad; un-; lacking (historical or dialectal prefix),prefix,"Old English wan-, lacking or deficient",wiktionary_sense: wan-,wanhope
+r_332f6e37782571c2,want,want,"lack; desire, need",root,"English, from Old Norse",want,unwanted | want | wanted | wanting
+r_21ef0f65960c78f1,war,war,"aware, wary, watchful",historical_form,Middle English and Scots,war,aware | awareness | unaware | unawareness | unawares
+r_b20261126_b_war_network,war,war-,locating and accessing network resources,prefix,"war dialing, from the film WarGames",pending_f609addd69eb81d22128,warwalking
+r_c707c1dad0d3893e,war,war,"war, armed conflict",root,English via Old French and Germanic,war,warlike
+r_6934c0fec9e6632a,ward,ward,"guard, watch, protect",root,Old English and Germanic,ward,award | awarding | reward | rewarding | steward | stewardess | stewardship | unrewarded | unrewarding | ward | warden | warder
+r_ba12bfe0b0185d87,warm,warm,moderately hot; make warm,word_base,Old English wearm,warm,heartwarming | housewarming | lukewarm | warm | warmed | warmer | warming | warmly | warmth
+r_83a4382ec42c1120,warn,warn,give notice of danger; caution,root,"English, from Old English warnian",warn,forewarn | forewarning | warning | warningly | warn
+r_fe53124dbcf438d6,warp,warp,"bend, twist, distort",root,"English, from Old English weorpan to throw",warp,warped | warping | warp
+r_48e786955514b9cf,wash,wash,cleanse with water or liquid,root,"English, from Old English wascan",wash,brainwash | brainwashed | brainwashing | unwashed | washable | washed | washer | washing | wash
+r_a6153ad834d9ea53,wast,wast,"waste, desolation, squander",historical_form,"Middle English, Anglo-Norman",wast,wastage | waste | wastebasket | wasted | wasteful | wastefully | wastefulness | wasteland | wastepaper | waster | wastewater | wasting
+r_e591eb983cb5ee21,waste,waste,"waste, squander; refuse; desolate",root,Middle English via French,waste,waste | wasted | wasteful | wastefulness | wastefully | wasteland | waster | wastewater
+r_fe137a0416d292fd,watch,watch,observe attentively; remain vigilant,root,"English, from Old English wæccan",watch,watchfully | watchfulness | watching | unwatchable | unwatched | watch | watchable | watched | watcher | watchful
+r_e39cee8450060e83,water,water,water; supply or treat with water,root,"English, from Old English wæter",water,waterborne | watercress | watered | waterless | waterlogged | waterproof | waterproofed | watertight | waterworn | watery | dewater | dewatered | dewatering | water | watering | waterproofing | waterproofness | underwater
+r_b044dcbfe517b0fe,wave,wave,an undulating ridge or moving swell,root,"English, from Old English wagian via Middle English waw, influenced by verb wave",wave,wave | wavelet | microwave
+r_3ed196775144c297,waver,waver,"to waver, fluctuate, be indecisive",root,"Middle English, Germanic",waver,unwavering | unwaveringly | waver
+r_f98d3ebcacb66816,wax,wax,wax; material like beeswax; coat with wax,root,Old English,wax,waxy | waxing | waxed | wax | waxen
+r_704a9553cc09f25d,way,way,"way, route, passage; manner",root,Old English,way,always | away | doorway | driveway | fairway | freeway | gateway | getaway | halfway | hallway | highway | pathway | railway | roadway | runaway | runway | sideways | subway | underway | walkway | waterway | way | leastways | midway | sideway
+r_c0daf716b1ed5873,weak,weak,lacking strength; make or become less strong,word_base,"Middle English, from Old Norse veikr",weak,weak | weaken | weakening | weakly | weakness
+r_eefd98c998cc841a,wealth,wealth,abundance of possessions,root,"Middle English welthe, from wele (weal), by analogy with health; Century Dictionary also analyzes well + -th",wealth,wealthy
+r_c928176571456b08,weapon,weapon,instrument used in fighting or defense,word_base,Old English wæpen,weapon,weapon | weaponization | weaponize | weaponized | weaponless | weaponry
+r_72e22f4ae70e9955,wear,wear,have clothing on; consume or deteriorate through use,word_base,Old English werian clothe,wear,wear | wearable | wearer | wearing
+r_5444380b6f3816b6,weary,weary,tired; make tired,root,"English, from Old English wērig, wērigian",weary,wearying | wearily | weariness | wearisome
+r_afffc6797c270bfc,weather,weather,atmospheric conditions; expose to the elements,root,"English, from Old English weder",weather,weathered | weatherman | weatherproof | weatherworn | weather
+r_412c69829990f4a2,weave,weave,interlace threads; interlace or combine,root,"English, from Old English wefan",weave,interweave | interweaving | weaver | weaving | interwove | interwoven | wove | woven
+r_c7a96bf855ffa462,web,web,woven network; interconnected system; World Wide Web,root,"English, from Old English webb",web,cobweb | cobwebbed | cobwebby | webcam | webcast | weblog | webmaster | webpage | website | web
+r_0ffa697beffb94ac,wed,wed,marry; pledge,root,Old English,wed,unwed | wed | wedded | wedding | wedlock
+r_00760c28b5bb0b0f,weed,weed,wild or unwanted plant; remove weeds,root,Old English,weed,seaweed | weed | weeding | weedless | weedy
+r_89165b5e2094e94e,week,week,a period of seven days,root,Old English,week,biweekly | midweek | week | weekend | weekender | weekly | weeknight | semiweekly
+r_af75538b04ef5618,weep,weep,"cry, shed tears; mourn",root,Old English,weep,weep | weeper | weeping | weepy | wept
+r_b4e99c18cbc174fc,weigh,weigh,measure or have weight; consider,root,Old English,weigh,overweight | unweighted | weigh | weighable | weighbridge | weigher | weighing | weight | weighted | weighting | weightless | weighty | weightlessness | underweight
+r_03868bf978ab8f1f,weight,weight,heaviness; measure of heaviness; make heavier,word_base,"Old English wiht, gewiht",weight,overweight | underweight
+r_fb16f10c92de7827,weird,weird,"fate, destiny; uncanny, strange",word_base,Old English wyrd; adjective transmitted through Scots,weird,weird | weirdly | weirdness | weirdo
+r_c0246178a324fe01,well,well,"in a good, appropriate, or satisfactory manner; healthy or satisfactory",root,Old English,well,wellness | unwell | well
+r_974aa2166e148d21,well-,well-,"well, good, appropriate",prefix,English (from Old English wel),well-,wellborn
+r_c40772999c8aa4bd,were,were-,human who changes into the specified animal,prefix,"English, reanalysis of Old English werewolf",Wiktionary English prefix: were-,werebear
+r_133e2260781793b9,west,west,west; toward or situated in the west,root,Old English,west,midwest | midwestern | northwestern | southwest | southwestern | west | western | northwest
+r_4ddb33ae881b6c61,west-,west-,west; toward or situated in the west,prefix,English compound-initial form of Old English west,west-,westbound | westerly | westmost
+r_a847fa57bd48f5d0,wet,wet,covered or saturated with water; make wet,word_base,Old English wæt,wet,wet | wetly | wetness | wetted | wetting
+r_87084db91040528a,wheel,wheel,wheel; move on or as if on wheels,word_base,"Old English hweol, hweogol",wheel,wheel | wheeled | wheeling
+r_7804eae712e93a8e,where,where,in or to what place; at or in which situation,word_base,Old English hwær,where,anywhere | elsewhere | everywhere | nowhere | somewhere | where | whereas | wherever
+r_1c00494f75fd0584,where-,where-,"which, what, or whom in compounds with prepositions",prefix,"Old English hwær, where",kaikki-prefix-00680-sense-01,whereof
+r_6d220fd40763bfc9,whisper,whisper,speak very softly; a softly spoken utterance,root,"English, from Old English hwisprian",whisper,whispered | whisperer | whispering | whispery
+r_77c0f598649a7802,whistle,whistle,make a high clear sound by blowing; a device making that sound,root,"English, Old English hwistlian and hwistle",whistle,whistler | whistling
+r_cad5915176b1a076,white,white,white in color; make or become white,root,"English, Old English hwīt",white,whitely | whiten | whitened | whitener | whiteness | whitening | whitewashed | white
+r_886661a269fd899c,whol,whol,"entire, whole; sound, healthy",historical_form,Middle English,whol,wholeness | wholesome | wholesomeness
+r_794f8f24997d1232,whole,whole,"complete, entire; historically sound or healthy",root,"English, Old English hāl",whole,unwholesome
+r_c6969caa040cd8de,wid,wid,"wide, broad, extensive",historical_form,Old and Middle English,wid,wide | widely | widen | widened | widening
+r_e9f2cae0373578b9,wide,wide,"wide, broad, extensive",root,Old English,wide,wideband
+r_75c47f2ba1684772,wife,wife,woman; married woman; woman in charge of household,root,Old English,wife,alewife | fishwife | housewife | midwife | wife | wifely | wifelike
+r_36a50e5bc36bc2b6,wig,wig,to move or rock from side to side,historical_stem,Middle Low German / Middle Dutch wiggen,wig,wiggle | wiggler | wiggling | wiggly
+r_286564ec746e0801,wiggle,wiggle,move with short quick motions from side to side,word_base,"Middle English wigelen, possibly from Middle Dutch and Low German",wiggle,wiggle | wiggler | wiggling | wiggly
+r_783fce083ec7b15b,wil,wil,"desire, wish, determination, will",historical_form,Middle English spelling of will,wil,unwilling | unwillingly | unwillingness | will | willful | willfully | willfulness | willing | willingly | willingness
+r_ca1c21a9762b17a4,wild,wild,undomesticated; uncultivated; uncontrolled,word_base,Old English wilde,wild,wild | wildcat | wildcatter | wilderness | wildly | wildness
+r_b0e1099c6bae5d3d,will,will,volition,root,"English will noun, Old English willa desire; related to the verb of volition",will,willful
+r_6e921dbb81a5496c,willow,willow,willow tree,word_base,Old English welig,willow,willow | willowy
+r_dfccaa5b9dfd974e,win,win,"gain, earn, succeed or be victorious",root,"English, Old English winnan and gewinnan",win,breadwinner | unwinnable | winnable | winner | winning | winningly | winnings | win
+r_26498894470c8d87,wind,wind,moving air; breath,root,"English, Old English wind, Proto-Germanic *winda-",wind,windblown | windless | window | windowed | windowless | windowpane | windowsill | windswept | windward | windy | winded
+r_909803b25e140192,wind,wind,"turn, twist, coil or move in a curving path",root,"English, Old English windan, Proto-Germanic *windan",wind,rewind | unwind | unwinding | winder | winding | winded
+r_a29dd46f35bc092a,wing,wing,"wing, part or appendage used in flight; lateral part",root,Middle English from Old Norse,wing,wing | winged | winger | wingspan | wingtip | wingless
+r_87b14007b6af6ff8,wink,wink,close and open the eye; blink,root,Old English,wink,eyewink | eyewinker | wink | winker | winking
+r_94ce784f43ce2707,winter,winter,"winter, the coldest season",root,Old English,winter,midwinter | overwinter | overwintering | winter | wintering | wintery | wintry
+r_f14c9d7f8f6d26ae,wire,wire,"wire, a drawn metal strand; connect or equip with wire",root,Old English,wire,rewire | unwired | wire | wired | wireless | wiring
+r_9c5b17453ac47eb2,wis,wis,"wise, prudent; having sound judgment",historical_form,Old and Middle English,wis,unwise | unwisely | wisdom | wise | wisely
+r_c4197af5f91933ac,wish,wish,desire or hope for; a desire or hope,word_base,Old English wyscan,wish,wish | wishful | wishfully | wishing
+r_3f5cbe2cb7a4a132,wit,wit,"knowledge, understanding; know or be aware",word_base,Old English wit and witan,wit,eyewitness | unwitting | unwittingly | wit | witless | witness | witnessing | wittily | witting | wittingly | witty
+r_801ba01cb4067cfc,witch,witch,a practitioner of witchcraft; to bewitch,root,"English, from Old English wicce and wicca",witch,witchcraft | witchery | witching | witchman | witchwoman | witchy | bewitch | bewitched | bewitchery | bewitching | bewitchingly | bewitchment | witch
+r_43d2e5cd364e0bae,with-,with-,"back, away; against, in opposition",prefix,Old English wiþ-,with-,withdraw | withhold | within | without | withstand
+r_a763ebcfd1d89b33,wither,wither-,against; in the opposite direction (historical or dialectal prefix),prefix,"Old English wither, against",wiktionary_sense: wither-,withershins
+r_383b9e53a73a6083,wolframo,wolframo-,wolfram; tungsten,combining_form,International Scientific Vocabulary,Merriam-Webster: wolframo-,wolframophosphate
+r_c058add5a70c406e,woman,woman,adult female person,root,"English, from Old English wīfmann",woman,saleswoman | horsewoman | superwoman | Scotswoman
+r_c632cea40a2e3fff,wonder,wonder,amazement; to be astonished or curious,root,"English, Old English wundor and wundrian",wonder,wonderful | wonderfully | wonderfulness | wondering | wonderingly | wonderment | wonder
+r_a46a25425d1f44a4,wood,wood,material of trees; a wooded area,root,"English, Old English wudu",wood,woodcarver | woodcarving | woodcut | woodcutter | wooded | wood
+r_6540e72eb7759e10,wool,wool,"wool, soft hair of sheep and similar animals",root,Old English,wool,wool | woolen | woolens | woolgathering | woollen | woolly | wooly
+r_bb03139b521a4c4b,word,word,"word; speech, expression",root,Old English,word,word | wordless | wordlessly | wordy | crossword | foreword
+r_f7cb4ccf2990c578,work,work,perform labor or activity; operate; an effort or product,root,"English, Old English weorc / wyrcan",work,workable | workday | worked | worker | working | workman | workmanlike | works | workweek | network | networker | networking | overwork | overworked | rework | reworked | reworking | unworkable | unworked | work | workability | busywork | classwork | coursework
+r_9915ab4f3b52c314,world,world,"the world, human life or earthly existence; a realm",root,"English, Old English woruld",world,netherworld | worldly | worldwide | world
+r_4a705cfef277d6f4,worm,worm,a worm or worm-like invertebrate; to move like a worm,root,"English, Old English wyrm",worm,bellyworm | fireworm | wormhole | wormless | worm
+r_2826ebd2a6f91a8b,worry,worry,"worry, feel anxiety or cause distress",root,Old English,worry,worry | worrying | worryingly | unworried | worried | worrier | worrisome
+r_1a57f6fe44e3f5e0,worth,worth,"worth, value, merit",root,Old English,worth,unworthiness | unworthy | worth | worthiness | worthless | worthlessness | worthwhile | worthy | worthlessly
+r_c42289c5b82f6879,worthy,worthy,having worth or merit; deserving,word_base,Middle English worthi from worth,worthy,unworthy
+r_0ab827eba6cdb275,wound,wound,injury to tissue; injure physically or emotionally,word_base,Old English wund,wound,wound | wounded | wounding
+r_b3c7cfa2fc86eb88,wrap,wrap,cover or enclose by folding material around,word_base,Middle English wrappen,wrap,unwrap | unwrapped | wrap | wrapped | wrapper | wrapping
+r_72acf49c5ae751d0,wreck,wreck,destroy or seriously damage; a wreck or ruined thing,root,"English, via Anglo-French from Germanic source",wreck,wrecking | wrecky | wreck | wreckage | wrecked | wrecker | wreckfish | wreckful
+r_33063f4510a6a8af,wrest,wrest,"twist, pull or force away",root,"English, Old English wrǣstan",wrest,wrestle | wrestler | wrestling | wrest
+r_220162e637d83671,writ,writ,"scratch, carve, inscribe; write",historical_stem,"Germanic reconstructed *writ-, Old English wrītan",writ,rewritable | rewrite | rewriting | underwrite | underwriter | underwriting | unwritten | write | writer | writerly | writing | written
+r_90b14c128fafccfd,write,write,form letters; compose,root,"English write, from Old English writan, originally scratch or inscribe",write,rewrite
+r_2bef7b5982c863cb,wrong,wrong,"unjust, incorrect; injure or act unjustly",root,"English, from Old Norse rangr / Old English wrang",wrong,wrongdoer | wrongdoing | wronged | wrongful | wrongfully | wrongfulness | wrong
+r_fbfe902894dc16e7,xanth,xanth,yellow,root,Greek,"xanth, xantho",axanthism | xanthein | xanthelasma | xanthic | xanthine | xanthochromia | xanthochromism | xanthogenic | xanthoma | xanthomatosis | xanthophore | xanthophyll | xanthopsia | xanthosis | xanthous | xanthophobia | Xanthoidea | Xanthium
+r_0e2e0fd03f9e9cb5,xantho,xantho,yellow,root,Greek,"xanth, xantho",xanthochromia | xanthochromism | xanthoma | xanthophore | xanthophyll | xanthopterin | xanthosis | xanthous | xanthophobia | Xanthoidea
+r_b20261126_b_xantho_acid,xantho,xantho-,xanthic acid or its derivatives,combining_form,"xanthic acid, named for yellow salts",pending_90d411d860fe462a6b37,xanthogenate
+r_4ac5d8274ebbc4c2,xe,xe-,"scrape, shave",historical_form,Ancient Greek,xe,arthroxesis
+r_182fd48e7eb8e0d6,xen,xen,foreign,root,Greek,"xen, xeno",axenic | xenia | xenic | xenobiotic | xenoblast | xenogamy | xenograft | xenolith | xenon | xenophobia | xenology | Xenarthra
+r_b20261126_c_xen_xenon,xen-,xen-,xenon (chemical nomenclature),combining_form,xenon,pending_b6d1a6df9959c86dd112,xenic acid
+r_8b8e7150d0b66c78,xenna,xenna-,informal former prefix for 10^27,prefix,x plus Greek ennea,wiktionary_sense: xenna-,xennabyte
+r_3f06cee2d6b9301c,xenno,xenno-,informal former prefix for 10^-27,prefix,x plus Greek ennea,wiktionary_sense: xenno-,xennometer
+r_100cd0e8cfa96182,xeno,xeno,foreign,root,Greek,"xen, xeno",xenobiotic | xenoblast | xenogamy | xenograft | xenolith | xenology | xenon | xenophobia
+r_rem20261125_b_xeno_extraterrestrial,xeno-,xeno-,of extraterrestrial origin,prefix,"Greek xenos, stranger or foreign",xeno-,xenoarchaeology
+r_rem20261125_b_xeno_species,xeno-,xeno-,from a donor of another species,prefix,"Greek xenos, stranger or foreign",xeno-,xenograft
+r_b62ddcd99d88dd1a,xer,xer,dry,root,Greek,"xer, xero, xeri",phylloxera | xerasia | xeroderma | xerography | xeromorph | xerophagy | xerophile | xerophilous | xerophthalmia | xerophyte | xerosis | xerox | xerochilia
+r_30a30ee641c55cb1,xeri,xeri,dry,root,Greek,"xer, xero, xeri",xeriscape
+r_4ad8c016c5478444,xero,xero,dry,root,Greek,"xer, xero, xeri",xerochilia | xeroderma | xerography | xeromorph | xerophagy | xerophile | xerophilous | xerophthalmia | xerophyte | xerox | xerosis
+r_0ebe565fc405d383,xiph,xiph,"sword, sword-shaped",root,Greek,xiph-,xiphisternum | xiphoid | xiphopagus | xiphophyllous
+r_917f777348590723,xiphi,xiphi-,swordlike; sword-shaped,combining_form,New Latin from Greek,Merriam-Webster combining forms: xiphi-,xiphiplastron
+r_43db7282e95a6249,xipho,xipho-,"sword, sword-shaped",root,Greek,xiph-,xiphoid | xiphopagus | xiphophyllous
+r_b20261126_b_xipho_process,xipho,xipho-,xiphoid process,combining_form,Greek xiphos sword; xiphoid process,pending_7dc2502568a49c504aec,xiphocostal
+r_f35f7ae03eb89381,xyl,xyl-,wood,root,Greek xylon,xyl,metaxylem | protoxylem | xylem | xylene | xylitol | xylocarp | xyloid | xylophagous | xylophobia | xylophone | xylosma | xylostroma | Xylocarpus
+r_376f08635860d178,xylo,xylo-,wood,root,Greek,xyl-,xylocarp | xylophagous | xylophobia | xylophone | xylostroma | xyloid | Xylocarpus
+r_39903d397bdad141,xyro,xyro-,razor,combining_form,Greek xyron,kaikki-prefix-02069-sense-01,xyrospasm
+r_67aa7a636fdfb2c2,y,-y,forming diminutives or familiar names,suffix,Scots and Middle English,kaikki-suffix-00035-sense-01,granny | Andy | baldy | telly | preppy
+r_5494780c72b6352f,yard,yard,enclosed ground; yard,root,Old English geard,yard,graveyard
+r_fee810d82bdd655e,yard,yard,unit of length; measuring rod,root,"Old English gerd, gierd",yard,yardstick
+r_693b2daafa77f2dd,yawn,yawn,open the mouth involuntarily; gape,root,Old English geonian,yawn,yawned | yawnful | yawning | yawningly | yawn
+r_64f6906dedb04c2b,year,year,year; period of twelve months,root,Old English gear,year,yearling | year | yearlong
+r_8bcdeb2a41703465,yel,yel,"yell, cry out loudly",historical_form,Middle English,yel,yell | yelling
+r_875bb8d4f0176edb,yellow,yellow,yellow color; having or becoming yellow,root,Old English,yellow,yellow | yellowed | yellowing | yellowish | yellowness
+r_66ec9bc5132e6926,yester,yester-,yesterday,root,Old English,yester-,yesterday | yesteryear
+r_b20261126_a_yester_former,yester-,yester-,former; earlier; previous time,prefix,back-formation from yesterday,pending_a3319f8568ce03362036,yesteryear
+r_4f1dc0efcbaeb640,yield,yield,produce or give; surrender or give way,word_base,Old English gieldan,yield,unyielding | yield | yielder | yielding
+r_d9577fed8915f221,yobi,yobi-,2 to the 80th power,prefix,International Electrotechnical Commission binary prefix,Wiktionary English prefix: yobi-,yobibyte
+r_59102f64287dde95,yocto,yocto-,10^-24,prefix,International System prefix,Merriam-Webster combining forms: yocto-,yoctosecond
+r_9fd79a8c01c1b54c,yotta,yotta-,10^24,prefix,International System prefix,Merriam-Webster combining forms: yotta-,yottabyte
+r_15133745bb915771,young,young,not old; early in life,word_base,Old English geong,young,young | youngish | youngster
+r_a8d6eadb6685dde8,yttro,yttro-,containing yttrium,combining_form,yttrium plus -o-,wiktionary_sense: yttro-,yttrofluorite
+r_c08b40053ea60299,ze,ze,boil,root,"Greek zein, zeō to boil",ze,eczema | eczematous
+r_fb3ccf8f6990cafe,zeal,zeal,"fervor, enthusiasm",root,Greek zēlos via Latin zēlus,zeal,overzeal | overzealous | unzealous | zealless | zealot | zealotic | zealotry | zealous | zealously | zealousness | zeal
+r_a719e05c8590655b,zebi,zebi-,multiply by 2 to the 70th power,prefix,binary prefix from zetta,Wiktionary English prefix: zebi-,zebibyte
+r_57953743f44f0054,zel,zel-,"jealousy, zeal",historical_stem,Greek zēlos via Latin zēlus,zel-,zeal | zealot | zealous | jealous | jealousy
+r_77af55b36048893e,zeno,zeno-,Jupiter,combining_form,"Greek Zeus, Zeno-",Wiktionary English prefix: zeno-,zenocentric
+r_ba0996b09072475b,zepto,zepto-,one sextillionth; 10^-21,prefix,International System of Units prefix,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page61-line08645",zeptosecond
+r_e8506226defb416c,zete,zete-,"seek, inquire",root,Greek ζητε-/ζητη- of ζητέω,zete,zetetic
+r_e94a89642553be0c,zetta,zetta-,10^21,prefix,International System prefix,Merriam-Webster combining forms: zetta-,zettabyte
+r_3f40b48d7176ef49,zinco,zinco-,zinc,combining_form,International Scientific Vocabulary,Merriam-Webster combining forms: zinco-,zincolysis | zincotype
+r_37b9f9fe746b1b62,zirco,zirco-,zirconium,combining_form,zirconium,wiktionary_sense: zirco-,zircofluoride
+r_f27643cc61f7bc22,zo,zo,"animal, life",root,Greek,"zo, zoo",anthozoan | anthrozoology | archeozoic | azoic | cenozoic | cryptozoology | ectozoon | entozoon | epizoon | epizootic | holozoic | hydrozoan | hylozoism | mesozoic | metazoa | paleozoic | proterozoic | protozoa | protozoan | saprozoic | spermatozoon | zoanthropy | zodiac | zoo | zoogeography | zoography | zooid | zoologic | zoology | zoomorphic | zoomorphism | zoon | zoonosis | zoophagous | zoophyte | zooplankton | zoospore | zooxanthella | eumetazoa | zoic | zoochore | zoogamete | zoophagy | zoopoetics | zootoxin | zoöid
+r_a5a932634422c99a,zon,zon-,"belt, girdle; zone",root,Greek,zon,phylozone | zonal | zone | zonohedron | zonotope
+r_bf0bd5a6cd42bd03,zono,zono-,zone; zonal,prefix,Greek zōnē,zono-,zonoplacental
+r_b20261126_a_zono_girdle,zono-,zono-,girdle; belt,combining_form,Greek zone girdle,pending_959c264e9021ad2ceb90,zonoskeleton
+r_b524e547a7f3253d,zoo,zoo,"animal, life",root,Greek,"zo, zoo",anthrozoology | cryptozoology | epizootic | spermatozoon | zoo | zoochore | zoogamete | zoogeography | zoography | zooid | zoologic | zoology | zoomorphic | zoomorphism | zoonosis | zoophagous | zoophagy | zoophyte | zooplankton | zoospore | zootoxin | zooxanthella | zoon | zoopoetics | zoöid
+r_351a8f6132137dc9,zyg,zyg,"pair; yoke, join",root,Greek,"zyg, zygo",azygous | syzygy | zygospore | zygote | dizygotic | heterozygote | heterozygous | monozygotic | zygoma | zygomorphic | zygomorphism | zygomycosis | zygomycota | zygon | Zygoptera | zygantrum | zygapophysis
+r_41f5d40d2806cd58,zygo,zygo,"pair; yoke, join",root,Greek,"zyg, zygo",azygous | dizygotic | heterozygote | heterozygous | monozygotic | zygomorphic | zygospore | zygote | zygoma | zygomorphism | zygomycosis | zygomycota | zygon | Zygoptera | zygodactyl
+r_9c74e7f1969f6bea,zygomatico,zygomatico-,zygomatic bone and,combining_form,New Latin zygomaticus,Merriam-Webster combining forms: zygomatico-,zygomaticomaxillary
+r_8ebae42a9df83848,zym,zym-,"ferment, leaven; enzyme",root,Greek zymē,zym,alloenzyme | azyme | azymite | enzyme | lysozyme | microzyme | zymase | zyme | zymogen | zymology | zymolysis | zymosis | zymotic | zymurgy
+r_3a7362096770cb68,zyme,zyme,leaven; ferment,root,Greek,zyme,alloenzyme | azyme | enzyme | microzyme | zyme
+r_c897420ad5435e5f,zyme,-zyme,enzyme,suffix,Greek,zyme,lysozyme
+r_8b8a7fa35c98d948,zymo,zymo-,ferment,root,Greek,zym-,zymogen | zymology | zymolysis | zymosis | zymotic
+r_dcfb1c0a8aa13ccf,zytho,zytho-,beer,combining_form,"Greek zythos, beer",Independently reviewed source: zytho-,zythology

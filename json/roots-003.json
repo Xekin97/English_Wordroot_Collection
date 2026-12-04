@@ -1,709 +1,5 @@
 [
   {
-    "id": "r_876880165af65e4b",
-    "root": "alluvio",
-    "source_form": "alluvio-",
-    "meaning": "alluvial",
-    "class": "prefix",
-    "origin": "Latin alluvium",
-    "source_entry": "alluvio-",
-    "family_id": "g_876880165af65e4b",
-    "example": [
-      "alluvio-colluvial"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e02d801e4db92135",
-    "root": "ally",
-    "source_form": "ally",
-    "meaning": "join; associate",
-    "class": "root",
-    "origin": "English from Old French alier, Latin alligare",
-    "source_entry": "independent lexicographical correction",
-    "family_id": "g_455f331c1cee300b",
-    "example": [
-      "ally",
-      "rally",
-      "rallying",
-      "allied"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5436f9124b975184",
-    "root": "alpha",
-    "source_form": "alpha",
-    "meaning": "first Greek letter; first",
-    "class": "root",
-    "origin": "Greek alpha",
-    "source_entry": "alpha",
-    "family_id": "g_7d81d0cf0eb5403d",
-    "example": [
-      "alphabet",
-      "alphanumeric",
-      "alphabetic"
-    ],
-    "related_root_ids": [
-      "r_rem20261125_b_alpha_alphabet"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_rem20261125_b_alpha_alphabet",
-    "root": "alpha-",
-    "source_form": "alpha-",
-    "meaning": "related to an alphabet or alphabetic characters",
-    "class": "prefix",
-    "origin": "clipped from alphabet",
-    "source_entry": "alpha-",
-    "family_id": "g_7d81d0cf0eb5403d",
-    "example": [
-      "alphanumeric"
-    ],
-    "related_root_ids": [
-      "r_5436f9124b975184"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_65ea52b88f970290",
-    "root": "alphabet",
-    "source_form": "alphabet",
-    "meaning": "a set of letters in a customary order",
-    "class": "word_base",
-    "origin": "Greek via Latin",
-    "source_entry": "alphabet",
-    "family_id": "g_17befd5df5332969",
-    "example": [
-      "alphabetic",
-      "analphabetic",
-      "alphabetical",
-      "alphabetize",
-      "analphabet",
-      "alphabetically",
-      "alphabetized",
-      "panalphabetic",
-      "polyalphabetic",
-      "alphabet"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_69b7b1dd60f2284d",
-    "root": "alphit",
-    "source_form": "alphit",
-    "meaning": "barley meal",
-    "class": "root",
-    "origin": "Greek alphiton, alphitou",
-    "source_entry": "alphit",
-    "family_id": "g_92497e6fd5928476",
-    "example": [
-      "alphitomancy"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cf57218bc14a10c3",
-    "root": "alt",
-    "source_form": "alt",
-    "meaning": "high",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "altimeter",
-      "altimetry",
-      "altissimo",
-      "altitude",
-      "altitudinal",
-      "alto",
-      "altocumulus",
-      "altoist",
-      "altostratus",
-      "contralto",
-      "exalt",
-      "exaltation",
-      "exalted"
-    ],
-    "family_id": "g_a96f4ad86e5d9aff",
-    "related_root_ids": [
-      "r_aeb2cf1e1eb979b5",
-      "r_de5e11472e823bc0",
-      "r_rem20261125_b_alto_cloud"
-    ],
-    "source_entry": "alt, alti, alto",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261126_a_alt_alternative",
-    "root": "alt-",
-    "source_form": "alt-",
-    "meaning": "alternative; outside the mainstream",
-    "class": "prefix",
-    "origin": "shortening of alternative",
-    "source_entry": "pending_a223821b61717e38e514",
-    "family_id": "g_b20261126_a_alt_alternative",
-    "example": [
-      "alt-rock"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c9224ac4f50c4ff3",
-    "root": "alter",
-    "source_form": "alter",
-    "meaning": "other; change",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "alter",
-      "alter ego",
-      "alterant",
-      "alterative",
-      "altercate",
-      "altercation",
-      "alternate",
-      "alternation",
-      "alternative",
-      "alternator",
-      "subaltern",
-      "unalterable",
-      "unaltered",
-      "alteration",
-      "alterable",
-      "altered",
-      "alter-globalization"
-    ],
-    "family_id": "g_587c3f0b9e363ed2",
-    "related_root_ids": [
-      "r_2558975fbe66e7c1",
-      "r_a54a15cb80fcb11f"
-    ],
-    "source_entry": "alter, altern, altr",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_2558975fbe66e7c1",
-    "root": "altern",
-    "source_form": "altern",
-    "meaning": "other; change",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "alternate",
-      "alternation",
-      "alternative",
-      "alternator",
-      "subaltern",
-      "alternatively",
-      "alternating"
-    ],
-    "family_id": "g_587c3f0b9e363ed2",
-    "related_root_ids": [
-      "r_a54a15cb80fcb11f",
-      "r_c9224ac4f50c4ff3"
-    ],
-    "source_entry": "alter, altern, altr",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_de5e11472e823bc0",
-    "root": "alti",
-    "source_form": "alti",
-    "meaning": "high",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "altimeter",
-      "altitude",
-      "altissimo"
-    ],
-    "family_id": "g_a96f4ad86e5d9aff",
-    "related_root_ids": [
-      "r_aeb2cf1e1eb979b5",
-      "r_cf57218bc14a10c3",
-      "r_rem20261125_b_alto_cloud"
-    ],
-    "source_entry": "alt, alti, alto",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_aeb2cf1e1eb979b5",
-    "root": "alto",
-    "source_form": "alto",
-    "meaning": "high",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "alto",
-      "altocumulus",
-      "altoist",
-      "altostratus"
-    ],
-    "family_id": "g_a96f4ad86e5d9aff",
-    "related_root_ids": [
-      "r_cf57218bc14a10c3",
-      "r_de5e11472e823bc0",
-      "r_rem20261125_b_alto_cloud"
-    ],
-    "source_entry": "alt, alti, alto",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_rem20261125_b_alto_cloud",
-    "root": "alto-",
-    "source_form": "alto-",
-    "meaning": "relating to middle-level clouds",
-    "class": "prefix",
-    "origin": "Latin altus high",
-    "source_entry": "alto-",
-    "family_id": "g_a96f4ad86e5d9aff",
-    "example": [
-      "altocumulus"
-    ],
-    "related_root_ids": [
-      "r_aeb2cf1e1eb979b5",
-      "r_cf57218bc14a10c3",
-      "r_de5e11472e823bc0"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a54a15cb80fcb11f",
-    "root": "altr",
-    "source_form": "altr",
-    "meaning": "other; change",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "altruism",
-      "altruistic"
-    ],
-    "family_id": "g_587c3f0b9e363ed2",
-    "related_root_ids": [
-      "r_2558975fbe66e7c1",
-      "r_c9224ac4f50c4ff3"
-    ],
-    "source_entry": "alter, altern, altr",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4824d1970946c34c",
-    "root": "alum",
-    "source_form": "alum",
-    "meaning": "alum, a class of hydrated double sulfate salts",
-    "class": "root",
-    "origin": "Latin alumen via French",
-    "source_entry": "alum",
-    "family_id": "g_b89e8bcc3dc9332d",
-    "example": [
-      "aluminous",
-      "aluminite",
-      "alumina",
-      "alum"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_198cea134156da7b",
-    "root": "alumin",
-    "source_form": "alumin-",
-    "meaning": "aluminum",
-    "class": "combining_form",
-    "origin": "English aluminum",
-    "source_entry": "merriam_webster_source_entry: alumin-",
-    "family_id": "g_1c62f344ee274db6",
-    "example": [
-      "aluminography"
-    ],
-    "related_root_ids": [
-      "r_1c62f344ee274db6",
-      "r_pending20261126_b_alumin_alum"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_alumin_alum",
-    "root": "alumin",
-    "source_form": "alumin-",
-    "meaning": "alum",
-    "class": "combining_form",
-    "origin": "Latin alumen, alumin-",
-    "source_entry": "alumin-",
-    "family_id": "g_1c62f344ee274db6",
-    "example": [
-      "aluminiferous",
-      "aluminiform"
-    ],
-    "related_root_ids": [
-      "r_198cea134156da7b",
-      "r_1c62f344ee274db6"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1c62f344ee274db6",
-    "root": "alumino",
-    "source_form": "alumino-",
-    "meaning": "aluminum",
-    "class": "combining_form",
-    "origin": "Latin alumen alum",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00324",
-    "family_id": "g_1c62f344ee274db6",
-    "example": [
-      "aluminosilicate"
-    ],
-    "related_root_ids": [
-      "r_198cea134156da7b",
-      "r_pending20261126_b_alumin_alum"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_73814126a70850ba",
-    "root": "alveol",
-    "source_form": "alveol-",
-    "meaning": "alveolus (anatomy and dentistry)",
-    "class": "combining_form",
-    "origin": "Latin alveolus",
-    "source_entry": "mw-page05-line00327",
-    "family_id": "g_73814126a70850ba",
-    "example": [
-      "alveolectomy"
-    ],
-    "related_root_ids": [
-      "r_77aa1b8626d9ec6f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_77aa1b8626d9ec6f",
-    "root": "alveolo",
-    "source_form": "alveolo-",
-    "meaning": "alveolus; alveolar (dentistry)",
-    "class": "combining_form",
-    "origin": "Latin alveolus",
-    "source_entry": "en-alveolo--en-prefix-nnpPrdlY",
-    "family_id": "g_73814126a70850ba",
-    "example": [
-      "alveoloplasty"
-    ],
-    "related_root_ids": [
-      "r_73814126a70850ba"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_176ad00551c2605d",
-    "root": "am",
-    "source_form": "am-",
-    "meaning": "both, on both sides, around",
-    "class": "prefix",
-    "origin": "Latin",
-    "source_entry": "ambi-, am-, amb-, ambo-, an-",
-    "family_id": "g_f53a6b39ba18f86a",
-    "example": [
-      "ambidexterity",
-      "ambient",
-      "ambiguous",
-      "ambit",
-      "ambition",
-      "ambivalent",
-      "amputation"
-    ],
-    "related_root_ids": [
-      "r_11c0c2c1ebd35777",
-      "r_1536653f99aeae6f",
-      "r_3392d54c47d4d96c",
-      "r_4b599cfadf8afba2",
-      "r_b94bb2d62f2d9511"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_2ed4886efd7c64c3",
-    "root": "am",
-    "source_form": "am",
-    "meaning": "love, friendship",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amateur",
-      "amateurish",
-      "amateurism",
-      "amatory",
-      "amiable",
-      "amicable",
-      "amity",
-      "amorist",
-      "amorous",
-      "amour",
-      "enamor",
-      "enamored",
-      "enamour",
-      "paramour"
-    ],
-    "family_id": "g_b8bc76ecaa4934a8",
-    "related_root_ids": [
-      "r_018b1e85798df1b1",
-      "r_3b99d809f0a090a7",
-      "r_56f8d6bd25e53776",
-      "r_ef0bc7d75a5703b5",
-      "r_f410f421ea236a8e"
-    ],
-    "source_entry": "am, ama, amor",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ef0bc7d75a5703b5",
-    "root": "ama",
-    "source_form": "ama",
-    "meaning": "love, friendship",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amateur",
-      "amateurish",
-      "amatory"
-    ],
-    "family_id": "g_b8bc76ecaa4934a8",
-    "related_root_ids": [
-      "r_018b1e85798df1b1",
-      "r_2ed4886efd7c64c3",
-      "r_3b99d809f0a090a7",
-      "r_56f8d6bd25e53776",
-      "r_f410f421ea236a8e"
-    ],
-    "source_entry": "am, ama, amor",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_018b1e85798df1b1",
-    "root": "amat",
-    "source_form": "amat",
-    "meaning": "love",
-    "class": "root",
-    "origin": "Latin amare, amatus past-participle stem",
-    "source_entry": "amat",
-    "family_id": "g_b8bc76ecaa4934a8",
-    "example": [
-      "amatory",
-      "amateur"
-    ],
-    "related_root_ids": [
-      "r_2ed4886efd7c64c3",
-      "r_3b99d809f0a090a7",
-      "r_56f8d6bd25e53776",
-      "r_ef0bc7d75a5703b5",
-      "r_f410f421ea236a8e"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1536653f99aeae6f",
-    "root": "amb",
-    "source_form": "amb-",
-    "meaning": "both, on both sides, around",
-    "class": "prefix",
-    "origin": "Latin",
-    "source_entry": "ambi-, am-, amb-, ambo-, an-",
-    "family_id": "g_f53a6b39ba18f86a",
-    "example": [
-      "ambition",
-      "ambivalent",
-      "ambidexterity",
-      "ambiguous"
-    ],
-    "related_root_ids": [
-      "r_11c0c2c1ebd35777",
-      "r_176ad00551c2605d",
-      "r_3392d54c47d4d96c",
-      "r_4b599cfadf8afba2",
-      "r_b94bb2d62f2d9511"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_11c0c2c1ebd35777",
-    "root": "ambi",
-    "source_form": "ambi-",
-    "meaning": "around, surrounding",
-    "class": "prefix",
-    "origin": "Latin",
-    "source_entry": "ambi-",
-    "family_id": "g_f53a6b39ba18f86a",
-    "example": [
-      "ambience",
-      "ambiguity",
-      "ambiance",
-      "circumambient",
-      "ambient",
-      "ambition"
-    ],
-    "related_root_ids": [
-      "r_1536653f99aeae6f",
-      "r_176ad00551c2605d",
-      "r_3392d54c47d4d96c",
-      "r_4b599cfadf8afba2",
-      "r_b94bb2d62f2d9511"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "root": "ambi",
-    "source_form": "ambi-",
-    "meaning": "both, on both sides",
-    "class": "prefix",
-    "origin": "Latin",
-    "source_entry": "ambi-, am-, amb-, ambo-, an-",
-    "id": "r_3392d54c47d4d96c",
-    "family_id": "g_f53a6b39ba18f86a",
-    "example": [
-      "ambivalent",
-      "ambivalence",
-      "ambidextrous",
-      "ambidexterity",
-      "ambiguous",
-      "ambivert",
-      "ambitendency"
-    ],
-    "related_root_ids": [
-      "r_11c0c2c1ebd35777",
-      "r_1536653f99aeae6f",
-      "r_176ad00551c2605d",
-      "r_4b599cfadf8afba2",
-      "r_b94bb2d62f2d9511"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_60b37d0f4b136eeb",
-    "root": "ambl",
-    "source_form": "ambl",
-    "meaning": "walk",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amble",
-      "preamble",
-      "ambler"
-    ],
-    "family_id": "g_4092b04269726faf",
-    "related_root_ids": [
-      "r_7a05856742af2a0a"
-    ],
-    "source_entry": "amb, ambl, ambul",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e2a66073aec32a12",
-    "root": "ambly",
-    "source_form": "ambly-",
-    "meaning": "dull; dim",
-    "class": "combining_form",
-    "origin": "Greek amblys",
-    "source_entry": "kaikki-prefix-02436-sense-01",
-    "family_id": "g_e2a66073aec32a12",
-    "example": [
-      "amblyopia"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4b599cfadf8afba2",
-    "root": "ambo",
-    "source_form": "ambo-",
-    "meaning": "both",
-    "class": "prefix",
-    "origin": "Latin ambo",
-    "source_entry": "ambo-",
-    "family_id": "g_f53a6b39ba18f86a",
-    "example": [
-      "amboceptor"
-    ],
-    "related_root_ids": [
-      "r_11c0c2c1ebd35777",
-      "r_1536653f99aeae6f",
-      "r_176ad00551c2605d",
-      "r_3392d54c47d4d96c",
-      "r_b94bb2d62f2d9511"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7a05856742af2a0a",
-    "root": "ambul",
-    "source_form": "ambul",
-    "meaning": "walk",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "ambulance",
-      "ambulatory",
-      "funambulist",
-      "perambulate",
-      "perambulator",
-      "somnambulist",
-      "ambulant",
-      "ambulate",
-      "ambulation",
-      "circumambulate",
-      "circumambulation",
-      "preambulate"
-    ],
-    "family_id": "g_4092b04269726faf",
-    "related_root_ids": [
-      "r_60b37d0f4b136eeb"
-    ],
-    "source_entry": "amb, ambl, ambul",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_af27ec55043c8770",
-    "root": "ameb",
-    "source_form": "ameb-",
-    "meaning": "ameba; amoeba",
-    "class": "combining_form",
-    "origin": "Greek via ameba",
-    "source_entry": "wiktionary_sense: ameb-",
-    "family_id": "g_fc5bdfb1ae993a0f",
-    "example": [
-      "amebiasis"
-    ],
-    "related_root_ids": [
-      "r_10eb21298f52caca",
-      "r_8fc05c98294c142b",
-      "r_f1016153325fd2a1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f1016153325fd2a1",
-    "root": "amebo",
-    "source_form": "amebo-",
-    "meaning": "amoeba; amoeboid movement or form",
-    "class": "combining_form",
-    "origin": "Greek via ameba",
-    "source_entry": "wiktionary_sense: amebo-",
-    "family_id": "g_fc5bdfb1ae993a0f",
-    "example": [
-      "amebocyte"
-    ],
-    "related_root_ids": [
-      "r_10eb21298f52caca",
-      "r_8fc05c98294c142b",
-      "r_af27ec55043c8770"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_2417230e9594b5a0",
     "root": "amelo",
     "source_form": "amelo-",
@@ -745,46 +41,7 @@
     "example": [
       "Amerasian"
     ],
-    "related_root_ids": [
-      "r_83aa7c231aee99ae",
-      "r_9cc021d7b4f964ca"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9cc021d7b4f964ca",
-    "root": "Americo",
-    "source_form": "Americo-",
-    "meaning": "American; American and",
-    "class": "combining_form",
-    "origin": "America",
-    "source_entry": "Merriam-Webster combining forms: Americo-",
-    "family_id": "g_76dbbd7b5a4fde35",
-    "example": [
-      "Americo-Liberian"
-    ],
-    "related_root_ids": [
-      "r_76dbbd7b5a4fde35",
-      "r_83aa7c231aee99ae"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_83aa7c231aee99ae",
-    "root": "Amero",
-    "source_form": "Amero-",
-    "meaning": "American and",
-    "class": "combining_form",
-    "origin": "American",
-    "source_entry": "Merriam-Webster combining forms: Amero-",
-    "family_id": "g_76dbbd7b5a4fde35",
-    "example": [
-      "Amero-Liberian"
-    ],
-    "related_root_ids": [
-      "r_76dbbd7b5a4fde35",
-      "r_9cc021d7b4f964ca"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -1522,21 +779,6 @@
       "r_68d154a97acb00ee",
       "r_8184fa67567fba80"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5b6884302955f69d",
-    "root": "anatomico",
-    "source_form": "anatomico-",
-    "meaning": "anatomical and",
-    "class": "combining_form",
-    "origin": "anatomical",
-    "source_entry": "Merriam-Webster combining forms: anatomico-",
-    "family_id": "g_5b6884302955f69d",
-    "example": [
-      "anatomico-physiological"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -3730,21 +2972,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_44e4a1bb736c82e9",
-    "root": "Arabo",
-    "source_form": "Arabo-",
-    "meaning": "Arab; Arabic",
-    "class": "combining_form",
-    "origin": "Arab plus connecting vowel",
-    "source_entry": "wiktionary_sense: Arabo-",
-    "family_id": "g_44e4a1bb736c82e9",
-    "example": [
-      "Arabo-Islamic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_bccab72b6dcda519",
     "root": "arachn",
     "source_form": "-arachn-",
@@ -3803,51 +3030,6 @@
       "r_8f779debe0ab77b6",
       "r_bccab72b6dcda519"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_53da616cf4a1df19",
-    "root": "Aragono",
-    "source_form": "Aragono-",
-    "meaning": "Aragon; Aragonese",
-    "class": "combining_form",
-    "origin": "Aragon; Aragonese",
-    "source_entry": "kaikki-prefix-02105-sense-01",
-    "family_id": "g_53da616cf4a1df19",
-    "example": [
-      "Aragono-Catalan"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5c8e1209bedb6698",
-    "root": "Aralo",
-    "source_form": "Aralo-",
-    "meaning": "Aral Sea and (geographical compounds)",
-    "class": "combining_form",
-    "origin": "Aral Sea + -o-",
-    "source_entry": "en-Aralo--en-prefix-DHwQ~xYq",
-    "family_id": "g_5c8e1209bedb6698",
-    "example": [
-      "Aralo-Caspian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1afb6a4dbe8710c9",
-    "root": "Aramaeo",
-    "source_form": "Aramaeo-",
-    "meaning": "Aramaic; Aramaean",
-    "class": "combining_form",
-    "origin": "Aramaic",
-    "source_entry": "kaikki-prefix-02294-sense-01",
-    "family_id": "g_1afb6a4dbe8710c9",
-    "example": [
-      "Aramaeo-Iranian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -4034,21 +3216,6 @@
     "related_root_ids": [
       "r_2e57a64ec158c8aa"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0d9615f248917e36",
-    "root": "Arcado",
-    "source_form": "Arcado-",
-    "meaning": "Arcadia",
-    "class": "combining_form",
-    "origin": "Arcadia, Greek place name",
-    "source_entry": "Wiktionary English prefix: Arcado-",
-    "family_id": "g_0d9615f248917e36",
-    "example": [
-      "Arcado-Cyprian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -4650,25 +3817,6 @@
       "Arctic Ocean"
     ],
     "related_root_ids": [
-      "r_fb97e1596fb28d63",
-      "r_pending20261126_b_arcto_bear"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fb97e1596fb28d63",
-    "root": "arcto",
-    "source_form": "arcto-",
-    "meaning": "arctic; north",
-    "class": "combining_form",
-    "origin": "Greek arktos, north by reference to northern constellations",
-    "source_entry": "mw1807_6c96ef2504f9b98b",
-    "family_id": "g_4ee980b56ee63958",
-    "example": [
-      "arcto-alpine"
-    ],
-    "related_root_ids": [
-      "r_36b865155aa72a49",
       "r_pending20261126_b_arcto_bear"
     ],
     "pending_family_examples": 0
@@ -4686,8 +3834,7 @@
       "Arctostaphylos"
     ],
     "related_root_ids": [
-      "r_36b865155aa72a49",
-      "r_fb97e1596fb28d63"
+      "r_36b865155aa72a49"
     ],
     "pending_family_examples": 0
   },
@@ -4718,21 +3865,6 @@
     "family_id": "g_82f23a6dd91f34c1",
     "example": [
       "arduous"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_arenaceo_sandy",
-    "root": "arenaceo",
-    "source_form": "arenaceo-",
-    "meaning": "arenaceous and; sandy and",
-    "class": "combining_form",
-    "origin": "Latin arenaceus",
-    "source_entry": "arenaceo-",
-    "family_id": "g_pending20261126_c_arenaceo",
-    "example": [
-      "arenaceo-argillaceous"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -5076,9 +4208,7 @@
     "source_entry": "arm",
     "family_id": "g_453a73e86554aa49",
     "example": [
-      "round-arm",
       "sidearm",
-      "strong-arm",
       "armhole",
       "armpit",
       "armful",
@@ -5164,21 +4294,6 @@
     "family_id": "g_pending20261126_b_armen",
     "example": [
       "Armenology"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ec234a7ca5e94abb",
-    "root": "Armeno",
-    "source_form": "Armeno-",
-    "meaning": "Armenia; Armenian and",
-    "class": "combining_form",
-    "origin": "Armenia plus -o-",
-    "source_entry": "wiktionary_sense: Armeno-",
-    "family_id": "g_ec234a7ca5e94abb",
-    "example": [
-      "Armeno-Turkish"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -5634,21 +4749,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_5aedf4330ee30cab",
-    "root": "Aryo",
-    "source_form": "Aryo-",
-    "meaning": "Aryan",
-    "class": "prefix",
-    "origin": "Aryan",
-    "source_entry": "Aryo-",
-    "family_id": "g_5aedf4330ee30cab",
-    "example": [
-      "Aryo-Dravidian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_f6fddf63274975af",
     "root": "as",
     "source_form": "as-",
@@ -6002,36 +5102,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_71116da553ac19da",
-    "root": "Assyrio",
-    "source_form": "Assyrio-",
-    "meaning": "Assyria; Assyrian",
-    "class": "combining_form",
-    "origin": "Assyria",
-    "source_entry": "kaikki-prefix-02515-sense-01",
-    "family_id": "g_71116da553ac19da",
-    "example": [
-      "Assyrio-Babylonian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1060b2cdb34b2ea8",
-    "root": "Assyro",
-    "source_form": "Assyro-",
-    "meaning": "Assyrian and (historical studies)",
-    "class": "combining_form",
-    "origin": "Assyrian + -o-",
-    "source_entry": "en-Assyro--en-prefix-vg8kdaqK",
-    "family_id": "g_1060b2cdb34b2ea8",
-    "example": [
-      "Assyro-Babylonian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_350fa5755bf98e87",
     "root": "aster",
     "source_form": "aster",
@@ -6293,21 +5363,6 @@
       "r_9e3d099c698df24b",
       "r_b44d52bf614ce139"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_60622a3eee4f2a96",
-    "root": "Astur",
-    "source_form": "Astur-",
-    "meaning": "Asturias; Asturian",
-    "class": "combining_form",
-    "origin": "Asturias; Asturian",
-    "source_entry": "kaikki-prefix-02104-sense-01",
-    "family_id": "g_60622a3eee4f2a96",
-    "example": [
-      "Astur-Leonese"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -7336,40 +6391,6 @@
     "example": [
       "Australasia"
     ],
-    "related_root_ids": [
-      "r_8205731fb88a6ef3"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8205731fb88a6ef3",
-    "root": "Australo",
-    "source_form": "Australo-",
-    "meaning": "Australia or Australian",
-    "class": "prefix",
-    "origin": "Australia plus -o-",
-    "source_entry": "Australo-",
-    "family_id": "g_8205731fb88a6ef3",
-    "example": [
-      "Australo-British"
-    ],
-    "related_root_ids": [
-      "r_ea8ddf848bca4562"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0c56701b2a91e71e",
-    "root": "Austro",
-    "source_form": "Austro-",
-    "meaning": "Austria; Austrian and",
-    "class": "combining_form",
-    "origin": "Austria + -o-",
-    "source_entry": "MorphoQuantics appendix A line 329 column 1",
-    "family_id": "g_0c56701b2a91e71e",
-    "example": [
-      "Austro-Hungarian"
-    ],
     "related_root_ids": [],
     "pending_family_examples": 0
   },
@@ -7953,21 +6974,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_c281eb386bb15448",
-    "root": "Azero",
-    "source_form": "Azero-",
-    "meaning": "Azerbaijan; Azeri",
-    "class": "combining_form",
-    "origin": "Azeri",
-    "source_entry": "wiktionary_sense: Azero-",
-    "family_id": "g_c281eb386bb15448",
-    "example": [
-      "Azero-Armenian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_84e972497fcab562",
     "root": "azido",
     "source_form": "azido-",
@@ -8390,21 +7396,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_f0c06c130deba681",
-    "root": "Balkano",
-    "source_form": "Balkano-",
-    "meaning": "relating to the Balkans",
-    "class": "combining_form",
-    "origin": "Balkan plus connecting vowel",
-    "source_entry": "wiktionary_sense: Balkano-",
-    "family_id": "g_f0c06c130deba681",
-    "example": [
-      "balkano-romanization"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_066184a0a88b367a",
     "root": "ball",
     "source_form": "ball",
@@ -8515,21 +7506,6 @@
     "related_root_ids": [
       "r_7ac2071db0008d99"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_53dfdc99c4f3989b",
-    "root": "Balto",
-    "source_form": "Balto-",
-    "meaning": "Baltic, especially the Baltic languages",
-    "class": "prefix",
-    "origin": "Baltic",
-    "source_entry": "Balto-",
-    "family_id": "g_53dfdc99c4f3989b",
-    "example": [
-      "Balto-Slavic"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -8943,21 +7919,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_699afbf27540bd50",
-    "root": "Basco",
-    "source_form": "Basco-",
-    "meaning": "Basque",
-    "class": "prefix",
-    "origin": "From Basque",
-    "source_entry": "wiktionary_sense: Basco-",
-    "family_id": "g_699afbf27540bd50",
-    "example": [
-      "Basco-Iberian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_eadc3d1801263951",
     "root": "basi",
     "source_form": "basi-",
@@ -9156,26 +8117,7 @@
     "example": [
       "Batavophone"
     ],
-    "related_root_ids": [
-      "r_d377892a70232e9f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d377892a70232e9f",
-    "root": "Batavo",
-    "source_form": "Batavo-",
-    "meaning": "Batavian or ancient Batavia",
-    "class": "combining_form",
-    "origin": "Latin Batavi",
-    "source_entry": "wiktionary_alternative_sense: Batavo-",
-    "family_id": "g_8ff8f2e2399b7259",
-    "example": [
-      "Batavo-Roman"
-    ],
-    "related_root_ids": [
-      "r_8ff8f2e2399b7259"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -9298,21 +8240,6 @@
     "related_root_ids": [
       "r_96879a931f75599d"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_caf3acc82c44a8c5",
-    "root": "Bavaro",
-    "source_form": "Bavaro-",
-    "meaning": "Bavarian; Bavaria",
-    "class": "combining_form",
-    "origin": "Bavaria",
-    "source_entry": "wiktionary_sense: Bavaro-",
-    "family_id": "g_caf3acc82c44a8c5",
-    "example": [
-      "Bavaro-Austrian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -9748,21 +8675,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_cc72838e055e8cd1",
-    "root": "Belaruso",
-    "source_form": "Belaruso-",
-    "meaning": "Belarus; Belarusian",
-    "class": "combining_form",
-    "origin": "Belarus; Belarusian",
-    "source_entry": "kaikki-prefix-02238-sense-01",
-    "family_id": "g_cc72838e055e8cd1",
-    "example": [
-      "Belaruso-Baltic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_12a391f7b77b1d24",
     "root": "beleaguer",
     "source_form": "beleaguer",
@@ -9773,21 +8685,6 @@
     "family_id": "g_3e5a1b0c762fe5a0",
     "example": [
       "beleaguered"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_914c71335ed790b5",
-    "root": "Belgo",
-    "source_form": "Belgo-",
-    "meaning": "Belgium; Belgian and",
-    "class": "combining_form",
-    "origin": "Belgium + -o-",
-    "source_entry": "en-Belgo--en-prefix-ykcngikd",
-    "family_id": "g_914c71335ed790b5",
-    "example": [
-      "Belgo-Dutch"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -10228,25 +9125,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_b20261125_bi_bisexual",
-    "root": "bi",
-    "source_form": "bi-",
-    "meaning": "relating to bisexuality",
-    "class": "prefix",
-    "origin": "clipping of bisexual",
-    "source_entry": "bi-",
-    "family_id": "g_9113fd0478c63391",
-    "example": [
-      "bi-curious"
-    ],
-    "related_root_ids": [
-      "r_7fe57c6c13236af6",
-      "r_d5cf7ba1766bb85e",
-      "r_pending20261126_b_bi_element_digit"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_d5cf7ba1766bb85e",
     "root": "bi",
     "source_form": "bi-",
@@ -10301,7 +9179,6 @@
     ],
     "related_root_ids": [
       "r_7fe57c6c13236af6",
-      "r_b20261125_bi_bisexual",
       "r_pending20261126_b_bi_element_digit"
     ],
     "pending_family_examples": 0
@@ -10320,7 +9197,6 @@
     ],
     "related_root_ids": [
       "r_7fe57c6c13236af6",
-      "r_b20261125_bi_bisexual",
       "r_d5cf7ba1766bb85e"
     ],
     "pending_family_examples": 0
@@ -10600,7 +9476,6 @@
     ],
     "family_id": "g_9113fd0478c63391",
     "related_root_ids": [
-      "r_b20261125_bi_bisexual",
       "r_d5cf7ba1766bb85e",
       "r_pending20261126_b_bi_element_digit"
     ],
@@ -10898,16 +9773,6 @@
       "blackish",
       "blackened",
       "blackness",
-      "grayish-black",
-      "coal-black",
-      "ink-black",
-      "gray-black",
-      "blue-black",
-      "grey-black",
-      "inky-black",
-      "greyish-black",
-      "jet-black",
-      "pitch-black",
       "bluish black",
       "black",
       "blackmail"
@@ -11363,15 +10228,6 @@
       "blindness",
       "blindingly",
       "blinding",
-      "snow-blind",
-      "red-blind",
-      "sand-blind",
-      "blue-blind",
-      "near-blind",
-      "colour-blind",
-      "color-blind",
-      "green-blind",
-      "stone-blind",
       "purblind",
       "blind"
     ],
@@ -11444,21 +10300,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_2ea7bf031022d5ec",
-    "root": "blown",
-    "source_form": "-blown",
-    "meaning": "blossomed",
-    "class": "word_base",
-    "origin": "English blow, blossom",
-    "source_entry": "-blown",
-    "family_id": "g_4d00a195ce0408aa",
-    "example": [
-      "full-blown"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_8a7e7a923494dda8",
     "root": "blown",
     "source_form": "-blown",
@@ -11487,24 +10328,6 @@
     "example": [
       "blueness",
       "bluefin",
-      "greyish-blue",
-      "sky-blue",
-      "purplish-blue",
-      "lilac-blue",
-      "silvery-blue",
-      "silver-blue",
-      "mauve-blue",
-      "dark-blue",
-      "grayish-blue",
-      "light-blue",
-      "black-and-blue",
-      "violet-blue",
-      "peacock-blue",
-      "purple-blue",
-      "powdery-blue",
-      "grey-blue",
-      "gray-blue",
-      "true-blue",
       "powder blue",
       "bright blue",
       "pale blue",
@@ -11927,16 +10750,12 @@
       "reborn",
       "unborn",
       "lowborn",
-      "city-born",
-      "native-born",
       "baseborn",
       "earthborn",
-      "foreign-born",
       "born"
     ],
     "related_root_ids": [
-      "r_a3e97a93e891c602",
-      "r_b20261125_borne_caused"
+      "r_a3e97a93e891c602"
     ],
     "pending_family_examples": 0
   },
@@ -11951,21 +10770,6 @@
     "family_id": "g_91e38c461d728b43",
     "example": [
       "borosilicate"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_004dc8efc420bc53",
-    "root": "Bosno",
-    "source_form": "Bosno-",
-    "meaning": "Bosnia; Bosnian",
-    "class": "combining_form",
-    "origin": "Bosnia plus combining vowel -o-",
-    "source_entry": "wiktionary_sense: Bosno-",
-    "family_id": "g_004dc8efc420bc53",
-    "example": [
-      "Bosno-Croato-Serbian"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -12131,11 +10935,7 @@
     "family_id": "g_ba17966237075c09",
     "example": [
       "bottomless",
-      "round-bottom",
-      "bell-bottom",
-      "flat-bottom",
-      "bellbottom",
-      "rock-bottom"
+      "bellbottom"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -13007,25 +11807,6 @@
       "Britpop"
     ],
     "related_root_ids": [
-      "r_18747905ad935856",
-      "r_18958054cef51619"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_18747905ad935856",
-    "root": "Britanno",
-    "source_form": "Britanno-",
-    "meaning": "Britannia or Roman Britain (historical)",
-    "class": "prefix",
-    "origin": "Latin Britannia",
-    "source_entry": "Britanno-",
-    "family_id": "g_ef9621e3af211f68",
-    "example": [
-      "Britanno-Roman"
-    ],
-    "related_root_ids": [
-      "r_017f94ebbdcdfa81",
       "r_18958054cef51619"
     ],
     "pending_family_examples": 0
@@ -13043,8 +11824,7 @@
       "Britocentric"
     ],
     "related_root_ids": [
-      "r_017f94ebbdcdfa81",
-      "r_18747905ad935856"
+      "r_017f94ebbdcdfa81"
     ],
     "pending_family_examples": 0
   },
@@ -13066,12 +11846,7 @@
       "broadened",
       "broadloom",
       "broadside",
-      "broad-minded",
-      "broad-headed",
-      "broad-leafed",
-      "broad-leaved",
       "broadnosed",
-      "broad-shouldered",
       "broadleaf",
       "broad",
       "broadcast"
@@ -13405,35 +12180,7 @@
     "family_id": "g_1de1e413bbd3b68a",
     "example": [
       "brownish",
-      "red-brown",
-      "chocolate-brown",
-      "gray-brown",
-      "hazel-brown",
-      "olive-brown",
-      "yellow-brown",
-      "chestnut-brown",
-      "tawny-brown",
-      "rusty-brown",
-      "greyish-brown",
-      "dark-brown",
-      "purple-brown",
-      "snuff-brown",
-      "reddish-brown",
-      "orange-brown",
-      "blackish-brown",
-      "chukker-brown",
       "nutbrown",
-      "buff-brown",
-      "purplish-brown",
-      "grey-brown",
-      "greenish-brown",
-      "golden-brown",
-      "mummy-brown",
-      "grayish-brown",
-      "rust-brown",
-      "brown-haired",
-      "brown-purple",
-      "brown-green",
       "caramel brown",
       "brown"
     ],
@@ -13719,27 +12466,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_2e28e3c265075b92",
-    "root": "built",
-    "source_form": "-built",
-    "meaning": "built, constructed",
-    "class": "word_base",
-    "origin": "English build participle",
-    "source_entry": "-built",
-    "family_id": "g_ef419126b40d71d4",
-    "example": [
-      "clinker-built",
-      "purpose-built",
-      "carvel-built",
-      "jerry-built",
-      "clincher-built",
-      "custom-built",
-      "square-built"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_3bec8c0d2af2774a",
     "root": "bulb",
     "source_form": "bulb-",
@@ -13759,21 +12485,6 @@
     "related_root_ids": [],
     "source_entry": "bulb-",
     "pending_family_examples": 5
-  },
-  {
-    "id": "r_a0a95f53006d1253",
-    "root": "Bulgaro",
-    "source_form": "Bulgaro-",
-    "meaning": "Bulgaria or Bulgarian",
-    "class": "prefix",
-    "origin": "Bulgaria plus -o-",
-    "source_entry": "Bulgaro-",
-    "family_id": "g_a0a95f53006d1253",
-    "example": [
-      "Bulgaro-Greek"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
   },
   {
     "id": "r_dc5d40700138e973",
@@ -13873,21 +12584,6 @@
       "burglarize",
       "burglary",
       "burglar"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a23f0bdacc8c74c0",
-    "root": "Burmo",
-    "source_form": "Burmo-",
-    "meaning": "Combining form of Burma and Burmese.",
-    "class": "combining_form",
-    "origin": "English, from Burma plus combining -o-",
-    "source_entry": "wiktionary_sense: Burmo-",
-    "family_id": "g_a23f0bdacc8c74c0",
-    "example": [
-      "Burmo-Chinese"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -14276,21 +12972,6 @@
     "family_id": "g_db97a077922bb297",
     "example": [
       "byssus"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_99c7234ee01b6715",
-    "root": "C",
-    "source_form": "C-",
-    "meaning": "China or Chinese, in nouns about Chinese popular culture",
-    "class": "prefix",
-    "origin": "English, clipping of Chinese",
-    "source_entry": "wiktionary_sense: C-",
-    "family_id": "g_99c7234ee01b6715",
-    "example": [
-      "C-pop"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -15208,21 +13889,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_71f2dcd40dfd0489",
-    "root": "Cambro",
-    "source_form": "Cambro-",
-    "meaning": "Welsh",
-    "class": "combining_form",
-    "origin": "From Cambria",
-    "source_entry": "wiktionary_sense: Cambro-",
-    "family_id": "g_71f2dcd40dfd0489",
-    "example": [
-      "Cambro-Briton"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_951422a6df6f2e35",
     "root": "camer",
     "source_form": "camer",
@@ -15392,21 +14058,6 @@
       "r_8f745559301351f9",
       "r_b18438493d4abe5a"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_87212e00f3bdc721",
-    "root": "Canado",
-    "source_form": "Canado-",
-    "meaning": "Canada; Canadian",
-    "class": "combining_form",
-    "origin": "Canada",
-    "source_entry": "wiktionary_sense: Canado-",
-    "family_id": "g_87212e00f3bdc721",
-    "example": [
-      "Canado-American"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -15581,21 +14232,6 @@
     ],
     "source_entry": "can-, -cin-, cant-, -cent-",
     "pending_family_examples": 41
-  },
-  {
-    "id": "r_9ea59646dfbd9110",
-    "root": "Cantabro",
-    "source_form": "Cantabro-",
-    "meaning": "Cantabrian; Cantabria",
-    "class": "combining_form",
-    "origin": "Cantabria",
-    "source_entry": "Wiktionary Cantabro-",
-    "family_id": "g_9ea59646dfbd9110",
-    "example": [
-      "Cantabro-Asturian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
   },
   {
     "id": "r_fbe38ffae20892e4",
@@ -16790,21 +15426,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_5494faba0ae9d747",
-    "root": "Carpatho",
-    "source_form": "Carpatho-",
-    "meaning": "Carpathia",
-    "class": "combining_form",
-    "origin": "Carpathia",
-    "source_entry": "wiktionary_sense: Carpatho-",
-    "family_id": "g_5494faba0ae9d747",
-    "example": [
-      "Carpatho-Rusyn"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_266032cdc80d73d3",
     "root": "carpo",
     "source_form": "carpo-",
@@ -17107,21 +15728,6 @@
     "family_id": "g_fe1ac34d9b3714d3",
     "example": [
       "cataplasia"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e772371bb07da7af",
-    "root": "Catalano",
-    "source_form": "Catalano-",
-    "meaning": "Catalan people, language or culture",
-    "class": "combining_form",
-    "origin": "Catalan plus -o-",
-    "source_entry": "wiktionary_sense: Catalano-",
-    "family_id": "g_e772371bb07da7af",
-    "example": [
-      "Catalano-Aragonese"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -17929,7 +16535,6 @@
       "r_72bdb3fb6ff8e207",
       "r_795b4d04be8486d5",
       "r_9366ccc00d5d5d3d",
-      "r_9eff837205c56090",
       "r_abfb66ced6ebc1d0",
       "r_e3d799b1d5bf6949"
     ],
@@ -17951,7 +16556,6 @@
       "r_795b4d04be8486d5",
       "r_7c4932ce366839cc",
       "r_9366ccc00d5d5d3d",
-      "r_9eff837205c56090",
       "r_abfb66ced6ebc1d0",
       "r_e3d799b1d5bf6949"
     ],
@@ -17974,7 +16578,6 @@
       "r_795b4d04be8486d5",
       "r_7c4932ce366839cc",
       "r_9366ccc00d5d5d3d",
-      "r_9eff837205c56090",
       "r_e3d799b1d5bf6949"
     ],
     "pending_family_examples": 0
@@ -18002,7 +16605,6 @@
       "r_72bdb3fb6ff8e207",
       "r_7c4932ce366839cc",
       "r_9366ccc00d5d5d3d",
-      "r_9eff837205c56090",
       "r_abfb66ced6ebc1d0",
       "r_e3d799b1d5bf6949"
     ],
@@ -18025,7 +16627,6 @@
       "r_795b4d04be8486d5",
       "r_7c4932ce366839cc",
       "r_9366ccc00d5d5d3d",
-      "r_9eff837205c56090",
       "r_abfb66ced6ebc1d0"
     ],
     "pending_family_examples": 0
@@ -18046,7 +16647,6 @@
       "r_72bdb3fb6ff8e207",
       "r_795b4d04be8486d5",
       "r_7c4932ce366839cc",
-      "r_9eff837205c56090",
       "r_abfb66ced6ebc1d0",
       "r_e3d799b1d5bf6949"
     ],
@@ -18076,21 +16676,6 @@
       "r_8ea469cafceafa87",
       "r_e9dd9ec92ffccf7c"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b2d59586d7381d0e",
-    "root": "Celto",
-    "source_form": "Celto-",
-    "meaning": "Celtic languages or Celtic peoples",
-    "class": "prefix",
-    "origin": "Celt",
-    "source_entry": "Celto-",
-    "family_id": "g_b2d59586d7381d0e",
-    "example": [
-      "Celto-Germanic"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -19287,21 +17872,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_pending20261126_c_chado_country",
-    "root": "Chado",
-    "source_form": "Chado-",
-    "meaning": "Chadian; Chad and",
-    "class": "combining_form",
-    "origin": "Chad plus combining vowel",
-    "source_entry": "Chado-",
-    "family_id": "g_pending20261126_c_chado",
-    "example": [
-      "Chado-Libyan"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_35abfe109c4157b7",
     "root": "chaet",
     "source_form": "chaet-",
@@ -19545,23 +18115,6 @@
     ],
     "related_root_ids": [
       "r_0e18cc01071e5a45"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_17b636e2d66ebf13",
-    "root": "Chamito",
-    "source_form": "Chamito-",
-    "meaning": "Hamitic, in historical linguistic classifications",
-    "class": "combining_form",
-    "origin": "Hamitic, alternative Chamito-",
-    "source_entry": "en-Chamito--en-prefix-PMC8AhLQ",
-    "family_id": "g_6f6d6cf5293f397b",
-    "example": [
-      "Chamito-Semitic"
-    ],
-    "related_root_ids": [
-      "r_6f6d6cf5293f397b"
     ],
     "pending_family_examples": 0
   },
@@ -19926,21 +18479,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_0b38c1c823553d1e",
-    "root": "Checheno",
-    "source_form": "Checheno-",
-    "meaning": "Chechen",
-    "class": "combining_form",
-    "origin": "Chechen plus -o-, compare Russian Checheno-",
-    "source_entry": "wiktionary_sense: Checheno-",
-    "family_id": "g_0b38c1c823553d1e",
-    "example": [
-      "Checheno-Ingush"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_7091419f4bdd26b9",
     "root": "check",
     "source_form": "check",
@@ -20172,21 +18710,6 @@
       "r_337e6187ebd69d2a",
       "r_a4620225d8ed39c9"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4f30d4f99591cd6e",
-    "root": "chemico",
-    "source_form": "chemico-",
-    "meaning": "chemical and",
-    "class": "combining_form",
-    "origin": "chemical",
-    "source_entry": "mw1807_4c83b9e6faab4bc6",
-    "family_id": "g_4f30d4f99591cd6e",
-    "example": [
-      "chemico-physical"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -20484,21 +19007,6 @@
       "r_9f87da6daf189de9",
       "r_b783e685338c3566"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0ae4cc118de9d996",
-    "root": "Chino",
-    "source_form": "Chino-",
-    "meaning": "Chinese and (historical compounds)",
-    "class": "combining_form",
-    "origin": "China + -o-",
-    "source_entry": "mw-page12-line01448",
-    "family_id": "g_0ae4cc118de9d996",
-    "example": [
-      "Chino-Japanese"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -21307,21 +19815,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_pending20261126_c_christiano_christian",
-    "root": "Christiano",
-    "source_form": "Christiano-",
-    "meaning": "Christian and",
-    "class": "combining_form",
-    "origin": "Christian plus combining vowel",
-    "source_entry": "Christiano-",
-    "family_id": "g_pending20261126_c_christiano",
-    "example": [
-      "Christiano-Islamic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_4eca6ab6b413c5a0",
     "root": "Christo",
     "source_form": "Christo-",
@@ -21635,6 +20128,1758 @@
       "r_e381c2c3acb89267"
     ],
     "source_entry": "chron, chrono",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_832473278292c79c",
+    "root": "chrono",
+    "source_form": "chrono",
+    "meaning": "time",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "asynchronous",
+      "biochronology",
+      "chronogram",
+      "chronograph",
+      "chronological",
+      "chronology",
+      "chronometer",
+      "chronometry",
+      "chronophobia",
+      "chronophotography",
+      "chronostasis",
+      "geochronology",
+      "synchronous",
+      "chronologically"
+    ],
+    "family_id": "g_ac387716258fccaa",
+    "related_root_ids": [
+      "r_59fef27133f20018",
+      "r_7a7a706f5bc6b739",
+      "r_8fe778e2dd05c9c8",
+      "r_e381c2c3acb89267"
+    ],
+    "source_entry": "chron, chrono",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c97e370a6cc3ba7d",
+    "root": "chrys",
+    "source_form": "chrys",
+    "meaning": "gold, yellow",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "chrysalis",
+      "chrysanthemum",
+      "chryselephantine",
+      "chrysoberyl",
+      "chrysolite",
+      "chrysoprase",
+      "chrysotile",
+      "chrysotherapy",
+      "chrysophobia"
+    ],
+    "family_id": "g_08800bf6675aea93",
+    "related_root_ids": [
+      "r_8eea9106ea3ba202"
+    ],
+    "source_entry": "chrys, chryso",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8eea9106ea3ba202",
+    "root": "chryso",
+    "source_form": "chryso",
+    "meaning": "gold, yellow",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "chrysoberyl",
+      "chrysolite",
+      "chrysoprase",
+      "chrysotherapy",
+      "chrysotile",
+      "chrysophobia"
+    ],
+    "family_id": "g_08800bf6675aea93",
+    "related_root_ids": [
+      "r_c97e370a6cc3ba7d"
+    ],
+    "source_entry": "chrys, chryso",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7051481ef94f6cdc",
+    "root": "church",
+    "source_form": "church",
+    "meaning": "church, Christian congregation or building",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "church",
+    "family_id": "g_e65b1fd6752dd610",
+    "example": [
+      "megachurch",
+      "churchgoer",
+      "churchly",
+      "churchyard",
+      "churchy",
+      "church"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d20b775b0b507481",
+    "root": "chyl",
+    "source_form": "chyl-",
+    "meaning": "chyle",
+    "class": "combining_form",
+    "origin": "Greek chylos via French or New Latin",
+    "source_entry": "mw1807_c408142839003511",
+    "family_id": "g_682718dea5d587c2",
+    "example": [
+      "chyluria"
+    ],
+    "related_root_ids": [
+      "r_63058c50b9499b00",
+      "r_682718dea5d587c2",
+      "r_cf79d2462aea2593"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_63058c50b9499b00",
+    "root": "chyli",
+    "source_form": "chyli-",
+    "meaning": "chyle",
+    "class": "combining_form",
+    "origin": "Greek chylos",
+    "source_entry": "Merriam-Webster combining forms: chyli-",
+    "family_id": "g_682718dea5d587c2",
+    "example": [
+      "chyliferous"
+    ],
+    "related_root_ids": [
+      "r_682718dea5d587c2",
+      "r_cf79d2462aea2593",
+      "r_d20b775b0b507481"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cf79d2462aea2593",
+    "root": "chylo",
+    "source_form": "chylo-",
+    "meaning": "chyle; digestive juice",
+    "class": "combining_form",
+    "origin": "Greek khylos",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page13-line01563",
+    "family_id": "g_682718dea5d587c2",
+    "example": [
+      "chylopoiesis"
+    ],
+    "related_root_ids": [
+      "r_63058c50b9499b00",
+      "r_682718dea5d587c2",
+      "r_d20b775b0b507481"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_26557c17de99c8be",
+    "root": "cid",
+    "source_form": "cid2",
+    "meaning": "to fall",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "accident",
+      "accidental",
+      "accidentally",
+      "coincide",
+      "coincidence",
+      "deciduous",
+      "incidence",
+      "incident",
+      "incidental",
+      "occidental",
+      "recidivism",
+      "incidentally",
+      "coincidentally",
+      "coincidently",
+      "coincidental",
+      "coincident",
+      "deciduate",
+      "decidua",
+      "accidence",
+      "recidivous",
+      "nonincidental",
+      "procidentia",
+      "nonaccidental",
+      "nondeciduous",
+      "decidual",
+      "deciduation",
+      "postaccident",
+      "semelincident"
+    ],
+    "family_id": "g_e3f062dffd946251",
+    "related_root_ids": [
+      "r_67a08204e6c2df69",
+      "r_87d568a613ece60e"
+    ],
+    "source_entry": "cad, cas, cid2",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_339a9af5bfb1ffc2",
+    "root": "cid",
+    "source_form": "cid1",
+    "meaning": "to cut, to kill",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "bactericide",
+      "decidability",
+      "decidable",
+      "decide",
+      "decided",
+      "ecocide",
+      "fratricide",
+      "fungicide",
+      "genocide",
+      "germicide",
+      "herbicide",
+      "homicide",
+      "infanticide",
+      "insecticide",
+      "matricide",
+      "parricide",
+      "patricide",
+      "regicide",
+      "suicidal",
+      "suicide",
+      "tyrannicide",
+      "vermicide",
+      "undecided",
+      "decidedly",
+      "decider",
+      "deciding",
+      "undecidable",
+      "excide",
+      "semidecidable"
+    ],
+    "family_id": "g_2dc2f28914e6dc81",
+    "related_root_ids": [
+      "r_28546b2125a8cfbf",
+      "r_633ac14c352653ca",
+      "r_9f0010f49cab3234",
+      "r_c64e860ceb3de830",
+      "r_c9084eff196413a2",
+      "r_cdc7e76bfbaf321f"
+    ],
+    "source_entry": "cis, cid1, -cide",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4ee61125da7a8309",
+    "root": "cigar",
+    "source_form": "cigar",
+    "meaning": "cigar",
+    "class": "root",
+    "origin": "English free noun",
+    "source_entry": "cigar",
+    "family_id": "g_6492d2c90b906979",
+    "example": [
+      "cigarette",
+      "cigar"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e0970be95ae1aaef",
+    "root": "cili",
+    "source_form": "cili",
+    "meaning": "eyelid",
+    "class": "root",
+    "origin": "Latin",
+    "source_entry": "cili",
+    "family_id": "g_442a6aa222913ca3",
+    "example": [
+      "supercilious",
+      "ciliary",
+      "cilia"
+    ],
+    "related_root_ids": [
+      "r_4548f04c999f1bd1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8c3c520fa08ed271",
+    "root": "cilii",
+    "source_form": "cilii-",
+    "meaning": "cilia",
+    "class": "combining_form",
+    "origin": "New Latin from Latin cilium",
+    "source_entry": "merriam_webster_source_entry: cilii-",
+    "family_id": "g_8c3c520fa08ed271",
+    "example": [
+      "ciliiform"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4548f04c999f1bd1",
+    "root": "cilio",
+    "source_form": "cilio-",
+    "meaning": "ciliary body and",
+    "class": "combining_form",
+    "origin": "Latin cilia",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page13-line01574",
+    "family_id": "g_442a6aa222913ca3",
+    "example": [
+      "cilioretinal"
+    ],
+    "related_root_ids": [
+      "r_e0970be95ae1aaef"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9964d82283a8ecad",
+    "root": "cilio-",
+    "source_form": "cilio-",
+    "meaning": "cilium; cilia",
+    "class": "prefix",
+    "origin": "Latin cilium, eyelash; biological cilium",
+    "source_entry": "kaikki-prefix-01535-sense-01",
+    "family_id": "g_9964d82283a8ecad",
+    "example": [
+      "ciliopathy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8f745559301351f9",
+    "root": "cin",
+    "source_form": "-cin-",
+    "meaning": "sing, chant",
+    "class": "root",
+    "origin": "Latin canere, -cin-",
+    "source_entry": "-cin-",
+    "family_id": "g_6d8e361a4f4a61a9",
+    "example": [
+      "vaticination",
+      "vaticinator",
+      "vaticinate"
+    ],
+    "related_root_ids": [
+      "r_3439a1c240884d18",
+      "r_57b6c357c46328c9",
+      "r_9d1fbe7f5a914586",
+      "r_b18438493d4abe5a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_74e315fb64097238",
+    "root": "cinct",
+    "source_form": "cinct",
+    "meaning": "bind",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "cincture",
+      "precinct",
+      "succinct"
+    ],
+    "family_id": "g_37a808cb912218b7",
+    "related_root_ids": [
+      "r_bc483b75f4d9d498"
+    ],
+    "source_entry": "cinct",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_67061c37ac756e82",
+    "root": "cine",
+    "source_form": "cine",
+    "meaning": "motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "cinema",
+      "cinematic",
+      "cinematically",
+      "cinematographer",
+      "cinematography",
+      "cineplex"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "cine, kine, kinet, kinemat",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_78c66191948a8105",
+    "root": "cine-",
+    "source_form": "cine-",
+    "meaning": "film; cinema; motion picture",
+    "class": "prefix",
+    "origin": "French ciné, shortened from cinéma",
+    "source_entry": "kaikki-prefix-00762-sense-01",
+    "family_id": "g_78c66191948a8105",
+    "example": [
+      "cinephile"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6fde510bf5c3bfdb",
+    "root": "ciner",
+    "source_form": "ciner-",
+    "meaning": "ash",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "incineration"
+    ],
+    "family_id": "g_dbbcd7157a801588",
+    "related_root_ids": [],
+    "source_entry": "ciner-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bc483b75f4d9d498",
+    "root": "cing-",
+    "source_form": "cing-",
+    "meaning": "bind",
+    "class": "root",
+    "origin": "Latin cingere",
+    "source_entry": "cing-, cinct-",
+    "family_id": "g_37a808cb912218b7",
+    "example": [
+      "cingulum"
+    ],
+    "related_root_ids": [
+      "r_74e315fb64097238"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_eb02c78720387650",
+    "root": "cingulo",
+    "source_form": "cingulo-",
+    "meaning": "cingulum",
+    "class": "combining_form",
+    "origin": "Latin cingulum, girdle",
+    "source_entry": "wiktionary_sense: cingulo-",
+    "family_id": "g_eb02c78720387650",
+    "example": [
+      "cingulotomy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_edd4cd0f5a2b4ba8",
+    "root": "cinnam",
+    "source_form": "cinnam-",
+    "meaning": "cinnamic acid (chemistry)",
+    "class": "combining_form",
+    "origin": "Latin cinnamum",
+    "source_entry": "mw-page13-line01579",
+    "family_id": "g_d2322580ae6f40d1",
+    "example": [
+      "cinnamoyl"
+    ],
+    "related_root_ids": [
+      "r_d2322580ae6f40d1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d2322580ae6f40d1",
+    "root": "cinnamo",
+    "source_form": "cinnamo-",
+    "meaning": "cinnamon",
+    "class": "combining_form",
+    "origin": "Greek kinnamomon",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page13-line01579",
+    "family_id": "g_d2322580ae6f40d1",
+    "example": [
+      "Cinnamodendron"
+    ],
+    "related_root_ids": [
+      "r_edd4cd0f5a2b4ba8"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_de6104b0cbd83dde",
+    "root": "cion",
+    "source_form": "cion-",
+    "meaning": "uvula",
+    "class": "combining_form",
+    "origin": "Greek kion",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page13-line01581",
+    "family_id": "g_de6104b0cbd83dde",
+    "example": [
+      "cionitis"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_755a28c2310d14ed",
+    "root": "ciono",
+    "source_form": "ciono-",
+    "meaning": "pillar",
+    "class": "prefix",
+    "origin": "Greek kiōn, pillar",
+    "source_entry": "ciono-",
+    "family_id": "g_755a28c2310d14ed",
+    "example": [
+      "cionocranial"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8e5114b5d874b4b8",
+    "root": "cip",
+    "source_form": "cip",
+    "meaning": "to take, catch",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "anticipate",
+      "anticipated",
+      "anticipation",
+      "anticipatory",
+      "incipient",
+      "participant",
+      "participate",
+      "percipient",
+      "recipient",
+      "municipally",
+      "municipality",
+      "municipal",
+      "unanticipated",
+      "emancipate",
+      "recipe"
+    ],
+    "family_id": "g_450b164ec3b54c85",
+    "related_root_ids": [
+      "r_3a312f0fea6b8bde",
+      "r_7204c9b183075c0b",
+      "r_93e60cce5a372039",
+      "r_a2e19af7dbbb55bc",
+      "r_aaebaab6d2f347ab",
+      "r_bedbca4b0b3e7f4c",
+      "r_e2665f8c39e3f064",
+      "r_e4559aaa829fec86"
+    ],
+    "source_entry": "cap1, cip, capt, cept, -ceive, -ceit",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_31a92f90fdfe768e",
+    "root": "cipit",
+    "source_form": "cipit",
+    "meaning": "head",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "precipitant",
+      "precipitate",
+      "precipitately",
+      "precipitating",
+      "precipitation",
+      "precipitator",
+      "precipitous",
+      "precipitously",
+      "unicipital",
+      "occipital",
+      "ancipital",
+      "ancipitous",
+      "sincipital",
+      "bicipital",
+      "tricipital"
+    ],
+    "family_id": "g_2de8c63de7ecb7ca",
+    "related_root_ids": [
+      "r_8ad14917b0a5e4fb",
+      "r_8e1da1fc26d31ec0",
+      "r_b46b0298352a54db",
+      "r_f0efe0d30d93d1ef"
+    ],
+    "source_entry": "cap2, capit, cipit",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_829d539155ddbc9d",
+    "root": "circ",
+    "source_form": "circ",
+    "meaning": "circle, ring",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "circle",
+      "circled",
+      "circlet",
+      "circling",
+      "circular",
+      "circularity",
+      "circularly",
+      "circulate",
+      "circulating",
+      "circulation",
+      "circulative",
+      "circulator",
+      "circulatory",
+      "circus",
+      "encircle",
+      "encircled",
+      "encirclement",
+      "noncircular",
+      "recirculate",
+      "recirculated",
+      "recirculating",
+      "recirculation",
+      "semicircle",
+      "semicircular",
+      "circuitously",
+      "circuitry",
+      "circuity",
+      "circumference",
+      "circumflex",
+      "circuitous",
+      "circuit"
+    ],
+    "family_id": "g_b1a81bbb5e9b8a7b",
+    "related_root_ids": [
+      "r_e146e0cde9f4563a"
+    ],
+    "source_entry": "circ-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_8013790e0fccad23",
+    "root": "circu",
+    "source_form": "circu-",
+    "meaning": "around",
+    "class": "prefix",
+    "origin": "Latin circu- variant of circum-",
+    "source_entry": "circu-",
+    "family_id": "g_ddfc82b5a95542c4",
+    "example": [
+      "circumsolar",
+      "circumfluent",
+      "circumterrestrial",
+      "circumfuse",
+      "circumlunar",
+      "circumambient",
+      "circumstance",
+      "circumspect",
+      "circumvallate",
+      "circumflex",
+      "circumpolar",
+      "circumvent",
+      "circumnavigate",
+      "circumcise",
+      "circumference",
+      "circumscribe",
+      "circumlocution",
+      "circuit",
+      "circuitous",
+      "circuitry"
+    ],
+    "related_root_ids": [
+      "r_81edd94483a46509"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e146e0cde9f4563a",
+    "root": "circul-",
+    "source_form": "circul-",
+    "meaning": "circle, ring",
+    "class": "root",
+    "origin": "Latin circulus, diminutive of circus",
+    "source_entry": "Smith §55: circus > circ-ulus > circul-aris > circular",
+    "family_id": "g_b1a81bbb5e9b8a7b",
+    "example": [
+      "circular"
+    ],
+    "related_root_ids": [
+      "r_829d539155ddbc9d"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_81edd94483a46509",
+    "root": "circum",
+    "source_form": "circum-",
+    "meaning": "around",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "circum-",
+    "family_id": "g_ddfc82b5a95542c4",
+    "example": [
+      "circumfuse",
+      "circumpolar",
+      "circumterrestrial",
+      "circumambient",
+      "circumlunar",
+      "circumflex",
+      "circumvallate",
+      "circumfluent",
+      "circumsolar",
+      "circumstantial",
+      "circumstantially",
+      "circumferential",
+      "circumvention",
+      "circumscribe",
+      "circumnavigate",
+      "circumcise",
+      "circumlocution",
+      "circumspect",
+      "circumnavigation",
+      "circumvent",
+      "circumstance",
+      "circumference"
+    ],
+    "related_root_ids": [
+      "r_8013790e0fccad23"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1037a5bce5e399eb",
+    "root": "cirr",
+    "source_form": "cirr-",
+    "meaning": "curl, tendril; cirrus cloud",
+    "class": "root",
+    "origin": "Latin cirrus",
+    "source_entry": "cirr-",
+    "family_id": "g_47bd7a061423ad89",
+    "example": [
+      "cirrostratus",
+      "cirrus",
+      "cirrocumulus",
+      "cirrate"
+    ],
+    "related_root_ids": [
+      "r_0a1f6bf083add6a2",
+      "r_0fe65b1840c3ba51"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7678579ca396b122",
+    "root": "cirrhi",
+    "source_form": "cirrhi-",
+    "meaning": "cirrus of a plant or animal",
+    "class": "combining_form",
+    "origin": "Latin cirrus, curl",
+    "source_entry": "merriam_webster_source_entry: cirrhi-",
+    "family_id": "g_f0c10c67afbbe095",
+    "example": [
+      "Cirrhigrade"
+    ],
+    "related_root_ids": [
+      "r_f0c10c67afbbe095"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f0c10c67afbbe095",
+    "root": "cirrho",
+    "source_form": "cirrho-",
+    "meaning": "cirrus of a plant or animal",
+    "class": "combining_form",
+    "origin": "Latin cirrus (curl)",
+    "source_entry": "merriam_webster_source_entry: cirrho-",
+    "family_id": "g_f0c10c67afbbe095",
+    "example": [
+      "cirrhopod"
+    ],
+    "related_root_ids": [
+      "r_7678579ca396b122"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0a1f6bf083add6a2",
+    "root": "cirri",
+    "source_form": "cirri-",
+    "meaning": "curl or tendril",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: cirri-",
+    "family_id": "g_47bd7a061423ad89",
+    "example": [
+      "cirrigrade",
+      "cirriferous"
+    ],
+    "related_root_ids": [
+      "r_0fe65b1840c3ba51",
+      "r_1037a5bce5e399eb"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0fe65b1840c3ba51",
+    "root": "cirro",
+    "source_form": "cirro-",
+    "meaning": "curl, tendril; cirrus cloud",
+    "class": "root",
+    "origin": "Latin cirrus",
+    "source_entry": "cirro-",
+    "family_id": "g_47bd7a061423ad89",
+    "example": [
+      "cirrostratus",
+      "cirrocumulus"
+    ],
+    "related_root_ids": [
+      "r_0a1f6bf083add6a2",
+      "r_1037a5bce5e399eb"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_077e00863c93067d",
+    "root": "cirs",
+    "source_form": "cirs-",
+    "meaning": "varicose vein",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: cirs-",
+    "family_id": "g_077e00863c93067d",
+    "example": [
+      "cirsotomy"
+    ],
+    "related_root_ids": [
+      "r_9a0a68012df5404d"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9a0a68012df5404d",
+    "root": "cirso",
+    "source_form": "cirso-",
+    "meaning": "varicose vein",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: cirso-",
+    "family_id": "g_077e00863c93067d",
+    "example": [
+      "cirsotomy"
+    ],
+    "related_root_ids": [
+      "r_077e00863c93067d"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_020bdae66b68e57a",
+    "root": "cis",
+    "source_form": "cis-",
+    "meaning": "on this side of",
+    "class": "prefix",
+    "origin": "Latin cis",
+    "source_entry": "cis-",
+    "family_id": "g_a78d428fe8492d99",
+    "example": [
+      "cisgender",
+      "cislunar",
+      "cisplatin"
+    ],
+    "related_root_ids": [
+      "r_0cc3c7c77d828148"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0cc3c7c77d828148",
+    "root": "cis",
+    "source_form": "cis-",
+    "meaning": "relating to cisgender people or identity",
+    "class": "combining_form",
+    "origin": "Latin cis on this side, via cisgender",
+    "source_entry": "cis- relating to cisgender people or identity",
+    "family_id": "g_a78d428fe8492d99",
+    "example": [
+      "cisnormativity"
+    ],
+    "related_root_ids": [
+      "r_020bdae66b68e57a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c64e860ceb3de830",
+    "root": "cis",
+    "source_form": "cis",
+    "meaning": "to cut, to kill",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "circumcise",
+      "concise",
+      "concisely",
+      "concision",
+      "decision",
+      "decisive",
+      "excise",
+      "imprecise",
+      "imprecisely",
+      "imprecision",
+      "incision",
+      "incisive",
+      "incisor",
+      "precise",
+      "precisely",
+      "precision",
+      "incisory",
+      "excisional",
+      "incise",
+      "deciso",
+      "excision",
+      "indecisive",
+      "incisure",
+      "indecision",
+      "scissors",
+      "occision",
+      "succise",
+      "succision",
+      "circumcision"
+    ],
+    "family_id": "g_2dc2f28914e6dc81",
+    "related_root_ids": [
+      "r_28546b2125a8cfbf",
+      "r_339a9af5bfb1ffc2",
+      "r_633ac14c352653ca",
+      "r_9f0010f49cab3234",
+      "r_c9084eff196413a2",
+      "r_cdc7e76bfbaf321f"
+    ],
+    "source_entry": "cis, cid1, -cide",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2bce7dbca170c156",
+    "root": "cit",
+    "source_form": "cit",
+    "meaning": "call, start, arouse, summon, set in motion",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "citable",
+      "cite",
+      "cited",
+      "excitation",
+      "excitatory",
+      "excite",
+      "excited",
+      "excitedly",
+      "excitement",
+      "exciting",
+      "incite",
+      "incitement",
+      "overexcited",
+      "recite",
+      "recitable",
+      "resuscitation",
+      "solicited",
+      "solicitation",
+      "solicitor",
+      "recitative",
+      "unsolicited",
+      "recital",
+      "solicitous",
+      "resuscitate",
+      "recitation",
+      "citation",
+      "solicit"
+    ],
+    "family_id": "g_3fb4805f734bb376",
+    "related_root_ids": [],
+    "source_entry": "cit-",
+    "pending_family_examples": 3
+  },
+  {
+    "id": "r_0573c397230d8977",
+    "root": "citr",
+    "source_form": "citr-",
+    "meaning": "citrus",
+    "class": "root",
+    "origin": "New Latin Citrus, from Latin citrus",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page13-line01599",
+    "family_id": "g_0573c397230d8977",
+    "example": [
+      "citric"
+    ],
+    "related_root_ids": [
+      "r_9d13e50ce9dcf09b",
+      "r_e2b982530e480fb6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a002a5a8e2605b9d",
+    "root": "citra",
+    "source_form": "citra-",
+    "meaning": "on the near side of",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: citra-",
+    "family_id": "g_a002a5a8e2605b9d",
+    "example": [
+      "citramontane"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9d13e50ce9dcf09b",
+    "root": "citri",
+    "source_form": "citri-",
+    "meaning": "citrus; citrus fruits",
+    "class": "combining_form",
+    "origin": "New Latin Citrus",
+    "source_entry": "Merriam-Webster combining forms: citri-",
+    "family_id": "g_0573c397230d8977",
+    "example": [
+      "citriculture"
+    ],
+    "related_root_ids": [
+      "r_0573c397230d8977",
+      "r_e2b982530e480fb6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e2b982530e480fb6",
+    "root": "citro",
+    "source_form": "citro-",
+    "meaning": "citric acid; citrate",
+    "class": "combining_form",
+    "origin": "Greek or Latin; see reviewed source",
+    "source_entry": "Merriam-Webster combining forms: citro-",
+    "family_id": "g_0573c397230d8977",
+    "example": [
+      "Citrobacter"
+    ],
+    "related_root_ids": [
+      "r_0573c397230d8977",
+      "r_9d13e50ce9dcf09b"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e325581f7f5404ef",
+    "root": "civ",
+    "source_form": "civ",
+    "meaning": "citizen",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "civic",
+      "civics",
+      "civil",
+      "civilian",
+      "civilianization",
+      "civilianize",
+      "civility",
+      "civilization",
+      "civilize",
+      "civilized",
+      "civilly",
+      "incivility",
+      "incivilization",
+      "uncivil",
+      "uncivilized",
+      "civilizing",
+      "civvies"
+    ],
+    "family_id": "g_1803b95278b68865",
+    "related_root_ids": [
+      "r_b9d0e4a0766b8799"
+    ],
+    "source_entry": "civ",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b9d0e4a0766b8799",
+    "root": "civil",
+    "source_form": "civil-",
+    "meaning": "citizen",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "civil",
+      "civilian",
+      "civility",
+      "civilization",
+      "uncivilized",
+      "incivility",
+      "civilize",
+      "civilly",
+      "civilized",
+      "uncivil"
+    ],
+    "family_id": "g_1803b95278b68865",
+    "related_root_ids": [
+      "r_e325581f7f5404ef"
+    ],
+    "source_entry": "civ",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a3cb8482d53345a8",
+    "root": "clad",
+    "source_form": "clad-",
+    "meaning": "branch",
+    "class": "root",
+    "origin": "Greek klados",
+    "source_entry": "clad-",
+    "family_id": "g_e6d8da58f0b3c6fb",
+    "example": [
+      "cladogenesis",
+      "cladistics",
+      "cladogram",
+      "clade"
+    ],
+    "related_root_ids": [
+      "r_2ed70057ee245a61",
+      "r_60b06635e509c366"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2ed70057ee245a61",
+    "root": "clado",
+    "source_form": "clado-",
+    "meaning": "branch",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clado-",
+    "family_id": "g_e6d8da58f0b3c6fb",
+    "example": [
+      "cladogram"
+    ],
+    "related_root_ids": [
+      "r_60b06635e509c366",
+      "r_a3cb8482d53345a8"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2a1c46a97b43ee47",
+    "root": "claim",
+    "source_form": "claim",
+    "meaning": "to cry out",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "acclaim",
+      "acclaimed",
+      "claim",
+      "claimant",
+      "claimed",
+      "declaim",
+      "exclaim",
+      "proclaim",
+      "proclaimed",
+      "quitclaim",
+      "reclaim",
+      "reclaimable",
+      "reclaimed",
+      "reclaimer",
+      "reclaiming",
+      "unclaimed"
+    ],
+    "family_id": "g_bb231fe5c92c54e4",
+    "related_root_ids": [
+      "r_0b1d4130b2afdfb0"
+    ],
+    "source_entry": "clam, claim",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0b1d4130b2afdfb0",
+    "root": "clam",
+    "source_form": "clam",
+    "meaning": "to cry out",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "acclamation",
+      "clamor",
+      "clamorous",
+      "declamation",
+      "exclamation",
+      "exclamative",
+      "exclamatory",
+      "proclamation",
+      "proclamatory",
+      "reclamation"
+    ],
+    "family_id": "g_bb231fe5c92c54e4",
+    "related_root_ids": [
+      "r_2a1c46a97b43ee47"
+    ],
+    "source_entry": "clam, claim",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6796d27505f1b8c7",
+    "root": "clam",
+    "source_form": "clam",
+    "meaning": "a marine bivalve mollusk",
+    "class": "root",
+    "origin": "English; ultimate origin uncertain",
+    "source_entry": "clam",
+    "family_id": "g_6cdcd57c78933537",
+    "example": [
+      "clambake",
+      "clamshell",
+      "clam"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0bf988017340cd2c",
+    "root": "clamp",
+    "source_form": "clamp",
+    "meaning": "fasten tightly; a device for holding things together",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "clamp",
+    "family_id": "g_e5cd566e6949248a",
+    "example": [
+      "clamping",
+      "clampdown",
+      "clamp"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a60406f2e7299c62",
+    "root": "clar",
+    "source_form": "clar",
+    "meaning": "clear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "clarification",
+      "clarified",
+      "clarifier",
+      "clarify",
+      "clarifying",
+      "clarinet",
+      "clarinetist",
+      "clarity",
+      "declaration",
+      "declarative",
+      "declaratory",
+      "declare",
+      "declared",
+      "declarer",
+      "undeclared",
+      "clarion"
+    ],
+    "family_id": "g_d3b5c00379ca6b2d",
+    "related_root_ids": [],
+    "source_entry": "clar-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_49b1e24446f4c2e3",
+    "root": "clasp",
+    "source_form": "clasp",
+    "meaning": "fasten or hold tightly",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "clasp",
+    "family_id": "g_f769512e01547a58",
+    "example": [
+      "unclasp",
+      "clasper",
+      "clasped",
+      "clasp"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_929523d540ffff17",
+    "root": "class",
+    "source_form": "class",
+    "meaning": "class, group; social rank",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "class",
+    "family_id": "g_000d801fe1687298",
+    "example": [
+      "classless",
+      "classy",
+      "classmate",
+      "neoclassic",
+      "semiclassical",
+      "classicize",
+      "classified",
+      "classification",
+      "neoclassicism",
+      "classism",
+      "classic",
+      "underclassman",
+      "classwork",
+      "classicism",
+      "postclassic",
+      "outclass",
+      "classroom",
+      "classicist",
+      "classically",
+      "unclassified",
+      "classifier",
+      "neoclassical",
+      "upperclassman",
+      "classify",
+      "classical",
+      "underclass",
+      "classifieds",
+      "classifiable",
+      "classificatory",
+      "classlessness",
+      "class"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_46dc49ced67a0b1a",
+    "root": "clast",
+    "source_form": "clast-",
+    "meaning": "broken",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "clastic",
+      "pyroclastic"
+    ],
+    "family_id": "g_3cb11d50fb51ec66",
+    "related_root_ids": [
+      "r_3113b80c88540db8",
+      "r_b4e5d9105894454d",
+      "r_da8d437cd026452b",
+      "r_e8f868c48642b36e",
+      "r_f2b334a820e58345"
+    ],
+    "source_entry": "clast-",
+    "pending_family_examples": 8
+  },
+  {
+    "id": "r_3eae3e8c801c3ca3",
+    "root": "claus",
+    "source_form": "claus",
+    "meaning": "to close",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "clause",
+      "claustrophobia"
+    ],
+    "family_id": "g_bac90cf40203bb06",
+    "related_root_ids": [
+      "r_045be07d819eefbd",
+      "r_3e2d54dc44c9f053",
+      "r_5b4444abd0ca6a0b",
+      "r_7e7fbe2e03091ac7",
+      "r_cdbc3cebe55e84c3"
+    ],
+    "source_entry": "claus, clos, clud, clus",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ff61d525371fc0bc",
+    "root": "clav",
+    "source_form": "-clav-",
+    "meaning": "key, locked",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "clavichord",
+      "clavicle",
+      "conclave"
+    ],
+    "family_id": "g_f28f1c802abd35a1",
+    "related_root_ids": [
+      "r_16a0c25829a96e57",
+      "r_7d6d38fed9ee91f2",
+      "r_f398021aa0ab94bf"
+    ],
+    "source_entry": "clav-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f398021aa0ab94bf",
+    "root": "clavi",
+    "source_form": "clavi-",
+    "meaning": "key; keyboard",
+    "class": "combining_form",
+    "origin": "Latin clavis",
+    "source_entry": "Merriam-Webster dictionary, clavi- / clavo-, key sense",
+    "family_id": "g_f28f1c802abd35a1",
+    "example": [
+      "clavichord"
+    ],
+    "related_root_ids": [
+      "r_16a0c25829a96e57",
+      "r_7d6d38fed9ee91f2",
+      "r_ff61d525371fc0bc"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7d6d38fed9ee91f2",
+    "root": "claviculo",
+    "source_form": "claviculo-",
+    "meaning": "clavicle, in combination with another anatomical part",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: claviculo-",
+    "family_id": "g_f28f1c802abd35a1",
+    "example": [
+      "claviculohumeral"
+    ],
+    "related_root_ids": [
+      "r_16a0c25829a96e57",
+      "r_f398021aa0ab94bf",
+      "r_ff61d525371fc0bc"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_16a0c25829a96e57",
+    "root": "clavo",
+    "source_form": "clavo-",
+    "meaning": "clavicle",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clavo-",
+    "family_id": "g_f28f1c802abd35a1",
+    "example": [
+      "clavodeltoid"
+    ],
+    "related_root_ids": [
+      "r_7d6d38fed9ee91f2",
+      "r_f398021aa0ab94bf",
+      "r_ff61d525371fc0bc"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_be1d941638fbac35",
+    "root": "clay",
+    "source_form": "clay",
+    "meaning": "clay",
+    "class": "root",
+    "origin": "English free noun",
+    "source_entry": "clay",
+    "family_id": "g_295228969f43f9c5",
+    "example": [
+      "clayey",
+      "clay"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c89df6303fd35cff",
+    "root": "clean",
+    "source_form": "clean",
+    "meaning": "free from dirt; make clean",
+    "class": "root",
+    "origin": "English free adjective/verb",
+    "source_entry": "clean",
+    "family_id": "g_b560f6205ed419d9",
+    "example": [
+      "cleaner",
+      "cleaned",
+      "cleaning",
+      "cleanse",
+      "cleansing",
+      "cleanser",
+      "cleanup",
+      "clean"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_24578c288f2db262",
+    "root": "clear",
+    "source_form": "clear",
+    "meaning": "free from obstruction or obscurity",
+    "class": "root",
+    "origin": "English free adjective/verb",
+    "source_entry": "clear",
+    "family_id": "g_cd359bed1ef271f7",
+    "example": [
+      "uncleared",
+      "clearly",
+      "clearing",
+      "clearance",
+      "clearinghouse",
+      "clearness",
+      "cleared",
+      "clear",
+      "unclear"
+    ],
+    "related_root_ids": [
+      "r_42e0ed6e2d2d0184"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_42e0ed6e2d2d0184",
+    "root": "cleer",
+    "source_form": "cleer",
+    "meaning": "clear, clear-sounding",
+    "class": "root",
+    "origin": "Middle English and Anglo-Norman cleer",
+    "source_entry": "cleer",
+    "family_id": "g_cd359bed1ef271f7",
+    "example": [
+      "chanticleer"
+    ],
+    "related_root_ids": [
+      "r_24578c288f2db262"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_05a84bca431a15b9",
+    "root": "cleid",
+    "source_form": "cleid-",
+    "meaning": "clavicle",
+    "class": "combining_form",
+    "origin": "Greek or Latin; see reviewed source",
+    "source_entry": "Merriam-Webster combining forms: cleid-",
+    "family_id": "g_5e0907e62a13a88d",
+    "example": [
+      "cleidectomy"
+    ],
+    "related_root_ids": [
+      "r_5e0907e62a13a88d",
+      "r_9bd6ae99fc36a2be",
+      "r_b20261126_a_cleid_key"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b20261126_a_cleid_key",
+    "root": "cleid-",
+    "source_form": "cleid-",
+    "meaning": "key",
+    "class": "combining form",
+    "origin": "Greek kleid-, stem of kleis key",
+    "source_entry": "pending_1b309508b6de049d49d8",
+    "family_id": "g_5e0907e62a13a88d",
+    "example": [
+      "cleidomancy"
+    ],
+    "related_root_ids": [
+      "r_05a84bca431a15b9",
+      "r_5e0907e62a13a88d",
+      "r_9bd6ae99fc36a2be"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5e0907e62a13a88d",
+    "root": "cleido",
+    "source_form": "cleido-",
+    "meaning": "key",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: cleido-",
+    "family_id": "g_5e0907e62a13a88d",
+    "example": [
+      "cleidomancy"
+    ],
+    "related_root_ids": [
+      "r_05a84bca431a15b9",
+      "r_9bd6ae99fc36a2be",
+      "r_b20261126_a_cleid_key"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9bd6ae99fc36a2be",
+    "root": "cleido-",
+    "source_form": "cleido-",
+    "meaning": "clavicle; collarbone",
+    "class": "prefix",
+    "origin": "Greek kleis, collarbone or key",
+    "source_entry": "kaikki-prefix-00557-sense-01",
+    "family_id": "g_5e0907e62a13a88d",
+    "example": [
+      "cleidocranial"
+    ],
+    "related_root_ids": [
+      "r_05a84bca431a15b9",
+      "r_5e0907e62a13a88d",
+      "r_b20261126_a_cleid_key"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bae3aeaec7721f48",
+    "root": "cleist",
+    "source_form": "cleist-",
+    "meaning": "closed",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: cleist-",
+    "family_id": "g_f5e77089ab902288",
+    "example": [
+      "cleistogamous"
+    ],
+    "related_root_ids": [
+      "r_0192016211f8c2a2",
+      "r_41aff336861359e0",
+      "r_ad6eac5c8790daaf"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0192016211f8c2a2",
+    "root": "cleisto",
+    "source_form": "cleisto",
+    "meaning": "closed",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "cleistogamous",
+      "cleistogamy",
+      "cleistothecium"
+    ],
+    "family_id": "g_f5e77089ab902288",
+    "related_root_ids": [
+      "r_41aff336861359e0",
+      "r_ad6eac5c8790daaf",
+      "r_bae3aeaec7721f48"
+    ],
+    "source_entry": "cleist-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_4847e1619f29437b",
+    "root": "cleithr",
+    "source_form": "cleithr-",
+    "meaning": "bar, bolt",
+    "class": "root",
+    "origin": "Greek kleithron",
+    "source_entry": "cleithr-",
+    "family_id": "g_d5f3fe092234d562",
+    "example": [
+      "cleithrum",
+      "cleithrophobia"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f0dd664a6e0014b6",
+    "root": "clemen",
+    "source_form": "clemen",
+    "meaning": "mild, gentle, calm, merciful",
+    "class": "lookup_alias",
+    "origin": "Latin clemens, clementis; historical or educational spelling index",
+    "source_entry": "clemen",
+    "family_id": "g_df5fb97563bdb435",
+    "example": [
+      "clemency"
+    ],
+    "related_root_ids": [
+      "r_66944c0b7ac90f72"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_66944c0b7ac90f72",
+    "root": "clement",
+    "source_form": "clement-",
+    "meaning": "mild",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "inclement"
+    ],
+    "family_id": "g_df5fb97563bdb435",
+    "related_root_ids": [
+      "r_f0dd664a6e0014b6"
+    ],
+    "source_entry": "clement-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_837010d4eb37eedc",
+    "root": "clepto",
+    "source_form": "clepto-",
+    "meaning": "stealing; theft",
+    "class": "combining_form",
+    "origin": "Greek through Latin",
+    "source_entry": "Wiktionary English prefix: clepto-",
+    "family_id": "g_36a97fe4e0e7fe82",
+    "example": [
+      "cleptomania"
+    ],
+    "related_root_ids": [
+      "r_a6e0ba6d1bc5cb05",
+      "r_d1fc495e850b8b9e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_483581add31079c9",
+    "root": "clerico",
+    "source_form": "clerico-",
+    "meaning": "clerical and; relating to clergy",
+    "class": "combining_form",
+    "origin": "Late Latin clericus",
+    "source_entry": "Merriam-Webster combining forms: clerico-",
+    "family_id": "g_483581add31079c9",
+    "example": [
+      "clericofascist"
+    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   }
 ]

@@ -929,26 +929,7 @@
     "example": [
       "I-adic"
     ],
-    "related_root_ids": [
-      "r_fd615b46b5718bf0"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fd615b46b5718bf0",
-    "root": "-adic",
-    "source_form": "-adic",
-    "meaning": "having a specified number of arguments (mathematics and logic)",
-    "class": "suffix",
-    "origin": "Greek -ad + -ic",
-    "source_entry": "en--adic-en-suffix-vMru4jbh",
-    "family_id": "g_fd615b46b5718bf0",
-    "example": [
-      "i-adic"
-    ],
-    "related_root_ids": [
-      "r_dd4298dde78298f5"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -3885,29 +3866,9 @@
       "waterborne",
       "airborne",
       "seaborne",
-      "tickborne",
-      "spring-borne"
+      "tickborne"
     ],
     "related_root_ids": [
-      "r_b20261125_borne_caused",
-      "r_ff60845c57cb5410"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261125_borne_caused",
-    "root": "-borne",
-    "source_form": "-borne",
-    "meaning": "caused by or arising from",
-    "class": "suffix",
-    "origin": "from borne, past participle of bear",
-    "source_entry": "-borne",
-    "family_id": "g_1cd24620565d7dca",
-    "example": [
-      "fear-borne"
-    ],
-    "related_root_ids": [
-      "r_a3e97a93e891c602",
       "r_ff60845c57cb5410"
     ],
     "pending_family_examples": 0
@@ -3977,19 +3938,15 @@
       "spellbound",
       "stormbound",
       "strikebound",
-      "weather-bound",
       "brassbound",
-      "well-bound",
       "potbound",
       "rootbound",
-      "muscle-bound",
       "fogbound",
       "housebound",
       "icebound",
       "hidebound",
       "earthbound",
-      "homebound",
-      "spell-bound"
+      "homebound"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -4007,10 +3964,8 @@
       "southbound",
       "upbound",
       "westbound",
-      "outward-bound",
       "downbound",
       "northbound",
-      "homeward-bound",
       "eastbound",
       "inbound",
       "outbound",
@@ -4693,28 +4648,6 @@
       "blastocele"
     ],
     "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9eff837205c56090",
-    "root": "-celled",
-    "source_form": "-celled",
-    "meaning": "having a specified number or type of cells",
-    "class": "suffix",
-    "origin": "English cell",
-    "source_entry": "Merriam-Webster combining forms: -celled",
-    "family_id": "g_4bcfd2df41c56ba5",
-    "example": [
-      "single-celled"
-    ],
-    "related_root_ids": [
-      "r_72bdb3fb6ff8e207",
-      "r_795b4d04be8486d5",
-      "r_7c4932ce366839cc",
-      "r_9366ccc00d5d5d3d",
-      "r_abfb66ced6ebc1d0",
-      "r_e3d799b1d5bf6949"
-    ],
     "pending_family_examples": 0
   },
   {
@@ -6033,12 +5966,7 @@
     "source_entry": "-clad",
     "family_id": "g_dfde4cf1b6a33e3e",
     "example": [
-      "ironclad",
-      "armour-clad",
-      "armor-clad",
-      "snow-clad",
-      "mail-clad",
-      "full-clad"
+      "ironclad"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -6656,21 +6584,6 @@
     "family_id": "g_a833ea13722b362a",
     "example": [
       "Pycnocoma"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6448211cf049133b",
-    "root": "-con",
-    "source_form": "-con",
-    "meaning": "forms names of conventions",
-    "class": "suffix",
-    "origin": "clipping of convention",
-    "source_entry": "kaikki-suffix-01274-sense-01",
-    "family_id": "g_9716dfda0b75650c",
-    "example": [
-      "Comic-Con"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -7337,23 +7250,6 @@
     "family_id": "g_bae8c6f1d45d6bfa",
     "example": [
       "albendazole"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_94b887e4e5fde584",
-    "root": "-decker",
-    "source_form": "-decker",
-    "meaning": "having (a specified number of) decks, layers, etc.",
-    "class": "suffix",
-    "origin": "English deck + -er; word-final combining form",
-    "source_entry": "Webster’s New World College Dictionary via Collins, -decker, adjective-forming sense",
-    "family_id": "g_94b887e4e5fde584",
-    "example": [
-      "double-decker",
-      "single-decker",
-      "triple-decker"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -8568,21 +8464,6 @@
       "r_b7cdcb90d9054f03",
       "r_f09c8a53bd3c5e70"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fe99ee13dda2dce5",
-    "root": "-elect",
-    "source_form": "-elect",
-    "meaning": "chosen for an office but not yet serving",
-    "class": "suffix",
-    "origin": "English elect, ultimately Latin electus (chosen)",
-    "source_entry": "-elect",
-    "family_id": "g_fe99ee13dda2dce5",
-    "example": [
-      "president-elect"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -10659,23 +10540,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_324b12838ac3fff1",
-    "root": "-eyed",
-    "source_form": "-eyed",
-    "meaning": "having eyes of the specified type",
-    "class": "combining_form",
-    "origin": "English eye + adjectival -ed, in descriptive compound adjectives",
-    "source_entry": "-eyed",
-    "family_id": "g_2bca42d47907626a",
-    "example": [
-      "brown-eyed"
-    ],
-    "related_root_ids": [
-      "r_88354284b8a8c90b"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_030e8cabc10c157c",
     "root": "-facient",
     "source_form": "-facient",
@@ -11454,44 +11318,6 @@
       "tenofovir"
     ],
     "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bnew20261125_free_without",
-    "root": "-free",
-    "source_form": "-free",
-    "meaning": "free from; without",
-    "class": "suffix",
-    "origin": "English free",
-    "source_entry": "-free",
-    "family_id": "g_0e91d72121563828",
-    "example": [
-      "sugar-free"
-    ],
-    "related_root_ids": [
-      "r_61dd1490a4912175",
-      "r_dbd8b2f4edf8135c"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_301abcf817bc5273",
-    "root": "-friendly",
-    "source_form": "-friendly",
-    "meaning": "suitable or easy to use for a specified person or purpose; not harmful to a specified part of nature",
-    "class": "combining_form",
-    "origin": "English adjective friendly, used as a final combining form",
-    "source_entry": "-friendly",
-    "family_id": "g_3c10c276ee206ded",
-    "example": [
-      "user-friendly",
-      "eco-friendly",
-      "environment-friendly"
-    ],
-    "related_root_ids": [
-      "r_3b3cfb8759029490",
-      "r_4222429765f091a7"
-    ],
     "pending_family_examples": 0
   },
   {
@@ -13036,7 +12862,6 @@
       "sonogram"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -13063,7 +12888,6 @@
       "pentagram"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -13090,7 +12914,6 @@
       "photographer"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
       "r_7205234065a3e70d",
@@ -13117,7 +12940,6 @@
       "dysgraphia"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -13144,7 +12966,6 @@
       "logographic"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -13231,7 +13052,6 @@
     ],
     "family_id": "g_6774f78d9f197457",
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -13301,10 +13121,8 @@
     "source_entry": "-grown",
     "family_id": "g_1e5ce16ccdc33df5",
     "example": [
-      "full-grown",
       "homegrown",
       "ingrown",
-      "moss-grown",
       "overgrown"
     ],
     "related_root_ids": [
@@ -13547,8 +13365,7 @@
       "backhand",
       "behindhand",
       "firsthand",
-      "freehand",
-      "hand-to-hand"
+      "freehand"
     ],
     "related_root_ids": [
       "r_6871cd91d868077c",
@@ -13796,7 +13613,6 @@
     "source_entry": "-hewn",
     "family_id": "g_ce95482a3a564a10",
     "example": [
-      "hand-hewn",
       "roughhewn",
       "unhewn"
     ],
@@ -13888,25 +13704,6 @@
     ],
     "source_entry": "-hood",
     "pending_family_examples": 1
-  },
-  {
-    "id": "r_ef85164417b7d299",
-    "root": "-hot",
-    "source_form": "-hot",
-    "meaning": "hot; hot in final position of compounds",
-    "class": "root",
-    "origin": "English hot, from Old English hat",
-    "source_entry": "-hot",
-    "family_id": "g_02e8e94dc74e5598",
-    "example": [
-      "baking-hot",
-      "red-hot",
-      "white-hot"
-    ],
-    "related_root_ids": [
-      "r_c909461db3d2367f"
-    ],
-    "pending_family_examples": 0
   },
   {
     "id": "r_6bf726baa7d27acf",
@@ -16183,21 +15980,6 @@
     "family_id": "g_pending20261126_c_in_en",
     "example": [
       "elfin"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_404a7e3e8c591649",
-    "root": "-in-law",
-    "source_form": "-in-law",
-    "meaning": "relationships by marriage",
-    "class": "suffix",
-    "origin": "English phrase in law, historically referring to relationship under canon law; alternatives include an independently used phrase or compound",
-    "source_entry": "Cambridge Dictionary: Siblings and in-laws, 2021",
-    "family_id": "g_404a7e3e8c591649",
-    "example": [
-      "father-in-law"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -19032,21 +18814,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_01891a0a5eb8551c",
-    "root": "-legged",
-    "source_form": "-legged",
-    "meaning": "having the specified number or kind of legs",
-    "class": "combining_form",
-    "origin": "English leg + adjectival -ed, in descriptive compound adjectives",
-    "source_entry": "-legged",
-    "family_id": "g_01891a0a5eb8551c",
-    "example": [
-      "three-legged"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_fc78dbfeae83eb2b",
     "root": "-leigh",
     "source_form": "-leigh",
@@ -19873,7 +19640,6 @@
       "geologic"
     ],
     "related_root_ids": [
-      "r_95b50507a7c54403",
       "r_aafc928fb8d73c07"
     ],
     "pending_family_examples": 0
@@ -19890,7 +19656,6 @@
     ],
     "family_id": "g_aafc928fb8d73c07",
     "related_root_ids": [
-      "r_95b50507a7c54403",
       "r_ffc93a524f393211"
     ],
     "source_entry": "log-, -logy",
@@ -22238,23 +22003,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_a2bf6a6e81e27fc7",
-    "root": "-minded",
-    "source_form": "-minded",
-    "meaning": "having the stated attitude or outlook",
-    "class": "combining_form",
-    "origin": "English mind + adjectival -ed, in compound-adjective formation",
-    "source_entry": "-minded",
-    "family_id": "g_38cd8ebd6aa3d8f0",
-    "example": [
-      "open-minded"
-    ],
-    "related_root_ids": [
-      "r_d964c91df66309c4"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_b84fc4d74f9940eb",
     "root": "-minx",
     "source_form": "-minx",
@@ -22292,6 +22040,226 @@
       "r_e8f089a58b2722e6"
     ],
     "source_entry": "mit, mis1, mitt, miss, -mise",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f001afdf3cd80906",
+    "root": "-misia",
+    "source_form": "-misia",
+    "meaning": "hatred; aversion",
+    "class": "suffix",
+    "origin": "Greek misos and English -ia",
+    "source_entry": "Wiktionary English suffix: -misia",
+    "family_id": "g_f001afdf3cd80906",
+    "example": [
+      "transmisia"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_de4d3833c2eddf48",
+    "root": "-misic",
+    "source_form": "-misic",
+    "meaning": "hating or averse to something",
+    "class": "suffix",
+    "origin": "-misia or Greek misos, hatred, plus -ic",
+    "source_entry": "wiktionary_sense: -misic",
+    "family_id": "g_1b876b899efb45c0",
+    "example": [
+      "transmisic"
+    ],
+    "related_root_ids": [
+      "r_1f0f52d1435d75d3",
+      "r_4acf075a6af1633b"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a57d7875619e5724",
+    "root": "-mixis",
+    "source_form": "-mixis",
+    "meaning": "intermingling in reproduction (biology)",
+    "class": "suffix",
+    "origin": "Greek mixis",
+    "source_entry": "mw-page36-line04936",
+    "family_id": "g_a57d7875619e5724",
+    "example": [
+      "apomixis"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8cabdc8742aaad0b",
+    "root": "-mnesia",
+    "source_form": "-mnesia",
+    "meaning": "memory or memory condition",
+    "class": "suffix",
+    "origin": "Greek mnēsis memory; -mnesia as a combining form",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line04946",
+    "family_id": "g_69038dbc82e4e714",
+    "example": [
+      "amnesia",
+      "hypermnesia"
+    ],
+    "related_root_ids": [
+      "r_73c219843ba844d8",
+      "r_9b41f30278b44765",
+      "r_9d4c163625e67a9a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a1706c704dcd8e69",
+    "root": "-mo",
+    "source_form": "-mo",
+    "meaning": "forms book format names based on the number of leaves per sheet",
+    "class": "suffix",
+    "origin": "abstracted from Latin duodecimo",
+    "source_entry": "kaikki-suffix-00581-sense-01",
+    "family_id": "g_e97030d432aec8b5",
+    "example": [
+      "twelvemo"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bffa9edcd5b7e20c",
+    "root": "-mobile",
+    "source_form": "-mobile",
+    "meaning": "motorized vehicle; vehicle bringing services to the public",
+    "class": "suffix",
+    "origin": "English combining form extracted from automobile, ultimately Latin mobilis",
+    "source_entry": "Merriam-Webster, -mobile combining form, senses 1 and 2",
+    "family_id": "g_bffa9edcd5b7e20c",
+    "example": [
+      "snowmobile",
+      "bookmobile"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1dcdc0453d572252",
+    "root": "-mog",
+    "source_form": "-mog",
+    "meaning": "dominate someone in a specified trait",
+    "class": "suffix",
+    "origin": "English mog, from AMOG",
+    "source_entry": "Wiktionary English suffix: -mog",
+    "family_id": "g_1dcdc0453d572252",
+    "example": [
+      "heightmog"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f5e831454634510f",
+    "root": "-monas",
+    "source_form": "-monas",
+    "meaning": "simple organism, in genus names",
+    "class": "suffix",
+    "origin": "Greek monas",
+    "source_entry": "Merriam-Webster combining forms: -monas",
+    "family_id": "g_f5e831454634510f",
+    "example": [
+      "Chlamydomonas"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0856edacb0e00d2b",
+    "root": "-monger",
+    "source_form": "-monger",
+    "meaning": "dealer, trader",
+    "class": "suffix",
+    "origin": "Old English",
+    "example": [
+      "cheesemonger",
+      "costermonger",
+      "fishmonger",
+      "hatemonger",
+      "ironmonger",
+      "scandalmonger",
+      "scaremonger",
+      "wordmonger"
+    ],
+    "family_id": "g_0856edacb0e00d2b",
+    "related_root_ids": [],
+    "source_entry": "-monger",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_74801c86015ed49e",
+    "root": "-more",
+    "source_form": "-more",
+    "meaning": "forms a comparative or further degree",
+    "class": "suffix",
+    "origin": "Old and Middle English more",
+    "source_entry": "Wiktionary English suffix: -more",
+    "family_id": "g_74801c86015ed49e",
+    "example": [
+      "furthermore"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1e4b78d912151d02",
+    "root": "-morelin",
+    "source_form": "-morelin",
+    "meaning": "growth hormone release-stimulating peptides",
+    "class": "suffix",
+    "origin": "international drug nomenclature",
+    "source_entry": "wiktionary_sense: -morelin",
+    "family_id": "g_276d89c862964ab1",
+    "example": [
+      "tesamorelin"
+    ],
+    "related_root_ids": [
+      "r_276d89c862964ab1",
+      "r_55c554b05dcb40d5"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d7e4947eae9b8ec7",
+    "root": "-morpha",
+    "source_form": "-morpha",
+    "meaning": "ones having a specified form, in taxonomic names",
+    "class": "suffix",
+    "origin": "Greek morphe",
+    "source_entry": "Merriam-Webster combining forms: -morpha",
+    "family_id": "g_d7e4947eae9b8ec7",
+    "example": [
+      "Lagomorpha"
+    ],
+    "related_root_ids": [
+      "r_1b062b7167b668e6",
+      "r_7e0479e9f431bd26"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1b062b7167b668e6",
+    "root": "-morphae",
+    "source_form": "-morphae",
+    "meaning": "ones having such a form, in zoological taxa",
+    "class": "suffix",
+    "origin": "New Latin feminine plural of -morphus",
+    "source_entry": "Merriam-Webster combining forms: -morphae",
+    "family_id": "g_d7e4947eae9b8ec7",
+    "example": [
+      "Psittacomorphae"
+    ],
+    "related_root_ids": [
+      "r_7e0479e9f431bd26",
+      "r_d7e4947eae9b8ec7"
+    ],
     "pending_family_examples": 0
   }
 ]

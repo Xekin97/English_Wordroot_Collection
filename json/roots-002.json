@@ -1,225 +1,5 @@
 [
   {
-    "id": "r_f001afdf3cd80906",
-    "root": "-misia",
-    "source_form": "-misia",
-    "meaning": "hatred; aversion",
-    "class": "suffix",
-    "origin": "Greek misos and English -ia",
-    "source_entry": "Wiktionary English suffix: -misia",
-    "family_id": "g_f001afdf3cd80906",
-    "example": [
-      "transmisia"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_de4d3833c2eddf48",
-    "root": "-misic",
-    "source_form": "-misic",
-    "meaning": "hating or averse to something",
-    "class": "suffix",
-    "origin": "-misia or Greek misos, hatred, plus -ic",
-    "source_entry": "wiktionary_sense: -misic",
-    "family_id": "g_1b876b899efb45c0",
-    "example": [
-      "transmisic"
-    ],
-    "related_root_ids": [
-      "r_1f0f52d1435d75d3",
-      "r_4acf075a6af1633b"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a57d7875619e5724",
-    "root": "-mixis",
-    "source_form": "-mixis",
-    "meaning": "intermingling in reproduction (biology)",
-    "class": "suffix",
-    "origin": "Greek mixis",
-    "source_entry": "mw-page36-line04936",
-    "family_id": "g_a57d7875619e5724",
-    "example": [
-      "apomixis"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8cabdc8742aaad0b",
-    "root": "-mnesia",
-    "source_form": "-mnesia",
-    "meaning": "memory or memory condition",
-    "class": "suffix",
-    "origin": "Greek mnēsis memory; -mnesia as a combining form",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line04946",
-    "family_id": "g_69038dbc82e4e714",
-    "example": [
-      "amnesia",
-      "hypermnesia"
-    ],
-    "related_root_ids": [
-      "r_73c219843ba844d8",
-      "r_9b41f30278b44765",
-      "r_9d4c163625e67a9a"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a1706c704dcd8e69",
-    "root": "-mo",
-    "source_form": "-mo",
-    "meaning": "forms book format names based on the number of leaves per sheet",
-    "class": "suffix",
-    "origin": "abstracted from Latin duodecimo",
-    "source_entry": "kaikki-suffix-00581-sense-01",
-    "family_id": "g_e97030d432aec8b5",
-    "example": [
-      "twelvemo"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bffa9edcd5b7e20c",
-    "root": "-mobile",
-    "source_form": "-mobile",
-    "meaning": "motorized vehicle; vehicle bringing services to the public",
-    "class": "suffix",
-    "origin": "English combining form extracted from automobile, ultimately Latin mobilis",
-    "source_entry": "Merriam-Webster, -mobile combining form, senses 1 and 2",
-    "family_id": "g_bffa9edcd5b7e20c",
-    "example": [
-      "snowmobile",
-      "bookmobile"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1dcdc0453d572252",
-    "root": "-mog",
-    "source_form": "-mog",
-    "meaning": "dominate someone in a specified trait",
-    "class": "suffix",
-    "origin": "English mog, from AMOG",
-    "source_entry": "Wiktionary English suffix: -mog",
-    "family_id": "g_1dcdc0453d572252",
-    "example": [
-      "heightmog"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f5e831454634510f",
-    "root": "-monas",
-    "source_form": "-monas",
-    "meaning": "simple organism, in genus names",
-    "class": "suffix",
-    "origin": "Greek monas",
-    "source_entry": "Merriam-Webster combining forms: -monas",
-    "family_id": "g_f5e831454634510f",
-    "example": [
-      "Chlamydomonas"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0856edacb0e00d2b",
-    "root": "-monger",
-    "source_form": "-monger",
-    "meaning": "dealer, trader",
-    "class": "suffix",
-    "origin": "Old English",
-    "example": [
-      "cheesemonger",
-      "costermonger",
-      "fishmonger",
-      "hatemonger",
-      "ironmonger",
-      "scandalmonger",
-      "scaremonger",
-      "wordmonger"
-    ],
-    "family_id": "g_0856edacb0e00d2b",
-    "related_root_ids": [],
-    "source_entry": "-monger",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_74801c86015ed49e",
-    "root": "-more",
-    "source_form": "-more",
-    "meaning": "forms a comparative or further degree",
-    "class": "suffix",
-    "origin": "Old and Middle English more",
-    "source_entry": "Wiktionary English suffix: -more",
-    "family_id": "g_74801c86015ed49e",
-    "example": [
-      "furthermore"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1e4b78d912151d02",
-    "root": "-morelin",
-    "source_form": "-morelin",
-    "meaning": "growth hormone release-stimulating peptides",
-    "class": "suffix",
-    "origin": "international drug nomenclature",
-    "source_entry": "wiktionary_sense: -morelin",
-    "family_id": "g_276d89c862964ab1",
-    "example": [
-      "tesamorelin"
-    ],
-    "related_root_ids": [
-      "r_276d89c862964ab1",
-      "r_55c554b05dcb40d5"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d7e4947eae9b8ec7",
-    "root": "-morpha",
-    "source_form": "-morpha",
-    "meaning": "ones having a specified form, in taxonomic names",
-    "class": "suffix",
-    "origin": "Greek morphe",
-    "source_entry": "Merriam-Webster combining forms: -morpha",
-    "family_id": "g_d7e4947eae9b8ec7",
-    "example": [
-      "Lagomorpha"
-    ],
-    "related_root_ids": [
-      "r_1b062b7167b668e6",
-      "r_7e0479e9f431bd26"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1b062b7167b668e6",
-    "root": "-morphae",
-    "source_form": "-morphae",
-    "meaning": "ones having such a form, in zoological taxa",
-    "class": "suffix",
-    "origin": "New Latin feminine plural of -morphus",
-    "source_entry": "Merriam-Webster combining forms: -morphae",
-    "family_id": "g_d7e4947eae9b8ec7",
-    "example": [
-      "Psittacomorphae"
-    ],
-    "related_root_ids": [
-      "r_7e0479e9f431bd26",
-      "r_d7e4947eae9b8ec7"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_7e0479e9f431bd26",
     "root": "-morphi",
     "source_form": "-morphi",
@@ -4502,21 +4282,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_e9d46fd45f94b1f3",
-    "root": "-pants",
-    "source_form": "-pants",
-    "meaning": "a person characterized by the specified trait, often teasingly",
-    "class": "combining_form",
-    "origin": "English pants in expressive person-label constructions; later suffixoid analysis.",
-    "source_entry": "-pants",
-    "family_id": "g_e9d46fd45f94b1f3",
-    "example": [
-      "smarty-pants"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_b72581a369d1af97",
     "root": "-parin",
     "source_form": "-parin",
@@ -8406,7 +8171,6 @@
       "flameproof",
       "foolproof",
       "greaseproof",
-      "ladder-proof",
       "leakproof",
       "mothproof",
       "ovenproof",
@@ -9154,22 +8918,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_fedca522219b1c31",
-    "root": "-ridden",
-    "source_form": "-ridden",
-    "meaning": "full of something unpleasant or bad",
-    "class": "suffix",
-    "origin": "English combining form from the past participle ridden, with developed affliction sense; figurative combining form also analyzed as a compound",
-    "source_entry": "Cambridge Advanced Learner’s Dictionary, -ridden",
-    "family_id": "g_fedca522219b1c31",
-    "example": [
-      "guilt-ridden",
-      "crime-ridden"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_b93fa4f3f8a26928",
     "root": "-rific",
     "source_form": "-rific",
@@ -9833,23 +9581,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_aa5842c4e6bd09a6",
-    "root": "-seater",
-    "source_form": "-seater",
-    "meaning": "having space for a specified number of people",
-    "class": "combining_form",
-    "origin": "English seat + -er, as a final combining form",
-    "source_entry": "-seater",
-    "family_id": "g_cf48d2f50c9cbe4e",
-    "example": [
-      "two-seater"
-    ],
-    "related_root_ids": [
-      "r_f13519285d69ae81"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_6f187a82d2dda963",
     "root": "-self",
     "source_form": "-self",
@@ -10349,21 +10080,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_b20261126_a_some_approx",
-    "root": "-some",
-    "source_form": "-some",
-    "meaning": "an unspecified amount above a stated number",
-    "class": "suffix",
-    "origin": "English some",
-    "source_entry": "pending_6da348591f13f9512771",
-    "family_id": "g_06ed0b7a85e6e9a2",
-    "example": [
-      "twenty-some"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_cf0607aa3dea3464",
     "root": "-some",
     "source_form": "-some",
@@ -10394,40 +10110,6 @@
     ],
     "related_root_ids": [
       "r_617cdd089031d7da"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e3f7808e06ba53b3",
-    "root": "-something",
-    "source_form": "-something",
-    "meaning": "(informal) approximate age within a named decade",
-    "class": "suffix",
-    "origin": "English something, reanalysed as a final word-forming element",
-    "source_entry": "Cambridge Advanced Learner’s Dictionary, -something suffix, age sense",
-    "family_id": "g_e3f7808e06ba53b3",
-    "example": [
-      "thirty-something"
-    ],
-    "related_root_ids": [
-      "r_pending20261126_b_something_number"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_something_number",
-    "root": "-something",
-    "source_form": "-something",
-    "meaning": "approximate numerical range",
-    "class": "suffix",
-    "origin": "English something used as a final combining element",
-    "source_entry": "kaikki-suffix-00572-sense-01",
-    "family_id": "g_e3f7808e06ba53b3",
-    "example": [
-      "twenty-something"
-    ],
-    "related_root_ids": [
-      "r_e3f7808e06ba53b3"
     ],
     "pending_family_examples": 0
   },
@@ -10771,7 +10453,6 @@
       "r_76f6f45f7c1f2f9d",
       "r_9cbba380f124748e",
       "r_b20261126_c_sphere_cells",
-      "r_b20261126_c_sphere_dimension",
       "r_d940c87122099820",
       "r_f47b4b1aac7d667f"
     ],
@@ -10793,7 +10474,6 @@
       "r_6ecfc10db20194a5",
       "r_76f6f45f7c1f2f9d",
       "r_b20261126_c_sphere_cells",
-      "r_b20261126_c_sphere_dimension",
       "r_d940c87122099820",
       "r_f47b4b1aac7d667f"
     ],
@@ -10815,29 +10495,6 @@
       "r_6ecfc10db20194a5",
       "r_76f6f45f7c1f2f9d",
       "r_9cbba380f124748e",
-      "r_b20261126_c_sphere_dimension",
-      "r_d940c87122099820",
-      "r_f47b4b1aac7d667f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261126_c_sphere_dimension",
-    "root": "-sphere",
-    "source_form": "-sphere",
-    "meaning": "sphere of specified mathematical dimensionality",
-    "class": "suffix",
-    "origin": "sphere",
-    "source_entry": "pending_17048716d5a80ea60156",
-    "family_id": "g_17a69528237a54b4",
-    "example": [
-      "3-sphere"
-    ],
-    "related_root_ids": [
-      "r_6ecfc10db20194a5",
-      "r_76f6f45f7c1f2f9d",
-      "r_9cbba380f124748e",
-      "r_b20261126_c_sphere_cells",
       "r_d940c87122099820",
       "r_f47b4b1aac7d667f"
     ],
@@ -10878,7 +10535,6 @@
       "r_76f6f45f7c1f2f9d",
       "r_9cbba380f124748e",
       "r_b20261126_c_sphere_cells",
-      "r_b20261126_c_sphere_dimension",
       "r_f47b4b1aac7d667f"
     ],
     "source_entry": "spher, -sphere",
@@ -10901,7 +10557,6 @@
       "r_76f6f45f7c1f2f9d",
       "r_9cbba380f124748e",
       "r_b20261126_c_sphere_cells",
-      "r_b20261126_c_sphere_dimension",
       "r_d940c87122099820"
     ],
     "pending_family_examples": 0
@@ -12848,21 +12503,6 @@
     "family_id": "g_8105c93c93e0edea",
     "example": [
       "altizide"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_28673af99cd4e392",
-    "root": "-to-be",
-    "source_form": "-to-be",
-    "meaning": "in the near future",
-    "class": "suffix",
-    "origin": "English infinitival phrase to be used as a final combining element; alternatives include an independently used phrase or compound",
-    "source_entry": "Cambridge English Dictionary, to-be suffix",
-    "family_id": "g_28673af99cd4e392",
-    "example": [
-      "bride-to-be"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -15707,11 +15347,8 @@
       "careworn",
       "shopworn",
       "timeworn",
-      "travel-worn",
-      "war-worn",
       "waterworn",
-      "weatherworn",
-      "well-worn"
+      "weatherworn"
     ],
     "related_root_ids": [
       "r_72e22f4ae70e9955",
@@ -16821,21 +16458,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_7ccd0d3f41d2db84",
-    "root": "Abkhazo",
-    "source_form": "Abkhazo-",
-    "meaning": "Abkhaz and (linguistics)",
-    "class": "combining_form",
-    "origin": "Abkhaz + -o-",
-    "source_entry": "en-Abkhazo--en-prefix-SZKWPWvZ",
-    "family_id": "g_7ccd0d3f41d2db84",
-    "example": [
-      "Abkhazo-Adyghean"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_5579fc4c2d6d8c17",
     "root": "able",
     "source_form": "able",
@@ -17476,7 +17098,6 @@
     "family_id": "g_6b57eda5e7ce7be2",
     "related_root_ids": [
       "r_1318958147ee8b34",
-      "r_a1738386a9a7d65f",
       "r_e8ff608a4c61837d"
     ],
     "source_entry": "acou",
@@ -17496,8 +17117,7 @@
     ],
     "related_root_ids": [
       "r_1318958147ee8b34",
-      "r_57ddfcd5292e29ef",
-      "r_a1738386a9a7d65f"
+      "r_57ddfcd5292e29ef"
     ],
     "pending_family_examples": 0
   },
@@ -17531,29 +17151,9 @@
     "family_id": "g_6b57eda5e7ce7be2",
     "related_root_ids": [
       "r_57ddfcd5292e29ef",
-      "r_a1738386a9a7d65f",
       "r_e8ff608a4c61837d"
     ],
     "source_entry": "acou",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a1738386a9a7d65f",
-    "root": "acousto",
-    "source_form": "acousto-",
-    "meaning": "sound",
-    "class": "combining_form",
-    "origin": "Greek akouein via acoustics",
-    "source_entry": "Wiktionary English prefix: acousto-",
-    "family_id": "g_6b57eda5e7ce7be2",
-    "example": [
-      "acousto-optic"
-    ],
-    "related_root_ids": [
-      "r_1318958147ee8b34",
-      "r_57ddfcd5292e29ef",
-      "r_e8ff608a4c61837d"
-    ],
     "pending_family_examples": 0
   },
   {
@@ -17944,9 +17544,7 @@
       "acutifoliate"
     ],
     "related_root_ids": [
-      "r_3b9d3762be1172d6",
-      "r_f547830e93955e48",
-      "r_pending20261126_c_acuto_acutely"
+      "r_f547830e93955e48"
     ],
     "pending_family_examples": 0
   },
@@ -17963,47 +17561,7 @@
       "acutifoliate"
     ],
     "related_root_ids": [
-      "r_3b9d3762be1172d6",
-      "r_d8fe6f09ef9a6f87",
-      "r_pending20261126_c_acuto_acutely"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3b9d3762be1172d6",
-    "root": "acuto",
-    "source_form": "acuto-",
-    "meaning": "acute and",
-    "class": "combining_form",
-    "origin": "Latin acutus via acute",
-    "source_entry": "Merriam-Webster combining forms: acuto-",
-    "family_id": "g_354d7373ea1bc9c9",
-    "example": [
-      "acuto-grave"
-    ],
-    "related_root_ids": [
-      "r_d8fe6f09ef9a6f87",
-      "r_f547830e93955e48",
-      "r_pending20261126_c_acuto_acutely"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_acuto_acutely",
-    "root": "acuto",
-    "source_form": "acuto-",
-    "meaning": "acutely",
-    "class": "combining_form",
-    "origin": "Latin acutus via acute",
-    "source_entry": "acuto-",
-    "family_id": "g_354d7373ea1bc9c9",
-    "example": [
-      "acuto-nodose"
-    ],
-    "related_root_ids": [
-      "r_3b9d3762be1172d6",
-      "r_d8fe6f09ef9a6f87",
-      "r_f547830e93955e48"
+      "r_d8fe6f09ef9a6f87"
     ],
     "pending_family_examples": 0
   },
@@ -18355,21 +17913,6 @@
     "related_root_ids": [
       "r_eaa8e189e970fb13"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6081ec612578a996",
-    "root": "Aegeo",
-    "source_form": "Aegeo-",
-    "meaning": "Aegean",
-    "class": "combining_form",
-    "origin": "Aegean",
-    "source_entry": "kaikki-prefix-02097-sense-01",
-    "family_id": "g_6081ec612578a996",
-    "example": [
-      "Aegeo-Anatolian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -18828,21 +18371,6 @@
       "r_d2b30a7aa64ac857",
       "r_d96ab84612ae3ff1"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_afghano",
-    "root": "Afghano",
-    "source_form": "Afghano-",
-    "meaning": "Afghan; Afghanistan",
-    "class": "prefix",
-    "origin": "Afghan + combining vowel -o-",
-    "source_entry": "Afghano-",
-    "family_id": "g_pending20261126_b_afghano",
-    "example": [
-      "Afghano-Iranian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -19536,21 +19064,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_acfba34141cd2ae0",
-    "root": "Akkado",
-    "source_form": "Akkado-",
-    "meaning": "Akkadian and",
-    "class": "combining_form",
-    "origin": "Akkad; Akkadian",
-    "source_entry": "Dictionary and source evidence: Akkado-",
-    "family_id": "g_acfba34141cd2ae0",
-    "example": [
-      "Akkado-Sumerian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_pending20261126_c_akro_extremity",
     "root": "akro",
     "source_form": "akro-",
@@ -19667,9 +19180,7 @@
     "example": [
       "almighty"
     ],
-    "related_root_ids": [
-      "r_b20261125_all_wholly"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -19706,21 +19217,6 @@
       "r_48e9790355429404"
     ],
     "source_entry": "alb-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ac2b0ebb43201bc1",
-    "root": "Albano",
-    "source_form": "Albano-",
-    "meaning": "Albania; Albanian",
-    "class": "combining_form",
-    "origin": "Albania",
-    "source_entry": "wiktionary_sense: Albano-",
-    "family_id": "g_ac2b0ebb43201bc1",
-    "example": [
-      "Albano-Yugoslav"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -20009,21 +19505,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_8ced30a0cef215ed",
-    "root": "algebro",
-    "source_form": "algebro-",
-    "meaning": "algebraic and",
-    "class": "combining_form",
-    "origin": "algebraic",
-    "source_entry": "Dictionary and source evidence: algebro-",
-    "family_id": "g_8ced30a0cef215ed",
-    "example": [
-      "algebro-geometric"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_90d791e6868bf403",
     "root": "algi",
     "source_form": "algi",
@@ -20214,26 +19695,6 @@
       "r_pending20261126_c_allo_isomer"
     ],
     "source_entry": "allo, all",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261125_all_wholly",
-    "root": "all",
-    "source_form": "all-",
-    "meaning": "all; wholly; throughout",
-    "class": "prefix",
-    "origin": "Old English eall, all",
-    "source_entry": "all-",
-    "family_id": "g_b20261125_al_all",
-    "example": [
-      "all-powerful",
-      "all-around",
-      "All-America",
-      "All-India"
-    ],
-    "related_root_ids": [
-      "r_b20261125_al_all"
-    ],
     "pending_family_examples": 0
   },
   {
@@ -20504,6 +19965,680 @@
       "unalloyed"
     ],
     "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e02d801e4db92135",
+    "root": "ally",
+    "source_form": "ally",
+    "meaning": "join; associate",
+    "class": "root",
+    "origin": "English from Old French alier, Latin alligare",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_455f331c1cee300b",
+    "example": [
+      "ally",
+      "rally",
+      "rallying",
+      "allied"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5436f9124b975184",
+    "root": "alpha",
+    "source_form": "alpha",
+    "meaning": "first Greek letter; first",
+    "class": "root",
+    "origin": "Greek alpha",
+    "source_entry": "alpha",
+    "family_id": "g_7d81d0cf0eb5403d",
+    "example": [
+      "alphabet",
+      "alphanumeric",
+      "alphabetic"
+    ],
+    "related_root_ids": [
+      "r_rem20261125_b_alpha_alphabet"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_rem20261125_b_alpha_alphabet",
+    "root": "alpha-",
+    "source_form": "alpha-",
+    "meaning": "related to an alphabet or alphabetic characters",
+    "class": "prefix",
+    "origin": "clipped from alphabet",
+    "source_entry": "alpha-",
+    "family_id": "g_7d81d0cf0eb5403d",
+    "example": [
+      "alphanumeric"
+    ],
+    "related_root_ids": [
+      "r_5436f9124b975184"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_65ea52b88f970290",
+    "root": "alphabet",
+    "source_form": "alphabet",
+    "meaning": "a set of letters in a customary order",
+    "class": "word_base",
+    "origin": "Greek via Latin",
+    "source_entry": "alphabet",
+    "family_id": "g_17befd5df5332969",
+    "example": [
+      "alphabetic",
+      "analphabetic",
+      "alphabetical",
+      "alphabetize",
+      "analphabet",
+      "alphabetically",
+      "alphabetized",
+      "panalphabetic",
+      "polyalphabetic",
+      "alphabet"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_69b7b1dd60f2284d",
+    "root": "alphit",
+    "source_form": "alphit",
+    "meaning": "barley meal",
+    "class": "root",
+    "origin": "Greek alphiton, alphitou",
+    "source_entry": "alphit",
+    "family_id": "g_92497e6fd5928476",
+    "example": [
+      "alphitomancy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cf57218bc14a10c3",
+    "root": "alt",
+    "source_form": "alt",
+    "meaning": "high",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "altimeter",
+      "altimetry",
+      "altissimo",
+      "altitude",
+      "altitudinal",
+      "alto",
+      "altocumulus",
+      "altoist",
+      "altostratus",
+      "contralto",
+      "exalt",
+      "exaltation",
+      "exalted"
+    ],
+    "family_id": "g_a96f4ad86e5d9aff",
+    "related_root_ids": [
+      "r_aeb2cf1e1eb979b5",
+      "r_de5e11472e823bc0",
+      "r_rem20261125_b_alto_cloud"
+    ],
+    "source_entry": "alt, alti, alto",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c9224ac4f50c4ff3",
+    "root": "alter",
+    "source_form": "alter",
+    "meaning": "other; change",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "alter",
+      "alter ego",
+      "alterant",
+      "alterative",
+      "altercate",
+      "altercation",
+      "alternate",
+      "alternation",
+      "alternative",
+      "alternator",
+      "subaltern",
+      "unalterable",
+      "unaltered",
+      "alteration",
+      "alterable",
+      "altered",
+      "alter-globalization"
+    ],
+    "family_id": "g_587c3f0b9e363ed2",
+    "related_root_ids": [
+      "r_2558975fbe66e7c1",
+      "r_a54a15cb80fcb11f"
+    ],
+    "source_entry": "alter, altern, altr",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2558975fbe66e7c1",
+    "root": "altern",
+    "source_form": "altern",
+    "meaning": "other; change",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "alternate",
+      "alternation",
+      "alternative",
+      "alternator",
+      "subaltern",
+      "alternatively",
+      "alternating"
+    ],
+    "family_id": "g_587c3f0b9e363ed2",
+    "related_root_ids": [
+      "r_a54a15cb80fcb11f",
+      "r_c9224ac4f50c4ff3"
+    ],
+    "source_entry": "alter, altern, altr",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_de5e11472e823bc0",
+    "root": "alti",
+    "source_form": "alti",
+    "meaning": "high",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "altimeter",
+      "altitude",
+      "altissimo"
+    ],
+    "family_id": "g_a96f4ad86e5d9aff",
+    "related_root_ids": [
+      "r_aeb2cf1e1eb979b5",
+      "r_cf57218bc14a10c3",
+      "r_rem20261125_b_alto_cloud"
+    ],
+    "source_entry": "alt, alti, alto",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_aeb2cf1e1eb979b5",
+    "root": "alto",
+    "source_form": "alto",
+    "meaning": "high",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "alto",
+      "altocumulus",
+      "altoist",
+      "altostratus"
+    ],
+    "family_id": "g_a96f4ad86e5d9aff",
+    "related_root_ids": [
+      "r_cf57218bc14a10c3",
+      "r_de5e11472e823bc0",
+      "r_rem20261125_b_alto_cloud"
+    ],
+    "source_entry": "alt, alti, alto",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_rem20261125_b_alto_cloud",
+    "root": "alto-",
+    "source_form": "alto-",
+    "meaning": "relating to middle-level clouds",
+    "class": "prefix",
+    "origin": "Latin altus high",
+    "source_entry": "alto-",
+    "family_id": "g_a96f4ad86e5d9aff",
+    "example": [
+      "altocumulus"
+    ],
+    "related_root_ids": [
+      "r_aeb2cf1e1eb979b5",
+      "r_cf57218bc14a10c3",
+      "r_de5e11472e823bc0"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a54a15cb80fcb11f",
+    "root": "altr",
+    "source_form": "altr",
+    "meaning": "other; change",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "altruism",
+      "altruistic"
+    ],
+    "family_id": "g_587c3f0b9e363ed2",
+    "related_root_ids": [
+      "r_2558975fbe66e7c1",
+      "r_c9224ac4f50c4ff3"
+    ],
+    "source_entry": "alter, altern, altr",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4824d1970946c34c",
+    "root": "alum",
+    "source_form": "alum",
+    "meaning": "alum, a class of hydrated double sulfate salts",
+    "class": "root",
+    "origin": "Latin alumen via French",
+    "source_entry": "alum",
+    "family_id": "g_b89e8bcc3dc9332d",
+    "example": [
+      "aluminous",
+      "aluminite",
+      "alumina",
+      "alum"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_198cea134156da7b",
+    "root": "alumin",
+    "source_form": "alumin-",
+    "meaning": "aluminum",
+    "class": "combining_form",
+    "origin": "English aluminum",
+    "source_entry": "merriam_webster_source_entry: alumin-",
+    "family_id": "g_1c62f344ee274db6",
+    "example": [
+      "aluminography"
+    ],
+    "related_root_ids": [
+      "r_1c62f344ee274db6",
+      "r_pending20261126_b_alumin_alum"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_alumin_alum",
+    "root": "alumin",
+    "source_form": "alumin-",
+    "meaning": "alum",
+    "class": "combining_form",
+    "origin": "Latin alumen, alumin-",
+    "source_entry": "alumin-",
+    "family_id": "g_1c62f344ee274db6",
+    "example": [
+      "aluminiferous",
+      "aluminiform"
+    ],
+    "related_root_ids": [
+      "r_198cea134156da7b",
+      "r_1c62f344ee274db6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1c62f344ee274db6",
+    "root": "alumino",
+    "source_form": "alumino-",
+    "meaning": "aluminum",
+    "class": "combining_form",
+    "origin": "Latin alumen alum",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00324",
+    "family_id": "g_1c62f344ee274db6",
+    "example": [
+      "aluminosilicate"
+    ],
+    "related_root_ids": [
+      "r_198cea134156da7b",
+      "r_pending20261126_b_alumin_alum"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_73814126a70850ba",
+    "root": "alveol",
+    "source_form": "alveol-",
+    "meaning": "alveolus (anatomy and dentistry)",
+    "class": "combining_form",
+    "origin": "Latin alveolus",
+    "source_entry": "mw-page05-line00327",
+    "family_id": "g_73814126a70850ba",
+    "example": [
+      "alveolectomy"
+    ],
+    "related_root_ids": [
+      "r_77aa1b8626d9ec6f"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_77aa1b8626d9ec6f",
+    "root": "alveolo",
+    "source_form": "alveolo-",
+    "meaning": "alveolus; alveolar (dentistry)",
+    "class": "combining_form",
+    "origin": "Latin alveolus",
+    "source_entry": "en-alveolo--en-prefix-nnpPrdlY",
+    "family_id": "g_73814126a70850ba",
+    "example": [
+      "alveoloplasty"
+    ],
+    "related_root_ids": [
+      "r_73814126a70850ba"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_176ad00551c2605d",
+    "root": "am",
+    "source_form": "am-",
+    "meaning": "both, on both sides, around",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "ambi-, am-, amb-, ambo-, an-",
+    "family_id": "g_f53a6b39ba18f86a",
+    "example": [
+      "ambidexterity",
+      "ambient",
+      "ambiguous",
+      "ambit",
+      "ambition",
+      "ambivalent",
+      "amputation"
+    ],
+    "related_root_ids": [
+      "r_11c0c2c1ebd35777",
+      "r_1536653f99aeae6f",
+      "r_3392d54c47d4d96c",
+      "r_4b599cfadf8afba2",
+      "r_b94bb2d62f2d9511"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2ed4886efd7c64c3",
+    "root": "am",
+    "source_form": "am",
+    "meaning": "love, friendship",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amateur",
+      "amateurish",
+      "amateurism",
+      "amatory",
+      "amiable",
+      "amicable",
+      "amity",
+      "amorist",
+      "amorous",
+      "amour",
+      "enamor",
+      "enamored",
+      "enamour",
+      "paramour"
+    ],
+    "family_id": "g_b8bc76ecaa4934a8",
+    "related_root_ids": [
+      "r_018b1e85798df1b1",
+      "r_3b99d809f0a090a7",
+      "r_56f8d6bd25e53776",
+      "r_ef0bc7d75a5703b5",
+      "r_f410f421ea236a8e"
+    ],
+    "source_entry": "am, ama, amor",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ef0bc7d75a5703b5",
+    "root": "ama",
+    "source_form": "ama",
+    "meaning": "love, friendship",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amateur",
+      "amateurish",
+      "amatory"
+    ],
+    "family_id": "g_b8bc76ecaa4934a8",
+    "related_root_ids": [
+      "r_018b1e85798df1b1",
+      "r_2ed4886efd7c64c3",
+      "r_3b99d809f0a090a7",
+      "r_56f8d6bd25e53776",
+      "r_f410f421ea236a8e"
+    ],
+    "source_entry": "am, ama, amor",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_018b1e85798df1b1",
+    "root": "amat",
+    "source_form": "amat",
+    "meaning": "love",
+    "class": "root",
+    "origin": "Latin amare, amatus past-participle stem",
+    "source_entry": "amat",
+    "family_id": "g_b8bc76ecaa4934a8",
+    "example": [
+      "amatory",
+      "amateur"
+    ],
+    "related_root_ids": [
+      "r_2ed4886efd7c64c3",
+      "r_3b99d809f0a090a7",
+      "r_56f8d6bd25e53776",
+      "r_ef0bc7d75a5703b5",
+      "r_f410f421ea236a8e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1536653f99aeae6f",
+    "root": "amb",
+    "source_form": "amb-",
+    "meaning": "both, on both sides, around",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "ambi-, am-, amb-, ambo-, an-",
+    "family_id": "g_f53a6b39ba18f86a",
+    "example": [
+      "ambition",
+      "ambivalent",
+      "ambidexterity",
+      "ambiguous"
+    ],
+    "related_root_ids": [
+      "r_11c0c2c1ebd35777",
+      "r_176ad00551c2605d",
+      "r_3392d54c47d4d96c",
+      "r_4b599cfadf8afba2",
+      "r_b94bb2d62f2d9511"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_11c0c2c1ebd35777",
+    "root": "ambi",
+    "source_form": "ambi-",
+    "meaning": "around, surrounding",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "ambi-",
+    "family_id": "g_f53a6b39ba18f86a",
+    "example": [
+      "ambience",
+      "ambiguity",
+      "ambiance",
+      "circumambient",
+      "ambient",
+      "ambition"
+    ],
+    "related_root_ids": [
+      "r_1536653f99aeae6f",
+      "r_176ad00551c2605d",
+      "r_3392d54c47d4d96c",
+      "r_4b599cfadf8afba2",
+      "r_b94bb2d62f2d9511"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "root": "ambi",
+    "source_form": "ambi-",
+    "meaning": "both, on both sides",
+    "class": "prefix",
+    "origin": "Latin",
+    "source_entry": "ambi-, am-, amb-, ambo-, an-",
+    "id": "r_3392d54c47d4d96c",
+    "family_id": "g_f53a6b39ba18f86a",
+    "example": [
+      "ambivalent",
+      "ambivalence",
+      "ambidextrous",
+      "ambidexterity",
+      "ambiguous",
+      "ambivert",
+      "ambitendency"
+    ],
+    "related_root_ids": [
+      "r_11c0c2c1ebd35777",
+      "r_1536653f99aeae6f",
+      "r_176ad00551c2605d",
+      "r_4b599cfadf8afba2",
+      "r_b94bb2d62f2d9511"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_60b37d0f4b136eeb",
+    "root": "ambl",
+    "source_form": "ambl",
+    "meaning": "walk",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amble",
+      "preamble",
+      "ambler"
+    ],
+    "family_id": "g_4092b04269726faf",
+    "related_root_ids": [
+      "r_7a05856742af2a0a"
+    ],
+    "source_entry": "amb, ambl, ambul",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e2a66073aec32a12",
+    "root": "ambly",
+    "source_form": "ambly-",
+    "meaning": "dull; dim",
+    "class": "combining_form",
+    "origin": "Greek amblys",
+    "source_entry": "kaikki-prefix-02436-sense-01",
+    "family_id": "g_e2a66073aec32a12",
+    "example": [
+      "amblyopia"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4b599cfadf8afba2",
+    "root": "ambo",
+    "source_form": "ambo-",
+    "meaning": "both",
+    "class": "prefix",
+    "origin": "Latin ambo",
+    "source_entry": "ambo-",
+    "family_id": "g_f53a6b39ba18f86a",
+    "example": [
+      "amboceptor"
+    ],
+    "related_root_ids": [
+      "r_11c0c2c1ebd35777",
+      "r_1536653f99aeae6f",
+      "r_176ad00551c2605d",
+      "r_3392d54c47d4d96c",
+      "r_b94bb2d62f2d9511"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7a05856742af2a0a",
+    "root": "ambul",
+    "source_form": "ambul",
+    "meaning": "walk",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "ambulance",
+      "ambulatory",
+      "funambulist",
+      "perambulate",
+      "perambulator",
+      "somnambulist",
+      "ambulant",
+      "ambulate",
+      "ambulation",
+      "circumambulate",
+      "circumambulation",
+      "preambulate"
+    ],
+    "family_id": "g_4092b04269726faf",
+    "related_root_ids": [
+      "r_60b37d0f4b136eeb"
+    ],
+    "source_entry": "amb, ambl, ambul",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_af27ec55043c8770",
+    "root": "ameb",
+    "source_form": "ameb-",
+    "meaning": "ameba; amoeba",
+    "class": "combining_form",
+    "origin": "Greek via ameba",
+    "source_entry": "wiktionary_sense: ameb-",
+    "family_id": "g_fc5bdfb1ae993a0f",
+    "example": [
+      "amebiasis"
+    ],
+    "related_root_ids": [
+      "r_10eb21298f52caca",
+      "r_8fc05c98294c142b",
+      "r_f1016153325fd2a1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f1016153325fd2a1",
+    "root": "amebo",
+    "source_form": "amebo-",
+    "meaning": "amoeba; amoeboid movement or form",
+    "class": "combining_form",
+    "origin": "Greek via ameba",
+    "source_entry": "wiktionary_sense: amebo-",
+    "family_id": "g_fc5bdfb1ae993a0f",
+    "example": [
+      "amebocyte"
+    ],
+    "related_root_ids": [
+      "r_10eb21298f52caca",
+      "r_8fc05c98294c142b",
+      "r_af27ec55043c8770"
+    ],
     "pending_family_examples": 0
   }
 ]

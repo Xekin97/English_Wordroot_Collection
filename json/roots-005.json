@@ -1,2769 +1,5 @@
 [
   {
-    "id": "r_3f3193f7f2eecefa",
-    "root": "fens",
-    "source_form": "fens",
-    "meaning": "strike",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "defense",
-      "defenseless",
-      "defenseman",
-      "defensible",
-      "defensive",
-      "defensively",
-      "indefensible",
-      "inoffensive",
-      "offense",
-      "offensive",
-      "offensively",
-      "offensiveness"
-    ],
-    "family_id": "g_4f7f2aeffa58db2f",
-    "related_root_ids": [
-      "r_c86af35f05119751"
-    ],
-    "source_entry": "fend-, fens-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_2b1338b566eebc88",
-    "root": "fer",
-    "source_form": "fer",
-    "meaning": "carry, bring",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afferent",
-      "aquifer",
-      "aquiferous",
-      "circumference",
-      "circumferent",
-      "confer",
-      "conferee",
-      "conference",
-      "conferencing",
-      "conifer",
-      "coniferous",
-      "counteroffer",
-      "cruciferous",
-      "defer",
-      "deference",
-      "deferent",
-      "deferential",
-      "deferentially",
-      "deferment",
-      "deferral",
-      "deferred",
-      "differ",
-      "difference",
-      "different",
-      "differentiable",
-      "differential",
-      "differentially",
-      "differentiate",
-      "differentiated",
-      "differentiating",
-      "differentiation",
-      "differently",
-      "differing",
-      "efferent",
-      "fertile",
-      "floriferous",
-      "indifference",
-      "indifferent",
-      "indifferently",
-      "infer",
-      "inference",
-      "inferential",
-      "inferentially",
-      "insufferable",
-      "insufferably",
-      "nonproliferation",
-      "odoriferous",
-      "offer",
-      "offered",
-      "offering",
-      "prefer",
-      "preferable",
-      "preferably",
-      "preference",
-      "preferent",
-      "preferential",
-      "preferentially",
-      "preferment",
-      "preferred",
-      "proffer",
-      "proffered",
-      "proliferate",
-      "proliferating",
-      "proliferation",
-      "proliferative",
-      "refer",
-      "referee",
-      "refereed",
-      "refereeing",
-      "reference",
-      "referenced",
-      "referencing",
-      "referent",
-      "referential",
-      "referral",
-      "referred",
-      "rotifer",
-      "suffer",
-      "sufferable",
-      "sufferance",
-      "sufferer",
-      "suffering",
-      "transfer",
-      "transferability",
-      "transferable",
-      "transferal",
-      "transferee",
-      "transference",
-      "undifferentiated",
-      "videoconference",
-      "videoconferencing",
-      "vociferous"
-    ],
-    "family_id": "g_4e98d31b193c8a47",
-    "related_root_ids": [
-      "r_3cd5c7e5081b27d3",
-      "r_597fce10c132816a",
-      "r_886b2261a72cb123",
-      "r_97c1b86afa29b12e",
-      "r_9a7042601b46ae76"
-    ],
-    "source_entry": "fer, lat2, -late",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_62f611b1440dfdc4",
-    "root": "fer",
-    "source_form": "fer",
-    "meaning": "to strike",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "interfere",
-      "interference",
-      "interferent",
-      "interferential",
-      "interfering",
-      "interferon"
-    ],
-    "family_id": "g_65c8e2399e18071b",
-    "related_root_ids": [],
-    "source_entry": "fer",
-    "pending_family_examples": 84
-  },
-  {
-    "id": "r_886b2261a72cb123",
-    "root": "ferent",
-    "source_form": "-ferent",
-    "meaning": "bear",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afferent",
-      "circumferent",
-      "deferent",
-      "different",
-      "efferent",
-      "indifferent",
-      "preferent",
-      "referent"
-    ],
-    "family_id": "g_4e98d31b193c8a47",
-    "related_root_ids": [
-      "r_2b1338b566eebc88",
-      "r_3cd5c7e5081b27d3",
-      "r_597fce10c132816a",
-      "r_97c1b86afa29b12e",
-      "r_9a7042601b46ae76"
-    ],
-    "source_entry": "fer-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4a296960bf0ec481",
-    "root": "feroc",
-    "source_form": "feroc-",
-    "meaning": "fierce",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "ferocity"
-    ],
-    "family_id": "g_b1aabdc028d988c6",
-    "related_root_ids": [],
-    "source_entry": "feroc-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_2ec64dbd1476df14",
-    "root": "ferr",
-    "source_form": "ferr-",
-    "meaning": "iron",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "Wiktionary English prefix: ferr-",
-    "family_id": "g_0fc9786cc45a1066",
-    "example": [
-      "ferric"
-    ],
-    "related_root_ids": [
-      "r_57243338b456b45f",
-      "r_e4d77f545ba78c99",
-      "r_fa6e189636c2eb6d"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fa6e189636c2eb6d",
-    "root": "ferri",
-    "source_form": "ferri-",
-    "meaning": "iron",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "ferricyanide",
-      "ferrimagnetism",
-      "ferric",
-      "ferrite"
-    ],
-    "family_id": "g_0fc9786cc45a1066",
-    "related_root_ids": [
-      "r_2ec64dbd1476df14",
-      "r_57243338b456b45f",
-      "r_e4d77f545ba78c99"
-    ],
-    "source_entry": "ferr-",
-    "pending_family_examples": 2
-  },
-  {
-    "id": "r_57243338b456b45f",
-    "root": "ferro",
-    "source_form": "ferro-",
-    "meaning": "iron",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "ferrocerium",
-      "ferrocyanic",
-      "ferrocyanide",
-      "ferromagnetic",
-      "ferrous"
-    ],
-    "family_id": "g_0fc9786cc45a1066",
-    "related_root_ids": [
-      "r_2ec64dbd1476df14",
-      "r_e4d77f545ba78c99",
-      "r_fa6e189636c2eb6d"
-    ],
-    "source_entry": "ferr-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_e4d77f545ba78c99",
-    "root": "ferroso",
-    "source_form": "ferroso-",
-    "meaning": "ferrous and",
-    "class": "combining_form",
-    "origin": "Latin ferrum",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02909",
-    "family_id": "g_0fc9786cc45a1066",
-    "example": [
-      "ferrosoferric"
-    ],
-    "related_root_ids": [
-      "r_2ec64dbd1476df14",
-      "r_57243338b456b45f",
-      "r_fa6e189636c2eb6d"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9a7042601b46ae76",
-    "root": "fert",
-    "source_form": "fert",
-    "meaning": "bear; produce",
-    "class": "root",
-    "origin": "Latin, instructional form",
-    "source_entry": "fert",
-    "family_id": "g_4e98d31b193c8a47",
-    "example": [
-      "fertile",
-      "fertility",
-      "fertilization",
-      "fertilize",
-      "fertilized",
-      "fertilizer",
-      "fertilizing",
-      "infertile",
-      "infertility",
-      "unfertilized"
-    ],
-    "related_root_ids": [
-      "r_2b1338b566eebc88",
-      "r_3cd5c7e5081b27d3",
-      "r_597fce10c132816a",
-      "r_886b2261a72cb123",
-      "r_97c1b86afa29b12e"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b2fbc22c4365c85e",
-    "root": "ferv",
-    "source_form": "ferv",
-    "meaning": "boil, glow",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "effervesce",
-      "effervescence",
-      "effervescent",
-      "fervency",
-      "fervent",
-      "fervently",
-      "fervescent",
-      "fervid",
-      "fervidity",
-      "fervor",
-      "perfervid"
-    ],
-    "family_id": "g_5fa7a156878f7683",
-    "related_root_ids": [],
-    "source_entry": "ferv-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_1f3ff3abe1be1f33",
-    "root": "fess",
-    "source_form": "-fess-",
-    "meaning": "speak, talk",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "confess",
-      "confessed",
-      "confession",
-      "confessional",
-      "confessor",
-      "fess",
-      "paraprofessional",
-      "profess",
-      "professed",
-      "profession",
-      "professional",
-      "professionalism",
-      "professionalization",
-      "professionalize",
-      "professionally",
-      "professor",
-      "professoriate",
-      "professorship",
-      "unprofessional",
-      "unprofessionally"
-    ],
-    "family_id": "g_8f097f930369bcca",
-    "related_root_ids": [],
-    "source_entry": "fess",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_af3b17ed57801c68",
-    "root": "fest",
-    "source_form": "fest-",
-    "meaning": "feast",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "festival",
-      "festive"
-    ],
-    "family_id": "g_af3b17ed57801c68",
-    "related_root_ids": [],
-    "source_entry": "fest",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7c25ff6843b2d6c7",
-    "root": "fet",
-    "source_form": "fet-",
-    "meaning": "stink",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fetid",
-      "fetor"
-    ],
-    "family_id": "g_7c25ff6843b2d6c7",
-    "related_root_ids": [],
-    "source_entry": "fet-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7964b3e80d2ee316",
-    "root": "feti",
-    "source_form": "feti-",
-    "meaning": "fetus",
-    "class": "combining_form",
-    "origin": "Latin fetus",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02916",
-    "family_id": "g_7964b3e80d2ee316",
-    "example": [
-      "feticide"
-    ],
-    "related_root_ids": [
-      "r_00bba64a4e77d35b",
-      "r_cadba5c4703285e1",
-      "r_f42fa7b6058f1767"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cadba5c4703285e1",
-    "root": "feto",
-    "source_form": "feto-",
-    "meaning": "fetal and",
-    "class": "combining_form",
-    "origin": "Latin fetus",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02916",
-    "family_id": "g_7964b3e80d2ee316",
-    "example": [
-      "fetoplacental"
-    ],
-    "related_root_ids": [
-      "r_00bba64a4e77d35b",
-      "r_7964b3e80d2ee316",
-      "r_f42fa7b6058f1767"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3c3a5925cc124eee",
-    "root": "fever",
-    "source_form": "fever",
-    "meaning": "fever, abnormally high body temperature; intense excitement",
-    "class": "root",
-    "origin": "English, from Latin febris",
-    "source_entry": "fever",
-    "family_id": "g_3c3a5925cc124eee",
-    "example": [
-      "fever",
-      "fevered",
-      "feverish",
-      "feverishly"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5ce0a92e30c93b90",
-    "root": "fi",
-    "source_form": "fi",
-    "meaning": "to trust",
-    "class": "root",
-    "origin": "Old French fier < Latin fidere",
-    "example": [
-      "fiance",
-      "fiancee"
-    ],
-    "family_id": "g_9f0c710ce3e5bb37",
-    "related_root_ids": [
-      "r_1e63d930f1606a68",
-      "r_7494d0744f11c4d4"
-    ],
-    "source_entry": "fi",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7ac07c64810ac572",
-    "root": "fibr",
-    "source_form": "fibr-",
-    "meaning": "threadlike",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fibre-optic",
-      "fibreoptic",
-      "fibril",
-      "fibrillate",
-      "fibrillation",
-      "fibrillose",
-      "fibrin",
-      "fibrinase",
-      "fibrinogen",
-      "fibrinolysis",
-      "fibrinopeptide",
-      "fibrinous",
-      "fibroadenoma",
-      "fibroblast",
-      "fibrocalcific",
-      "fibrocartilage",
-      "fibrocartilaginous",
-      "fibroid",
-      "fibroma",
-      "fibromyositis",
-      "fibrosis",
-      "fibrositis",
-      "fibrosity",
-      "fibrous"
-    ],
-    "family_id": "g_7ac07c64810ac572",
-    "related_root_ids": [
-      "r_e09555c930ff1c88"
-    ],
-    "source_entry": "fibro-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fba98ebafebc6904",
-    "root": "fibre",
-    "source_form": "fibre",
-    "meaning": "fiber, filament",
-    "class": "root",
-    "origin": "English, from Latin fibra",
-    "source_entry": "fibro-",
-    "family_id": "g_fba98ebafebc6904",
-    "example": [
-      "fibre-optic",
-      "fibreoptic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_83e1a1674931e7da",
-    "root": "fibrino",
-    "source_form": "fibrino-",
-    "meaning": "fibrinous; containing fibrin",
-    "class": "combining_form",
-    "origin": "fibrin",
-    "source_entry": "Wiktionary: fibrino-",
-    "family_id": "g_83e1a1674931e7da",
-    "example": [
-      "fibrinopurulent"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e09555c930ff1c88",
-    "root": "fibro",
-    "source_form": "fibro-",
-    "meaning": "threadlike",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "fibroadenoma",
-      "fibroblast",
-      "fibrocalcific",
-      "fibrocartilage",
-      "fibrocartilaginous",
-      "fibromyositis",
-      "fibrosis",
-      "fibroid",
-      "fibroma",
-      "fibrositis",
-      "fibrosity",
-      "fibrous"
-    ],
-    "family_id": "g_7ac07c64810ac572",
-    "related_root_ids": [
-      "r_7ac07c64810ac572"
-    ],
-    "source_entry": "fibro-",
-    "pending_family_examples": 6
-  },
-  {
-    "id": "r_6714c9c3df706313",
-    "root": "fibromato",
-    "source_form": "fibromato-",
-    "meaning": "fibroma",
-    "class": "combining_form",
-    "origin": "New Latin fibroma stem fibromat- plus -o-",
-    "source_entry": "wiktionary_sense: fibromato-",
-    "family_id": "g_6714c9c3df706313",
-    "example": [
-      "fibromatogenic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7993971c348b8801",
-    "root": "fic",
-    "source_form": "fic-",
-    "meaning": "fig, fig tree",
-    "class": "root",
-    "origin": "Latin ficus",
-    "source_entry": "fic-",
-    "family_id": "g_7993971c348b8801",
-    "example": [
-      "ficus"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d96ab84612ae3ff1",
-    "root": "fic",
-    "source_form": "fic",
-    "meaning": "make, do",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "artifice",
-      "artificial",
-      "beatific",
-      "benefice",
-      "beneficent",
-      "beneficial",
-      "beneficiary",
-      "calorific",
-      "clarification",
-      "classification",
-      "codification",
-      "deficiency",
-      "deficient",
-      "difficult",
-      "edifice",
-      "efficacious",
-      "efficacity",
-      "efficacy",
-      "efficiency",
-      "efficient",
-      "honorific",
-      "horrific",
-      "inofficious",
-      "interoffice",
-      "magnificent",
-      "malefic",
-      "nonofficial",
-      "office",
-      "official",
-      "officiant",
-      "officiary",
-      "officiate",
-      "officious",
-      "omnificence",
-      "omnificent",
-      "orifice",
-      "pacific",
-      "personification",
-      "prequalification",
-      "proficiency",
-      "proficient",
-      "prolific",
-      "qualification",
-      "ratification",
-      "reunification",
-      "sacrifice",
-      "scientific",
-      "significant",
-      "soporific",
-      "specific",
-      "suboffice",
-      "sudorific",
-      "suffice",
-      "sufficiency",
-      "sufficient",
-      "terrific",
-      "unification"
-    ],
-    "family_id": "g_2dc8e7477c0728f8",
-    "related_root_ids": [
-      "r_030e8cabc10c157c",
-      "r_2f61faaa0ff9d97c",
-      "r_4fd8fb4f6d9e3e85",
-      "r_51f813baad59903d",
-      "r_69c9483434615586",
-      "r_6cadab5c886b0057",
-      "r_72f8a30d2e7a602f",
-      "r_765498906cbbf450",
-      "r_88ea0b02aad333d1",
-      "r_90ad866145dc561b",
-      "r_bdc3c65a8f8fbf0f",
-      "r_bea8943a59e4cfb9",
-      "r_d2b30a7aa64ac857"
-    ],
-    "source_entry": "fac, fic, fec, fact, fect",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9db6fd2df6aa4ea0",
-    "root": "fict",
-    "source_form": "fict-",
-    "meaning": "form, shape",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fictile",
-      "fiction",
-      "fictional",
-      "fictionalization",
-      "fictionalize",
-      "fictionalized",
-      "fictionally",
-      "fictionist",
-      "fictitious",
-      "fictive",
-      "metafiction",
-      "metafictional",
-      "nonfiction"
-    ],
-    "family_id": "g_8c39c63488260c31",
-    "related_root_ids": [
-      "r_06dd9624149e2e33",
-      "r_2af4c2dfe686ec8a",
-      "r_63ec7dac4b65ebdc"
-    ],
-    "source_entry": "fig",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_06dd9624149e2e33",
-    "root": "ficto",
-    "source_form": "ficto-",
-    "meaning": "fiction; fictional",
-    "class": "combining_form",
-    "origin": "Latin fictus via fiction",
-    "source_entry": "en-ficto--en-prefix-~DEYyTRp",
-    "family_id": "g_8c39c63488260c31",
-    "example": [
-      "fictosexual"
-    ],
-    "related_root_ids": [
-      "r_2af4c2dfe686ec8a",
-      "r_63ec7dac4b65ebdc",
-      "r_9db6fd2df6aa4ea0"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7494d0744f11c4d4",
-    "root": "fid",
-    "source_form": "fid",
-    "meaning": "faith, trust",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affidavit",
-      "bona fide",
-      "confidant",
-      "confidante",
-      "confide",
-      "confidence",
-      "confident",
-      "confidential",
-      "confidentiality",
-      "confidentially",
-      "confidently",
-      "confiding",
-      "diffidence",
-      "diffident",
-      "fidelity",
-      "fiduciary",
-      "infidel",
-      "infidelic",
-      "infidelity",
-      "overconfidence",
-      "overconfident",
-      "perfidious",
-      "perfidy",
-      "self-confidence",
-      "self-confident"
-    ],
-    "family_id": "g_9f0c710ce3e5bb37",
-    "related_root_ids": [
-      "r_1e63d930f1606a68",
-      "r_5ce0a92e30c93b90"
-    ],
-    "source_entry": "fid",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1e63d930f1606a68",
-    "root": "fide",
-    "source_form": "fide-",
-    "meaning": "faith",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "confidence",
-      "confident",
-      "diffident",
-      "fidelity",
-      "infidel"
-    ],
-    "family_id": "g_9f0c710ce3e5bb37",
-    "related_root_ids": [
-      "r_5ce0a92e30c93b90",
-      "r_7494d0744f11c4d4"
-    ],
-    "source_entry": "fid-, fis-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d85ba5e1f270f43e",
-    "root": "field",
-    "source_form": "field",
-    "meaning": "open land; an area of activity or play",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "field",
-    "family_id": "g_d85ba5e1f270f43e",
-    "example": [
-      "battlefield",
-      "field",
-      "broken-field",
-      "downfield",
-      "upfield",
-      "fielder"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_2c58e2aef8610b90",
-    "root": "fif",
-    "source_form": "-fif",
-    "meaning": "five",
-    "class": "root",
-    "origin": "Old English",
-    "example": [
-      "fifteen",
-      "fifteenth",
-      "fifth",
-      "fifths",
-      "fiftieth",
-      "fifty",
-      "fiftyish"
-    ],
-    "family_id": "g_2c58e2aef8610b90",
-    "related_root_ids": [],
-    "source_entry": "fiv- = -fif",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_63ec7dac4b65ebdc",
-    "root": "fig",
-    "source_form": "fig",
-    "meaning": "form",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "configuration",
-      "configure",
-      "disfigure",
-      "disfigurement",
-      "effigy",
-      "figment",
-      "figurable",
-      "figural",
-      "figurate",
-      "figuration",
-      "figurative",
-      "figure",
-      "figurine",
-      "prefiguration",
-      "prefigure",
-      "transfiguration",
-      "transfigure"
-    ],
-    "family_id": "g_8c39c63488260c31",
-    "related_root_ids": [
-      "r_06dd9624149e2e33",
-      "r_2af4c2dfe686ec8a",
-      "r_9db6fd2df6aa4ea0"
-    ],
-    "source_entry": "fig",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ab46d423b0d44c7a",
-    "root": "fight",
-    "source_form": "fight",
-    "meaning": "fight; struggle; combat",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "fight",
-    "family_id": "g_ab46d423b0d44c7a",
-    "example": [
-      "fight",
-      "fighter",
-      "fighting"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_22fd35ce47b206e3",
-    "root": "fil",
-    "source_form": "fil2",
-    "meaning": "thread, line",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "defile",
-      "filament",
-      "filamentary",
-      "filamentous",
-      "filar",
-      "file",
-      "filer",
-      "filet",
-      "filiform",
-      "filigree",
-      "filing",
-      "fillet",
-      "profile",
-      "profiled",
-      "profiler",
-      "profiling"
-    ],
-    "family_id": "g_46b2d8815d735e9a",
-    "related_root_ids": [
-      "r_130dbb218505bd57",
-      "r_1f2fb9ea3018f063"
-    ],
-    "source_entry": "fil2",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ebd1e927fe5ce5d7",
-    "root": "fil",
-    "source_form": "fil1",
-    "meaning": "son or daughter",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affiliate",
-      "affiliation",
-      "disaffiliate",
-      "filial"
-    ],
-    "family_id": "g_50f3f58bc4988f3d",
-    "related_root_ids": [
-      "r_ae6ba6f3904d2ba1"
-    ],
-    "source_entry": "fil1",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_130dbb218505bd57",
-    "root": "fila",
-    "source_form": "fila-",
-    "meaning": "thread",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "filament"
-    ],
-    "family_id": "g_46b2d8815d735e9a",
-    "related_root_ids": [
-      "r_1f2fb9ea3018f063",
-      "r_22fd35ce47b206e3"
-    ],
-    "source_entry": "fil-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1f2fb9ea3018f063",
-    "root": "fili",
-    "source_form": "fili-",
-    "meaning": "thread",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "filigree"
-    ],
-    "family_id": "g_46b2d8815d735e9a",
-    "related_root_ids": [
-      "r_130dbb218505bd57",
-      "r_22fd35ce47b206e3"
-    ],
-    "source_entry": "fil-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_ae6ba6f3904d2ba1",
-    "root": "fili",
-    "source_form": "fili-",
-    "meaning": "son",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affiliate",
-      "affiliated",
-      "affiliation",
-      "affiliative",
-      "unaffiliated"
-    ],
-    "family_id": "g_50f3f58bc4988f3d",
-    "related_root_ids": [
-      "r_ebd1e927fe5ce5d7"
-    ],
-    "source_entry": "fili-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a540d96b3879c50f",
-    "root": "fill",
-    "source_form": "fill",
-    "meaning": "fill; make full",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "full- = -fill",
-    "family_id": "g_a540d96b3879c50f",
-    "example": [
-      "backfill",
-      "fill",
-      "filled",
-      "filler",
-      "filling",
-      "fulfill",
-      "fulfilled",
-      "fulfilling",
-      "fulfillment",
-      "infill",
-      "overfilled",
-      "refill",
-      "refillable",
-      "unfilled",
-      "unfulfillable",
-      "unfulfilled",
-      "unfulfilling",
-      "unfulfillment"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c27b96c1606f6131",
-    "root": "film",
-    "source_form": "film",
-    "meaning": "thin layer; motion picture",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "film",
-    "family_id": "g_73fb6d3b89d4c830",
-    "example": [
-      "film",
-      "filmed",
-      "filmic",
-      "filming",
-      "filmmaker",
-      "filmmaking",
-      "filmy",
-      "filmable",
-      "microfilm"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d8164f0b040351b7",
-    "root": "filt",
-    "source_form": "filt",
-    "meaning": "felt",
-    "class": "root",
-    "origin": "Germanic",
-    "example": [
-      "filter",
-      "filtered",
-      "filtering",
-      "infiltrate",
-      "infiltration",
-      "infiltrative",
-      "infiltrator",
-      "unfiltered"
-    ],
-    "family_id": "g_d8164f0b040351b7",
-    "related_root_ids": [],
-    "source_entry": "filt",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_af2e862631fc776c",
-    "root": "fin",
-    "source_form": "fin",
-    "meaning": "end, limit",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affinity",
-      "confine",
-      "confined",
-      "confinement",
-      "confining",
-      "definable",
-      "define",
-      "defined",
-      "definer",
-      "defining",
-      "definite",
-      "definitely",
-      "definition",
-      "definitional",
-      "definitive",
-      "definitively",
-      "definitude",
-      "final",
-      "finale",
-      "finalist",
-      "finality",
-      "finalize",
-      "finally",
-      "finance",
-      "financial",
-      "financially",
-      "financier",
-      "financing",
-      "fine",
-      "fined",
-      "finely",
-      "fineness",
-      "finesse",
-      "finish",
-      "finished",
-      "finisher",
-      "finishing",
-      "finite",
-      "finitude",
-      "indefinable",
-      "indefinite",
-      "indefinitely",
-      "infinite",
-      "infinitely",
-      "infinitesimal",
-      "infinitesimally",
-      "infinitival",
-      "infinitive",
-      "infinitude",
-      "infinity",
-      "predefine",
-      "predefined",
-      "prefinished",
-      "quarterfinal",
-      "redefine",
-      "redefined",
-      "redefinition",
-      "refinance",
-      "refinancing",
-      "refine",
-      "refined",
-      "refinement",
-      "refiner",
-      "refinery",
-      "refining",
-      "refinish",
-      "semifinal",
-      "unconfined",
-      "undefinable",
-      "unfinished",
-      "unrefined"
-    ],
-    "family_id": "g_a383bcb77c832a8f",
-    "related_root_ids": [],
-    "source_entry": "fin",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_263ee0fc6106a65b",
-    "root": "find",
-    "source_form": "find",
-    "meaning": "discover; locate",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "find",
-    "family_id": "g_9550e94e3ad1b974",
-    "example": [
-      "find",
-      "finder",
-      "finding",
-      "pathfinder"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e077807d9c66d8b2",
-    "root": "finger",
-    "source_form": "finger",
-    "meaning": "finger, digit of the hand",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "independently corrected from fing",
-    "family_id": "g_68d8af6cc654c3dc",
-    "example": [
-      "finger",
-      "fingering",
-      "fingerless",
-      "fingernail",
-      "fingertip",
-      "forefinger"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_57bd3070b8709ccf",
-    "root": "Finno",
-    "source_form": "Finno-",
-    "meaning": "Finland, Finnish, or Finn",
-    "class": "prefix",
-    "origin": "Latin Finnus, Finn, plus -o-",
-    "source_entry": "Finno-",
-    "family_id": "g_57bd3070b8709ccf",
-    "example": [
-      "Finno-Swedish"
-    ],
-    "related_root_ids": [
-      "r_b398c650d5688216"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1fc7e26daee7f755",
-    "root": "fir",
-    "source_form": "fir",
-    "meaning": "fire; combustion",
-    "class": "root",
-    "origin": "Middle English fir, historical variant of fire",
-    "source_entry": "fir",
-    "family_id": "g_7da7458ca873fedd",
-    "example": [
-      "afire",
-      "fire",
-      "fired",
-      "firefight",
-      "firefighter",
-      "firefighting",
-      "firing",
-      "misfire",
-      "unfired"
-    ],
-    "related_root_ids": [
-      "r_5645d17960e5aea1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5645d17960e5aea1",
-    "root": "fire",
-    "source_form": "fire",
-    "meaning": "fire, combustion",
-    "class": "root",
-    "origin": "English, from Old English fyr",
-    "source_entry": "fire",
-    "family_id": "g_7da7458ca873fedd",
-    "example": [
-      "fire-resistant",
-      "fire-resisting",
-      "fire-resistive",
-      "fire-retardant",
-      "fireproof"
-    ],
-    "related_root_ids": [
-      "r_1fc7e26daee7f755"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4c0d44efac510069",
-    "root": "firm",
-    "source_form": "firm",
-    "meaning": "make firm; support",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affirm",
-      "affirmable",
-      "affirmation",
-      "affirmative",
-      "affirmatively",
-      "affirming",
-      "confirm",
-      "confirmation",
-      "confirmatory",
-      "confirmed",
-      "disaffirm",
-      "disaffirmation",
-      "disconfirm",
-      "firm",
-      "firmament",
-      "firmly",
-      "firmness",
-      "infirm",
-      "infirmary",
-      "infirmity",
-      "reaffirm",
-      "reaffirmation",
-      "reconfirm",
-      "reconfirmation",
-      "unconfirmed"
-    ],
-    "family_id": "g_3f62550731d942f8",
-    "related_root_ids": [],
-    "source_entry": "firm",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8f26e6bf1e4e72fb",
-    "root": "first",
-    "source_form": "first",
-    "meaning": "first; foremost, earliest",
-    "class": "root",
-    "origin": "English, from Old English fyrst",
-    "source_entry": "prim-",
-    "family_id": "g_8f26e6bf1e4e72fb",
-    "example": [
-      "first-rate",
-      "first-string",
-      "first-year",
-      "firstborn",
-      "firsthand"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1baaa188c5486c43",
-    "root": "fisc",
-    "source_form": "fisc",
-    "meaning": "state treasury",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "confiscable",
-      "confiscate",
-      "confiscated",
-      "confiscatory",
-      "fiscal",
-      "fiscally"
-    ],
-    "family_id": "g_1baaa188c5486c43",
-    "related_root_ids": [],
-    "source_entry": "fisc",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b29a56e918b58525",
-    "root": "fish",
-    "source_form": "fish",
-    "meaning": "fish; catch or seek fish",
-    "class": "root",
-    "origin": "English, from Old English fisc",
-    "source_entry": "fish",
-    "family_id": "g_b29a56e918b58525",
-    "example": [
-      "fish",
-      "fishable",
-      "fisher",
-      "fishery",
-      "fishing",
-      "fishless",
-      "fishy",
-      "overfish",
-      "overfishing",
-      "fishmonger"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_db709d08d977f289",
-    "root": "fiss",
-    "source_form": "fiss-",
-    "meaning": "cleave; split",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fission",
-      "fissure",
-      "fissured"
-    ],
-    "family_id": "g_3c31fb3025c64718",
-    "related_root_ids": [
-      "r_eb619fb76bb82d70"
-    ],
-    "source_entry": "find-, fiss- (FID)",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_eb619fb76bb82d70",
-    "root": "fissi",
-    "source_form": "fissi-",
-    "meaning": "split",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "fissiparity",
-      "fissiparous",
-      "fissiped",
-      "fissile",
-      "fission",
-      "fissionable"
-    ],
-    "family_id": "g_3c31fb3025c64718",
-    "related_root_ids": [
-      "r_db709d08d977f289"
-    ],
-    "source_entry": "fissi-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ef40a2b5f370065a",
-    "root": "fist",
-    "source_form": "fist",
-    "meaning": "fist; clenched hand",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "fist",
-    "family_id": "g_dacc3d9896bac4e4",
-    "example": [
-      "fist",
-      "fisted",
-      "fistful"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9477a2ea177e8160",
-    "root": "fistul",
-    "source_form": "fistul-",
-    "meaning": "hollow; tube",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fistula"
-    ],
-    "family_id": "g_9477a2ea177e8160",
-    "related_root_ids": [
-      "r_8b16f024658cfc93"
-    ],
-    "source_entry": "fistul-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8b16f024658cfc93",
-    "root": "fistulo",
-    "source_form": "fistulo-",
-    "meaning": "Fistula.",
-    "class": "combining_form",
-    "origin": "Latin fistula plus -o-",
-    "source_entry": "wiktionary_sense: fistulo-",
-    "family_id": "g_9477a2ea177e8160",
-    "example": [
-      "fistuloenterostomy"
-    ],
-    "related_root_ids": [
-      "r_9477a2ea177e8160"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a870def20870c724",
-    "root": "fit",
-    "source_form": "fit-",
-    "meaning": "do; make",
-    "class": "root",
-    "origin": "Latin via Old French",
-    "example": [
-      "benefit",
-      "nonprofit",
-      "profit",
-      "profitability",
-      "profitable",
-      "profitably",
-      "profiteer",
-      "profiteering",
-      "profiterole",
-      "profitless",
-      "unprofitable"
-    ],
-    "family_id": "g_a870def20870c724",
-    "related_root_ids": [],
-    "source_entry": "fac-, fact-, -fect-, -fic- (FAC)",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c3edcfeb3bbfe02f",
-    "root": "fiv",
-    "source_form": "fiv-",
-    "meaning": "five",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "fiv- = -fif",
-    "family_id": "g_da4d384f69accbd4",
-    "example": [
-      "five",
-      "fiver"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_dff09ab391f6a479",
-    "root": "fix",
-    "source_form": "fix",
-    "meaning": "fasten, attach",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affix",
-      "affixation",
-      "fix",
-      "fixable",
-      "fixate",
-      "fixated",
-      "fixation",
-      "fixative",
-      "fixator",
-      "fixed",
-      "fixedly",
-      "fixer",
-      "fixing",
-      "fixity",
-      "fixture",
-      "infix",
-      "prefix",
-      "suffix",
-      "transfix",
-      "transfixed",
-      "unfix",
-      "unfixable",
-      "unfixed"
-    ],
-    "family_id": "g_1c6e6c4c02e55178",
-    "related_root_ids": [
-      "r_10a6537ad88fceb7"
-    ],
-    "source_entry": "fix",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f524c4ee2613fafc",
-    "root": "fla",
-    "source_form": "-fla-",
-    "meaning": "blow",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afflatus",
-      "conflate",
-      "deflate",
-      "flatulence",
-      "flatus",
-      "inflate",
-      "insufflation",
-      "sufflate"
-    ],
-    "family_id": "g_5dc27af287fa554a",
-    "related_root_ids": [
-      "r_f2055306ebe65a72"
-    ],
-    "source_entry": "fl-, fla- (FLA)",
-    "pending_family_examples": 7
-  },
-  {
-    "id": "r_03e32c53d5293da5",
-    "root": "flabelli",
-    "source_form": "flabelli-",
-    "meaning": "fan",
-    "class": "combining_form",
-    "origin": "Latin flabellum",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02942",
-    "family_id": "g_03e32c53d5293da5",
-    "example": [
-      "flabellinerved"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_416e1a621a8886a1",
-    "root": "flacc",
-    "source_form": "flacc-",
-    "meaning": "flabby",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "flaccid"
-    ],
-    "family_id": "g_416e1a621a8886a1",
-    "related_root_ids": [],
-    "source_entry": "flacc-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f6eaa24418fc3c16",
-    "root": "flagell",
-    "source_form": "flagell-",
-    "meaning": "whip; whiplike",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "flagellant",
-      "flagellate",
-      "flagellated",
-      "flagellation",
-      "flagellum"
-    ],
-    "family_id": "g_f6eaa24418fc3c16",
-    "related_root_ids": [],
-    "source_entry": "flagell-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_20c19314f9636299",
-    "root": "flagr",
-    "source_form": "flagr",
-    "meaning": "burn",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "conflagration",
-      "flagrancy",
-      "flagrant",
-      "flagrantly"
-    ],
-    "family_id": "g_6ecc5ad7239a074c",
-    "related_root_ids": [
-      "r_cc6450b70f850f59"
-    ],
-    "source_entry": "flagr",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cc6450b70f850f59",
-    "root": "flam",
-    "source_form": "flam",
-    "meaning": "flame",
-    "class": "root",
-    "origin": "Latin via French",
-    "example": [
-      "aflame",
-      "flambe",
-      "flambeau",
-      "flamboyance",
-      "flamboyant",
-      "flamboyantly",
-      "flame",
-      "flameout",
-      "flameproof",
-      "flamethrower",
-      "flaming",
-      "flammability",
-      "flammable",
-      "inflame",
-      "inflamed",
-      "inflammable",
-      "inflammation",
-      "inflammatory"
-    ],
-    "family_id": "g_6ecc5ad7239a074c",
-    "related_root_ids": [
-      "r_20c19314f9636299"
-    ],
-    "source_entry": "flam",
-    "pending_family_examples": 9
-  },
-  {
-    "id": "r_f2055306ebe65a72",
-    "root": "flat",
-    "source_form": "flat",
-    "meaning": "blow, puff",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afflatus",
-      "conflation",
-      "deflate",
-      "deflated",
-      "deflating",
-      "deflation",
-      "deflationary",
-      "deflator",
-      "disinflation",
-      "disinflationary",
-      "flatulent",
-      "hyperinflation",
-      "hyperinflationary",
-      "inflatable",
-      "inflate",
-      "inflated",
-      "inflating",
-      "inflation",
-      "inflationary",
-      "inflator",
-      "reflate",
-      "reflation",
-      "reflationary",
-      "deflatable"
-    ],
-    "family_id": "g_5dc27af287fa554a",
-    "related_root_ids": [
-      "r_f524c4ee2613fafc"
-    ],
-    "source_entry": "flat",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d4d4e796d32e51dc",
-    "root": "flation",
-    "source_form": "-flation",
-    "meaning": "economic state",
-    "class": "combining_form",
-    "origin": "English, clipped from inflation",
-    "example": [
-      "globflation",
-      "stagflation"
-    ],
-    "family_id": "g_d4d4e796d32e51dc",
-    "related_root_ids": [],
-    "source_entry": "-flation",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7bf569bbb3982bc3",
-    "root": "flav",
-    "source_form": "flav-",
-    "meaning": "yellow",
-    "class": "combining_form",
-    "origin": "Latin",
-    "example": [
-      "flavonoid"
-    ],
-    "family_id": "g_7bf569bbb3982bc3",
-    "related_root_ids": [
-      "r_b5783c98117b7aae",
-      "r_ddc7a3f292ab1d2e"
-    ],
-    "source_entry": "flav-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b5783c98117b7aae",
-    "root": "flavo",
-    "source_form": "flavo-",
-    "meaning": "yellow",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "flav-",
-    "family_id": "g_7bf569bbb3982bc3",
-    "example": [
-      "flavonoid"
-    ],
-    "related_root_ids": [
-      "r_7bf569bbb3982bc3",
-      "r_ddc7a3f292ab1d2e"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ddc7a3f292ab1d2e",
-    "root": "flavo-",
-    "source_form": "flavo-",
-    "meaning": "flavin; containing flavin",
-    "class": "prefix",
-    "origin": "from flavin, ultimately Latin flavus yellow",
-    "source_entry": "kaikki-prefix-02211-sense-01",
-    "family_id": "g_7bf569bbb3982bc3",
-    "example": [
-      "flavoprotein"
-    ],
-    "related_root_ids": [
-      "r_7bf569bbb3982bc3",
-      "r_b5783c98117b7aae"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cd7ea539df4f800c",
-    "root": "flect",
-    "source_form": "flect",
-    "meaning": "bend",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "deflect",
-      "deflected",
-      "deflection",
-      "deflector",
-      "genuflect",
-      "genuflection",
-      "inflect",
-      "inflection",
-      "reflect",
-      "reflectance",
-      "reflected",
-      "reflection",
-      "reflective",
-      "reflectively",
-      "reflectiveness",
-      "reflectivity",
-      "reflector",
-      "unreflective",
-      "flection",
-      "flectional"
-    ],
-    "family_id": "g_0a59ae3b3cc55034",
-    "related_root_ids": [
-      "r_434dea43419925f8",
-      "r_87cdcbbfea078d8f",
-      "r_8993ea030884f3cd"
-    ],
-    "source_entry": "flect, flex",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8f24bbf72ecbab9f",
-    "root": "flee",
-    "source_form": "flee",
-    "meaning": "run away; escape",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "flee",
-    "family_id": "g_29b72fd6dbcaa8bc",
-    "example": [
-      "flee",
-      "fleeing"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_81bcf5e8bb97c4ca",
-    "root": "fleet",
-    "source_form": "fleet",
-    "meaning": "move swiftly; pass or vanish",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "fleet",
-    "family_id": "g_24a28d7651969260",
-    "example": [
-      "fleet",
-      "fleeting",
-      "fleetingly"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_188e90f0943314f4",
-    "root": "flesh",
-    "source_form": "flesh",
-    "meaning": "flesh; animal tissue or body",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "flesh",
-    "family_id": "g_ff53a019a8a81dc4",
-    "example": [
-      "flesh",
-      "fleshiness",
-      "fleshless",
-      "fleshly",
-      "fleshpot",
-      "fleshy",
-      "gooseflesh"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_88290b3844b70968",
-    "root": "Flevo",
-    "source_form": "Flevo-",
-    "meaning": "Lake Flevo; in place names",
-    "class": "combining_form",
-    "origin": "Latin Flevo",
-    "source_entry": "Wiktionary: Flevo-",
-    "family_id": "g_88290b3844b70968",
-    "example": [
-      "Flevoland"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8993ea030884f3cd",
-    "root": "flex",
-    "source_form": "flex",
-    "meaning": "bend",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "circumflex",
-      "flex",
-      "flexibility",
-      "flexible",
-      "flexibly",
-      "flexile",
-      "flexing",
-      "flexion",
-      "flexor",
-      "flextime",
-      "flexuous",
-      "flexural",
-      "flexure",
-      "inflexibility",
-      "inflexible",
-      "inflexibly",
-      "reflex",
-      "reflexible",
-      "reflexive",
-      "reflexively",
-      "reflexivity",
-      "reflexology"
-    ],
-    "family_id": "g_0a59ae3b3cc55034",
-    "related_root_ids": [
-      "r_434dea43419925f8",
-      "r_87cdcbbfea078d8f",
-      "r_cd7ea539df4f800c"
-    ],
-    "source_entry": "flect, flex",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_87cdcbbfea078d8f",
-    "root": "flexi",
-    "source_form": "flexi-",
-    "meaning": "flexible",
-    "class": "combining_form",
-    "origin": "English, shortened from flexible",
-    "source_entry": "Wiktionary English prefix: flexi-",
-    "family_id": "g_0a59ae3b3cc55034",
-    "example": [
-      "flexitime"
-    ],
-    "related_root_ids": [
-      "r_434dea43419925f8",
-      "r_8993ea030884f3cd",
-      "r_cd7ea539df4f800c"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_434dea43419925f8",
-    "root": "flexo",
-    "source_form": "flexo-",
-    "meaning": "bending; flexion",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "Wiktionary English prefix: flexo-",
-    "family_id": "g_0a59ae3b3cc55034",
-    "example": [
-      "flexo-extension"
-    ],
-    "related_root_ids": [
-      "r_87cdcbbfea078d8f",
-      "r_8993ea030884f3cd",
-      "r_cd7ea539df4f800c"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8fc8da05bed93bba",
-    "root": "flic",
-    "source_form": "flic",
-    "meaning": "strike",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afflict",
-      "affliction",
-      "conflict",
-      "inflict"
-    ],
-    "family_id": "g_892c724a326f3930",
-    "related_root_ids": [],
-    "source_entry": "flic",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8b0e07cfdfd90b72",
-    "root": "flict",
-    "source_form": "flict",
-    "meaning": "strike, dash",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afflict",
-      "afflicted",
-      "affliction",
-      "afflictive",
-      "conflict",
-      "conflicted",
-      "conflicting",
-      "conflictual",
-      "inflict",
-      "inflicter",
-      "infliction",
-      "inflictive",
-      "inflictor"
-    ],
-    "family_id": "g_deded7062eb27683",
-    "related_root_ids": [
-      "r_ce992035a45c359d"
-    ],
-    "source_entry": "flig-, flict-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ce992035a45c359d",
-    "root": "flig",
-    "source_form": "flig",
-    "meaning": "strike, dash",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "profligacy",
-      "profligate"
-    ],
-    "family_id": "g_deded7062eb27683",
-    "related_root_ids": [
-      "r_8b0e07cfdfd90b72"
-    ],
-    "source_entry": "flig-, flict-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_93cc840ad4220b15",
-    "root": "float",
-    "source_form": "float",
-    "meaning": "float; drift or remain on a surface",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "float",
-    "family_id": "g_c466621585b4d4dd",
-    "example": [
-      "afloat",
-      "float",
-      "floatable",
-      "floater",
-      "floating",
-      "floaty"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4001ff6d27f2f380",
-    "root": "flood",
-    "source_form": "flood",
-    "meaning": "flood, an overflow of water; inundate",
-    "class": "root",
-    "origin": "English, Old English flōd",
-    "source_entry": "flood",
-    "family_id": "g_91534e6f4f6ee8bb",
-    "example": [
-      "flood",
-      "flooded",
-      "flooding",
-      "floodgate"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7d511f7e8bca44de",
-    "root": "floor",
-    "source_form": "floor",
-    "meaning": "floor, a surface for walking; cover with a floor",
-    "class": "root",
-    "origin": "English, Old English flōr",
-    "source_entry": "floor",
-    "family_id": "g_7df535099ee7cdd0",
-    "example": [
-      "floor",
-      "floored",
-      "floorer",
-      "flooring"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_61b21a4e8ef73a40",
-    "root": "flor",
-    "source_form": "flor",
-    "meaning": "flower",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "defloration",
-      "effloresce",
-      "efflorescence",
-      "flora",
-      "floral",
-      "florescence",
-      "floret",
-      "floribunda",
-      "floriculture",
-      "floriculturist",
-      "florid",
-      "floridity",
-      "floriferous",
-      "florin",
-      "florist",
-      "floristic",
-      "inflorescence",
-      "multiflora rose",
-      "multiflorous",
-      "noctiflorous",
-      "tubuliflorous",
-      "uniflorous",
-      "Florida"
-    ],
-    "family_id": "g_2e5d0885c243ee73",
-    "related_root_ids": [
-      "r_4570bee6f02281d7",
-      "r_8c76c3cb78963b5f",
-      "r_9624568b632b041a"
-    ],
-    "source_entry": "flor, flori",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9624568b632b041a",
-    "root": "flori",
-    "source_form": "flori",
-    "meaning": "flower",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "floribunda",
-      "floriculture",
-      "floriferous",
-      "florid",
-      "Florida",
-      "florin",
-      "florist"
-    ],
-    "family_id": "g_2e5d0885c243ee73",
-    "related_root_ids": [
-      "r_4570bee6f02281d7",
-      "r_61b21a4e8ef73a40",
-      "r_8c76c3cb78963b5f"
-    ],
-    "source_entry": "flor, flori",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7e01cf6b3cbb7a38",
-    "root": "flour",
-    "source_form": "flour",
-    "meaning": "flour, milled grain powder",
-    "class": "root",
-    "origin": "English from Old French flor",
-    "source_entry": "flour",
-    "family_id": "g_09cd7c4e5548d05a",
-    "example": [
-      "flour",
-      "floured",
-      "floury"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_94cad7f4ae07aaf4",
-    "root": "flow",
-    "source_form": "flow",
-    "meaning": "flow, move or run continuously",
-    "class": "root",
-    "origin": "English, Old English flōwan",
-    "source_entry": "flow",
-    "family_id": "g_536ac432455fa072",
-    "example": [
-      "flow",
-      "flowing",
-      "inflow",
-      "overflow",
-      "overflowing"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9b4d87a96bc4b20f",
-    "root": "flower",
-    "source_form": "flower",
-    "meaning": "flower, blossom",
-    "class": "root",
-    "origin": "English from Old French flor",
-    "source_entry": "flower",
-    "family_id": "g_5fb721ddc15ba0d2",
-    "example": [
-      "flower",
-      "flowered",
-      "flowering",
-      "flowery",
-      "flowerless"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_2fdba02b4cc17408",
-    "root": "flu",
-    "source_form": "flu",
-    "meaning": "flow, river",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "affluence",
-      "affluent",
-      "afflux",
-      "circumfluent",
-      "confluence",
-      "confluent",
-      "defluent",
-      "effluence",
-      "effluent",
-      "fluctuate",
-      "fluctuation",
-      "fluency",
-      "fluent",
-      "fluently",
-      "fluid",
-      "fluidity",
-      "fluidize",
-      "fluidized",
-      "flume",
-      "fluvial",
-      "fluxion",
-      "fluxional",
-      "influence",
-      "influenced",
-      "influencing",
-      "influential",
-      "influenza",
-      "interfluent",
-      "mellifluous",
-      "refluence",
-      "refluent",
-      "reflux",
-      "superfluid",
-      "superfluidity",
-      "superfluity",
-      "superfluous",
-      "uninfluenced",
-      "uninfluential",
-      "flux",
-      "influx"
-    ],
-    "family_id": "g_041e091275f4ec2f",
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "source_entry": "flu-, fluv-, flux-",
-    "pending_family_examples": 4
-  },
-  {
-    "id": "r_7ec516204b2914e8",
-    "root": "fluc",
-    "source_form": "-fluc-",
-    "meaning": "flow; wave",
-    "class": "root",
-    "origin": "Latin, instructional form",
-    "source_entry": "flu-, fluv-, flux-",
-    "family_id": "g_041e091275f4ec2f",
-    "example": [
-      "fluctuate",
-      "fluctuation"
-    ],
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6cd5dbb9c0aeb5a4",
-    "root": "fluct",
-    "source_form": "fluct",
-    "meaning": "wave, billow, surge, a flowing",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fluctuate",
-      "fluctuating",
-      "fluctuation"
-    ],
-    "family_id": "g_041e091275f4ec2f",
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "source_entry": "fluct",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_eb22b948676cab0a",
-    "root": "fluctu",
-    "source_form": "fluctu-",
-    "meaning": "wave; surge; flow",
-    "class": "root",
-    "origin": "Latin",
-    "source_entry": "fluctu; flu-, fluv-, flux-",
-    "family_id": "g_041e091275f4ec2f",
-    "example": [
-      "fluctuate",
-      "fluctuation"
-    ],
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_75cb24eb8eb24f9b",
-    "root": "fluo",
-    "source_form": "fluo-",
-    "meaning": "fluorine in a compound",
-    "class": "combining_form",
-    "origin": "French fluor",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02955",
-    "family_id": "g_75cb24eb8eb24f9b",
-    "example": [
-      "fluoberyllate"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1bea7301b68cae61",
-    "root": "fluor",
-    "source_form": "fluor-",
-    "meaning": "fluorine",
-    "class": "combining_form",
-    "origin": "French fluor-, from New Latin fluor",
-    "source_entry": "Merriam-Webster combining forms: fluor-",
-    "family_id": "g_d6f6ce6ba4df116f",
-    "example": [
-      "fluoride"
-    ],
-    "related_root_ids": [
-      "r_3ad5d7620f972522",
-      "r_d6f6ce6ba4df116f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6248ae6a9e3a3ccb",
-    "root": "fluoresci",
-    "source_form": "fluoresci-",
-    "meaning": "fluorescence",
-    "class": "combining_form",
-    "origin": "fluorescence",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page23-line02973",
-    "family_id": "g_6248ae6a9e3a3ccb",
-    "example": [
-      "fluorescigenic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3ad5d7620f972522",
-    "root": "fluoro",
-    "source_form": "fluoro-",
-    "meaning": "fluorescence (optics)",
-    "class": "combining_form",
-    "origin": "New Latin fluor; via fluorescence",
-    "source_entry": "en-fluoro--en-prefix-rjKu5yAX",
-    "family_id": "g_d6f6ce6ba4df116f",
-    "example": [
-      "fluorometer"
-    ],
-    "related_root_ids": [
-      "r_1bea7301b68cae61",
-      "r_d6f6ce6ba4df116f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d6f6ce6ba4df116f",
-    "root": "fluoro",
-    "source_form": "fluoro-",
-    "meaning": "fluorine",
-    "class": "combining_form",
-    "origin": "New Latin fluor",
-    "source_entry": "Merriam-Webster combining forms: fluoro-",
-    "family_id": "g_d6f6ce6ba4df116f",
-    "example": [
-      "fluorocarbon"
-    ],
-    "related_root_ids": [
-      "r_1bea7301b68cae61",
-      "r_3ad5d7620f972522"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b22f4107cf8ca976",
-    "root": "flush",
-    "source_form": "flush",
-    "meaning": "rush or flow suddenly; wash out",
-    "class": "root",
-    "origin": "Middle English; ultimate origin uncertain",
-    "source_entry": "flush",
-    "family_id": "g_15eb758e5f287c8a",
-    "example": [
-      "flush",
-      "flushed",
-      "flushing"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b0c25fc0bc6a467b",
-    "root": "fluv",
-    "source_form": "-fluv-",
-    "meaning": "flow, river",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fluvial"
-    ],
-    "family_id": "g_041e091275f4ec2f",
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "source_entry": "flu-, fluv-, flux-",
-    "pending_family_examples": 4
-  },
-  {
-    "id": "r_50738130c134b28d",
-    "root": "fluvi",
-    "source_form": "fluvi-",
-    "meaning": "river; stream",
-    "class": "historical_stem",
-    "origin": "Latin fluvius",
-    "source_entry": "Merriam-Webster dictionary, fluvi- / fluvio-",
-    "family_id": "g_041e091275f4ec2f",
-    "example": [
-      "fluvial",
-      "fluviatile"
-    ],
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_002a48c0fbf170fd",
-    "root": "fluvio-",
-    "source_form": "fluvio-",
-    "meaning": "river",
-    "class": "prefix",
-    "origin": "Latin",
-    "source_entry": "flu-, fluv-, flux-",
-    "family_id": "g_041e091275f4ec2f",
-    "example": [
-      "fluvioglacial"
-    ],
-    "related_root_ids": [
-      "r_174bd86879bec90a",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_174bd86879bec90a",
-    "root": "flux",
-    "source_form": "flux-",
-    "meaning": "flow, river",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "afflux",
-      "efflux",
-      "flux",
-      "fluxional",
-      "influx",
-      "reflux",
-      "fluxion"
-    ],
-    "family_id": "g_041e091275f4ec2f",
-    "related_root_ids": [
-      "r_002a48c0fbf170fd",
-      "r_2fdba02b4cc17408",
-      "r_50738130c134b28d",
-      "r_6cd5dbb9c0aeb5a4",
-      "r_7ec516204b2914e8",
-      "r_b0c25fc0bc6a467b",
-      "r_b3301175fc8dbaa0",
-      "r_eb22b948676cab0a",
-      "r_pending20261126_b_flux_orientation"
-    ],
-    "source_entry": "flu-, fluv-, flux-",
-    "pending_family_examples": 4
-  },
-  {
-    "id": "r_9f223df9ec6560bb",
-    "root": "fly",
-    "source_form": "fly",
-    "meaning": "fly; move through the air",
-    "class": "root",
-    "origin": "Old English; Germanic",
-    "source_entry": "fly",
-    "family_id": "g_61d0b50c5196257e",
-    "example": [
-      "fly",
-      "flyer",
-      "flying"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b217e078c79b32a0",
-    "root": "foc",
-    "source_form": "foc-",
-    "meaning": "hearth",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "bifocal",
-      "focal",
-      "focus"
-    ],
-    "family_id": "g_f827786b61457ce7",
-    "related_root_ids": [],
-    "source_entry": "foc-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_508a7641c73eb909",
-    "root": "focus",
-    "source_form": "focus",
-    "meaning": "focus; concentrate; focal point",
-    "class": "root",
-    "origin": "Latin via English",
-    "source_entry": "focus",
-    "family_id": "g_c6395670f220eeb1",
-    "example": [
-      "autofocus",
-      "defocus",
-      "defocused",
-      "focus",
-      "focused",
-      "focuser",
-      "focusing"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_19fd881543ed3424",
-    "root": "fod-",
-    "source_form": "fod-",
-    "meaning": "dig",
-    "class": "root",
-    "origin": "Latin",
-    "source_entry": "fod-, foss-",
-    "family_id": "g_74aa9f6bc9eadd1a",
-    "example": [
-      "fodient"
-    ],
-    "related_root_ids": [
-      "r_74aa9f6bc9eadd1a"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b4f72639f503fc90",
-    "root": "foen",
-    "source_form": "foen-",
-    "meaning": "hay",
-    "class": "root",
-    "origin": "Latin foenum",
-    "source_entry": "foen-",
-    "family_id": "g_9725911f2b16b8b6",
-    "example": [
-      "Foeniculum"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f42fa7b6058f1767",
-    "root": "foeti",
-    "source_form": "foeti-",
-    "meaning": "fetus (British spelling; medical)",
-    "class": "combining_form",
-    "origin": "Latin foetus",
-    "source_entry": "mw-page22-line02916",
-    "family_id": "g_7964b3e80d2ee316",
-    "example": [
-      "foetiparous"
-    ],
-    "related_root_ids": [
-      "r_00bba64a4e77d35b",
-      "r_7964b3e80d2ee316",
-      "r_cadba5c4703285e1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_00bba64a4e77d35b",
-    "root": "foeto",
-    "source_form": "foeto-",
-    "meaning": "fetal and",
-    "class": "combining_form",
-    "origin": "Latin fetus",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page22-line02916",
-    "family_id": "g_7964b3e80d2ee316",
-    "example": [
-      "foetoplacental"
-    ],
-    "related_root_ids": [
-      "r_7964b3e80d2ee316",
-      "r_cadba5c4703285e1",
-      "r_f42fa7b6058f1767"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ee11d8fd8e2125a6",
-    "root": "foil",
-    "source_form": "foil",
-    "meaning": "leaf, page",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "cinquefoil",
-      "foil",
-      "quatrefoil",
-      "trefoil",
-      "hydrofoil"
-    ],
-    "family_id": "g_c5736bb5a90e352c",
-    "related_root_ids": [
-      "r_27c7f5d6e1305392",
-      "r_4ad8135b24584df8"
-    ],
-    "source_entry": "foli, foil",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b62bd558be7868ee",
-    "root": "fold",
-    "source_form": "fold",
-    "meaning": "bend, double or wrap",
-    "class": "root",
-    "origin": "English, from Old English fealdan",
-    "source_entry": "fold",
-    "family_id": "g_b34451e94f1e97a2",
-    "example": [
-      "enfold",
-      "fold",
-      "foldable",
-      "folded",
-      "folder",
-      "folding",
-      "unfold",
-      "unfolded",
-      "unfolding"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_27c7f5d6e1305392",
-    "root": "foli",
-    "source_form": "foli",
-    "meaning": "leaf, page",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "defoliant",
-      "defoliate",
-      "exfoliate",
-      "foliaceous",
-      "foliage",
-      "foliar",
-      "foliation",
-      "folic",
-      "folic acid",
-      "folio",
-      "foliose",
-      "portfolio"
-    ],
-    "family_id": "g_c5736bb5a90e352c",
-    "related_root_ids": [
-      "r_4ad8135b24584df8",
-      "r_ee11d8fd8e2125a6"
-    ],
-    "source_entry": "foli, foil",
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_116eb28cbb3094bd",
     "root": "folk",
     "source_form": "folk",
@@ -3752,8 +988,6 @@
     "source_entry": "Franco",
     "family_id": "g_cb6f1b7c9d951cb4",
     "example": [
-      "Franco-British",
-      "Franco-German",
       "Francophile"
     ],
     "related_root_ids": [],
@@ -3905,8 +1139,7 @@
       "unfreedom"
     ],
     "related_root_ids": [
-      "r_61dd1490a4912175",
-      "r_bnew20261125_free_without"
+      "r_61dd1490a4912175"
     ],
     "pending_family_examples": 0
   },
@@ -3920,16 +1153,6 @@
     "source_entry": "free-",
     "family_id": "g_0e91d72121563828",
     "example": [
-      "free-and-easy",
-      "free-flying",
-      "free-lance",
-      "free-living",
-      "free-range",
-      "free-soil",
-      "free-spoken",
-      "free-swimming",
-      "free-thinking",
-      "free-burning",
       "freeborn",
       "freehand",
       "freehanded",
@@ -3939,7 +1162,6 @@
       "freewill"
     ],
     "related_root_ids": [
-      "r_bnew20261125_free_without",
       "r_dbd8b2f4edf8135c"
     ],
     "pending_family_examples": 0
@@ -4013,7 +1235,6 @@
       "friday"
     ],
     "related_root_ids": [
-      "r_301abcf817bc5273",
       "r_4222429765f091a7"
     ],
     "pending_family_examples": 0
@@ -4067,7 +1288,6 @@
       "friendship"
     ],
     "related_root_ids": [
-      "r_301abcf817bc5273",
       "r_3b3cfb8759029490"
     ],
     "pending_family_examples": 0
@@ -4560,35 +1780,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_4262a275c060f0ea",
-    "root": "ful",
-    "source_form": "ful-",
-    "meaning": "fully; completely",
-    "class": "prefix",
-    "origin": "Old English",
-    "source_entry": "-ful",
-    "family_id": "g_1721684bfaafa77f",
-    "example": [
-      "full-bodied",
-      "full-bosomed",
-      "full-clad",
-      "full-dress",
-      "full-face",
-      "full-fashioned",
-      "full-fledged",
-      "full-grown",
-      "full-length",
-      "full-page",
-      "full-scale",
-      "full-size",
-      "full-strength",
-      "full-term",
-      "full-time"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_e4d2d56f098336f4",
     "root": "full",
     "source_form": "full",
@@ -4599,26 +1790,7 @@
     "family_id": "g_4001e4977e9401ce",
     "example": [
       "brimfull",
-      "chock-full",
-      "choke-full",
-      "chuck-full",
-      "cram-full",
       "full",
-      "full-bodied",
-      "full-bosomed",
-      "full-clad",
-      "full-dress",
-      "full-face",
-      "full-fashioned",
-      "full-fledged",
-      "full-grown",
-      "full-length",
-      "full-page",
-      "full-scale",
-      "full-size",
-      "full-strength",
-      "full-term",
-      "full-time",
       "fully",
       "overfull",
       "fullness",
@@ -5137,8 +2309,7 @@
     "source_entry": "future",
     "family_id": "g_a0bd629a9e7bee9a",
     "example": [
-      "future",
-      "future-proof"
+      "future"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -5393,25 +2564,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_aae237aef8b0de6b",
-    "root": "Gallo",
-    "source_form": "gallo-",
-    "meaning": "Gaulish and",
-    "class": "combining_form",
-    "origin": "Latin Gallus Gaul",
-    "source_entry": "mw1807_6c0ccc856733ec8a",
-    "family_id": "g_aae237aef8b0de6b",
-    "example": [
-      "Gallo-Roman"
-    ],
-    "related_root_ids": [
-      "r_b20261126_a_gallo_french_and",
-      "r_b20261126_a_gallo_lower_france",
-      "r_d3a0a5241d50ade9"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_d3a0a5241d50ade9",
     "root": "Gallo",
     "source_form": "Gallo-",
@@ -5424,8 +2576,6 @@
       "Gallocentric"
     ],
     "related_root_ids": [
-      "r_aae237aef8b0de6b",
-      "r_b20261126_a_gallo_french_and",
       "r_b20261126_a_gallo_lower_france"
     ],
     "pending_family_examples": 0
@@ -5446,25 +2596,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_b20261126_a_gallo_french_and",
-    "root": "Gallo-",
-    "source_form": "gallo-",
-    "meaning": "French and",
-    "class": "combining form",
-    "origin": "Latin Gallus Gaul, extended to French",
-    "source_entry": "pending_e0566ccb614301d6dcc8",
-    "family_id": "g_aae237aef8b0de6b",
-    "example": [
-      "Gallo-Briton"
-    ],
-    "related_root_ids": [
-      "r_aae237aef8b0de6b",
-      "r_b20261126_a_gallo_lower_france",
-      "r_d3a0a5241d50ade9"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_b20261126_a_gallo_lower_france",
     "root": "gallo-",
     "source_form": "gallo-",
@@ -5477,8 +2608,6 @@
       "gallocentric"
     ],
     "related_root_ids": [
-      "r_aae237aef8b0de6b",
-      "r_b20261126_a_gallo_french_and",
       "r_d3a0a5241d50ade9"
     ],
     "pending_family_examples": 0
@@ -5628,8 +2757,7 @@
     "source_entry": "correction from gamm-",
     "family_id": "g_24dcb71d97039156",
     "example": [
-      "gamma",
-      "gamma-ray"
+      "gamma"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -6308,21 +3436,6 @@
     "related_root_ids": [],
     "source_entry": "gel-",
     "pending_family_examples": 10
-  },
-  {
-    "id": "r_7ac52c228e720f0d",
-    "root": "gelatino",
-    "source_form": "gelatino-",
-    "meaning": "gelatine",
-    "class": "combining_form",
-    "origin": "gelatine plus -o-",
-    "source_entry": "wiktionary_sense: gelatino-",
-    "family_id": "g_7ac52c228e720f0d",
-    "example": [
-      "gelatino-bromide"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
   },
   {
     "id": "r_4a6fdb62b57e7151",
@@ -7115,21 +4228,6 @@
       "r_56a392b5caf5246d"
     ],
     "source_entry": "geo",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_56e05f51b8feec25",
-    "root": "Georgio",
-    "source_form": "Georgio-",
-    "meaning": "Combining form of Georgia and Georgian.",
-    "class": "combining_form",
-    "origin": "Georgia plus -o-",
-    "source_entry": "wiktionary_sense: Georgio-",
-    "family_id": "g_56e05f51b8feec25",
-    "example": [
-      "Georgio-Armenian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -9509,8 +6607,6 @@
     "source_entry": "god",
     "family_id": "g_31afd6e4c8caba8f",
     "example": [
-      "god-awful",
-      "god-fearing",
       "goddam",
       "godforsaken",
       "godless",
@@ -9798,15 +6894,6 @@
     "family_id": "g_50b9734d5c906870",
     "example": [
       "good",
-      "good-for-naught",
-      "good-for-nothing",
-      "good-hearted",
-      "good-humored",
-      "good-humoured",
-      "good-looking",
-      "good-natured",
-      "good-tempered",
-      "good-time",
       "goodish",
       "goodly",
       "goodness",
@@ -10025,24 +7112,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_98b2341991c803a0",
-    "root": "Graeco-",
-    "source_form": "graeco-",
-    "meaning": "Greece or Greeks; Greek and",
-    "class": "prefix",
-    "origin": "Latin Graeco-, from Graecus Greek; Graeco- chiefly British",
-    "source_entry": "Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page25-line03349",
-    "family_id": "g_4a62b203a450169d",
-    "example": [
-      "Graeco-Roman",
-      "Graeco-Persian"
-    ],
-    "related_root_ids": [
-      "r_ffb5e5af7d697b5d"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_6316a1210cef49f7",
     "root": "grain",
     "source_form": "grain",
@@ -10074,7 +7143,6 @@
       "kilogram"
     ],
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_68ffaab3edee38b7",
       "r_7205234065a3e70d",
@@ -10143,7 +7211,6 @@
     ],
     "family_id": "g_6774f78d9f197457",
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -10216,7 +7283,6 @@
     ],
     "family_id": "g_6774f78d9f197457",
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_7205234065a3e70d",
@@ -10229,33 +7295,6 @@
       "r_fdbba88d5ccf8ade"
     ],
     "source_entry": "gram-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0f2be37e734966f6",
-    "root": "grammatico",
-    "source_form": "grammatico-",
-    "meaning": "grammar; grammatical",
-    "class": "combining_form",
-    "origin": "Greek grammatikos, grammatical",
-    "source_entry": "wiktionary_sense: grammatico-",
-    "family_id": "g_6774f78d9f197457",
-    "example": [
-      "grammatico-historical"
-    ],
-    "related_root_ids": [
-      "r_192fc958efec2ff3",
-      "r_3dc20b219ea6248d",
-      "r_68ffaab3edee38b7",
-      "r_7205234065a3e70d",
-      "r_723c206016a0b1a0",
-      "r_bnew20261125_gram_record",
-      "r_bnew20261125_gram_star",
-      "r_d792eb5aa61c19ac",
-      "r_dc21d11f32778f92",
-      "r_df496f9d631afdc8",
-      "r_fdbba88d5ccf8ade"
-    ],
     "pending_family_examples": 0
   },
   {
@@ -10688,7 +7727,6 @@
     ],
     "family_id": "g_6774f78d9f197457",
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -10718,7 +7756,6 @@
     ],
     "family_id": "g_6774f78d9f197457",
     "related_root_ids": [
-      "r_0f2be37e734966f6",
       "r_192fc958efec2ff3",
       "r_3dc20b219ea6248d",
       "r_68ffaab3edee38b7",
@@ -10885,7 +7922,6 @@
       "r_3c05973e213be4f3",
       "r_421dbc2d2dc17d61",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
       "r_95510d7da2921ffc",
       "r_c98e7c3bc02aabe6"
     ],
@@ -10936,7 +7972,6 @@
       "r_3d022fada4edcfd5",
       "r_421dbc2d2dc17d61",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
       "r_95510d7da2921ffc",
       "r_c98e7c3bc02aabe6"
     ],
@@ -10960,7 +7995,6 @@
       "r_3c05973e213be4f3",
       "r_3d022fada4edcfd5",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
       "r_95510d7da2921ffc",
       "r_c98e7c3bc02aabe6"
     ],
@@ -10988,7 +8022,6 @@
       "r_3c05973e213be4f3",
       "r_3d022fada4edcfd5",
       "r_421dbc2d2dc17d61",
-      "r_663f3535bb2f62c4",
       "r_95510d7da2921ffc",
       "r_c98e7c3bc02aabe6"
     ],
@@ -11013,7 +8046,6 @@
       "r_3d022fada4edcfd5",
       "r_421dbc2d2dc17d61",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
       "r_c98e7c3bc02aabe6"
     ],
     "pending_family_examples": 0
@@ -11035,30 +8067,6 @@
       "r_3d022fada4edcfd5",
       "r_421dbc2d2dc17d61",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
-      "r_95510d7da2921ffc",
-      "r_c98e7c3bc02aabe6"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_663f3535bb2f62c4",
-    "root": "gravo",
-    "source_form": "gravo-",
-    "meaning": "grave accent or falling voice inflection",
-    "class": "combining_form",
-    "origin": "grave plus -o-",
-    "source_entry": "wiktionary_alternative_sense: gravo-",
-    "family_id": "g_09715aa05fd896c8",
-    "example": [
-      "gravo-acute"
-    ],
-    "related_root_ids": [
-      "r_397b82bb3710876f",
-      "r_3c05973e213be4f3",
-      "r_3d022fada4edcfd5",
-      "r_421dbc2d2dc17d61",
-      "r_51931fc96c87fd95",
       "r_95510d7da2921ffc",
       "r_c98e7c3bc02aabe6"
     ],
@@ -11075,14 +8083,6 @@
     "family_id": "g_7c7e73c62ad4fcb4",
     "example": [
       "gray",
-      "gray-black",
-      "gray-blue",
-      "gray-brown",
-      "gray-green",
-      "gray-haired",
-      "gray-headed",
-      "gray-pink",
-      "gray-white",
       "grayed",
       "graying",
       "grayish",
@@ -11145,24 +8145,6 @@
     ],
     "related_root_ids": [
       "r_369439185143b958"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ffb5e5af7d697b5d",
-    "root": "Greco-",
-    "source_form": "greco-",
-    "meaning": "Greece or Greeks; Greek and",
-    "class": "prefix",
-    "origin": "Latin Graeco-, from Graecus Greek; Greco- especially North American",
-    "source_entry": "Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page25-line03349",
-    "family_id": "g_4a62b203a450169d",
-    "example": [
-      "Greco-Roman",
-      "Greco-Persian"
-    ],
-    "related_root_ids": [
-      "r_98b2341991c803a0"
     ],
     "pending_family_examples": 0
   },
@@ -11412,7 +8394,6 @@
       "r_3d022fada4edcfd5",
       "r_421dbc2d2dc17d61",
       "r_51931fc96c87fd95",
-      "r_663f3535bb2f62c4",
       "r_95510d7da2921ffc"
     ],
     "source_entry": "griev",
@@ -11523,7 +8504,6 @@
       "ground",
       "underground",
       "aboveground",
-      "air-to-ground",
       "belowground",
       "groundless",
       "grounder",
@@ -11686,21 +8666,6 @@
       "guest",
       "guesthouse",
       "guestroom"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_182fab4d15db1fb0",
-    "root": "Guiano",
-    "source_form": "Guiano-",
-    "meaning": "Guiana",
-    "class": "prefix",
-    "origin": "Guiana",
-    "source_entry": "Guiano-",
-    "family_id": "g_182fab4d15db1fb0",
-    "example": [
-      "Guiano-Brazilian"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -11871,10 +8836,7 @@
     "source_entry": "guy",
     "family_id": "g_0148844dc1d1ee19",
     "example": [
-      "bad-guy",
-      "good-guy",
-      "guy",
-      "tough-guy"
+      "guy"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -13100,8 +10062,7 @@
       "behalf",
       "half",
       "halfback",
-      "halfhearted",
-      "half-brother"
+      "halfhearted"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -13213,23 +10174,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_6f6d6cf5293f397b",
-    "root": "hamito",
-    "source_form": "hamito-",
-    "meaning": "Hamitic; Hamitic and",
-    "class": "prefix",
-    "origin": "Hamitic",
-    "source_entry": "hamito-",
-    "family_id": "g_6f6d6cf5293f397b",
-    "example": [
-      "Hamito-Semitic"
-    ],
-    "related_root_ids": [
-      "r_17b636e2d66ebf13"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_6871cd91d868077c",
     "root": "hand",
     "source_form": "hand",
@@ -13254,12 +10198,6 @@
       "mishandle",
       "mishandled",
       "mishandling",
-      "hand-crafted",
-      "hand-held",
-      "hand-hewn",
-      "hand-loomed",
-      "hand-me-down",
-      "hand-operated",
       "handheld",
       "handless",
       "handmade",
@@ -13270,7 +10208,6 @@
       "longhand",
       "offhand",
       "overhand",
-      "right-hand",
       "secondhand",
       "shorthand",
       "underhand",
@@ -13829,21 +10766,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_ae233ed0ff43dfdf",
-    "root": "he",
-    "source_form": "he-",
-    "meaning": "male, especially of an animal",
-    "class": "prefix",
-    "origin": "Old English hē",
-    "source_entry": "he-",
-    "family_id": "g_ae233ed0ff43dfdf",
-    "example": [
-      "he-goat"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_525680eaee161167",
     "root": "head",
     "source_form": "head",
@@ -13859,8 +10781,6 @@
       "beheading",
       "forehead",
       "head",
-      "head-on",
-      "head-to-head",
       "headed",
       "headfirst",
       "heading",
@@ -13873,7 +10793,6 @@
       "headquarter",
       "headquarters",
       "overhead",
-      "head-in-the-clouds",
       "headlong",
       "heady"
     ],
@@ -13984,9 +10903,6 @@
     "family_id": "g_21d145b16c159e5f",
     "example": [
       "heart",
-      "heart-shaped",
-      "heart-to-heart",
-      "heart-whole",
       "heartbreak",
       "heartbreaker",
       "heartbreaking",
@@ -14105,12 +11021,6 @@
     "source_entry": "heavy-",
     "family_id": "g_645c5ba3641b3c3f",
     "example": [
-      "heavy-armed",
-      "heavy-coated",
-      "heavy-duty",
-      "heavy-footed",
-      "heavy-handed",
-      "heavy-laden",
       "heavyhearted",
       "heavyset"
     ],
@@ -14680,8 +11590,7 @@
     "source_entry": "mw-page26-line03442",
     "family_id": "g_42a292e3358369b4",
     "example": [
-      "Hellenophile",
-      "Helleno-Roman"
+      "Hellenophile"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -16287,22 +13196,6 @@
     "pending_family_examples": 2
   },
   {
-    "id": "r_710458f759d5ee36",
-    "root": "hiberno",
-    "source_form": "hiberno-",
-    "meaning": "Ireland",
-    "class": "combining_form",
-    "origin": "Latin Hibernia",
-    "source_entry": "Merriam-Webster combining forms: hiberno-",
-    "family_id": "g_710458f759d5ee36",
-    "example": [
-      "Hiberno-English",
-      "Hiberno-Norse"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_81c0d353a9cb143c",
     "root": "hibit",
     "source_form": "hibit",
@@ -16529,11 +13422,8 @@
     "family_id": "g_33098c2e9fd4fb3b",
     "example": [
       "high",
-      "high-class",
       "highhanded",
-      "high-level",
       "highly",
-      "highly-strung",
       "highrise",
       "highness",
       "higher"
@@ -16624,21 +13514,6 @@
       "hill",
       "hilly",
       "uphill"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_813bf08031cbd8d2",
-    "root": "Himalo",
-    "source_form": "Himalo-",
-    "meaning": "Himalayas",
-    "class": "combining_form",
-    "origin": "English, from Himalaya",
-    "source_entry": "wiktionary_sense: Himalo-",
-    "family_id": "g_813bf08031cbd8d2",
-    "example": [
-      "Himalo-Chinese"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -16852,21 +13727,6 @@
     "family_id": "g_pending20261126_c_hispano",
     "example": [
       "Hispanophile"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_84aa728980ee2397",
-    "root": "Hispano-",
-    "source_form": "Hispano-",
-    "meaning": "from or belonging to Spain or a Spanish-speaking country and another country or culture",
-    "class": "prefix",
-    "origin": "Latin Hispanus of Hispania plus combining -o-",
-    "source_entry": "Cambridge English Dictionary, Hispano-",
-    "family_id": "g_84aa728980ee2397",
-    "example": [
-      "Hispano-American"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -17163,8 +14023,6 @@
     "source_entry": "-held",
     "family_id": "g_b00a67e325c4bafe",
     "example": [
-      "closely-held",
-      "hand-held",
       "handheld",
       "behold",
       "beholden",
@@ -18130,7 +14988,6 @@
     "class": "root",
     "origin": "Latin",
     "example": [
-      "co-host",
       "host",
       "hostel",
       "hostess",
@@ -18177,9 +15034,7 @@
       "hotdog",
       "hotline"
     ],
-    "related_root_ids": [
-      "r_ef85164417b7d299"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -18231,9 +15086,6 @@
     "source_entry": "house-",
     "family_id": "g_7ae8da282ce295ec",
     "example": [
-      "house-proud",
-      "house-to-house",
-      "house-trained",
       "housebound",
       "housebroken"
     ],
@@ -18474,21 +15326,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_8f70446598e447dc",
-    "root": "Hungaro",
-    "source_form": "Hungaro-",
-    "meaning": "Hungary; Hungarian",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "wiktionary_sense: Hungaro-",
-    "family_id": "g_8f70446598e447dc",
-    "example": [
-      "Hungaro-Croatian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_15c22ae2caf41e78",
     "root": "hunger",
     "source_form": "hunger",
@@ -18538,21 +15375,6 @@
     "family_id": "g_0347e708580603b9",
     "related_root_ids": [],
     "source_entry": "hurd",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_483bd9fd66f0eadf",
-    "root": "Hurro",
-    "source_form": "Hurro-",
-    "meaning": "Hurrian or the Hurrians (ancient history and linguistics)",
-    "class": "prefix",
-    "origin": "Hurrian",
-    "source_entry": "Hurro-",
-    "family_id": "g_483bd9fd66f0eadf",
-    "example": [
-      "Hurro-Urartian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -18841,8 +15663,7 @@
     "source_entry": "independent lexicographical correction",
     "family_id": "g_1f0724521584f75b",
     "example": [
-      "hydra",
-      "hydra-headed"
+      "hydra"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -19903,21 +16724,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_a55e5e72a973e4cc",
-    "root": "ibero",
-    "source_form": "ibero-",
-    "meaning": "Iberian; Iberia",
-    "class": "combining_form",
-    "origin": "Latin Iberia",
-    "source_entry": "MorphoQuantics source ibero-",
-    "family_id": "g_a55e5e72a973e4cc",
-    "example": [
-      "Ibero-American"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_936ae63d7b23a44c",
     "root": "ice",
     "source_form": "ice",
@@ -20552,43 +17358,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_6bc06e6b50047912",
-    "root": "ill",
-    "source_form": "ill",
-    "meaning": "badly; in an unpleasant way",
-    "class": "root",
-    "origin": "English",
-    "source_entry": "ill",
-    "family_id": "g_bd3f4ea9f20c5834",
-    "example": [
-      "ill-advised",
-      "ill-bred",
-      "ill-fitting",
-      "ill-prepared",
-      "ill-represented",
-      "ill-timed",
-      "ill-treat",
-      "ill-use"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ab824ccff9fa3b7f",
-    "root": "Illyro",
-    "source_form": "Illyro-",
-    "meaning": "Illyria; Illyrian",
-    "class": "combining_form",
-    "origin": "Illyria plus combining vowel -o-",
-    "source_entry": "wiktionary_sense: Illyro-",
-    "family_id": "g_ab824ccff9fa3b7f",
-    "example": [
-      "Illyro-Roman"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_e9ac6b9e687a1fbf",
     "root": "im",
     "source_form": "im-",
@@ -21163,9 +17932,7 @@
     "example": [
       "indaconitine"
     ],
-    "related_root_ids": [
-      "r_014dd07797314803"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -21203,23 +17970,6 @@
     ],
     "source_entry": "ind",
     "pending_family_examples": 2
-  },
-  {
-    "id": "r_014dd07797314803",
-    "root": "indo",
-    "source_form": "Indo-",
-    "meaning": "of or relating to India or the Indian subcontinent",
-    "class": "prefix",
-    "origin": "India",
-    "source_entry": "indo",
-    "family_id": "g_40308d0433b86f0e",
-    "example": [
-      "Indo-European"
-    ],
-    "related_root_ids": [
-      "r_2df36f44f29fded6"
-    ],
-    "pending_family_examples": 0
   },
   {
     "id": "r_ba6288d03ae109bb",
@@ -21444,7 +18194,6 @@
     ],
     "family_id": "g_a12947dbf7d04ce3",
     "related_root_ids": [
-      "r_655bce1c20bb9b99",
       "r_667972cfd171f7ab",
       "r_99f46d6f155aa1b8"
     ],
@@ -21479,7 +18228,6 @@
     ],
     "family_id": "g_a12947dbf7d04ce3",
     "related_root_ids": [
-      "r_655bce1c20bb9b99",
       "r_99f46d6f155aa1b8",
       "r_fc188c8bde770e1c"
     ],
@@ -21499,27 +18247,7 @@
       "integripalliate"
     ],
     "related_root_ids": [
-      "r_655bce1c20bb9b99",
       "r_667972cfd171f7ab",
-      "r_fc188c8bde770e1c"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_655bce1c20bb9b99",
-    "root": "integro",
-    "source_form": "integro-",
-    "meaning": "Of or pertaining to integration",
-    "class": "combining_form",
-    "origin": "English integration plus combining -o-",
-    "source_entry": "wiktionary_sense: integro-",
-    "family_id": "g_a12947dbf7d04ce3",
-    "example": [
-      "integro-differential"
-    ],
-    "related_root_ids": [
-      "r_667972cfd171f7ab",
-      "r_99f46d6f155aa1b8",
       "r_fc188c8bde770e1c"
     ],
     "pending_family_examples": 0
@@ -22082,21 +18810,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_86b2b8aa1bf63cc5",
-    "root": "Irano",
-    "source_form": "irano-",
-    "meaning": "Iranian and",
-    "class": "combining_form",
-    "origin": "Iran",
-    "source_entry": "Merriam-Webster combining forms: irano-",
-    "family_id": "g_86b2b8aa1bf63cc5",
-    "example": [
-      "Irano-British"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_cb7026265d3a3598",
     "root": "irasc",
     "source_form": "irasc",
@@ -22150,40 +18863,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_b20261126_a_iridico",
-    "root": "iridico-",
-    "source_form": "iridico-",
-    "meaning": "iridium in double salts",
-    "class": "combining_form",
-    "origin": "iridic plus connecting vowel",
-    "source_entry": "pending_d562327ef94fc1ba28ae",
-    "family_id": "g_4cfdf9318d7fae86",
-    "example": [
-      "iridico-potassic"
-    ],
-    "related_root_ids": [
-      "r_4cfdf9318d7fae86"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4cfdf9318d7fae86",
-    "root": "iridio",
-    "source_form": "iridio-",
-    "meaning": "iridium",
-    "class": "combining_form",
-    "origin": "iridium",
-    "source_entry": "wiktionary_sense: iridio-",
-    "family_id": "g_4cfdf9318d7fae86",
-    "example": [
-      "iridio-platinum"
-    ],
-    "related_root_ids": [
-      "r_b20261126_a_iridico"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_3cab89c623531343",
     "root": "irido",
     "source_form": "irido-",
@@ -22227,8 +18906,7 @@
     "source_entry": "irony",
     "family_id": "g_43eb2ab110d764df",
     "example": [
-      "irony",
-      "irony-laden"
+      "irony"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -22308,21 +18986,6 @@
     "related_root_ids": [
       "r_37c3884e8e4daa1c"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_db88723f3348ee99",
-    "root": "Islamo",
-    "source_form": "Islamo-",
-    "meaning": "relating to Islam or Muslims",
-    "class": "combining_form",
-    "origin": "Islam plus combining vowel",
-    "source_entry": "wiktionary_sense: Islamo-",
-    "family_id": "g_db88723f3348ee99",
-    "example": [
-      "Islamo-Christian"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -22543,21 +19206,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_7f618e850dff2dbd",
-    "root": "Istro",
-    "source_form": "Istro-",
-    "meaning": "Istrian; relating to Istria",
-    "class": "combining_form",
-    "origin": "Istria",
-    "source_entry": "Wiktionary English prefix: Istro-",
-    "family_id": "g_7f618e850dff2dbd",
-    "example": [
-      "Istro-Romanian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_68534ca49e00787d",
     "root": "it",
     "source_form": "it",
@@ -22618,21 +19266,6 @@
       "r_fdb275805963d14c"
     ],
     "source_entry": "it, itiner",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e35d411dc69d88bc",
-    "root": "Italo",
-    "source_form": "Italo-",
-    "meaning": "Italy; Italian",
-    "class": "combining_form",
-    "origin": "Italy; Italian",
-    "source_entry": "mq2014-A-L336-C05",
-    "family_id": "g_e35d411dc69d88bc",
-    "example": [
-      "Italo-American"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -22719,21 +19352,6 @@
       "r_8f5f6e7d3de5b020"
     ],
     "source_entry": "it, itiner",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b401d0c88638922c",
-    "root": "J",
-    "source_form": "J-",
-    "meaning": "originating in Japan",
-    "class": "prefix",
-    "origin": "clipping of Japanese",
-    "source_entry": "wiktionary_sense: J-",
-    "family_id": "g_b401d0c88638922c",
-    "example": [
-      "J-pop"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -23106,6 +19724,3053 @@
       "jeweler",
       "jewelry",
       "bejewel"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e81d6b9d6b5bffa6",
+    "root": "job",
+    "source_form": "job",
+    "meaning": "job; paid work",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "job",
+    "family_id": "g_7597bcbb8e508b6f",
+    "example": [
+      "job",
+      "jobless",
+      "joblessness"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2d604f7564a035f5",
+    "root": "joc",
+    "source_form": "joc",
+    "meaning": "a jest, joke",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "jocose",
+      "jocosity",
+      "jocular",
+      "jocularity"
+    ],
+    "family_id": "g_0ed03eaec7faeb99",
+    "related_root_ids": [],
+    "source_entry": "joc",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f7735c0971383de4",
+    "root": "join",
+    "source_form": "join",
+    "meaning": "join; connect",
+    "class": "root",
+    "origin": "English from French and Latin",
+    "source_entry": "join",
+    "family_id": "g_5b6241353e27b95d",
+    "example": [
+      "adjoin",
+      "adjoining",
+      "adjoint",
+      "conjoin",
+      "conjoint",
+      "disjoin",
+      "disjoint",
+      "disjointed",
+      "enjoin",
+      "enjoinder",
+      "enjoinment",
+      "join",
+      "joined",
+      "joiner",
+      "joinery",
+      "joining",
+      "nonjoinder",
+      "rejoin",
+      "rejoinder",
+      "sejoin",
+      "subjoin",
+      "subjoinder",
+      "disjointedly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_26dceaccdbbc1a70",
+    "root": "joint",
+    "source_form": "joint",
+    "meaning": "joined; shared; connection",
+    "class": "root",
+    "origin": "Old French joint, Latin iungere",
+    "source_entry": "joint",
+    "family_id": "g_898b08c18db1ce44",
+    "example": [
+      "joint",
+      "jointly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_65ab6ec4c2f1fcfd",
+    "root": "jok",
+    "source_form": "jok",
+    "meaning": "joke; jest",
+    "class": "root",
+    "origin": "English joke, from Latin iocus",
+    "source_entry": "jok",
+    "family_id": "g_07a88fbd38a2c9f0",
+    "example": [
+      "joke",
+      "joker",
+      "jokester",
+      "jokey",
+      "joking",
+      "jokingly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_171ad0f20d04cf2a",
+    "root": "journ",
+    "source_form": "journ",
+    "meaning": "day",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjourn",
+      "adjournment",
+      "journal",
+      "journaling",
+      "journalism",
+      "journalist",
+      "journalistic",
+      "journey",
+      "journeyman",
+      "photojournalism",
+      "photojournalist",
+      "sojourn",
+      "sojourner"
+    ],
+    "family_id": "g_63a4b14a9dc1da14",
+    "related_root_ids": [
+      "r_0e4eac7231ef2dc6",
+      "r_7462ecd8692c4460"
+    ],
+    "source_entry": "di, diurn, journ",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4b85a6883a6de632",
+    "root": "joy",
+    "source_form": "joy",
+    "meaning": "joy; pleasure; delight",
+    "class": "root",
+    "origin": "Old French joie, Latin gaudium",
+    "source_entry": "joy",
+    "family_id": "g_c78ecc8da35daf2f",
+    "example": [
+      "enjoy",
+      "enjoyable",
+      "enjoyably",
+      "enjoyment",
+      "joy",
+      "joyful",
+      "joyfully",
+      "joyfulness",
+      "joyless",
+      "joyous",
+      "joyously",
+      "overjoyed",
+      "joylessly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5e69874b9426a7ba",
+    "root": "jubil",
+    "source_form": "jubil",
+    "meaning": "shout of joy",
+    "class": "historical_stem",
+    "origin": "Latin iubilare / jubilare, to shout for joy",
+    "source_entry": "jubil",
+    "family_id": "g_5e69874b9426a7ba",
+    "example": [
+      "jubilation"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a5c812e6ee38228d",
+    "root": "jud",
+    "source_form": "jud",
+    "meaning": "justice, law; swear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjudicate",
+      "adjudication",
+      "adjudicative",
+      "adjudicator",
+      "extrajudicial",
+      "injudicious",
+      "judge",
+      "judgment",
+      "judgmental",
+      "judicial",
+      "judicially",
+      "judiciary",
+      "judicious",
+      "judiciously",
+      "misjudgment",
+      "nonjudgmental",
+      "prejudgment",
+      "prejudice",
+      "prejudiced",
+      "prejudicial",
+      "unprejudiced",
+      "adjudge",
+      "judged",
+      "judgeship",
+      "judging",
+      "misjudge",
+      "prejudge"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_2cefa51e2e5f4897",
+      "r_4df32f9572f4d3b2",
+      "r_9817a2919848d041",
+      "r_b5e9508011a13f8f",
+      "r_e1cecff5baf00e72"
+    ],
+    "source_entry": "jud, jur, just",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e622787a66f3c17d",
+    "root": "Judeo-",
+    "source_form": "judeo-",
+    "meaning": "relating to Jews or Judaism; Jewish in combination",
+    "class": "prefix",
+    "origin": "Latin Judaeus Jewish, Jew; Judeo- especially North American",
+    "source_entry": "Merriam-Webster, A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04223",
+    "family_id": "g_788a627ed7fbde58",
+    "example": [
+      "Judeophobia"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_34991f091b7bd11b",
+    "root": "judg",
+    "source_form": "judg-",
+    "meaning": "judge; judgment",
+    "class": "root",
+    "origin": "English judge, stem judg-, from Latin iudicare",
+    "source_entry": "morphemes judic- group",
+    "family_id": "g_37da6bd4cff32a12",
+    "example": [
+      "judge",
+      "judgement",
+      "judgment",
+      "judgmental"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_17d5a327e4a59161",
+    "root": "judge",
+    "source_form": "-judge",
+    "meaning": "judge",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "judge",
+      "judgement",
+      "prejudge",
+      "misjudge",
+      "judgeship"
+    ],
+    "family_id": "g_df40a20f780c02fb",
+    "related_root_ids": [
+      "r_77c4cb6a5273b6a1",
+      "r_f9925aa45155135c"
+    ],
+    "source_entry": "judic-",
+    "pending_family_examples": 10
+  },
+  {
+    "id": "r_77c4cb6a5273b6a1",
+    "root": "judic",
+    "source_form": "judic-",
+    "meaning": "judge",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjudicate",
+      "adjudication",
+      "adjudicative",
+      "adjudicator",
+      "adjudicatory",
+      "extrajudicial",
+      "injudicious",
+      "judicable",
+      "judicative",
+      "judicator",
+      "judicatory",
+      "judicature",
+      "judicial",
+      "judiciary",
+      "judicious",
+      "nonjudicial",
+      "prejudice",
+      "prejudicial",
+      "quasijudicial",
+      "judicially",
+      "judiciously",
+      "prejudiced",
+      "unprejudiced"
+    ],
+    "family_id": "g_df40a20f780c02fb",
+    "related_root_ids": [
+      "r_17d5a327e4a59161",
+      "r_f9925aa45155135c"
+    ],
+    "source_entry": "judic-",
+    "pending_family_examples": 10
+  },
+  {
+    "id": "r_f9925aa45155135c",
+    "root": "judica",
+    "source_form": "judica-",
+    "meaning": "judge",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjudicate",
+      "adjudication",
+      "adjudicative",
+      "adjudicator",
+      "adjudicatory",
+      "judicable",
+      "judicative",
+      "judicator",
+      "judicatory",
+      "judicature"
+    ],
+    "family_id": "g_df40a20f780c02fb",
+    "related_root_ids": [
+      "r_17d5a327e4a59161",
+      "r_77c4cb6a5273b6a1"
+    ],
+    "source_entry": "judic-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e593ea92a140bd97",
+    "root": "jug",
+    "source_form": "jug-",
+    "meaning": "join, yoke",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "conjugal",
+      "conjugate",
+      "subjugate"
+    ],
+    "family_id": "g_786092852fc881a5",
+    "related_root_ids": [],
+    "source_entry": "jug-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3115585b824726e7",
+    "root": "jugulo",
+    "source_form": "jugulo-",
+    "meaning": "jugular vein",
+    "class": "combining_form",
+    "origin": "Latin jugulum, throat",
+    "source_entry": "Wiktionary English prefix: jugulo-",
+    "family_id": "g_3115585b824726e7",
+    "example": [
+      "jugulodigastric"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6735c0a3d62bb0c9",
+    "root": "juice",
+    "source_form": "juice",
+    "meaning": "juice; liquid extracted from fruit, vegetables or other substances",
+    "class": "root",
+    "origin": "English from Old French jus",
+    "source_entry": "engra juice",
+    "family_id": "g_a030d50262fa4c1b",
+    "example": [
+      "juice",
+      "juicer"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_74b1f3723e494915",
+    "root": "jump",
+    "source_form": "jump",
+    "meaning": "to leap",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "jump",
+    "family_id": "g_047f59092a9ab497",
+    "example": [
+      "jump",
+      "jumper",
+      "jumping",
+      "jumpy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9465204548cdfa90",
+    "root": "jun",
+    "source_form": "jun",
+    "meaning": "young",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "junior"
+    ],
+    "family_id": "g_926613fcd9948c66",
+    "related_root_ids": [
+      "r_628933f78f452b6b",
+      "r_pending20261126_b_juveno"
+    ],
+    "source_entry": "jun",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3c1849d075b21d7f",
+    "root": "junct",
+    "source_form": "junct",
+    "meaning": "join",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjunct",
+      "adjunction",
+      "adjunctive",
+      "conjunct",
+      "conjunction",
+      "conjunctiva",
+      "conjunctive",
+      "conjunctivitis",
+      "disjunct",
+      "disjunction",
+      "disjunctive",
+      "injunction",
+      "injunctive",
+      "junction",
+      "junctional",
+      "juncture",
+      "nondisjunction",
+      "subjunctive",
+      "thermojunction"
+    ],
+    "family_id": "g_6100d51fc24a875e",
+    "related_root_ids": [],
+    "source_entry": "junct",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_de15f7407fabf06c",
+    "root": "junior",
+    "source_form": "junior",
+    "meaning": "younger; of lower standing",
+    "class": "root",
+    "origin": "English from Latin",
+    "source_entry": "junior-",
+    "family_id": "g_9a165b7117adfaa2",
+    "example": [
+      "junior",
+      "juniority"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a395df74ca56c2e9",
+    "root": "junk",
+    "source_form": "junk",
+    "meaning": "narcotic drug (slang)",
+    "class": "root",
+    "origin": "English slang",
+    "source_entry": "junk",
+    "family_id": "g_3eaa72dc61bb819f",
+    "example": [
+      "junkie"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ca365ad4cacbf08b",
+    "root": "junk",
+    "source_form": "junk",
+    "meaning": "discarded or unwanted material; discard",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "junk",
+    "family_id": "g_e7e6c3298d6aa485",
+    "example": [
+      "junk",
+      "junked",
+      "junker",
+      "junkman",
+      "junky",
+      "junkyard"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b5e9508011a13f8f",
+    "root": "jur",
+    "source_form": "jur",
+    "meaning": "justice, law; swear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "abjure",
+      "adjure",
+      "conjure",
+      "conjured",
+      "conjurer",
+      "conjuring",
+      "injure",
+      "injurious",
+      "injury",
+      "juridical",
+      "jurisdiction",
+      "jurisprudence",
+      "jurisprudent",
+      "jurisprudential",
+      "jurist",
+      "juristic",
+      "juror",
+      "jury",
+      "perjure",
+      "perjury"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_2cefa51e2e5f4897",
+      "r_4df32f9572f4d3b2",
+      "r_9817a2919848d041",
+      "r_a5c812e6ee38228d",
+      "r_e1cecff5baf00e72"
+    ],
+    "source_entry": "jud, jur, just",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cd02d8d622840d7b",
+    "root": "jur",
+    "source_form": "jur-",
+    "meaning": "swear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "abjure",
+      "adjure",
+      "conjuration",
+      "conjure",
+      "conjured",
+      "conjurer",
+      "conjuring",
+      "juror",
+      "jury",
+      "perjure",
+      "perjury"
+    ],
+    "family_id": "g_cd02d8d622840d7b",
+    "related_root_ids": [],
+    "source_entry": "jud, jur, just",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e1cecff5baf00e72",
+    "root": "jur",
+    "source_form": "jur-",
+    "meaning": "law, right",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "injure",
+      "injured",
+      "injurious",
+      "injury",
+      "juridical",
+      "jurisdiction",
+      "jurisprudence",
+      "jurisprudent",
+      "jurisprudential",
+      "jurist",
+      "juristic",
+      "juristical",
+      "objurgate",
+      "uninjured"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_2cefa51e2e5f4897",
+      "r_4df32f9572f4d3b2",
+      "r_9817a2919848d041",
+      "r_a5c812e6ee38228d",
+      "r_b5e9508011a13f8f"
+    ],
+    "source_entry": "jud, jur, just",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9817a2919848d041",
+    "root": "jure",
+    "source_form": "-jure",
+    "meaning": "swear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "abjure",
+      "conjure",
+      "perjure"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_2cefa51e2e5f4897",
+      "r_4df32f9572f4d3b2",
+      "r_a5c812e6ee38228d",
+      "r_b5e9508011a13f8f",
+      "r_e1cecff5baf00e72"
+    ],
+    "source_entry": "jus-, jur-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4df32f9572f4d3b2",
+    "root": "jus",
+    "source_form": "jus",
+    "meaning": "law; right",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "injustice",
+      "just",
+      "justice",
+      "justification",
+      "unjustly"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_2cefa51e2e5f4897",
+      "r_9817a2919848d041",
+      "r_a5c812e6ee38228d",
+      "r_b5e9508011a13f8f",
+      "r_e1cecff5baf00e72"
+    ],
+    "source_entry": "jus-, jur-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_2cefa51e2e5f4897",
+    "root": "just",
+    "source_form": "just",
+    "meaning": "justice, law; swear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "injustice",
+      "just",
+      "justice",
+      "justifiable",
+      "justifiably",
+      "justification",
+      "justificative",
+      "justificatory",
+      "justified",
+      "justify",
+      "justifying",
+      "justly",
+      "justness",
+      "unjust",
+      "unjustifiable",
+      "unjustifiably",
+      "unjustified",
+      "unjustly"
+    ],
+    "family_id": "g_506646c0cddba64a",
+    "related_root_ids": [
+      "r_4df32f9572f4d3b2",
+      "r_9817a2919848d041",
+      "r_a5c812e6ee38228d",
+      "r_b5e9508011a13f8f",
+      "r_e1cecff5baf00e72"
+    ],
+    "source_entry": "jud, jur, just",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f79e735f404c6583",
+    "root": "jut",
+    "source_form": "jut",
+    "meaning": "help",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "adjutant",
+      "adjutor",
+      "adjutory",
+      "adjutrix",
+      "coadjutant",
+      "coadjutor"
+    ],
+    "family_id": "g_f79e735f404c6583",
+    "related_root_ids": [],
+    "source_entry": "juv-, jut-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_628933f78f452b6b",
+    "root": "juven",
+    "source_form": "juven-",
+    "meaning": "young, youth",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "juvenescence",
+      "juvenescent",
+      "juvenile",
+      "juvenilia",
+      "juvenility",
+      "rejuvenate",
+      "rejuvenated",
+      "rejuvenating",
+      "rejuvenation",
+      "rejuvenator",
+      "rejuvenesce",
+      "rejuvenescence",
+      "rejuvenescent"
+    ],
+    "family_id": "g_926613fcd9948c66",
+    "related_root_ids": [
+      "r_9465204548cdfa90",
+      "r_pending20261126_b_juveno"
+    ],
+    "source_entry": "juven-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_juveno",
+    "root": "juveno",
+    "source_form": "juveno-",
+    "meaning": "youth; young people",
+    "class": "prefix",
+    "origin": "Latin juvenis, young",
+    "source_entry": "kaikki-prefix-02190-sense-01",
+    "family_id": "g_926613fcd9948c66",
+    "example": [
+      "juvenocracy"
+    ],
+    "related_root_ids": [
+      "r_628933f78f452b6b",
+      "r_9465204548cdfa90"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8eb5db41ad9dea00",
+    "root": "juxta",
+    "source_form": "juxta-",
+    "meaning": "beside; near",
+    "class": "prefix",
+    "origin": "Latin",
+    "example": [
+      "juxtaposition"
+    ],
+    "family_id": "g_8eb5db41ad9dea00",
+    "related_root_ids": [],
+    "source_entry": "juxta-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_120aa8de76c98ec1",
+    "root": "k",
+    "source_form": "k-",
+    "meaning": "extremely; intensifier in dated computer slang",
+    "class": "prefix",
+    "origin": "English slang",
+    "source_entry": "wiktionary_alternative_sense: k-",
+    "family_id": "g_120aa8de76c98ec1",
+    "example": [
+      "k-rad"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e84179304dec1d6d",
+    "root": "ka",
+    "source_form": "ka-",
+    "meaning": "expressive prefix used with sound words",
+    "class": "prefix",
+    "origin": "English expressive form",
+    "source_entry": "wiktionary_sense: ka-",
+    "family_id": "g_e84179304dec1d6d",
+    "example": [
+      "kaboom"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_83199b3142ed4c55",
+    "root": "kak",
+    "source_form": "kak",
+    "meaning": "bad",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kakistocracy",
+      "kakistocrat"
+    ],
+    "family_id": "g_4b4ade05d69d8427",
+    "related_root_ids": [
+      "r_98272be34cee8df4",
+      "r_dba1e1c8fc66fcc9",
+      "r_e402c5cf284018a3"
+    ],
+    "source_entry": "cac-, kak-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e402c5cf284018a3",
+    "root": "kako",
+    "source_form": "kako-",
+    "meaning": "bad; poor",
+    "class": "combining_form",
+    "origin": "Greek kakos",
+    "source_entry": "Wiktionary: kako-",
+    "family_id": "g_4b4ade05d69d8427",
+    "example": [
+      "kakoxene"
+    ],
+    "related_root_ids": [
+      "r_83199b3142ed4c55",
+      "r_98272be34cee8df4",
+      "r_dba1e1c8fc66fcc9"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4eecc44a831f232a",
+    "root": "kary",
+    "source_form": "kary-",
+    "meaning": "nucleus of a cell",
+    "class": "combining_form",
+    "origin": "New Latin, from Greek",
+    "source_entry": "Merriam-Webster: kary-",
+    "family_id": "g_400e57ffd9092d94",
+    "example": [
+      "karyenchyma"
+    ],
+    "related_root_ids": [
+      "r_400e57ffd9092d94"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_400e57ffd9092d94",
+    "root": "karyo",
+    "source_form": "karyo-",
+    "meaning": "cell nucleus",
+    "class": "combining_form",
+    "origin": "Greek karyon",
+    "source_entry": "Merriam-Webster combining forms: karyo-",
+    "family_id": "g_400e57ffd9092d94",
+    "example": [
+      "karyokinesis",
+      "karyogamy"
+    ],
+    "related_root_ids": [
+      "r_4eecc44a831f232a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0f892388bacdc837",
+    "root": "kata",
+    "source_form": "kata-",
+    "meaning": "down",
+    "class": "prefix",
+    "origin": "Greek kata-, down",
+    "source_entry": "Merriam-Webster combining forms: kata-",
+    "family_id": "g_c8ec7587480650a1",
+    "example": [
+      "katabolism"
+    ],
+    "related_root_ids": [
+      "r_38b0ab7386071c82",
+      "r_adb33953b9d11e36",
+      "r_dbb1d6592d0ad018"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1ba28d6fc1cf9435",
+    "root": "keep",
+    "source_form": "keep",
+    "meaning": "retain; maintain; hold",
+    "class": "root",
+    "origin": "Old English cepan",
+    "source_entry": "keep",
+    "family_id": "g_a3bb02683638fa7c",
+    "example": [
+      "keep",
+      "keeper",
+      "keeping",
+      "upkeep"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_ken",
+    "root": "ken",
+    "source_form": "ken-",
+    "meaning": "empty",
+    "class": "combining_form",
+    "origin": "Greek kenos",
+    "source_entry": "mw1807_05c470ce2f59b2e7",
+    "family_id": "g_8faa8a699f3da8ef",
+    "example": [
+      "kenosis"
+    ],
+    "related_root_ids": [
+      "r_fb0efcc38bb84a9e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_fb0efcc38bb84a9e",
+    "root": "keno",
+    "source_form": "keno-",
+    "meaning": "empty",
+    "class": "combining_form",
+    "origin": "Greek kenos, empty",
+    "source_entry": "Merriam-Webster combining forms: keno-",
+    "family_id": "g_8faa8a699f3da8ef",
+    "example": [
+      "kenotron"
+    ],
+    "related_root_ids": [
+      "r_pending20261126_b_ken"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3cd80d7ffde07b30",
+    "root": "ker",
+    "source_form": "ker-",
+    "meaning": "expressive prefix in sound-imitating words",
+    "class": "prefix",
+    "origin": "expressive origin",
+    "source_entry": "Merriam-Webster combining forms: ker-",
+    "family_id": "g_3cd80d7ffde07b30",
+    "example": [
+      "kerplunk"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7622f7040570b596",
+    "root": "kerat",
+    "source_form": "kerat-",
+    "meaning": "cornea",
+    "class": "combining_form",
+    "origin": "Greek keras, kerat-",
+    "source_entry": "Merriam-Webster combining forms: kerat-",
+    "family_id": "g_9455173a228ddbe0",
+    "example": [
+      "keratitis"
+    ],
+    "related_root_ids": [
+      "r_9455173a228ddbe0",
+      "r_b20261126_a_kerat_horn"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b20261126_a_kerat_horn",
+    "root": "kerat-",
+    "source_form": "kerat-",
+    "meaning": "horn; horny tissue",
+    "class": "combining_form",
+    "origin": "Greek keras, kerat-",
+    "source_entry": "pending_38ccb4fb8533ac6b297e",
+    "family_id": "g_9455173a228ddbe0",
+    "example": [
+      "keratin"
+    ],
+    "related_root_ids": [
+      "r_7622f7040570b596",
+      "r_9455173a228ddbe0"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9455173a228ddbe0",
+    "root": "kerato",
+    "source_form": "kerato-",
+    "meaning": "cornea",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "keratocele",
+      "keratoconjunctivitis",
+      "keratoconus",
+      "keratoiritis",
+      "keratomalacia",
+      "keratomycosis",
+      "keratoplasty",
+      "keratoscleritis",
+      "keratoscope",
+      "keratoscopy",
+      "keratonosus",
+      "keratalgia"
+    ],
+    "family_id": "g_9455173a228ddbe0",
+    "related_root_ids": [
+      "r_7622f7040570b596",
+      "r_b20261126_a_kerat_horn"
+    ],
+    "source_entry": "kerato-",
+    "pending_family_examples": 5
+  },
+  {
+    "id": "r_f8f32eecd27b40a4",
+    "root": "kerato",
+    "source_form": "kerato-",
+    "meaning": "horn; horny tissue; keratin",
+    "class": "combining_form",
+    "origin": "Greek keras, kerat-",
+    "source_entry": "kerato",
+    "family_id": "g_3999810572c46971",
+    "example": [
+      "keratoacanthoma",
+      "keratoderma",
+      "keratohyalin",
+      "keratonosis",
+      "keratogenous"
+    ],
+    "related_root_ids": [
+      "r_4edab3694d582186",
+      "r_7b813a86dcb9b80c",
+      "r_b7a7018d6a660993",
+      "r_c1bde3e3389a0e71",
+      "r_f715f283f7d2b512"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c68f2e5878bf1b43",
+    "root": "kerauno",
+    "source_form": "kerauno-",
+    "meaning": "thunder; thunderbolt; lightning",
+    "class": "combining_form",
+    "origin": "Greek keraunos",
+    "source_entry": "Merriam-Webster combining forms: kerauno",
+    "family_id": "g_792df0524db7fd54",
+    "example": [
+      "keraunophobia",
+      "keraunoparalysis"
+    ],
+    "related_root_ids": [
+      "r_792df0524db7fd54",
+      "r_af6469f7c9338cd0"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_16e60d53c480f18c",
+    "root": "kern",
+    "source_form": "kern",
+    "meaning": "grain; kernel; seed",
+    "class": "root",
+    "origin": "English dialect / Germanic grain family",
+    "source_entry": "kern",
+    "family_id": "g_162f7378aa2dcf81",
+    "example": [
+      "kernel",
+      "kernelled"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_304173c35c511c32",
+    "root": "kero",
+    "source_form": "kero-",
+    "meaning": "wax; waxlike",
+    "class": "combining_form",
+    "origin": "Greek keros",
+    "source_entry": "kaikki-prefix-02352-sense-01",
+    "family_id": "g_929d658738fe5532",
+    "example": [
+      "kerosene"
+    ],
+    "related_root_ids": [
+      "r_929d658738fe5532"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_49d270223a6c3041",
+    "root": "ket",
+    "source_form": "ket-",
+    "meaning": "ketone; related to ketones",
+    "class": "combining_form",
+    "origin": "English ketone",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04238",
+    "family_id": "g_2b356c325a3e6c66",
+    "example": [
+      "ketogenic",
+      "ketosis"
+    ],
+    "related_root_ids": [
+      "r_2a2c395e7ef5e84e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2a2c395e7ef5e84e",
+    "root": "keto",
+    "source_form": "keto-",
+    "meaning": "ketone; related to ketones",
+    "class": "combining_form",
+    "origin": "English ketone",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04238",
+    "family_id": "g_2b356c325a3e6c66",
+    "example": [
+      "ketogenic",
+      "ketogenesis"
+    ],
+    "related_root_ids": [
+      "r_49d270223a6c3041"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1231e7c2245496af",
+    "root": "key",
+    "source_form": "key",
+    "meaning": "key; locking or keyboard device",
+    "class": "root",
+    "origin": "Old English cæg",
+    "source_entry": "key",
+    "family_id": "g_91c912b9800d8cd3",
+    "example": [
+      "key",
+      "keyhole",
+      "keypad",
+      "keystroke",
+      "keyless"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f73ea20e4cb1f1a2",
+    "root": "kibi",
+    "source_form": "kibi-",
+    "meaning": "multiply by 2 to the 10th power",
+    "class": "prefix",
+    "origin": "binary prefix from kilo",
+    "source_entry": "Wiktionary English prefix: kibi-",
+    "family_id": "g_f73ea20e4cb1f1a2",
+    "example": [
+      "kibibyte"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f8cd7c13bec99c23",
+    "root": "kick",
+    "source_form": "kick",
+    "meaning": "strike with the foot; kick; thrill or fashionable style",
+    "class": "root",
+    "origin": "English, uncertain",
+    "source_entry": "kick",
+    "family_id": "g_2453073f0cb289c2",
+    "example": [
+      "kick",
+      "kicker",
+      "kicking",
+      "kickoff",
+      "kicky"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1119b7fb94422943",
+    "root": "kid",
+    "source_form": "kid",
+    "meaning": "child; young goat",
+    "class": "root",
+    "origin": "English from Scandinavian, originally young goat",
+    "source_entry": "engra kid",
+    "family_id": "g_a5e589a71dc5e68e",
+    "example": [
+      "kid",
+      "kiddie",
+      "kidding",
+      "kiddy",
+      "kidnap",
+      "kidnapped",
+      "kidnapper",
+      "kidnapping"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_955d950ab5d513e6",
+    "root": "kill",
+    "source_form": "kill",
+    "meaning": "kill; cause death",
+    "class": "root",
+    "origin": "English, further origin uncertain",
+    "source_entry": "engra kill",
+    "family_id": "g_5a69c2dc91e2f5bb",
+    "example": [
+      "kill",
+      "killer",
+      "killing",
+      "overkill"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_752ea74333c797a4",
+    "root": "kilo",
+    "source_form": "kilo",
+    "meaning": "thousand",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kilobar",
+      "kilobyte",
+      "kilocycle",
+      "kilogram",
+      "kilohertz",
+      "kiloliter",
+      "kilometer",
+      "kiloton",
+      "kilovolt",
+      "kilowatt",
+      "kilowatt-hour"
+    ],
+    "family_id": "g_54c5ccf0f305a9a1",
+    "related_root_ids": [],
+    "source_entry": "kilo",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_rem20261125_b_kilo_binary",
+    "root": "kilo-",
+    "source_form": "kilo-",
+    "meaning": "1024 in some computing contexts",
+    "class": "prefix",
+    "origin": "extension of metric kilo in computing",
+    "source_entry": "kilo-",
+    "family_id": "g_rem20261125_b_kilo_binary",
+    "example": [
+      "kilobyte"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_462d0ef06da6a628",
+    "root": "kindle",
+    "source_form": "kindle",
+    "meaning": "light or start a fire; arouse",
+    "class": "root",
+    "origin": "English probably from Scandinavian; exact deeper origin uncertain",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_6dcad829856a6d80",
+    "example": [
+      "kindle",
+      "kindling",
+      "rekindle",
+      "rekindled",
+      "rekindling"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a676bdb47c5bffee",
+    "root": "kine",
+    "source_form": "kine",
+    "meaning": "motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "akinesia",
+      "akinesis",
+      "akinete",
+      "akinetic",
+      "diakinesis",
+      "dyskinesia",
+      "dyskinetic",
+      "hyperkinesia",
+      "hyperkinesis",
+      "hyperkinetic",
+      "hypokinesia",
+      "hypokinesis",
+      "hypokinetic",
+      "kinematics",
+      "kinescope",
+      "kinesics",
+      "kinesiologist",
+      "kinesiology",
+      "kinesis",
+      "kinesthesia",
+      "kinesthetic",
+      "kinetic",
+      "kineticism",
+      "kinetics",
+      "kinetin",
+      "kinetochore",
+      "kinetophobia",
+      "photokinesis",
+      "psychokinesis",
+      "telekinesis",
+      "telekinetic",
+      "telekineticist"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "cine, kine, kinet, kinemat",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_kine_cytokine",
+    "root": "kine",
+    "source_form": "-kine",
+    "meaning": "cytokine or signalling protein",
+    "class": "suffix",
+    "origin": "clipping of cytokine, from Greek kinesis",
+    "source_entry": "kaikki-suffix-01481-sense-01",
+    "family_id": "g_c15a9c029b366a02",
+    "example": [
+      "adipokine"
+    ],
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8d7fb685b0625067",
+    "root": "kinema",
+    "source_form": "kinema",
+    "meaning": "motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kinematics"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "kine-, cine-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_47dbefb4ee71ee6c",
+    "root": "kinemat",
+    "source_form": "kinemat",
+    "meaning": "motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kinematics"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "cine, kine, kinet, kinemat",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_029d73f42f3b628f",
+    "root": "kines",
+    "source_form": "kines-",
+    "meaning": "movement; motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "akinesia",
+      "akinesis",
+      "diakinesis",
+      "dyskinesia",
+      "hyperkinesia",
+      "hyperkinesis",
+      "hypokinesia",
+      "hypokinesis",
+      "kinesiologist",
+      "kinesiology",
+      "kinesis",
+      "kinesthetic",
+      "photokinesis",
+      "telekinesis"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "kine-, cine-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_0cbde227c972a419",
+    "root": "kinesi",
+    "source_form": "kinesi-",
+    "meaning": "movement; motion",
+    "class": "combining_form",
+    "origin": "Greek kinesis",
+    "source_entry": "Merriam-Webster combining forms: kinesi-",
+    "family_id": "g_c15a9c029b366a02",
+    "example": [
+      "kinesimeter",
+      "kinesiatrics"
+    ],
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_095656bd98db12c7",
+    "root": "kinesio",
+    "source_form": "kinesio-",
+    "meaning": "movement; motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kinesiologist",
+      "kinesiology"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "kine-, cine-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_fcc2a99474c16cd3",
+    "root": "kinesis",
+    "source_form": "kinesis",
+    "meaning": "movement; motion",
+    "class": "root",
+    "origin": "English scientific noun from Greek kinēsis",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_a3864cccd66e63c1",
+    "example": [
+      "kinesis",
+      "psychokinesis"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_521c0546adec0725",
+    "root": "kinet",
+    "source_form": "kinet",
+    "meaning": "motion",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "akinete",
+      "akinetic",
+      "dyskinetic",
+      "hyperkinetic",
+      "hypokinetic",
+      "kinetic",
+      "kineticism",
+      "kinetics",
+      "kinetin",
+      "kinetochore",
+      "kinetophobia"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "cine, kine, kinet, kinemat",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3a075b5c3eee46bf",
+    "root": "kinetic",
+    "source_form": "kinetic",
+    "meaning": "pertaining to movement",
+    "class": "root",
+    "origin": "Greek",
+    "source_entry": "kine-, cine-",
+    "family_id": "g_049a1f0e1fa44784",
+    "example": [
+      "kinetic",
+      "kineticism",
+      "kinetics"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_30e451c31e5685e9",
+    "root": "kineto",
+    "source_form": "kineto-",
+    "meaning": "motion",
+    "class": "combining_form",
+    "origin": "Greek",
+    "example": [
+      "kinetochore",
+      "kinetophobia",
+      "kinetoscope"
+    ],
+    "family_id": "g_c15a9c029b366a02",
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a5c96383c1cb90ca",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "source_entry": "kine-, cine-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a3b76d72c2bbf1eb",
+    "root": "king",
+    "source_form": "king",
+    "meaning": "king; male monarch",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "king",
+    "family_id": "g_9ec8365d3a23580d",
+    "example": [
+      "king",
+      "kingdom",
+      "kingship",
+      "kingly",
+      "kinglike"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a5c96383c1cb90ca",
+    "root": "kino",
+    "source_form": "kino-",
+    "meaning": "motion; action",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster: kino-",
+    "family_id": "g_c15a9c029b366a02",
+    "example": [
+      "kinoplasm"
+    ],
+    "related_root_ids": [
+      "r_029d73f42f3b628f",
+      "r_095656bd98db12c7",
+      "r_0cbde227c972a419",
+      "r_30e451c31e5685e9",
+      "r_47dbefb4ee71ee6c",
+      "r_521c0546adec0725",
+      "r_67061c37ac756e82",
+      "r_8d7fb685b0625067",
+      "r_8f03a32b7706b644",
+      "r_a676bdb47c5bffee",
+      "r_dbbb6c841afedf52",
+      "r_fe8bc8e3c7f4e6f0",
+      "r_pending20261126_b_kine_cytokine"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6e97779804d2dd5f",
+    "root": "kiss",
+    "source_form": "kiss",
+    "meaning": "kiss; touch with lips",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "kiss",
+    "family_id": "g_025b1d6e0f078530",
+    "example": [
+      "kiss",
+      "kisser",
+      "kissing"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_c_klado_open",
+    "root": "klado",
+    "source_form": "klado-",
+    "meaning": "very open polyboron structure; historical nomenclature",
+    "class": "prefix",
+    "origin": "Greek klados branch; chemical descriptor",
+    "source_entry": "klado-",
+    "family_id": "g_pending20261126_c_klado",
+    "example": [
+      "klado-borane"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d1fc495e850b8b9e",
+    "root": "klept",
+    "source_form": "klept-",
+    "meaning": "steal, thieving",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kleptocracy",
+      "kleptomania",
+      "kleptophobia",
+      "kleptoplasty"
+    ],
+    "family_id": "g_36a97fe4e0e7fe82",
+    "related_root_ids": [
+      "r_837010d4eb37eedc",
+      "r_a6e0ba6d1bc5cb05"
+    ],
+    "source_entry": "klept-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a6e0ba6d1bc5cb05",
+    "root": "klepto",
+    "source_form": "klepto-",
+    "meaning": "steal, thieving",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "kleptocracy",
+      "kleptomania",
+      "kleptophobia",
+      "kleptoplasty",
+      "kleptomaniac"
+    ],
+    "family_id": "g_36a97fe4e0e7fe82",
+    "related_root_ids": [
+      "r_837010d4eb37eedc",
+      "r_d1fc495e850b8b9e"
+    ],
+    "source_entry": "klept-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_3ef7b41c8abc189d",
+    "root": "knee",
+    "source_form": "knee",
+    "meaning": "knee",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "knee",
+    "family_id": "g_958e662699c1e813",
+    "example": [
+      "knee",
+      "kneel",
+      "kneeler",
+      "kneeling"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_884ddb17ce220f31",
+    "root": "knife",
+    "source_form": "knife",
+    "meaning": "knife; cutting instrument",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "knife",
+    "family_id": "g_77fe9c6d3cefad2f",
+    "example": [
+      "jackknife",
+      "knife",
+      "knifelike"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1051b41f2573285a",
+    "root": "knight",
+    "source_form": "knight",
+    "meaning": "knight",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "knight",
+    "family_id": "g_9c5cdb4f1b7dbfbd",
+    "example": [
+      "knight",
+      "knighthood",
+      "knightly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d65e60f248ff4ee7",
+    "root": "knit",
+    "source_form": "knit",
+    "meaning": "knit; join together",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "-knit",
+    "family_id": "g_6b6f9947b5c6611b",
+    "example": [
+      "knit",
+      "knitted",
+      "knitter",
+      "knitting",
+      "knitwear"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1cddb7466092f388",
+    "root": "knob",
+    "source_form": "knob",
+    "meaning": "rounded protuberance; knob",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "knob",
+    "family_id": "g_d282a4791589e7a7",
+    "example": [
+      "doorknob",
+      "knob",
+      "knobby"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ec33ff5b24fd21f0",
+    "root": "knock",
+    "source_form": "knock",
+    "meaning": "knock; strike; a blow",
+    "class": "root",
+    "origin": "Old English cnocian",
+    "source_entry": "knock",
+    "family_id": "g_7a09b3ab05e867f3",
+    "example": [
+      "knock",
+      "knocker",
+      "knocking"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_931a78e08aa6b698",
+    "root": "knot",
+    "source_form": "knot",
+    "meaning": "knot; tie in a knot",
+    "class": "root",
+    "origin": "Old English cnotta",
+    "source_entry": "knot",
+    "family_id": "g_d1204dc64e970f33",
+    "example": [
+      "knot",
+      "knotted",
+      "knotty",
+      "slipknot",
+      "unknot"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a9d7d005724b420a",
+    "root": "know",
+    "source_form": "know",
+    "meaning": "know; recognize; understand",
+    "class": "root",
+    "origin": "Old English cnawan",
+    "source_entry": "know",
+    "family_id": "g_58db212506e459d7",
+    "example": [
+      "acknowledge",
+      "acknowledged",
+      "acknowledgment",
+      "foreknowledge",
+      "know",
+      "knowability",
+      "knowable",
+      "knower",
+      "knowing",
+      "knowledge",
+      "knowledgeable",
+      "knowledgeably",
+      "known",
+      "unacknowledged",
+      "unknowable",
+      "unknown",
+      "knowingly",
+      "foreknow"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_477106cdd2581e1c",
+    "root": "koilo",
+    "source_form": "koilo-",
+    "meaning": "hollow; concave",
+    "class": "combining_form",
+    "origin": "Greek koilos",
+    "source_entry": "Wiktionary English prefix: koilo-",
+    "family_id": "g_c9ea96204b7968c9",
+    "example": [
+      "koilonychia"
+    ],
+    "related_root_ids": [
+      "r_13156b27f6192114",
+      "r_1e0df0166a821b07",
+      "r_358fa5ff0881a0fc",
+      "r_42ef1aefb5fedc6a",
+      "r_554d111618466b01",
+      "r_78e20464f93e89be",
+      "r_7ccd5af82ba039f0",
+      "r_8ea469cafceafa87",
+      "r_e9dd9ec92ffccf7c",
+      "r_f6f6942c65cf8603"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cc39c7163ca473b7",
+    "root": "koni",
+    "source_form": "koni-",
+    "meaning": "dust",
+    "class": "combining_form",
+    "origin": "Greek konis",
+    "source_entry": "kaikki-prefix-02415-sense-01",
+    "family_id": "g_cf1acfdbc4c92521",
+    "example": [
+      "konimeter"
+    ],
+    "related_root_ids": [
+      "r_bf18bb9f0d094912",
+      "r_cf1acfdbc4c92521"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bf18bb9f0d094912",
+    "root": "konio",
+    "source_form": "konio-",
+    "meaning": "dust",
+    "class": "combining_form",
+    "origin": "Greek konis, dust",
+    "source_entry": "wiktionary_sense: konio-",
+    "family_id": "g_cf1acfdbc4c92521",
+    "example": [
+      "koniometer"
+    ],
+    "related_root_ids": [
+      "r_cc39c7163ca473b7",
+      "r_cf1acfdbc4c92521"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6d6bc4888e711856",
+    "root": "kreo",
+    "source_form": "kreo-",
+    "meaning": "flesh; meat",
+    "class": "combining_form",
+    "origin": "Greek kreas, flesh",
+    "source_entry": "Merriam-Webster combining forms: kreo-",
+    "family_id": "g_f2258f8f248cf708",
+    "example": [
+      "kreotoxism",
+      "kreophagy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_86dc19f70b17d376",
+    "root": "kudo",
+    "source_form": "kudo",
+    "meaning": "a single expression of praise",
+    "class": "root",
+    "origin": "English back-formation from Greek kudos",
+    "source_entry": "kudo-",
+    "family_id": "g_84c6151eb9034446",
+    "example": [
+      "kudos"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9cb5b0b31d1d189c",
+    "root": "kymo",
+    "source_form": "kymo-",
+    "meaning": "wave",
+    "class": "combining_form",
+    "origin": "Greek kyma",
+    "source_entry": "Merriam-Webster combining forms: kymo-",
+    "family_id": "g_9cb5b0b31d1d189c",
+    "example": [
+      "kymograph"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_12c1a39425d80a71",
+    "root": "kypho",
+    "source_form": "kypho-",
+    "meaning": "humped",
+    "class": "combining_form",
+    "origin": "Greek",
+    "example": [
+      "kyphosis",
+      "kyphotic"
+    ],
+    "family_id": "g_12c1a39425d80a71",
+    "related_root_ids": [],
+    "source_entry": "kypho-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6ef9bb754aedcdd2",
+    "root": "La",
+    "source_form": "La-",
+    "meaning": "used to form African-American female given names",
+    "class": "prefix",
+    "origin": "African-American English name-forming prefix",
+    "source_entry": "kaikki-prefix-01243-sense-01",
+    "family_id": "g_6ef9bb754aedcdd2",
+    "example": [
+      "LaKisha"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0cae21b3adf2b246",
+    "root": "lab",
+    "source_form": "lab",
+    "meaning": "to work",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "belabor",
+      "collaborate",
+      "elaborate",
+      "labor",
+      "laboratory",
+      "laborer",
+      "laborious"
+    ],
+    "family_id": "g_89aaf6f922bbf237",
+    "related_root_ids": [
+      "r_6b56ab4ffe5d6164",
+      "r_ca33b81123ee400a"
+    ],
+    "source_entry": "labor, laborat, lab",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_990889a67038852e",
+    "root": "lab",
+    "source_form": "lab-",
+    "meaning": "slide, slip",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "labile"
+    ],
+    "family_id": "g_990889a67038852e",
+    "related_root_ids": [],
+    "source_entry": "lab-, laps-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_eb8914e816d4302e",
+    "root": "lab",
+    "source_form": "lab-",
+    "meaning": "grasp, seize, take",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "disyllabic",
+      "disyllable",
+      "monosyllabic",
+      "monosyllable",
+      "octosyllabic",
+      "polysyllabic",
+      "polysyllable",
+      "syllabary",
+      "syllabic",
+      "syllabism",
+      "syllable",
+      "syllabogram",
+      "trisyllabic",
+      "trisyllable"
+    ],
+    "family_id": "g_eb8914e816d4302e",
+    "related_root_ids": [
+      "r_090ee5800b58f1c6"
+    ],
+    "source_entry": "lab-, lep-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3d831fc3470ce824",
+    "root": "label",
+    "source_form": "label",
+    "meaning": "label; mark with a label",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "label",
+    "family_id": "g_8a748839d1e647b0",
+    "example": [
+      "label",
+      "labelled",
+      "labelling",
+      "mislabel",
+      "unlabeled"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a0991291a2ee2752",
+    "root": "labi",
+    "source_form": "labi-",
+    "meaning": "lip",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "bilabial",
+      "bilabiate",
+      "infralabial",
+      "labial",
+      "labiate",
+      "labium",
+      "sublabial",
+      "supralabial"
+    ],
+    "family_id": "g_6af57efde7a3eebb",
+    "related_root_ids": [
+      "r_a9a4e5f3829c1b2a"
+    ],
+    "source_entry": "labi-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9cda0c7bda7b4d1d",
+    "root": "labial",
+    "source_form": "labial",
+    "meaning": "relating to a lip or the lips",
+    "class": "root",
+    "origin": "English adjective from Latin labialis, from labium",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_948716a45e7c514d",
+    "example": [
+      "labial",
+      "labially"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a9a4e5f3829c1b2a",
+    "root": "labio",
+    "source_form": "labio-",
+    "meaning": "lip; labial",
+    "class": "combining_form",
+    "origin": "Latin labium",
+    "source_entry": "Merriam-Webster combining forms: labio-",
+    "family_id": "g_6af57efde7a3eebb",
+    "example": [
+      "labiodental"
+    ],
+    "related_root_ids": [
+      "r_a0991291a2ee2752"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6b56ab4ffe5d6164",
+    "root": "labor",
+    "source_form": "labor",
+    "meaning": "to work",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "belabor",
+      "collaborate",
+      "collaborating",
+      "collaboration",
+      "collaborationist",
+      "collaborative",
+      "collaborator",
+      "elaborate",
+      "elaborated",
+      "elaborately",
+      "elaboration",
+      "elaborative",
+      "elaborator",
+      "labor",
+      "laboratory",
+      "labored",
+      "laborer",
+      "laboring",
+      "laborious",
+      "laboriously"
+    ],
+    "family_id": "g_89aaf6f922bbf237",
+    "related_root_ids": [
+      "r_0cae21b3adf2b246",
+      "r_ca33b81123ee400a"
+    ],
+    "source_entry": "labor, laborat, lab",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ca33b81123ee400a",
+    "root": "laborat",
+    "source_form": "laborat",
+    "meaning": "to work",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "collaborate",
+      "elaborate",
+      "laboratory"
+    ],
+    "family_id": "g_89aaf6f922bbf237",
+    "related_root_ids": [
+      "r_0cae21b3adf2b246",
+      "r_6b56ab4ffe5d6164"
+    ],
+    "source_entry": "labor, laborat, lab",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_15a94a925ec60bd9",
+    "root": "lacer",
+    "source_form": "lacer",
+    "meaning": "mangled, torn",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lacerate",
+      "laceration"
+    ],
+    "family_id": "g_c9047df872a458be",
+    "related_root_ids": [],
+    "source_entry": "lacer",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a677004dac9b5f8f",
+    "root": "lachrym",
+    "source_form": "lachrym",
+    "meaning": "tears",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lachrymal",
+      "lachrymose",
+      "lachrymosity"
+    ],
+    "family_id": "g_7cb22fa93f66ceff",
+    "related_root_ids": [
+      "r_d5bf5b0e9f951d92"
+    ],
+    "source_entry": "lachrym",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d5bf5b0e9f951d92",
+    "root": "lacrim",
+    "source_form": "-lacrim-",
+    "meaning": "cry, tears, tear, tear duct",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lacrimal",
+      "lacrimation",
+      "lacrimator",
+      "lacrimatory",
+      "lacrimous"
+    ],
+    "family_id": "g_7cb22fa93f66ceff",
+    "related_root_ids": [
+      "r_a677004dac9b5f8f"
+    ],
+    "source_entry": "lacrim-",
+    "pending_family_examples": 4
+  },
+  {
+    "id": "r_b4c02c9ed5c11dca",
+    "root": "lact",
+    "source_form": "lact",
+    "meaning": "milk",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "ablactate",
+      "ablactation",
+      "lactary",
+      "lactase",
+      "lactate",
+      "lactation",
+      "lactational",
+      "lacteal",
+      "lacteous",
+      "lactescent",
+      "lactic",
+      "lactose",
+      "lactometer"
+    ],
+    "family_id": "g_7707e660512f34c2",
+    "related_root_ids": [
+      "r_61bfc73dc14300dd",
+      "r_72ccd15ce0659d70",
+      "r_a20700d21157646c",
+      "r_e2371fa14d7783fc"
+    ],
+    "source_entry": "lact-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a20700d21157646c",
+    "root": "lacta",
+    "source_form": "lacta",
+    "meaning": "milk",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "ablactate",
+      "ablactation",
+      "lactate",
+      "lactation",
+      "lactational"
+    ],
+    "family_id": "g_7707e660512f34c2",
+    "related_root_ids": [
+      "r_61bfc73dc14300dd",
+      "r_72ccd15ce0659d70",
+      "r_b4c02c9ed5c11dca",
+      "r_e2371fa14d7783fc"
+    ],
+    "source_entry": "lact-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_e2371fa14d7783fc",
+    "root": "lacte",
+    "source_form": "lacte",
+    "meaning": "milk",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lacteal",
+      "lacteous",
+      "lactescent"
+    ],
+    "family_id": "g_7707e660512f34c2",
+    "related_root_ids": [
+      "r_61bfc73dc14300dd",
+      "r_72ccd15ce0659d70",
+      "r_a20700d21157646c",
+      "r_b4c02c9ed5c11dca"
+    ],
+    "source_entry": "lact-",
+    "pending_family_examples": 10
+  },
+  {
+    "id": "r_61bfc73dc14300dd",
+    "root": "lacti",
+    "source_form": "lacti-",
+    "meaning": "milk (medical terminology)",
+    "class": "combining_form",
+    "origin": "Latin lac, lactis",
+    "source_entry": "mw-page31-line04274",
+    "family_id": "g_7707e660512f34c2",
+    "example": [
+      "lactiferous"
+    ],
+    "related_root_ids": [
+      "r_72ccd15ce0659d70",
+      "r_a20700d21157646c",
+      "r_b4c02c9ed5c11dca",
+      "r_e2371fa14d7783fc"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_72ccd15ce0659d70",
+    "root": "lacto",
+    "source_form": "lacto-",
+    "meaning": "milk",
+    "class": "combining_form",
+    "origin": "Latin lac, lactis",
+    "source_entry": "mq2014-A-L346-C05",
+    "family_id": "g_7707e660512f34c2",
+    "example": [
+      "lactovegetarian"
+    ],
+    "related_root_ids": [
+      "r_61bfc73dc14300dd",
+      "r_a20700d21157646c",
+      "r_b4c02c9ed5c11dca",
+      "r_e2371fa14d7783fc"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ed1595f87478b761",
+    "root": "laevo",
+    "source_form": "laevo-",
+    "meaning": "left; leftward optical rotation (chemistry)",
+    "class": "combining_form",
+    "origin": "Latin laevus",
+    "source_entry": "MorphoQuantics appendix A line 288 column 6",
+    "family_id": "g_b3fb5278b1d0c207",
+    "example": [
+      "laevorotatory"
+    ],
+    "related_root_ids": [
+      "r_b3fb5278b1d0c207"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f1a83f8671f70fad",
+    "root": "lag",
+    "source_form": "lag",
+    "meaning": "fall behind; move slowly",
+    "class": "root",
+    "origin": "English, ultimate origin uncertain",
+    "source_entry": "engra lag",
+    "family_id": "g_f73dbb27827f5b9b",
+    "example": [
+      "lag",
+      "laggard",
+      "lagged",
+      "lagging"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d4dd2ae990339105",
+    "root": "lago",
+    "source_form": "lago-",
+    "meaning": "hare",
+    "class": "combining_form",
+    "origin": "Greek lagos",
+    "source_entry": "Merriam-Webster combining forms: lago-",
+    "family_id": "g_d4dd2ae990339105",
+    "example": [
+      "lagophthalmos"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ec5f87ea0defedf7",
+    "root": "lalo",
+    "source_form": "lalo-",
+    "meaning": "speech; speech organs",
+    "class": "combining_form",
+    "origin": "Greek lalos",
+    "source_entry": "Merriam-Webster combining forms: lalo-",
+    "family_id": "g_4638866c098ecb32",
+    "example": [
+      "lalophobia",
+      "lalopathy"
+    ],
+    "related_root_ids": [
+      "r_4638866c098ecb32",
+      "r_b20261126_a_laly"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_80f9ce1437935828",
+    "root": "lamell",
+    "source_form": "lamell-",
+    "meaning": "lamella; thin plate",
+    "class": "combining_form",
+    "origin": "Latin lamella",
+    "source_entry": "mw-page31-line04291",
+    "family_id": "g_6271190bb29cd45d",
+    "example": [
+      "lamelliform"
+    ],
+    "related_root_ids": [
+      "r_6271190bb29cd45d"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6271190bb29cd45d",
+    "root": "lamelli",
+    "source_form": "lamelli-",
+    "meaning": "lamella; thin plate",
+    "class": "combining_form",
+    "origin": "New Latin lamella",
+    "source_entry": "Merriam-Webster combining forms: lamelli-",
+    "family_id": "g_6271190bb29cd45d",
+    "example": [
+      "lamellibranch"
+    ],
+    "related_root_ids": [
+      "r_80f9ce1437935828"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cacbbdd08fa540cf",
+    "root": "lamin",
+    "source_form": "lamin",
+    "meaning": "thin layer; slice",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "bilaminar",
+      "laminate",
+      "lamination",
+      "laminose",
+      "laminous",
+      "multilaminar",
+      "trilaminar",
+      "unilaminar"
+    ],
+    "family_id": "g_cacbbdd08fa540cf",
+    "related_root_ids": [
+      "r_2f670a8fe1f9f356"
+    ],
+    "source_entry": "lamin-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2f670a8fe1f9f356",
+    "root": "lamini",
+    "source_form": "lamini-",
+    "meaning": "lamina",
+    "class": "combining_form",
+    "origin": "Latin lamina",
+    "source_entry": "merriam_webster_source_entry: lamini-",
+    "family_id": "g_cacbbdd08fa540cf",
+    "example": [
+      "laminiplantar"
+    ],
+    "related_root_ids": [
+      "r_cacbbdd08fa540cf"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9daab4af6819eb07",
+    "root": "lamino",
+    "source_form": "lamino-",
+    "meaning": "thin layer; slice",
+    "class": "root",
+    "origin": "Latin",
+    "source_entry": "lamino",
+    "family_id": "g_d36f5ff05caed2ac",
+    "example": [
+      "laminose",
+      "laminous",
+      "laminography",
+      "lamino-alveolar"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_232034a761411d6e",
+    "root": "lamp",
+    "source_form": "lamp",
+    "meaning": "shine; torch",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "lamp",
+      "lamplight"
+    ],
+    "family_id": "g_232034a761411d6e",
+    "related_root_ids": [],
+    "source_entry": "lamp-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_458c1c07446a9d6d",
+    "root": "lan",
+    "source_form": "lan-",
+    "meaning": "wool",
+    "class": "prefix",
+    "origin": "Latin lana wool; less frequent material name, historically Latin lana + oleum",
+    "source_entry": "Merriam-Webster A Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page31-line04297",
+    "family_id": "g_458c1c07446a9d6d",
+    "example": [
+      "lanolin"
+    ],
+    "related_root_ids": [
+      "r_78f946cf3cfb8583"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_59fb4e2d954f520e",
+    "root": "lanc",
+    "source_form": "lanc",
+    "meaning": "dish; pan of a balance",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "balance",
+      "balanced",
+      "balancer",
+      "balancing",
+      "counterbalance",
+      "imbalanced",
+      "overbalance",
+      "unbalance",
+      "unbalanced"
+    ],
+    "family_id": "g_59fb4e2d954f520e",
+    "related_root_ids": [],
+    "source_entry": "lanc",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f6b698f660addd64",
+    "root": "lance",
+    "source_form": "lance",
+    "meaning": "lance; spear",
+    "class": "root",
+    "origin": "French and Latin",
+    "source_entry": "lance",
+    "family_id": "g_d510efd27ba7fffd",
+    "example": [
+      "freelance",
+      "freelancer",
+      "lance",
+      "lancer",
+      "lancet"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2af5cb7ec69d0504",
+    "root": "land",
+    "source_form": "land",
+    "meaning": "land; ground; bring or come to land",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "land",
+    "family_id": "g_7d099bb500eab1ba",
+    "example": [
+      "backland",
+      "hinterland",
+      "inland",
+      "land",
+      "landed",
+      "lander",
+      "landing",
+      "landless",
+      "lowland",
+      "mainland",
+      "midland",
+      "overland",
+      "lowlander",
+      "landward"
+    ],
+    "related_root_ids": [
+      "r_bnew20261125_land_region"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_83437cefe59227af",
+    "root": "lane",
+    "source_form": "lane",
+    "meaning": "lane; narrow road or traffic strip",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "lane",
+    "family_id": "g_eadbdafb37736e72",
+    "example": [
+      "lane",
+      "multilane"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6f8c7ce593e3f270",
+    "root": "lang",
+    "source_form": "lang",
+    "meaning": "tongue; speech",
+    "class": "root",
+    "origin": "Old French, from Latin",
+    "example": [
+      "language"
+    ],
+    "family_id": "g_15ca4104a8e340a9",
+    "related_root_ids": [
+      "r_3b82a39f8253d259",
+      "r_3c88c444de6be7d2",
+      "r_3f688a0e05cda6b9",
+      "r_57c278d8842f0862",
+      "r_d10a39a5bce80f3a"
+    ],
+    "source_entry": "lang",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d73e4911b7ae3e69",
+    "root": "langu",
+    "source_form": "langu",
+    "meaning": "be weary",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "languid",
+      "languish",
+      "languor"
+    ],
+    "family_id": "g_aa2e87c852e8b793",
+    "related_root_ids": [],
+    "source_entry": "langu",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_78f946cf3cfb8583",
+    "root": "lani",
+    "source_form": "lani-",
+    "meaning": "wool",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster combining forms: lani-",
+    "family_id": "g_458c1c07446a9d6d",
+    "example": [
+      "laniferous"
+    ],
+    "related_root_ids": [
+      "r_458c1c07446a9d6d"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8ce1dd7eb6c72544",
+    "root": "laparo",
+    "source_form": "laparo-",
+    "meaning": "flank; side of abdomen",
+    "class": "combining_form",
+    "origin": "Greek lapara",
+    "source_entry": "Wiktionary English prefix: laparo-",
+    "family_id": "g_8ce1dd7eb6c72544",
+    "example": [
+      "laparocele"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_afb650b13b6e1814",
+    "root": "lapid",
+    "source_form": "lapid-",
+    "meaning": "stone",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "dilapidate",
+      "dilapidation",
+      "lapidary",
+      "lapidate",
+      "lapidation",
+      "lapidator",
+      "lapideous",
+      "lapidescence",
+      "lapidicolous",
+      "lapidification",
+      "lapidarian",
+      "lapidescent"
+    ],
+    "family_id": "g_b04e3dbe745fd936",
+    "related_root_ids": [],
+    "source_entry": "lapid-",
+    "pending_family_examples": 8
+  },
+  {
+    "id": "r_8ac8dfd6533ccfd9",
+    "root": "laps",
+    "source_form": "laps",
+    "meaning": "slip, fall back",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "collapse",
+      "collapsed",
+      "collapsible",
+      "collapsing",
+      "elapse",
+      "elapsed",
+      "lapsable",
+      "lapse",
+      "lapsed",
+      "prolapse",
+      "relapse"
+    ],
+    "family_id": "g_a03e9a0ef8296a39",
+    "related_root_ids": [],
+    "source_entry": "laps",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ecab258efd2c0d2f",
+    "root": "larg",
+    "source_form": "larg",
+    "meaning": "large; generous",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "enlarge",
+      "enlargement",
+      "large",
+      "allargando",
+      "largamente",
+      "largando",
+      "largo",
+      "largess",
+      "largesse",
+      "largition"
+    ],
+    "family_id": "g_ecab258efd2c0d2f",
+    "related_root_ids": [],
+    "source_entry": "larg-",
+    "pending_family_examples": 7
+  },
+  {
+    "id": "r_fe90bc52b5a9ba40",
+    "root": "large",
+    "source_form": "-large",
+    "meaning": "large",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "enlarge",
+      "enlarged",
+      "enlargement",
+      "enlarger",
+      "large",
+      "largely",
+      "largeness",
+      "overlarge"
+    ],
+    "family_id": "g_e6cf364722b435fa",
+    "related_root_ids": [],
+    "source_entry": "larg-",
+    "pending_family_examples": 8
+  },
+  {
+    "id": "r_15eb8cd9f420552b",
+    "root": "lark",
+    "source_form": "lark",
+    "meaning": "lark; songbird",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "lark",
+    "family_id": "g_93530104f3b26fec",
+    "example": [
+      "lark",
+      "larkspur"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_dd31639fb0ab5225",
+    "root": "lark",
+    "source_form": "lark",
+    "meaning": "frolic; prank",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "lark",
+    "family_id": "g_a8b2c085841d16b9",
+    "example": [
+      "larking",
+      "larkish",
+      "larky"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ac41405a8428f3a6",
+    "root": "larv",
+    "source_form": "larv",
+    "meaning": "ghost, mask",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "larva",
+      "larvae",
+      "larval"
+    ],
+    "family_id": "g_ac41405a8428f3a6",
+    "related_root_ids": [
+      "r_9bd7e9631040d382"
+    ],
+    "source_entry": "larv-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9bd7e9631040d382",
+    "root": "larvi",
+    "source_form": "larvi-",
+    "meaning": "larva; larval",
+    "class": "combining_form",
+    "origin": "New Latin larva",
+    "source_entry": "Merriam-Webster combining forms: larvi-",
+    "family_id": "g_ac41405a8428f3a6",
+    "example": [
+      "larviculture"
+    ],
+    "related_root_ids": [
+      "r_ac41405a8428f3a6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4a9a1bbea2bf5a72",
+    "root": "laryng",
+    "source_form": "laryng",
+    "meaning": "larynx",
+    "class": "combining_form",
+    "origin": "Greek",
+    "example": [
+      "laryngeal",
+      "laryngectomy",
+      "laryngismus",
+      "laryngitis",
+      "laryngopharyngitis",
+      "laryngopharynx",
+      "laryngoscope",
+      "laryngospasm"
+    ],
+    "family_id": "g_a0c2d38a296a24dc",
+    "related_root_ids": [
+      "r_44b0229623fe20fc"
+    ],
+    "source_entry": "-laryng-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_44b0229623fe20fc",
+    "root": "laryngo",
+    "source_form": "laryngo-",
+    "meaning": "larynx",
+    "class": "root",
+    "origin": "New Latin, from Greek",
+    "example": [
+      "laryngopharyngitis",
+      "laryngopharynx",
+      "laryngoscope",
+      "laryngospasm"
+    ],
+    "family_id": "g_a0c2d38a296a24dc",
+    "related_root_ids": [
+      "r_4a9a1bbea2bf5a72"
+    ],
+    "source_entry": "laryngo-",
+    "pending_family_examples": 4
+  },
+  {
+    "id": "r_b2e12547ab42be37",
+    "root": "lass",
+    "source_form": "lass",
+    "meaning": "faint, weary",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lassitude"
+    ],
+    "family_id": "g_b2e12547ab42be37",
+    "related_root_ids": [],
+    "source_entry": "lass",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_0789163d9ab55e91",
+    "root": "last",
+    "source_form": "last",
+    "meaning": "to continue; endure",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "last",
+    "family_id": "g_d6ea665acfd67481",
+    "example": [
+      "everlasting",
+      "last",
+      "lasting",
+      "outlast"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
