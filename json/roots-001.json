@@ -3807,21 +3807,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_626ab4ae881e0222",
-    "root": "-blr",
-    "source_form": "-blr",
-    "meaning": "Tumblr community or genre of posts",
-    "class": "suffix",
-    "origin": "clipped from Tumblr",
-    "source_entry": "wiktionary_sense: -blr",
-    "family_id": "g_626ab4ae881e0222",
-    "example": [
-      "studyblr"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_bd04e2aef26dfc0c",
     "root": "-boo",
     "source_form": "-boo",
@@ -8482,25 +8467,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_b20261126_a_elle_names",
-    "root": "-elle",
-    "source_form": "-elle",
-    "meaning": "forms feminine given names",
-    "class": "suffix",
-    "origin": "French feminine name ending",
-    "source_entry": "pending_5b345bf08ecc3d38c946",
-    "family_id": "g_18ae79fac1952555",
-    "example": [
-      "Joelle"
-    ],
-    "related_root_ids": [
-      "r_6c02c9935890fe92",
-      "r_727fe63735975681",
-      "r_fae9accc1740b679"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_fae9accc1740b679",
     "root": "-elle",
     "source_form": "-elle",
@@ -8520,8 +8486,7 @@
     "family_id": "g_18ae79fac1952555",
     "related_root_ids": [
       "r_6c02c9935890fe92",
-      "r_727fe63735975681",
-      "r_b20261126_a_elle_names"
+      "r_727fe63735975681"
     ],
     "source_entry": "-elle",
     "pending_family_examples": 4
@@ -8543,7 +8508,6 @@
     "family_id": "g_18ae79fac1952555",
     "related_root_ids": [
       "r_727fe63735975681",
-      "r_b20261126_a_elle_names",
       "r_fae9accc1740b679"
     ],
     "source_entry": "-ellum",
@@ -10298,21 +10262,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_e5b2372d92bfd424",
-    "root": "-etta",
-    "source_form": "-etta",
-    "meaning": "forms female given names",
-    "class": "suffix",
-    "origin": "Italian diminutive ending",
-    "source_entry": "wiktionary_sense: -etta",
-    "family_id": "g_e5b2372d92bfd424",
-    "example": [
-      "Marietta"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_5037832e243aedc6",
     "root": "-ette",
     "source_form": "-ette",
@@ -10475,21 +10424,6 @@
     "family_id": "g_276dde1669259a78",
     "example": [
       "whoever"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_ex_brand",
-    "root": "-ex",
-    "source_form": "-ex",
-    "meaning": "brand-name forming suffix",
-    "class": "suffix",
-    "origin": "commercial name ending",
-    "source_entry": "-ex",
-    "family_id": "g_pending20261126_c_ex",
-    "example": [
-      "Kleenex"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -13706,21 +13640,6 @@
     "pending_family_examples": 1
   },
   {
-    "id": "r_6bf726baa7d27acf",
-    "root": "-Hub",
-    "source_form": "-Hub",
-    "meaning": "humorous website name alluding to a content-sharing site",
-    "class": "suffix",
-    "origin": "clipping of Pornhub",
-    "source_entry": "wiktionary_alternative_sense: -Hub",
-    "family_id": "g_6bf726baa7d27acf",
-    "example": [
-      "CornHub"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_pending20261126_c_hyal_hyoid",
     "root": "-hyal",
     "source_form": "-hyal",
@@ -13750,28 +13669,6 @@
     ],
     "related_root_ids": [
       "r_pending20261126_i_clan"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bnew20261125_i_diminutive",
-    "root": "-i",
-    "source_form": "-i",
-    "meaning": "diminutive of a given name",
-    "class": "suffix",
-    "origin": "variant spelling of diminutive -ie",
-    "source_entry": "-i",
-    "family_id": "g_5c0088ae738e75c2",
-    "example": [
-      "Nicki"
-    ],
-    "related_root_ids": [
-      "r_5c0088ae738e75c2",
-      "r_bnew20261125_ie_adjective_noun",
-      "r_bnew20261125_ie_affection",
-      "r_bnew20261125_ie_clipping",
-      "r_bnew20261125_ie_interjection",
-      "r_bnew20261125_ie_person"
     ],
     "pending_family_examples": 0
   },
@@ -13871,21 +13768,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_pending20261126_c_ia_female_name",
-    "root": "-ia",
-    "source_form": "-ia",
-    "meaning": "female given name formation",
-    "class": "suffix",
-    "origin": "female given-name ending",
-    "source_entry": "-ia",
-    "family_id": "g_pending20261126_c_ia",
-    "example": [
-      "Edwardia"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_bab85bfc8fd3ee52",
     "root": "-iac",
     "source_form": "-iac",
@@ -13964,21 +13846,6 @@
     ],
     "source_entry": "-an, -ian, -ean",
     "pending_family_examples": 3
-  },
-  {
-    "id": "r_pending20261126_c_ian_armenian",
-    "root": "-ian",
-    "source_form": "-ian",
-    "meaning": "Armenian patronymic suffix in romanized names",
-    "class": "suffix",
-    "origin": "Romanization of Armenian surname ending",
-    "source_entry": "-ian",
-    "family_id": "g_pending20261126_c_ian",
-    "example": [
-      "Davidian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
   },
   {
     "id": "r_eb2a1339e6edff3e",
@@ -15189,7 +15056,6 @@
     ],
     "family_id": "g_5c0088ae738e75c2",
     "related_root_ids": [
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_adjective_noun",
       "r_bnew20261125_ie_affection",
       "r_bnew20261125_ie_clipping",
@@ -15213,7 +15079,6 @@
     ],
     "related_root_ids": [
       "r_5c0088ae738e75c2",
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_affection",
       "r_bnew20261125_ie_clipping",
       "r_bnew20261125_ie_interjection",
@@ -15235,7 +15100,6 @@
     ],
     "related_root_ids": [
       "r_5c0088ae738e75c2",
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_adjective_noun",
       "r_bnew20261125_ie_clipping",
       "r_bnew20261125_ie_interjection",
@@ -15257,7 +15121,6 @@
     ],
     "related_root_ids": [
       "r_5c0088ae738e75c2",
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_adjective_noun",
       "r_bnew20261125_ie_affection",
       "r_bnew20261125_ie_interjection",
@@ -15279,7 +15142,6 @@
     ],
     "related_root_ids": [
       "r_5c0088ae738e75c2",
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_adjective_noun",
       "r_bnew20261125_ie_affection",
       "r_bnew20261125_ie_clipping",
@@ -15301,7 +15163,6 @@
     ],
     "related_root_ids": [
       "r_5c0088ae738e75c2",
-      "r_bnew20261125_i_diminutive",
       "r_bnew20261125_ie_adjective_noun",
       "r_bnew20261125_ie_affection",
       "r_bnew20261125_ie_clipping",
@@ -16059,21 +15920,6 @@
     "family_id": "g_79ce5a68a44d4698",
     "example": [
       "Waffle-inator"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1974c4ee51456d5f",
-    "root": "-inda",
-    "source_form": "-inda",
-    "meaning": "component of some female given names",
-    "class": "suffix",
-    "origin": "Latinized Germanic -lind or -linde",
-    "source_entry": "wiktionary_sense: -inda",
-    "family_id": "g_1974c4ee51456d5f",
-    "example": [
-      "Belinda"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
@@ -20513,51 +20359,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_pending20261126_c_ly_brand",
-    "root": "-ly",
-    "source_form": "-ly",
-    "meaning": "brand-name forming element",
-    "class": "suffix",
-    "origin": "extension of English -ly",
-    "source_entry": "-ly",
-    "family_id": "g_pending20261126_c_ly_brand",
-    "example": [
-      "Bookly"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_949df6260b0b06f9",
-    "root": "-lyn",
-    "source_form": "-lyn",
-    "meaning": "Suffix forming given names, usually female.",
-    "class": "suffix",
-    "origin": "English given name Lynn",
-    "source_entry": "wiktionary_sense: -lyn",
-    "family_id": "g_949df6260b0b06f9",
-    "example": [
-      "Gracelyn"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_lynn_name",
-    "root": "-lynn",
-    "source_form": "-lynn",
-    "meaning": "female given-name ending",
-    "class": "suffix",
-    "origin": "variant of personal-name element Lynn",
-    "source_entry": "-lynn",
-    "family_id": "g_pending20261126_c_lynn",
-    "example": [
-      "Adalynn"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_a272c68898f77557",
     "root": "-lyse",
     "source_form": "-lyse",
@@ -21170,28 +20971,9 @@
       "kapellmeister"
     ],
     "family_id": "g_52ea499f0b5c6ec9",
-    "related_root_ids": [
-      "r_9e166835de4ed4fe"
-    ],
+    "related_root_ids": [],
     "source_entry": "-meister",
     "pending_family_examples": 1
-  },
-  {
-    "id": "r_9e166835de4ed4fe",
-    "root": "-meister",
-    "source_form": "-meister",
-    "meaning": "playful or ironic title added to a personal name",
-    "class": "suffix",
-    "origin": "German Meister master, extended in English nickname formation",
-    "source_entry": "kaikki-suffix-00467-sense-03",
-    "family_id": "g_52ea499f0b5c6ec9",
-    "example": [
-      "Richmeister"
-    ],
-    "related_root_ids": [
-      "r_52ea499f0b5c6ec9"
-    ],
-    "pending_family_examples": 0
   },
   {
     "id": "r_30914dba4d969b83",
@@ -22260,6 +22042,255 @@
       "r_7e0479e9f431bd26",
       "r_d7e4947eae9b8ec7"
     ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7e0479e9f431bd26",
+    "root": "-morphi",
+    "source_form": "-morphi",
+    "meaning": "ones having a specified form in fish taxa larger than a genus",
+    "class": "suffix",
+    "origin": "New Latin, from Greek",
+    "source_entry": "Merriam-Webster: -morphi",
+    "family_id": "g_d7e4947eae9b8ec7",
+    "example": [
+      "Halecomorphi"
+    ],
+    "related_root_ids": [
+      "r_1b062b7167b668e6",
+      "r_d7e4947eae9b8ec7"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8bb15eafcec420cd",
+    "root": "-morphic",
+    "source_form": "-morphic",
+    "meaning": "form",
+    "class": "suffix",
+    "origin": "Greek",
+    "example": [
+      "actinomorphic",
+      "allelomorphic",
+      "allomorphic",
+      "anamorphic",
+      "anthropomorphic",
+      "dimorphic",
+      "dysmorphic",
+      "ectomorphic",
+      "enantiomorphic",
+      "endomorphic",
+      "epimorphic",
+      "gynandromorphic",
+      "hemimorphic",
+      "holomorphic",
+      "hemimetamorphic"
+    ],
+    "family_id": "g_ca38fe64a4af5a12",
+    "related_root_ids": [
+      "r_446db706db8936cf",
+      "r_7f323ade0678ffd5",
+      "r_92b79d8583f93719",
+      "r_bd83ced28e85d336",
+      "r_f9485316fab6bbce",
+      "r_pending20261126_b_morph_linguistic"
+    ],
+    "source_entry": "morph/o",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_92b79d8583f93719",
+    "root": "-morphism",
+    "source_form": "-morphism",
+    "meaning": "state or quality of having a form",
+    "class": "suffix",
+    "origin": "Greek morphe",
+    "source_entry": "Merriam-Webster combining forms: -morphism",
+    "family_id": "g_ca38fe64a4af5a12",
+    "example": [
+      "isomorphism"
+    ],
+    "related_root_ids": [
+      "r_446db706db8936cf",
+      "r_7f323ade0678ffd5",
+      "r_8bb15eafcec420cd",
+      "r_bd83ced28e85d336",
+      "r_f9485316fab6bbce",
+      "r_pending20261126_b_morph_linguistic"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f9485316fab6bbce",
+    "root": "-morphosis",
+    "source_form": "-morphosis",
+    "meaning": "change of form",
+    "class": "historical_stem",
+    "origin": "Latin from Greek morphōsis; historical/teaching index, not claimed as a productive English affix in the example",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line05009",
+    "family_id": "g_ca38fe64a4af5a12",
+    "example": [
+      "metamorphosis"
+    ],
+    "related_root_ids": [
+      "r_446db706db8936cf",
+      "r_7f323ade0678ffd5",
+      "r_8bb15eafcec420cd",
+      "r_92b79d8583f93719",
+      "r_bd83ced28e85d336",
+      "r_pending20261126_b_morph_linguistic"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_446db706db8936cf",
+    "root": "-morphous",
+    "source_form": "-morphous",
+    "meaning": "form",
+    "class": "suffix",
+    "origin": "Greek",
+    "example": [
+      "amorphous",
+      "isomorphous"
+    ],
+    "family_id": "g_ca38fe64a4af5a12",
+    "related_root_ids": [
+      "r_7f323ade0678ffd5",
+      "r_8bb15eafcec420cd",
+      "r_92b79d8583f93719",
+      "r_bd83ced28e85d336",
+      "r_f9485316fab6bbce",
+      "r_pending20261126_b_morph_linguistic"
+    ],
+    "source_entry": "morph/o",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5fe73b2e967093bd",
+    "root": "-morphy",
+    "source_form": "-morphy",
+    "meaning": "state of having a specified form",
+    "class": "suffix",
+    "origin": "Greek morphē through -morph and -y",
+    "source_entry": "Merriam-Webster combining forms: -morphy",
+    "family_id": "g_5fe73b2e967093bd",
+    "example": [
+      "isomorphy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ab75f4ca9e47d9eb",
+    "root": "-most",
+    "source_form": "-most",
+    "meaning": "the furthest",
+    "class": "suffix",
+    "origin": "Old English -mest, assimilated to most",
+    "source_entry": "extrem-",
+    "family_id": "g_ab75f4ca9e47d9eb",
+    "example": [
+      "inmost",
+      "easternmost"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_51cc43b47df39233",
+    "root": "-motide",
+    "source_form": "-motide",
+    "meaning": "peptide immunological agent for active immunization",
+    "class": "suffix",
+    "origin": "pharmaceutical peptide naming stem -tide",
+    "source_entry": "wiktionary_sense: -motide",
+    "family_id": "g_51cc43b47df39233",
+    "example": [
+      "tecemotide"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3f89da4f6bb12959",
+    "root": "-motor",
+    "source_form": "-motor",
+    "meaning": "motion; motor function",
+    "class": "suffix",
+    "origin": "Latin motor",
+    "source_entry": "Wiktionary: -motor",
+    "family_id": "g_3f89da4f6bb12959",
+    "example": [
+      "vasomotor"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7d75042cfe6266dc",
+    "root": "-mya",
+    "source_form": "-mya",
+    "meaning": "creatures having specified musculature in higher taxa of mollusks",
+    "class": "suffix",
+    "origin": "New Latin, from Greek",
+    "source_entry": "Merriam-Webster: -mya",
+    "family_id": "g_7d75042cfe6266dc",
+    "example": [
+      "Heteromya"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1c4c1d61e16104e3",
+    "root": "-myces",
+    "source_form": "-myces",
+    "meaning": "fungus, in scientific names",
+    "class": "suffix",
+    "origin": "Greek mykes",
+    "source_entry": "Merriam-Webster combining forms: -myces",
+    "family_id": "g_db70b4d37f681cc1",
+    "example": [
+      "Actinomyces"
+    ],
+    "related_root_ids": [
+      "r_db70b4d37f681cc1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_37accf993475625a",
+    "root": "-mycete",
+    "source_form": "-mycete",
+    "meaning": "fungus",
+    "class": "suffix",
+    "origin": "Greek",
+    "example": [
+      "ascomycete",
+      "basidiomycete",
+      "zygomycete"
+    ],
+    "family_id": "g_37accf993475625a",
+    "related_root_ids": [],
+    "source_entry": "mycet-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_87efc1675fe721ed",
+    "root": "-mycin",
+    "source_form": "-mycin",
+    "meaning": "fungus",
+    "class": "suffix",
+    "origin": "Greek",
+    "example": [
+      "mycomycin",
+      "neomycin"
+    ],
+    "family_id": "g_87efc1675fe721ed",
+    "related_root_ids": [
+      "r_a2c54b3e2503e806"
+    ],
+    "source_entry": "mycet-",
     "pending_family_examples": 0
   }
 ]

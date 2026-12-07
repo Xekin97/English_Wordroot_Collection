@@ -1,32 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_ce7628e9276edf17,religious,religious,pertaining to religion; devout,root,English from French and Latin religiosus,independent lexicographical correction,interreligious | irreligious | religious | religiously | religiousness | socioreligious | religiosity
-r_495c164c9d054510,rely,rely,depend; trust,root,"English from Old French relier, Latin religare",independent lexicographical correction,rely | misrely
-r_f2ea0ed1e29d1413,rem,rem,oar,root,Latin,rem-,bireme | trireme
-r_bf08d7f6c7f76953,remi,remi-,oar,combining_form,Latin,Merriam-Webster combining forms: remi-,remiped
-r_7eb735f753145910,ren,ren,kidney,root,Latin,ren-,renal
-r_31fccf1ac251ce87,rend,rend,"to give back, deliver or surrender",root,French,rend,render | rendezvous | surrender
-r_5b9fdee2c77dcd40,reno,reno-,kidney,combining_form,Latin ren,MorphoQuantics source reno-,renogram
-r_dfc4405f1b4360e4,rep,rep,crawl,root,Latin,"rep-, rept-",reptile
-r_c636765980cd2fd8,repro,repro-,reproduction,combining_form,clipping of reproduction,kaikki-prefix-02259-sense-01,reprogenetics
-r_0072f04b5848bee7,reproach,reproach,to blame or express disapproval; blame,root,English via Old French reprochier,reproach,irreproachable | reproach | reproachable | reproachful | reproachfully
-r_a2a5d73fc8416144,rept,rept,"crawl, creep",root,Latin,"rep-, rept-",reptile | reptilian
-r_14fc9d0c821c005c,resemble,resemble,to look like; be similar to,root,English via Old French resembler from Latin similare and similis,resemble,resemble | resemblance | resemblant
-r_f4cf0cad06983da8,resid,resid,left behind,root,Latin,resid-,reside | residence | resident | residual | residue
-r_31b47cbfa237028a,resino,resino-,resin,combining_form,Latin resina (resin),merriam_webster_source_entry: resino-,resinogenous
-r_b693e4cb52627fc3,resource,resource,a source of supply or a means of meeting a need,root,English resource from Old French resourse and Latin resurgere,resource,resourcefulness | resourceless
-r_428b83366b01c781,respiro,respiro-,respiration; breathing,combining_form,Latin respirare,en-respiro--en-prefix-6Pd6tYio,respirometer
-r_940e5aeab7982efe,rest,rest,rest; repose; cease work,root,English,rest,rest | rested | restful | resting | restless | restlessly | restlessness | restroom | unrest | restfulness
-r_a42588b412079fc5,ret,ret,net,root,Latin,ret-,reticle | reticulocyte | reticulosis | reticulum | retina
-r_be8643e97021bcb2,retic,retic,net,root,Latin,ret-,reticle | reticulocyte | reticulosis | reticulum
-r_4d8f3b4972bc2ad0,reticul,reticul,"net, network",root,Latin,reticul,reticulosis
-r_5e6bb7c14002c1c3,reticulo,reticulo,net,root,Latin,ret-,reticulocyte
-r_b20261126_a_reticulo_er,reticulo-,reticulo-,endoplasmic reticulum,combining_form,"Latin reticulum little net, anatomical term",pending_894269ec626cb32a4a18,reticulophagy
-r_0488960b00e48245,retin,retin-,retina,combining_form,English retina,Merriam-Webster combining forms: retin-,retinitis
-r_3cb62187ba5953b3,retin,retin-,resin,combining_form,"Greek rhētinē, resin",Merriam-Webster combining forms: retin-,Retinispora
-r_8839697a437fd8e2,retina,retina-,resin,combining_form,Greek rētinē,merriam_webster_source_entry: retina-,retinalite
-r_c4ed35e3d8b0da20,retini,retini-,resin,combining_form,New Latin from Greek rhētinē resin,merriam_webster_source_entry: retini-,Retinispora
-r_ad2d49338026988e,retino,retino-,retina,combining_form,Latin retina,Merriam-Webster combining forms: retino-,retinoscope
-r_0edbfb6ed2423239,retro,retro-,in a style evoking an earlier era,prefix,"shortened from retrospective, from Latin retro backward",kaikki-prefix-00295-sense-05,retrofuturism
 r_1ed52f8bbbd9b6fa,retro,retro-,backward in time; relating to an earlier time,prefix,Latin retro backward or formerly,kaikki-prefix-00295-sense-04,retroactive
 r_544738b237ca130f,retro,retro,"back, backward, behind",prefix,Latin,retro-,retroactive | retrocede | retrofit | retroflex | retrograde | retrogress | retrorocket | retrorse | retrospect | retrospective | retrovirus | retroauricular
 r_7b98789832642f5e,rever,rever,stand in awe of,root,Latin,rever,revere | reverence | reverend | revered | reverencer
@@ -999,3 +971,31 @@ r_6d7ff94818d85c3f,tachy,tachy-,swift; fast; speed,combining_form,Greek,tach-,ta
 r_549a3afbf36af0c5,tack,tack,a small nail or fastening; to fasten temporarily; adhesive quality,root,English via northern French,tack,tack | tacking | thumbtack | attack | attacked | attacker | attacking | counterattack | cyberattack | tackiness | tacky
 r_dcbafb2b703e17c5,tack,tack,"food, especially bread or biscuit",root,English; earlier origin uncertain,tack,hardtack
 r_704ef3babea7532d,tact,tact,touch,root,Latin,"tact, tang, ting, tig",contact | intact | intactness | tact | tactful | tactfully | tactile | tactility | tactless | tactual
+r_8b111b047265fa42,tact,tact,arrange; order,root,Greek,tact,syntactic | syntactical | syntactically | tactic | tactical | tactically | tactician | tactics | metasyntactic | phonotactic | phonotactics
+r_f673e92bb8f387a6,taen,taen-,tapeworm,combining_form,"Latin taenia, tapeworm","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page55-line07820",taeniasis
+r_66d71ba80cf591f3,taeni,taeni-,ribbon; tapeworm,combining_form,Greek,taeni-,taenia | taenidia | taenidium | taeniodont | Taeniolabis
+r_c3edb5dacab036d6,taenio,taenio-,tapeworm,combining_form,Latin taenia,Merriam-Webster combining forms: taenio-,taeniophobia
+r_459aa4a4924d1c0b,tag,tag,touch,root,Latin,"tang-, -ting-, tact-, tag-",contagion | contagiosity | contagious | contagium | anticontagious
+r_9b055711d7a601b5,tag,tag,arrange; order,root,Greek,tag- (ΤΑΓ),syntagma | syntagmatic | tagma
+r_4095fe860370c8e9,tail,tail,cut; divide,historical_stem,"English legal tail, French taille / tailler",tail,detail | detailed | detailing | details | entail | entailment | retail | retailer | retailing | tailor | tailored | tailoress | tailoring
+r_10bf2bb123c38d54,tain,tain,to hold,root,Latin,"ten, tin, tain",abstain | abstainer | appertain | contain | containable | contained | container | containerization | containerize | containerized | containing | containment | detain | detainee | detainer | detainment | entertain | entertainer | entertaining | entertainingly | entertainment | maintain | maintainable | maintained | maintainer | obtain | obtainable | obtainment | pertain | reobtain | retain | retained | retainer | retaining | retainment | sustain | sustainability | sustainable | sustained | sustainer | sustainment | uncontainable | unmaintained | unobtainable | unsustainability | unsustainable
+r_32d58931719d09ff,tak,tak,take; grasp,historical_stem,Northern Middle English / Scots historical tak,tak,mistake | mistaken | mistakenly | mistaking | overtake | overtaking | take | taken | taker | taking | undertake | undertaker | undertaking | unmistakable | unmistakably
+r_accac4000b2a9265,take,take,"to seize, obtain, or undertake",root,English,take,taking | undertake | undertaker | undertaking | unmistakable | unmistakably
+r_4ac4c4d54f6b8f7b,tal,tal,"speech, conversation; account, enumeration",root,Germanic; Old Norse,tal,tale | telltale
+r_3b16443d9d7c92e5,tale,tale,a story or narrative,root,English,tale,tale | telltale
+r_477c7a1ef4917617,talent,talent,natural ability or aptitude,root,"English via French, Latin and Greek",talent,multitalented | talent | talented | talentless | untalented
+r_c7de3e684de42f14,tali,tali,compensation or punishment in kind,historical_stem,Latin,tali,retaliation
+r_e569ee569169342b,talk,talk,to speak; conversation,root,English,talk,talk | talkative | talkativeness | talker | talking
+r_f2dcabbbd68cafca,tall,tall,having greater than usual height,root,English; deeper origin uncertain,tall,tall | tallish | tallness
+r_a40461bb5b5ceb19,talo,talo-,talus and another anatomical part,combining_form,Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: talo-",talofibular
+r_2d702a848f9bd5b3,talpi,talpi-,mole,combining_form,Latin,Merriam-Webster combining forms: talpi-,talpicide
+r_d30c545cc09cbe60,talus,talus,ankle bone,root,Latin,talus,talus | talus fracture
+r_8c7ec76db7a6b202,tang,tang,touch,root,Latin,"tact, tang, ting, tig",intangible | intangibles | tangent | tangential | tangible | tangibly
+r_96f0d06aea79fda6,tangle,tangle,to twist together or become confused,root,Middle English; deeper origin uncertain,tangle,disentangle | entangle | entangled | entanglement | tangle | tangled | untangle | disentanglement
+r_ff1ee1aeabb35cb9,tank,tank,a large container or reservoir for liquid,root,English; borrowed origin uncertain,tank,tank | tanker
+r_2463e0e89047f8dd,tann,tann-,tan; tannin; tanning substance,combining_form,French tannin,Merriam-Webster combining forms: tann-,tannase
+r_45fd0bbf121f6a70,tanno,tanno-,tan; tannin; tanning substance,combining_form,French tannin,Merriam-Webster combining forms: tanno-,tannometer
+r_b70a8d62dcfdc714,tantal,tantal-,tantalum,combining_form,New Latin tantalum,Merriam-Webster combining forms: tantal-,tantaliferous
+r_320cef398cbb45f3,tantali,tantali-,tantalum,prefix,New Latin tantalum,tantali-,tantaliferous
+r_428322d845fc9b85,tantalo,tantalo-,tantalum (mineralogical and chemical terminology),prefix,New Latin tantalum,tantalo-,tantaloniobate
+r_447db98678610820,tany,tany-,stretched out,combining_form,Greek tanyein (stretch),merriam_webster_source_entry: tany-,tanystomous

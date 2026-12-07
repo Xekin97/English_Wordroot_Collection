@@ -1,17 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_7e0479e9f431bd26,-morphi,-morphi,ones having a specified form in fish taxa larger than a genus,suffix,"New Latin, from Greek",Merriam-Webster: -morphi,Halecomorphi
-r_8bb15eafcec420cd,-morphic,-morphic,form,suffix,Greek,morph/o,actinomorphic | allelomorphic | allomorphic | anamorphic | anthropomorphic | dimorphic | dysmorphic | ectomorphic | enantiomorphic | endomorphic | epimorphic | gynandromorphic | hemimorphic | holomorphic | hemimetamorphic
-r_92b79d8583f93719,-morphism,-morphism,state or quality of having a form,suffix,Greek morphe,Merriam-Webster combining forms: -morphism,isomorphism
-r_f9485316fab6bbce,-morphosis,-morphosis,change of form,historical_stem,"Latin from Greek morphōsis; historical/teaching index, not claimed as a productive English affix in the example","Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line05009",metamorphosis
-r_446db706db8936cf,-morphous,-morphous,form,suffix,Greek,morph/o,amorphous | isomorphous
-r_5fe73b2e967093bd,-morphy,-morphy,state of having a specified form,suffix,Greek morphē through -morph and -y,Merriam-Webster combining forms: -morphy,isomorphy
-r_ab75f4ca9e47d9eb,-most,-most,the furthest,suffix,"Old English -mest, assimilated to most",extrem-,inmost | easternmost
-r_51cc43b47df39233,-motide,-motide,peptide immunological agent for active immunization,suffix,pharmaceutical peptide naming stem -tide,wiktionary_sense: -motide,tecemotide
-r_3f89da4f6bb12959,-motor,-motor,motion; motor function,suffix,Latin motor,Wiktionary: -motor,vasomotor
-r_7d75042cfe6266dc,-mya,-mya,creatures having specified musculature in higher taxa of mollusks,suffix,"New Latin, from Greek",Merriam-Webster: -mya,Heteromya
-r_1c4c1d61e16104e3,-myces,-myces,"fungus, in scientific names",suffix,Greek mykes,Merriam-Webster combining forms: -myces,Actinomyces
-r_37accf993475625a,-mycete,-mycete,fungus,suffix,Greek,mycet-,ascomycete | basidiomycete | zygomycete
-r_87efc1675fe721ed,-mycin,-mycin,fungus,suffix,Greek,mycet-,mycomycin | neomycin
 r_a2c54b3e2503e806,-mycin,-mycin,antibiotic produced by Streptomyces,suffix,"English -mycin from streptomycin, ultimately Greek mykes fungus",kaikki-suffix-00626-sense-01,neomycin
 r_b1d0a5d8dc80531f,-myelia,-myelia,condition of the spinal cord,suffix,Greek myelos,Merriam-Webster combining forms: -myelia,hematomyelia
 r_586423679a38a9cf,-myia,-myia,fly,suffix,Greek myia,Merriam-Webster combining forms: -myia,Anthomyia
@@ -489,7 +476,6 @@ r_f8297d0df0b4f158,-some,-some,body,suffix,"Greek sōma, body",kaikki-suffix-002
 r_89d540f1de43ff79,-somia,-somia,condition of body size,suffix,Greek soma,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page52-line07345",nanosomia
 r_f1e76dadb5a2a9c0,-somic,-somic,having a specified number of chromosomes,suffix,Greek soma,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page52-line07347",monosomic
 r_a593ce66cdfff144,-somus,-somus,having a specified body,suffix,Greek sōma body,Merriam-Webster combining forms: -somus,Sebastosomus
-r_pending20261126_b_son_patronymic,-son,-son,"son or descendant of the named parent, in surnames",suffix,English son in patronymics,kaikki-suffix-00229-sense-01,Johnson
 r_3b5c15e5f2240837,-sona,-sona,a personal fandom character,suffix,English persona,Wiktionary English suffix: -sona,fursona
 r_ee799acc6f16e4b4,-sona,-sona,a personal presentation or persona in a specified real-life context (informal),suffix,clipping of persona,-sona,worksona
 r_2c8cec10e9427a67,-sophy,-sophy,"wise, wisdom",root,Greek,"soph, -sophy",pansophy | philosophy | theosophy
@@ -519,7 +505,6 @@ r_bf693d924ff6963e,-sporic,-sporic,having specified spores,suffix,Greek spora,"M
 r_9cf5396be51bde04,-sporium,-sporium,spore wall layer,suffix,Greek spora,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page53-line07499",endosporium
 r_6262be7d20ad9959,-sporous,-sporous,having spores of a particular kind,suffix,"New Latin spora, spore","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page53-line07493",homosporous
 r_c2e2ce79755437d5,-spory,-spory,condition of having a specified type or number of spores,combining_form,Greek spora seed or spore,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page53-line07503",homospory
-r_ebb8cb31a8bd5100,-sson,-sson,"Patronymic surname ending, an alternative form of -son (chiefly names of Scandinavian origin).",suffix,Scandinavian genitive -s plus son,-sson,Jansson
 r_f9cb0f89f9e4c563,-st,-st,forms variants of certain adverbs and prepositions without major change in meaning,suffix,reanalyzed from adverbial -s plus excrescent -t,kaikki-suffix-00291-sense-01,amongst
 r_a88d5990b3a3e0d8,-stad,-stad,layer of near-constant physical properties,suffix,"Greek staden, standing",Wiktionary English suffix: -stad,thermostad
 r_f5816848412a535a,-stalsis,-stalsis,compression; contraction,suffix,Greek,-stalsis,anastalsis | peristalsis
@@ -534,13 +519,11 @@ r_37a42d5d913369c9,-statin,-statin,lipid-lowering statin drug names,suffix,Inter
 r_b048d5b83220ea2f,-statin,-statin,hormone or factor inhibiting hormone release (biochemical naming),suffix,"Greek stasis, stopping, plus -in",-statin,somatostatin
 r_5d7358e191e31dac,-stege,-stege,covering plate or fold,suffix,Greek,Merriam-Webster combining forms: -stege,gastrostege
 r_76d514befd743e71,-stegite,-stegite,segment of a carapace,suffix,"Greek stegē, roof, plus -ite",Merriam-Webster combining forms: -stegite,omostegite
-r_4515f24e574456d8,-stein,-stein,surname-forming element sometimes added to a personal name (patronymic or matronymic),suffix,German -stein,-stein,Brandstein
 r_aaeaa279e6e2ef05,-steine,-steine,mucolytics other than bromhexine derivatives,suffix,international drug nomenclature,wiktionary_sense: -steine,carbocisteine
 r_f2e2f101268b9697,-stelic,-stelic,having a stated type or number of steles,suffix,stele and -ic,Merriam-Webster: -stelic,astelic
 r_c1c26de8705509d5,-stemonous,-stemonous,having a specified number or kind of stamens,suffix,Greek via New Latin,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: -stemonous",diplostemonous
 r_b20261126_c_step_music,-step,-step,genre of electronic dance music,suffix,clipping of two-step,pending_65a16b73d112e189fa25,dubstep
 r_9aec994d0711f36b,-ster,-ster,one who is involved in,suffix,Old English -estre,-ster,gangster
-r_pending20261126_b_ster_nickname,-ster,-ster,playful or affectionate suffix attached to a personal name,suffix,English nickname-forming use,kaikki-suffix-00330-sense-02,Mikester
 r_6b65643133eac890,-steric,-steric,relating to binding sites or behavior (biochemistry),suffix,Greek stereos,en--steric-en-suffix-UX7o~8pb,allosteric
 r_3358f600cf1b3da0,-steride,-steride,testosterone reductase inhibitor drug names,suffix,International nonproprietary drug nomenclature,Wiktionary English suffix: -steride,finasteride
 r_b47235a00ba16aed,-sterone,-sterone,steroid hormone,suffix,English sterol and -one,Wiktionary English suffix: -sterone,testosterone
@@ -617,7 +600,6 @@ r_55c554b05dcb40d5,-tirelin,-tirelin,thyrotropin-releasing hormone analogues,suf
 r_9c7b9cfb7104c0dc,-tive,-tive,tendency; disposition,suffix,"Latin -tivus, analogical expansion of adjectival -ivus; transmitted through French and learned English forms; historical analysis of sensitive; alternative modern analyses exist","-tive; Oxford Linguistics, Latin Suffixal Derivatives in English, §5.5",sensitive
 r_8105c93c93e0edea,-tizide,-tizide,diuretics of the chlorothiazide class,suffix,international drug nomenclature,wiktionary_sense: -tizide,altizide
 r_7f6cad8b003b54d4,-toin,-toin,forms names of antiepileptic hydantoin derivatives (drug nomenclature),suffix,hydantoin,-toin,phenytoin
-r_8ec57f1ce4ccd31b,-Tok,-Tok,TikTok community or content topic,suffix,English TikTok,Wiktionary English suffix: -Tok,BookTok
 r_7eb085e76ade283d,-tokous,-tokous,producing specified offspring,suffix,Greek,Merriam-Webster combining forms: -tokous,deuterotokous
 r_5f36438cf9f0546b,-toky,-toky,parturition; delivery,suffix,"Greek -tokos, bringing forth",Merriam-Webster combining forms: -toky,deuterotoky
 r_19fee83b0e8ac734,-tome,-tome,to cut,root,Greek,"tom, -tome, -tomy, -stomy",epitome | tome
@@ -665,13 +647,9 @@ r_003fc59c4935ce79,-tropism,-tropism,"turning, response to a stimulus",suffix,Gr
 r_cd41f8f10bc09a7c,-tropous,-tropous,turning in a specified way,suffix,Greek,trop-,amphitropous | anatropous | campylotropous | isotropous | orthotropous
 r_9c0cd5a4228746d4,-tropy,-tropy,state of turning or direction,suffix,Greek,"trep-, trop-",anisotropy | entropy | isotropy | pleiotropy
 r_b20261126_a_tropy_response,-tropy,-tropy,physiological action or responsiveness,suffix,Greek tropos turn,pending_d44795e22c0969cf22e2,inotropy
-r_d9f06ec77e86d6f7,-Tube,-Tube,YouTube community or video genre designated by a preceding topic,suffix,YouTube,-Tube,BookTube
-r_b20261126_c_Tuber_video,-Tuber,-Tuber,YouTube-style creator of specified kind,suffix,back-formation from YouTuber,pending_2ed57817f12c0c2704f2,VTuber
-r_b20261126_c_tuber_video,-tuber,-tuber,YouTube-style creator of specified kind,suffix,back-formation from YouTuber,pending_f73fad7a46f423c40cfc,vtuber
 r_745a878d31d83205,-tude,-tude,state or condition of,suffix,Latin via French,-tude,altitude | aptitude | decrepitude | exactitude | negritude | amplitude | beatitude | certitude | desuetude | disquietude | dissimilitude | finitude | fortitude | gratitude | habitude | hebetude | ineptitude | infinitude | ingratitude | inquietude | lassitude | latitude | longitude | magnitude | multitude | platitude | plenitude | promptitude | pulchritude
 r_d740061d4ab6c831,-tuple,-tuple,a mathematical ordered collection of a specified number of terms,suffix,abstracted from quintuple and similar words,kaikki-suffix-00501-sense-01,n-tuple
 r_b27e79bd8ffbbf11,-ture,-ture,"act, process, or result",suffix,Latin -tura / -ura; historic suffix analysis may overlap a participial stem ending in t; picture also analyzed as pict- + -ure,"Latin Suffixal Derivatives in English, section 3.9; PBS English spelling lesson",picture
-r_897615bee4c9276d,-twt,-twt,Twitter community or genre of posts,suffix,clipped from Twitter,wiktionary_sense: -twt,booktwt
 r_f09c8a53bd3c5e70,-ty,-ty,"state, condition, quality",suffix,Latin via French,-ty,abnormality | ambiguity | amity | annuity | asperity | authenticity | bestiality | brutality | constitutionality | credulity | dignity | divinity | duplicity | elasticity | enormity | extremity | fealty | finality | hostility | humility | incredulity | ingenuity | liberty | loyalty | majority | minority | plenty | poverty | promiscuity | prosperity | versatility | beauty | dainty | subtlety
 r_rem20261125_b_ty_tens,-ty,-ty,multiples of ten,suffix,Old English -tig,-ty,forty
 r_199ddff778ad97f3,-typic,-typic,of a certain type,suffix,-type plus adjectival -ic,wiktionary_sense: -typic,isotypic
@@ -782,7 +760,6 @@ r_3b3528421da93bc4,-ylene,-ylene,unsaturated hydrocarbon ending in older names (
 r_2b9f452fb563654f,-ylidene,-ylidene,double attachment at one atom,suffix,International scientific vocabulary,Wiktionary English suffix: -ylidene,ethylidene
 r_6f147d8b7be63022,-yne,-yne,compound with a carbon–carbon triple bond,suffix,International scientific vocabulary,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: -yne",hexyne
 r_0fc4e0b4ea8e7c42,-z,-z,Used as a substitute for -s in marking the plural of nouns. Usually used in words in which the -s suffix is actually pronounced /z/. (nonstandard spelling),suffix,Eye-dialect respelling of plural -s,-z,dogz
-r_1286339fc13994e3,-z,-z,forms an informal nickname from a personal name (nonstandard spelling),suffix,rhotic-to-z transformation in familiar names,wiktionary_alternative_sense: -z,Baz
 r_a19096527564fee7,-z,-z,forms a colloquial variant of a word (nonstandard spelling),suffix,rhotic-to-z transformation in colloquial forms,wiktionary_alternative_sense: -z,soz
 r_723c95b1de48d7a3,-zepine,-zepine,names of certain tricyclic drugs,suffix,international drug nomenclature,Wiktionary English suffix: -zepine,carbamazepine
 r_4b71c2081a464fd5,-zilla,-zilla,monstrous or extreme instance,suffix,"English, extracted from Godzilla",Wiktionary English suffix: -zilla,bridezilla
@@ -797,7 +774,6 @@ r_2df039bbbd06d566,-zumab,-zumab,humanized monoclonal antibody names,suffix,Inte
 r_af985d12aae17be7,-zygous,-zygous,having a specified genetic pairing,suffix,Greek zygos / zygon,"Merriam-Webster dictionary, -zygous, genetic sense",homozygous | heterozygous
 r_rem20261125_b_zygous_pair,-zygous,-zygous,having a specified state of physical pairing,suffix,"Greek zygon, yoke or pair",-zygous,azygous
 r_rem20261125_b_zygous_zygote,-zygous,-zygous,originating from a specified number of zygotes,suffix,"Greek zygon, yoke or pair",-zygous,monozygous
-r_ab341db077e6be0a,-zza,-zza,"Forms nicknames, especially of personal names (originally Australian English).",suffix,Australian English alteration of -er and -a,-zza,Gazza
 r_4fc4771a465fd71d,a,a-,toward,prefix,Latin,"ad-, a-, ac-, af-, ag-, al-, am-, an-, ap-, ar-, as-, at-",affect | agglomerate | approximate | assimilate | abate | aspire | amass | ascribe | aspect | aspirate | ascend
 r_b20261125_a_away,a,a-,away from,prefix,"Latin ā-, variant of ab-",a-,avert
 r_b20261125_a_of,a,a-,of; from,prefix,Old English of,a-,anew
@@ -999,3 +975,27 @@ r_4b599cfadf8afba2,ambo,ambo-,both,prefix,Latin ambo,ambo-,amboceptor
 r_7a05856742af2a0a,ambul,ambul,walk,root,Latin,"amb, ambl, ambul",ambulance | ambulatory | funambulist | perambulate | perambulator | somnambulist | ambulant | ambulate | ambulation | circumambulate | circumambulation | preambulate
 r_af27ec55043c8770,ameb,ameb-,ameba; amoeba,combining_form,Greek via ameba,wiktionary_sense: ameb-,amebiasis
 r_f1016153325fd2a1,amebo,amebo-,amoeba; amoeboid movement or form,combining_form,Greek via ameba,wiktionary_sense: amebo-,amebocyte
+r_2417230e9594b5a0,amelo,amelo-,involving tooth enamel,prefix,enamel plus -o-,amelo-,ameloblast
+r_74d358b9f4a2db47,amen,amen,"pleasant, agreeable",root,"historical Scots amen, variant of amene",amen,amenity
+r_76dbbd7b5a4fde35,amer,amer-,American and,combining_form,American,merriam_webster_source_entry: amer-,Amerasian
+r_f410f421ea236a8e,amic,amic,"friend, love",root,Latin,amic,amicability | amicable
+r_b20261126_a_amido,amido-,amido-,containing an amide group,combining form,from amide,pending_437f02f270b652b8a54e,amidosulfuric acid
+r_93ef81dd69f6e7d2,amino,amino-,amino group (chemistry),combining_form,amine,en-amino--en-prefix-BZzGTkc5,aminobenzene
+r_da59dc0d2d9c4cb2,ammonio,ammonio-,ammonium; ammonium analogue of a mineral,combining_form,ammonium,kaikki-prefix-01339-sense-01,ammoniojarosite
+r_6c682670faca422b,ammono,ammono-,ammonia,combining_form,"International scientific terminology, from ammonia","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00361",ammonolysis | ammonocarbonic acid
+r_ca9ea375c1cca536,amni,amni/o,amnion; fetal membrane,root,Greek amnion,medical combining form amni/o,amniocentesis | amnioscope | amniote | amniotic | anamniote
+r_4f670906e0f11177,amnio,amnio-,amnion; fetal membrane,combining_form,Greek amnion,"Merriam-Webster dictionary, amnio-",amniocentesis
+r_10eb21298f52caca,amoeb,amoeb-,amoeba,combining_form,Greek via amoeba,wiktionary_sense: amoeb-,amoebiasis
+r_8fc05c98294c142b,amoebo,amoebo-,amoeba,combining_form,Greek,Wiktionary English prefix: amoebo-,amoebocyte
+r_3b99d809f0a090a7,amor,amor,"love, friendship",root,Latin,"am, ama, amor",amorous | enamor
+r_fd40578d4b9dcc22,amorph,amorph-,amorphous,combining_form,Greek amorphos (amorphous),merriam_webster_source_entry: amorph-,amorphism
+r_0fc006f7fc0bdebf,ampel,ampel-,grapevine,combining_form,Greek ampelos vine,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",ampelography
+r_65c1b948c717595e,ampelo,ampelo-,grapevine,combining_form,Greek ampelos vine,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",ampelography
+r_115574178e63eb22,amph,amph,"both, on both sides",prefix,"Greek amph-, variant of amphi-",amph,amphitheatre | amphimacer | amphibian | amphibolic | amphibious | amphibole | amphoterism | amphistyly | Amphipoda
+r_6f5b8121e0def554,amphi,amphi-,around; surrounding,combining_form,Greek amphi,amphi- around; surrounding,amphivasal
+r_a43ad166cd8e1d97,amphi,amphi-,"both, on both sides of, both kinds",root,Greek,"amph-, amphi-",amphibian | amphibious | amphibole | amphibolic | amphipoda | amphistyly | amphitheater | amphitheatre | amphiprostyle | amphimacer | amphicoelous | amphiprotic | amphimixis | amphiarthrosis
+r_e10ab4050b40cd85,ampho,ampho-,both; on both sides,prefix,Greek ampho,ampho-,amphoteric | amphora
+r_0f0cc9f05aabd95f,ampl,ampl,"large, spacious",root,Latin,ampl,amplification | amplify | amplitude | amplifier | amplified | amply | ample
+r_9b9f44de13c63342,amuse,amuse,divert or entertain,root,English,amuse,amuse | amused | amusement | unamused | amusedly
+r_41995c0a2c526e1f,amygdal,amygdal,almond,root,Greek,amygdal-,amygdala | amygdale | amygdalin | amygdaloid
+r_pending20261126_b_amygdal_tonsil,amygdal,amygdal-,tonsil; amygdala,combining_form,"Greek amygdale almond, tonsil",amygdal-,amygdalectomy

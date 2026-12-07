@@ -1,503 +1,5 @@
 [
   {
-    "id": "r_ce7628e9276edf17",
-    "root": "religious",
-    "source_form": "religious",
-    "meaning": "pertaining to religion; devout",
-    "class": "root",
-    "origin": "English from French and Latin religiosus",
-    "source_entry": "independent lexicographical correction",
-    "family_id": "g_58de47d1cf07fdf1",
-    "example": [
-      "interreligious",
-      "irreligious",
-      "religious",
-      "religiously",
-      "religiousness",
-      "socioreligious",
-      "religiosity"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_495c164c9d054510",
-    "root": "rely",
-    "source_form": "rely",
-    "meaning": "depend; trust",
-    "class": "root",
-    "origin": "English from Old French relier, Latin religare",
-    "source_entry": "independent lexicographical correction",
-    "family_id": "g_663392dd4f198d1a",
-    "example": [
-      "rely",
-      "misrely"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f2ea0ed1e29d1413",
-    "root": "rem",
-    "source_form": "rem",
-    "meaning": "oar",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "bireme",
-      "trireme"
-    ],
-    "family_id": "g_f2ea0ed1e29d1413",
-    "related_root_ids": [
-      "r_bf08d7f6c7f76953"
-    ],
-    "source_entry": "rem-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bf08d7f6c7f76953",
-    "root": "remi",
-    "source_form": "remi-",
-    "meaning": "oar",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "Merriam-Webster combining forms: remi-",
-    "family_id": "g_f2ea0ed1e29d1413",
-    "example": [
-      "remiped"
-    ],
-    "related_root_ids": [
-      "r_f2ea0ed1e29d1413"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7eb735f753145910",
-    "root": "ren",
-    "source_form": "ren",
-    "meaning": "kidney",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "renal"
-    ],
-    "family_id": "g_7eb735f753145910",
-    "related_root_ids": [
-      "r_5b9fdee2c77dcd40"
-    ],
-    "source_entry": "ren-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_31fccf1ac251ce87",
-    "root": "rend",
-    "source_form": "rend",
-    "meaning": "to give back, deliver or surrender",
-    "class": "root",
-    "origin": "French",
-    "source_entry": "rend",
-    "family_id": "g_d099f0bb71b0035f",
-    "example": [
-      "render",
-      "rendezvous",
-      "surrender"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5b9fdee2c77dcd40",
-    "root": "reno",
-    "source_form": "reno-",
-    "meaning": "kidney",
-    "class": "combining_form",
-    "origin": "Latin ren",
-    "source_entry": "MorphoQuantics source reno-",
-    "family_id": "g_7eb735f753145910",
-    "example": [
-      "renogram"
-    ],
-    "related_root_ids": [
-      "r_7eb735f753145910"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_dfc4405f1b4360e4",
-    "root": "rep",
-    "source_form": "rep",
-    "meaning": "crawl",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reptile"
-    ],
-    "family_id": "g_dfc4405f1b4360e4",
-    "related_root_ids": [],
-    "source_entry": "rep-, rept-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c636765980cd2fd8",
-    "root": "repro",
-    "source_form": "repro-",
-    "meaning": "reproduction",
-    "class": "combining_form",
-    "origin": "clipping of reproduction",
-    "source_entry": "kaikki-prefix-02259-sense-01",
-    "family_id": "g_c636765980cd2fd8",
-    "example": [
-      "reprogenetics"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0072f04b5848bee7",
-    "root": "reproach",
-    "source_form": "reproach",
-    "meaning": "to blame or express disapproval; blame",
-    "class": "root",
-    "origin": "English via Old French reprochier",
-    "source_entry": "reproach",
-    "family_id": "g_5958043114cb1f07",
-    "example": [
-      "irreproachable",
-      "reproach",
-      "reproachable",
-      "reproachful",
-      "reproachfully"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a2a5d73fc8416144",
-    "root": "rept",
-    "source_form": "rept",
-    "meaning": "crawl, creep",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reptile",
-      "reptilian"
-    ],
-    "family_id": "g_cebdf1b481220673",
-    "related_root_ids": [],
-    "source_entry": "rep-, rept-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_14fc9d0c821c005c",
-    "root": "resemble",
-    "source_form": "resemble",
-    "meaning": "to look like; be similar to",
-    "class": "root",
-    "origin": "English via Old French resembler from Latin similare and similis",
-    "source_entry": "resemble",
-    "family_id": "g_433f703164bc4f12",
-    "example": [
-      "resemble",
-      "resemblance",
-      "resemblant"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f4cf0cad06983da8",
-    "root": "resid",
-    "source_form": "resid",
-    "meaning": "left behind",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reside",
-      "residence",
-      "resident",
-      "residual",
-      "residue"
-    ],
-    "family_id": "g_f4cf0cad06983da8",
-    "related_root_ids": [],
-    "source_entry": "resid-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_31b47cbfa237028a",
-    "root": "resino",
-    "source_form": "resino-",
-    "meaning": "resin",
-    "class": "combining_form",
-    "origin": "Latin resina (resin)",
-    "source_entry": "merriam_webster_source_entry: resino-",
-    "family_id": "g_31b47cbfa237028a",
-    "example": [
-      "resinogenous"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b693e4cb52627fc3",
-    "root": "resource",
-    "source_form": "resource",
-    "meaning": "a source of supply or a means of meeting a need",
-    "class": "root",
-    "origin": "English resource from Old French resourse and Latin resurgere",
-    "source_entry": "resource",
-    "family_id": "g_97e57f13aaf1ee1e",
-    "example": [
-      "resourcefulness",
-      "resourceless"
-    ],
-    "related_root_ids": [
-      "r_98ffac148f2fb521"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_428b83366b01c781",
-    "root": "respiro",
-    "source_form": "respiro-",
-    "meaning": "respiration; breathing",
-    "class": "combining_form",
-    "origin": "Latin respirare",
-    "source_entry": "en-respiro--en-prefix-6Pd6tYio",
-    "family_id": "g_edd2968a9707e869",
-    "example": [
-      "respirometer"
-    ],
-    "related_root_ids": [
-      "r_6971ecd79ab6860d",
-      "r_e642b909362d3608"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_940e5aeab7982efe",
-    "root": "rest",
-    "source_form": "rest",
-    "meaning": "rest; repose; cease work",
-    "class": "root",
-    "origin": "English",
-    "source_entry": "rest",
-    "family_id": "g_03879e5a1c00ad9b",
-    "example": [
-      "rest",
-      "rested",
-      "restful",
-      "resting",
-      "restless",
-      "restlessly",
-      "restlessness",
-      "restroom",
-      "unrest",
-      "restfulness"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a42588b412079fc5",
-    "root": "ret",
-    "source_form": "ret",
-    "meaning": "net",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reticle",
-      "reticulocyte",
-      "reticulosis",
-      "reticulum",
-      "retina"
-    ],
-    "family_id": "g_a42588b412079fc5",
-    "related_root_ids": [
-      "r_5e6bb7c14002c1c3",
-      "r_be8643e97021bcb2"
-    ],
-    "source_entry": "ret-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_be8643e97021bcb2",
-    "root": "retic",
-    "source_form": "retic",
-    "meaning": "net",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reticle",
-      "reticulocyte",
-      "reticulosis",
-      "reticulum"
-    ],
-    "family_id": "g_a42588b412079fc5",
-    "related_root_ids": [
-      "r_5e6bb7c14002c1c3",
-      "r_a42588b412079fc5"
-    ],
-    "source_entry": "ret-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4d8f3b4972bc2ad0",
-    "root": "reticul",
-    "source_form": "reticul",
-    "meaning": "net, network",
-    "class": "root",
-    "origin": "Latin",
-    "source_entry": "reticul",
-    "family_id": "g_a975cd7cd67fead8",
-    "example": [
-      "reticulosis"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5e6bb7c14002c1c3",
-    "root": "reticulo",
-    "source_form": "reticulo",
-    "meaning": "net",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "reticulocyte"
-    ],
-    "family_id": "g_a42588b412079fc5",
-    "related_root_ids": [
-      "r_a42588b412079fc5",
-      "r_be8643e97021bcb2"
-    ],
-    "source_entry": "ret-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_b20261126_a_reticulo_er",
-    "root": "reticulo-",
-    "source_form": "reticulo-",
-    "meaning": "endoplasmic reticulum",
-    "class": "combining_form",
-    "origin": "Latin reticulum little net, anatomical term",
-    "source_entry": "pending_894269ec626cb32a4a18",
-    "family_id": "g_5e6bb7c14002c1c3",
-    "example": [
-      "reticulophagy"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0488960b00e48245",
-    "root": "retin",
-    "source_form": "retin-",
-    "meaning": "retina",
-    "class": "combining_form",
-    "origin": "English retina",
-    "source_entry": "Merriam-Webster combining forms: retin-",
-    "family_id": "g_ad2d49338026988e",
-    "example": [
-      "retinitis"
-    ],
-    "related_root_ids": [
-      "r_14d4743d577505fa",
-      "r_ad2d49338026988e"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3cb62187ba5953b3",
-    "root": "retin",
-    "source_form": "retin-",
-    "meaning": "resin",
-    "class": "combining_form",
-    "origin": "Greek rhētinē, resin",
-    "source_entry": "Merriam-Webster combining forms: retin-",
-    "family_id": "g_57f03381c81c5908",
-    "example": [
-      "Retinispora"
-    ],
-    "related_root_ids": [
-      "r_8839697a437fd8e2",
-      "r_c4ed35e3d8b0da20"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8839697a437fd8e2",
-    "root": "retina",
-    "source_form": "retina-",
-    "meaning": "resin",
-    "class": "combining_form",
-    "origin": "Greek rētinē",
-    "source_entry": "merriam_webster_source_entry: retina-",
-    "family_id": "g_57f03381c81c5908",
-    "example": [
-      "retinalite"
-    ],
-    "related_root_ids": [
-      "r_3cb62187ba5953b3",
-      "r_c4ed35e3d8b0da20"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c4ed35e3d8b0da20",
-    "root": "retini",
-    "source_form": "retini-",
-    "meaning": "resin",
-    "class": "combining_form",
-    "origin": "New Latin from Greek rhētinē resin",
-    "source_entry": "merriam_webster_source_entry: retini-",
-    "family_id": "g_57f03381c81c5908",
-    "example": [
-      "Retinispora"
-    ],
-    "related_root_ids": [
-      "r_3cb62187ba5953b3",
-      "r_8839697a437fd8e2"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ad2d49338026988e",
-    "root": "retino",
-    "source_form": "retino-",
-    "meaning": "retina",
-    "class": "combining_form",
-    "origin": "Latin retina",
-    "source_entry": "Merriam-Webster combining forms: retino-",
-    "family_id": "g_ad2d49338026988e",
-    "example": [
-      "retinoscope"
-    ],
-    "related_root_ids": [
-      "r_0488960b00e48245",
-      "r_14d4743d577505fa"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0edbfb6ed2423239",
-    "root": "retro",
-    "source_form": "retro-",
-    "meaning": "in a style evoking an earlier era",
-    "class": "prefix",
-    "origin": "shortened from retrospective, from Latin retro backward",
-    "source_entry": "kaikki-prefix-00295-sense-05",
-    "family_id": "g_544738b237ca130f",
-    "example": [
-      "retrofuturism"
-    ],
-    "related_root_ids": [
-      "r_1ed52f8bbbd9b6fa",
-      "r_544738b237ca130f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_1ed52f8bbbd9b6fa",
     "root": "retro",
     "source_form": "retro-",
@@ -20961,6 +20463,588 @@
       "r_efabe6c0e8aa89bb"
     ],
     "source_entry": "tact, tang, ting, tig",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8b111b047265fa42",
+    "root": "tact",
+    "source_form": "tact",
+    "meaning": "arrange; order",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "syntactic",
+      "syntactical",
+      "syntactically",
+      "tactic",
+      "tactical",
+      "tactically",
+      "tactician",
+      "tactics",
+      "metasyntactic",
+      "phonotactic",
+      "phonotactics"
+    ],
+    "family_id": "g_8b111b047265fa42",
+    "related_root_ids": [],
+    "source_entry": "tact",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_f673e92bb8f387a6",
+    "root": "taen",
+    "source_form": "taen-",
+    "meaning": "tapeworm",
+    "class": "combining_form",
+    "origin": "Latin taenia, tapeworm",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page55-line07820",
+    "family_id": "g_66d71ba80cf591f3",
+    "example": [
+      "taeniasis"
+    ],
+    "related_root_ids": [
+      "r_66d71ba80cf591f3",
+      "r_c3edb5dacab036d6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_66d71ba80cf591f3",
+    "root": "taeni",
+    "source_form": "taeni-",
+    "meaning": "ribbon; tapeworm",
+    "class": "combining_form",
+    "origin": "Greek",
+    "example": [
+      "taenia",
+      "taenidia",
+      "taenidium",
+      "taeniodont",
+      "Taeniolabis"
+    ],
+    "family_id": "g_66d71ba80cf591f3",
+    "related_root_ids": [
+      "r_c3edb5dacab036d6",
+      "r_f673e92bb8f387a6"
+    ],
+    "source_entry": "taeni-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_c3edb5dacab036d6",
+    "root": "taenio",
+    "source_form": "taenio-",
+    "meaning": "tapeworm",
+    "class": "combining_form",
+    "origin": "Latin taenia",
+    "source_entry": "Merriam-Webster combining forms: taenio-",
+    "family_id": "g_66d71ba80cf591f3",
+    "example": [
+      "taeniophobia"
+    ],
+    "related_root_ids": [
+      "r_66d71ba80cf591f3",
+      "r_f673e92bb8f387a6"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_459aa4a4924d1c0b",
+    "root": "tag",
+    "source_form": "tag",
+    "meaning": "touch",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "contagion",
+      "contagiosity",
+      "contagious",
+      "contagium",
+      "anticontagious"
+    ],
+    "family_id": "g_459aa4a4924d1c0b",
+    "related_root_ids": [],
+    "source_entry": "tang-, -ting-, tact-, tag-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9b055711d7a601b5",
+    "root": "tag",
+    "source_form": "tag",
+    "meaning": "arrange; order",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "syntagma",
+      "syntagmatic",
+      "tagma"
+    ],
+    "family_id": "g_9b055711d7a601b5",
+    "related_root_ids": [],
+    "source_entry": "tag- (ΤΑΓ)",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4095fe860370c8e9",
+    "root": "tail",
+    "source_form": "tail",
+    "meaning": "cut; divide",
+    "class": "historical_stem",
+    "origin": "English legal tail, French taille / tailler",
+    "source_entry": "tail",
+    "family_id": "g_9b04c4c83b5c3a53",
+    "example": [
+      "detail",
+      "detailed",
+      "detailing",
+      "details",
+      "entail",
+      "entailment",
+      "retail",
+      "retailer",
+      "retailing",
+      "tailor",
+      "tailored",
+      "tailoress",
+      "tailoring"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_10bf2bb123c38d54",
+    "root": "tain",
+    "source_form": "tain",
+    "meaning": "to hold",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "abstain",
+      "abstainer",
+      "appertain",
+      "contain",
+      "containable",
+      "contained",
+      "container",
+      "containerization",
+      "containerize",
+      "containerized",
+      "containing",
+      "containment",
+      "detain",
+      "detainee",
+      "detainer",
+      "detainment",
+      "entertain",
+      "entertainer",
+      "entertaining",
+      "entertainingly",
+      "entertainment",
+      "maintain",
+      "maintainable",
+      "maintained",
+      "maintainer",
+      "obtain",
+      "obtainable",
+      "obtainment",
+      "pertain",
+      "reobtain",
+      "retain",
+      "retained",
+      "retainer",
+      "retaining",
+      "retainment",
+      "sustain",
+      "sustainability",
+      "sustainable",
+      "sustained",
+      "sustainer",
+      "sustainment",
+      "uncontainable",
+      "unmaintained",
+      "unobtainable",
+      "unsustainability",
+      "unsustainable"
+    ],
+    "family_id": "g_1b4b51408b2cd3be",
+    "related_root_ids": [
+      "r_0f47bd49c0867a11",
+      "r_2689996d560595a4",
+      "r_5d7a4cdba21cc495",
+      "r_6482043bee89fe1c",
+      "r_f55ebfb56336f1ab"
+    ],
+    "source_entry": "ten, tin, tain",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_32d58931719d09ff",
+    "root": "tak",
+    "source_form": "tak",
+    "meaning": "take; grasp",
+    "class": "historical_stem",
+    "origin": "Northern Middle English / Scots historical tak",
+    "source_entry": "tak",
+    "family_id": "g_371a8b87090e0ca8",
+    "example": [
+      "mistake",
+      "mistaken",
+      "mistakenly",
+      "mistaking",
+      "overtake",
+      "overtaking",
+      "take",
+      "taken",
+      "taker",
+      "taking",
+      "undertake",
+      "undertaker",
+      "undertaking",
+      "unmistakable",
+      "unmistakably"
+    ],
+    "related_root_ids": [
+      "r_accac4000b2a9265"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_accac4000b2a9265",
+    "root": "take",
+    "source_form": "take",
+    "meaning": "to seize, obtain, or undertake",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "take",
+    "family_id": "g_371a8b87090e0ca8",
+    "example": [
+      "taking",
+      "undertake",
+      "undertaker",
+      "undertaking",
+      "unmistakable",
+      "unmistakably"
+    ],
+    "related_root_ids": [
+      "r_32d58931719d09ff"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4ac4c4d54f6b8f7b",
+    "root": "tal",
+    "source_form": "tal",
+    "meaning": "speech, conversation; account, enumeration",
+    "class": "root",
+    "origin": "Germanic; Old Norse",
+    "source_entry": "tal",
+    "family_id": "g_6d4314fa3af23171",
+    "example": [
+      "tale",
+      "telltale"
+    ],
+    "related_root_ids": [
+      "r_3b16443d9d7c92e5"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3b16443d9d7c92e5",
+    "root": "tale",
+    "source_form": "tale",
+    "meaning": "a story or narrative",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "tale",
+    "family_id": "g_6d4314fa3af23171",
+    "example": [
+      "tale",
+      "telltale"
+    ],
+    "related_root_ids": [
+      "r_4ac4c4d54f6b8f7b"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_477c7a1ef4917617",
+    "root": "talent",
+    "source_form": "talent",
+    "meaning": "natural ability or aptitude",
+    "class": "root",
+    "origin": "English via French, Latin and Greek",
+    "source_entry": "talent",
+    "family_id": "g_04aac114b4a1b73e",
+    "example": [
+      "multitalented",
+      "talent",
+      "talented",
+      "talentless",
+      "untalented"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c7de3e684de42f14",
+    "root": "tali",
+    "source_form": "tali",
+    "meaning": "compensation or punishment in kind",
+    "class": "historical_stem",
+    "origin": "Latin",
+    "source_entry": "tali",
+    "family_id": "g_49adcf144cf6d9d4",
+    "example": [
+      "retaliation"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e569ee569169342b",
+    "root": "talk",
+    "source_form": "talk",
+    "meaning": "to speak; conversation",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "talk",
+    "family_id": "g_5e167a328462eb94",
+    "example": [
+      "talk",
+      "talkative",
+      "talkativeness",
+      "talker",
+      "talking"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f2dcabbbd68cafca",
+    "root": "tall",
+    "source_form": "tall",
+    "meaning": "having greater than usual height",
+    "class": "root",
+    "origin": "English; deeper origin uncertain",
+    "source_entry": "tall",
+    "family_id": "g_fdc1eae51da62faf",
+    "example": [
+      "tall",
+      "tallish",
+      "tallness"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a40461bb5b5ceb19",
+    "root": "talo",
+    "source_form": "talo-",
+    "meaning": "talus and another anatomical part",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: talo-",
+    "family_id": "g_a40461bb5b5ceb19",
+    "example": [
+      "talofibular"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2d702a848f9bd5b3",
+    "root": "talpi",
+    "source_form": "talpi-",
+    "meaning": "mole",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster combining forms: talpi-",
+    "family_id": "g_2d702a848f9bd5b3",
+    "example": [
+      "talpicide"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d30c545cc09cbe60",
+    "root": "talus",
+    "source_form": "talus",
+    "meaning": "ankle bone",
+    "class": "root",
+    "origin": "Latin",
+    "source_entry": "talus",
+    "family_id": "g_637a4dd60eff8742",
+    "example": [
+      "talus",
+      "talus fracture"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8c7ec76db7a6b202",
+    "root": "tang",
+    "source_form": "tang",
+    "meaning": "touch",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "intangible",
+      "intangibles",
+      "tangent",
+      "tangential",
+      "tangible",
+      "tangibly"
+    ],
+    "family_id": "g_87caa1d868667e49",
+    "related_root_ids": [
+      "r_704ef3babea7532d",
+      "r_b66b3f5b37d29339",
+      "r_efabe6c0e8aa89bb"
+    ],
+    "source_entry": "tact, tang, ting, tig",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_96f0d06aea79fda6",
+    "root": "tangle",
+    "source_form": "tangle",
+    "meaning": "to twist together or become confused",
+    "class": "root",
+    "origin": "Middle English; deeper origin uncertain",
+    "source_entry": "tangle",
+    "family_id": "g_335f98c0864d9069",
+    "example": [
+      "disentangle",
+      "entangle",
+      "entangled",
+      "entanglement",
+      "tangle",
+      "tangled",
+      "untangle",
+      "disentanglement"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ff1ee1aeabb35cb9",
+    "root": "tank",
+    "source_form": "tank",
+    "meaning": "a large container or reservoir for liquid",
+    "class": "root",
+    "origin": "English; borrowed origin uncertain",
+    "source_entry": "tank",
+    "family_id": "g_33374cdd7ef41e67",
+    "example": [
+      "tank",
+      "tanker"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2463e0e89047f8dd",
+    "root": "tann",
+    "source_form": "tann-",
+    "meaning": "tan; tannin; tanning substance",
+    "class": "combining_form",
+    "origin": "French tannin",
+    "source_entry": "Merriam-Webster combining forms: tann-",
+    "family_id": "g_4757a785c9ec7d7a",
+    "example": [
+      "tannase"
+    ],
+    "related_root_ids": [
+      "r_45fd0bbf121f6a70"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_45fd0bbf121f6a70",
+    "root": "tanno",
+    "source_form": "tanno-",
+    "meaning": "tan; tannin; tanning substance",
+    "class": "combining_form",
+    "origin": "French tannin",
+    "source_entry": "Merriam-Webster combining forms: tanno-",
+    "family_id": "g_4757a785c9ec7d7a",
+    "example": [
+      "tannometer"
+    ],
+    "related_root_ids": [
+      "r_2463e0e89047f8dd"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b70a8d62dcfdc714",
+    "root": "tantal",
+    "source_form": "tantal-",
+    "meaning": "tantalum",
+    "class": "combining_form",
+    "origin": "New Latin tantalum",
+    "source_entry": "Merriam-Webster combining forms: tantal-",
+    "family_id": "g_320cef398cbb45f3",
+    "example": [
+      "tantaliferous"
+    ],
+    "related_root_ids": [
+      "r_320cef398cbb45f3",
+      "r_428322d845fc9b85"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_320cef398cbb45f3",
+    "root": "tantali",
+    "source_form": "tantali-",
+    "meaning": "tantalum",
+    "class": "prefix",
+    "origin": "New Latin tantalum",
+    "source_entry": "tantali-",
+    "family_id": "g_320cef398cbb45f3",
+    "example": [
+      "tantaliferous"
+    ],
+    "related_root_ids": [
+      "r_428322d845fc9b85",
+      "r_b70a8d62dcfdc714"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_428322d845fc9b85",
+    "root": "tantalo",
+    "source_form": "tantalo-",
+    "meaning": "tantalum (mineralogical and chemical terminology)",
+    "class": "prefix",
+    "origin": "New Latin tantalum",
+    "source_entry": "tantalo-",
+    "family_id": "g_320cef398cbb45f3",
+    "example": [
+      "tantaloniobate"
+    ],
+    "related_root_ids": [
+      "r_320cef398cbb45f3",
+      "r_b70a8d62dcfdc714"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_447db98678610820",
+    "root": "tany",
+    "source_form": "tany-",
+    "meaning": "stretched out",
+    "class": "combining_form",
+    "origin": "Greek tanyein (stretch)",
+    "source_entry": "merriam_webster_source_entry: tany-",
+    "family_id": "g_447db98678610820",
+    "example": [
+      "tanystomous"
+    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   }
 ]

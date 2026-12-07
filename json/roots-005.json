@@ -1,676 +1,5 @@
 [
   {
-    "id": "r_116eb28cbb3094bd",
-    "root": "folk",
-    "source_form": "folk",
-    "meaning": "people, community",
-    "class": "root",
-    "origin": "English, from Old English folc",
-    "source_entry": "folk",
-    "family_id": "g_9ce34b68352c1986",
-    "example": [
-      "folk",
-      "folklore",
-      "folkloric",
-      "folklorist",
-      "folksong",
-      "folksy",
-      "folktale",
-      "gentlefolk"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8fe624d2d81bf6d9",
-    "root": "folliculo",
-    "source_form": "folliculo-",
-    "meaning": "follicle",
-    "class": "combining_form",
-    "origin": "follicle + -o-",
-    "source_entry": "kaikki-prefix-02216-sense-01",
-    "family_id": "g_8fe624d2d81bf6d9",
-    "example": [
-      "folliculogenesis"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_969ab3c658c4d748",
-    "root": "follow",
-    "source_form": "follow",
-    "meaning": "follow; go after; accompany",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "follow",
-    "family_id": "g_17639593d18b0d9e",
-    "example": [
-      "follow",
-      "follower",
-      "following"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6ffa478ee5c71710",
-    "root": "fon",
-    "source_form": "fon",
-    "meaning": "be foolish; foolish person",
-    "class": "root",
-    "origin": "Middle English",
-    "source_entry": "fon",
-    "family_id": "g_0e45866843a246a4",
-    "example": [
-      "fond",
-      "fondly",
-      "fondness"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ae6c7e94f8985dc3",
-    "root": "font",
-    "source_form": "font-",
-    "meaning": "spring",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "font",
-      "fontal",
-      "fontanelle"
-    ],
-    "family_id": "g_5b2e650ba2e0e8a6",
-    "related_root_ids": [],
-    "source_entry": "font-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d39ce4bd5d53c317",
-    "root": "food",
-    "source_form": "food",
-    "meaning": "food; nourishment",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "food",
-    "family_id": "g_b5aafad2306929ef",
-    "example": [
-      "food",
-      "foodie",
-      "foodstuff",
-      "seafood"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bc409e1b51ee36b9",
-    "root": "fool",
-    "source_form": "fool",
-    "meaning": "fool; foolish person",
-    "class": "root",
-    "origin": "Old French",
-    "source_entry": "fool",
-    "family_id": "g_4b221ce7eebbe467",
-    "example": [
-      "fool",
-      "foolish",
-      "foolishly",
-      "foolishness",
-      "foolproof"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f26bd756dd0d3ecc",
-    "root": "foot",
-    "source_form": "foot",
-    "meaning": "foot; lower part; measure of length",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "foot",
-    "family_id": "g_ffab1bf1e6796de2",
-    "example": [
-      "afoot",
-      "foot",
-      "footage",
-      "footed",
-      "footer",
-      "footing",
-      "footstep",
-      "underfoot",
-      "barefoot"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b6dc8f702d73a639",
-    "root": "for-",
-    "source_form": "for-",
-    "meaning": "before; earlier; in front of",
-    "class": "prefix",
-    "origin": "Old English; Middle English",
-    "source_entry": "fore",
-    "family_id": "g_d706c9858dfc3756",
-    "example": [
-      "forebode",
-      "forecast",
-      "foreman",
-      "foremost",
-      "foresee",
-      "foreword",
-      "forebear",
-      "forbear"
-    ],
-    "related_root_ids": [
-      "r_62e224ef1e26826c"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cfba22a1e35b2161",
-    "root": "for-",
-    "source_form": "for-",
-    "meaning": "outside; beyond, amiss",
-    "class": "prefix",
-    "origin": "French for-, from Latin foris",
-    "source_entry": "kaikki-prefix-00162-sense-01",
-    "family_id": "g_ec0527fe6050ce5a",
-    "example": [
-      "forfeit"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ff236504c834fb1c",
-    "root": "for-",
-    "source_form": "for-",
-    "meaning": "away, negative, destructive, or intensive force in older English word formation",
-    "class": "prefix",
-    "origin": "Old English for-, from Germanic",
-    "source_entry": "kaikki-prefix-00160-sense-01",
-    "family_id": "g_d94f90237d508585",
-    "example": [
-      "forcast",
-      "forwander",
-      "fordo",
-      "forworship",
-      "forblack",
-      "forbid",
-      "forsake",
-      "forgrow",
-      "forslug"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a6ba54f5461afa8d",
-    "root": "forc",
-    "source_form": "-forc-",
-    "meaning": "strong",
-    "class": "root",
-    "origin": "Latin via Old French",
-    "example": [
-      "counterforce",
-      "enforce",
-      "enforceability",
-      "enforceable",
-      "enforced",
-      "enforcement",
-      "enforcer",
-      "force",
-      "forced",
-      "forceful",
-      "forcefully",
-      "forcefulness",
-      "forcible",
-      "forcibly",
-      "forcing",
-      "reinforce",
-      "reinforced",
-      "reinforcement",
-      "reinforcer",
-      "reinforcing",
-      "unenforceable",
-      "unforced",
-      "unreinforced",
-      "workforce"
-    ],
-    "family_id": "g_a2af61d141530ef7",
-    "related_root_ids": [
-      "r_18c29aaab4bf7a55"
-    ],
-    "source_entry": "forc",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_62e224ef1e26826c",
-    "root": "fore-",
-    "source_form": "fore-",
-    "meaning": "before, in time or position",
-    "class": "prefix",
-    "origin": "Old English",
-    "example": [
-      "forearm",
-      "forebear",
-      "forecast",
-      "forecheck",
-      "forego",
-      "foregone",
-      "foreground",
-      "forehead",
-      "foreknow",
-      "foreman",
-      "forerun",
-      "foresail",
-      "foresee",
-      "foreshadow",
-      "foreshock",
-      "foretaste",
-      "foretell",
-      "forethought",
-      "forewarn",
-      "forebode",
-      "forestall",
-      "foreword",
-      "foreday",
-      "foredawn",
-      "foregear",
-      "forecabin",
-      "forebrain",
-      "forecourt",
-      "foredune",
-      "forebeach",
-      "forehearth",
-      "forecited",
-      "forefinger",
-      "forefather"
-    ],
-    "family_id": "g_d706c9858dfc3756",
-    "related_root_ids": [
-      "r_b6dc8f702d73a639"
-    ],
-    "source_entry": "fore-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_fore_omit",
-    "root": "fore-",
-    "source_form": "fore-",
-    "meaning": "going without; omission, variant of for-",
-    "class": "prefix",
-    "origin": "variant spelling of Old English for-",
-    "source_entry": "b page 08 source",
-    "family_id": "g_pending20261126_b_fore_omit",
-    "example": [
-      "forego"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_fore_out",
-    "root": "fore-",
-    "source_form": "fore-",
-    "meaning": "out; outside",
-    "class": "prefix",
-    "origin": "Old French for- outside, spelling influenced by English fore-",
-    "source_entry": "b page 08 source",
-    "family_id": "g_pending20261126_b_fore_out",
-    "example": [
-      "foreclose"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_918b2f6ddecbcd42",
-    "root": "forest",
-    "source_form": "forest",
-    "meaning": "forest; woodland",
-    "class": "root",
-    "origin": "Middle English via Old French",
-    "source_entry": "forest",
-    "family_id": "g_918b2f6ddecbcd42",
-    "example": [
-      "afforest",
-      "afforestation",
-      "deforest",
-      "deforestation",
-      "deforested",
-      "disafforest",
-      "disafforestation",
-      "disforest",
-      "forest",
-      "forestation",
-      "forested",
-      "forester",
-      "forestland",
-      "forestry",
-      "reafforest",
-      "reafforestation",
-      "reforest",
-      "reforestation",
-      "unforested"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7cbebcc8fd2ae037",
-    "root": "form",
-    "source_form": "form",
-    "meaning": "shape, form",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "aliform",
-      "antiformalist",
-      "antireform",
-      "auriform",
-      "bioinformatics",
-      "coliform",
-      "conform",
-      "conformable",
-      "conformal",
-      "conformance",
-      "conformation",
-      "conformism",
-      "conformist",
-      "conformity",
-      "cross-platform",
-      "cruciform",
-      "cubiform",
-      "cuneiform",
-      "deform",
-      "deformation",
-      "deformed",
-      "deformity",
-      "disinformation",
-      "form",
-      "formal",
-      "formalism",
-      "formalist",
-      "formalistic",
-      "formality",
-      "formalization",
-      "formalize",
-      "formalized",
-      "formally",
-      "format",
-      "formation",
-      "formative",
-      "formatting",
-      "formed",
-      "forming",
-      "formless",
-      "formlessness",
-      "formula",
-      "formulaic",
-      "formularize",
-      "formulary",
-      "formulate",
-      "formulated",
-      "formulation",
-      "formulize",
-      "fusiform",
-      "inform",
-      "informal",
-      "informality",
-      "informally",
-      "informant",
-      "informatics",
-      "information",
-      "informational",
-      "informative",
-      "informed",
-      "informer",
-      "informing",
-      "landform",
-      "large-format",
-      "malformation",
-      "malformed",
-      "misinform",
-      "misinformation",
-      "misinformed",
-      "multiform",
-      "napiform",
-      "non-conforming",
-      "nonconformism",
-      "nonconformist",
-      "nonconformity",
-      "nonuniform",
-      "oviform",
-      "piciform",
-      "piliform",
-      "piriform",
-      "platform",
-      "reform",
-      "reformat",
-      "reformation",
-      "reformatory",
-      "reformed",
-      "reformer",
-      "reforming",
-      "reformism",
-      "reformist",
-      "reformulate",
-      "reformulated",
-      "reformulation",
-      "reniform",
-      "semiformal",
-      "spongiform",
-      "transform",
-      "transformation",
-      "transformational",
-      "transformative",
-      "transformed",
-      "transformer",
-      "unformed",
-      "uniform",
-      "uniformed",
-      "uniformitarian",
-      "uniformitarianism",
-      "uniformity",
-      "uniformly",
-      "uninformative",
-      "uninformed",
-      "unreformed",
-      "untransformed",
-      "variform",
-      "vermiform",
-      "waveform",
-      "log-transformed"
-    ],
-    "family_id": "g_07397d633f25a710",
-    "related_root_ids": [
-      "r_402a13c07d914182",
-      "r_93a2deb20d3c84aa",
-      "r_b5915fb7d38d27b1"
-    ],
-    "source_entry": "form",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c4c078a7f4298896",
-    "root": "form",
-    "source_form": "form-",
-    "meaning": "formic acid",
-    "class": "combining_form",
-    "origin": "from formic acid, ultimately Latin formica ant",
-    "source_entry": "kaikki-prefix-01707-sense-01",
-    "family_id": "g_45fed18386a1eddf",
-    "example": [
-      "formamide"
-    ],
-    "related_root_ids": [
-      "r_846035f88067859c",
-      "r_88949d86ce6347c7"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_846035f88067859c",
-    "root": "formic",
-    "source_form": "-formic-",
-    "meaning": "ant",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "formic acid"
-    ],
-    "family_id": "g_45fed18386a1eddf",
-    "related_root_ids": [
-      "r_88949d86ce6347c7",
-      "r_c4c078a7f4298896"
-    ],
-    "source_entry": "formic-",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_9c0ad1a296311705",
-    "root": "formid",
-    "source_form": "formid",
-    "meaning": "fear",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "formidability",
-      "formidable"
-    ],
-    "family_id": "g_e8a3c9c46f7f2567",
-    "related_root_ids": [],
-    "source_entry": "formid",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_189861e292be4835",
-    "root": "fornic",
-    "source_form": "fornic-",
-    "meaning": "vault",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fornication"
-    ],
-    "family_id": "g_189861e292be4835",
-    "related_root_ids": [],
-    "source_entry": "fornic-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_18c29aaab4bf7a55",
-    "root": "fort",
-    "source_form": "fort2",
-    "meaning": "strong",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "comfort",
-      "comfortable",
-      "comfortably",
-      "comforter",
-      "comforting",
-      "comfortingly",
-      "comfortless",
-      "discomfort",
-      "discomforting",
-      "effort",
-      "effortful",
-      "effortless",
-      "effortlessly",
-      "effortlessness",
-      "fort",
-      "forte",
-      "fortification",
-      "fortified",
-      "fortifier",
-      "fortify",
-      "fortitude",
-      "fortitudinous",
-      "fortress",
-      "uncomfortable",
-      "uncomfortably"
-    ],
-    "family_id": "g_a2af61d141530ef7",
-    "related_root_ids": [
-      "r_a6ba54f5461afa8d"
-    ],
-    "source_entry": "fort2",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4fd2ae4738027252",
-    "root": "fort",
-    "source_form": "fort1",
-    "meaning": "luck, chance",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fortuitous",
-      "fortuity",
-      "fortunate",
-      "fortune",
-      "misfortune",
-      "unfortunate"
-    ],
-    "family_id": "g_02110895174ed7d5",
-    "related_root_ids": [
-      "r_11ca0fc21410f707",
-      "r_3b5378d911990638",
-      "r_88a01bf4286ab2ef"
-    ],
-    "source_entry": "fort1",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b19fa31f267b94d5",
-    "root": "forth",
-    "source_form": "forth",
-    "meaning": "forward, onward, out",
-    "class": "root",
-    "origin": "English, from Old English forð",
-    "source_entry": "forth",
-    "family_id": "g_b19fa31f267b94d5",
-    "example": [
-      "forth",
-      "forthcoming",
-      "forthright"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_88a01bf4286ab2ef",
-    "root": "fortu",
-    "source_form": "fortu",
-    "meaning": "chance, luck",
-    "class": "root",
-    "origin": "Latin chance family; instructional form",
-    "source_entry": "fortu",
-    "family_id": "g_02110895174ed7d5",
-    "example": [
-      "fortuitous",
-      "fortunate",
-      "fortunately",
-      "fortune",
-      "fortuneteller",
-      "fortunetelling"
-    ],
-    "related_root_ids": [
-      "r_11ca0fc21410f707",
-      "r_3b5378d911990638",
-      "r_4fd2ae4738027252"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_11ca0fc21410f707",
     "root": "fortun",
     "source_form": "fortun-",
@@ -21789,21 +21118,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_6ef9bb754aedcdd2",
-    "root": "La",
-    "source_form": "La-",
-    "meaning": "used to form African-American female given names",
-    "class": "prefix",
-    "origin": "African-American English name-forming prefix",
-    "source_entry": "kaikki-prefix-01243-sense-01",
-    "family_id": "g_6ef9bb754aedcdd2",
-    "example": [
-      "LaKisha"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_0cae21b3adf2b246",
     "root": "lab",
     "source_form": "lab",
@@ -22771,6 +22085,552 @@
       "last",
       "lasting",
       "outlast"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_e0deeca6c9757fe7",
+    "root": "last",
+    "source_form": "last",
+    "meaning": "final; following all others",
+    "class": "root",
+    "origin": "English, from Old English superlative of late",
+    "source_entry": "engra last",
+    "family_id": "g_e62110d2453c3e36",
+    "example": [
+      "lastly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3ee554795f2f473a",
+    "root": "lat",
+    "source_form": "lat",
+    "meaning": "broad, wide",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "dilatate",
+      "dilatation",
+      "dilate",
+      "dilated",
+      "dilation",
+      "dilator",
+      "laticlave",
+      "latifoliate",
+      "latifundium",
+      "latitude",
+      "latitudinal",
+      "latitudinarian",
+      "latitudinous",
+      "vasodilation"
+    ],
+    "family_id": "g_3ee554795f2f473a",
+    "related_root_ids": [
+      "r_8e93faba78760762"
+    ],
+    "source_entry": "lat",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_597fce10c132816a",
+    "root": "lat",
+    "source_form": "lat2",
+    "meaning": "carry, bring",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "ablate",
+      "ablation",
+      "collate",
+      "collation",
+      "correlate",
+      "dilatory",
+      "elate",
+      "elated",
+      "elation",
+      "legislative",
+      "prelate",
+      "relate",
+      "relation",
+      "relative",
+      "translate",
+      "translation"
+    ],
+    "family_id": "g_4e98d31b193c8a47",
+    "related_root_ids": [
+      "r_2b1338b566eebc88",
+      "r_3cd5c7e5081b27d3",
+      "r_886b2261a72cb123",
+      "r_97c1b86afa29b12e",
+      "r_9a7042601b46ae76"
+    ],
+    "source_entry": "fer, lat2, -late",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_99e32898f06f7931",
+    "root": "lat",
+    "source_form": "lat1",
+    "meaning": "side",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "bilateral",
+      "collateral",
+      "equilateral",
+      "lateral",
+      "quadrilateral",
+      "unilateral"
+    ],
+    "family_id": "g_66ffcb954c7082d6",
+    "related_root_ids": [],
+    "source_entry": "lat1",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5c85ed7e226c948d",
+    "root": "late",
+    "source_form": "late",
+    "meaning": "late, delayed; recent",
+    "class": "root",
+    "origin": "English from Old English læt",
+    "source_entry": "engra late",
+    "family_id": "g_e18abdaf6b5bbb5c",
+    "example": [
+      "belated",
+      "belatedly",
+      "belatedness",
+      "late",
+      "lately",
+      "lateness",
+      "later",
+      "latest"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5a682045792252ef",
+    "root": "later",
+    "source_form": "-later-",
+    "meaning": "side",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "ambilateral",
+      "ambilaterality",
+      "bilateral",
+      "bilateralism",
+      "bilaterality",
+      "bilaterally",
+      "collateral",
+      "collateralize",
+      "collateralized",
+      "contralateral",
+      "equilateral",
+      "extralateral",
+      "inequilateral",
+      "ipsilateral",
+      "laterad",
+      "lateral",
+      "laterality",
+      "lateralization",
+      "lateralize",
+      "laterally",
+      "matrilateral",
+      "multilateral",
+      "nonlateral",
+      "patrilateral",
+      "plurilateral",
+      "quadrilateral",
+      "septilateral",
+      "trilateral",
+      "unilateral",
+      "unilateralism",
+      "unilateralist",
+      "unilaterally"
+    ],
+    "family_id": "g_ee0806b27471cdf9",
+    "related_root_ids": [
+      "r_87e7169d04eebceb",
+      "r_8ea72ff73c2ceb04"
+    ],
+    "source_entry": "later-",
+    "pending_family_examples": 7
+  },
+  {
+    "id": "r_87e7169d04eebceb",
+    "root": "lateri",
+    "source_form": "lateri-",
+    "meaning": "side; sideways",
+    "class": "combining_form",
+    "origin": "Latin latus, later-",
+    "source_entry": "Merriam-Webster combining forms: lateri-",
+    "family_id": "g_ee0806b27471cdf9",
+    "example": [
+      "laterigrade"
+    ],
+    "related_root_ids": [
+      "r_5a682045792252ef",
+      "r_8ea72ff73c2ceb04"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8ea72ff73c2ceb04",
+    "root": "latero",
+    "source_form": "latero-",
+    "meaning": "side; to one side",
+    "class": "combining_form",
+    "origin": "Latin latus, later-",
+    "source_entry": "Merriam-Webster combining forms: latero-",
+    "family_id": "g_ee0806b27471cdf9",
+    "example": [
+      "lateroversion"
+    ],
+    "related_root_ids": [
+      "r_5a682045792252ef",
+      "r_87e7169d04eebceb"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8e93faba78760762",
+    "root": "lati",
+    "source_form": "lati-",
+    "meaning": "broad; wide",
+    "class": "combining_form",
+    "origin": "Latin latus",
+    "source_entry": "Merriam-Webster combining forms: lati-",
+    "family_id": "g_3ee554795f2f473a",
+    "example": [
+      "latifundium"
+    ],
+    "related_root_ids": [
+      "r_3ee554795f2f473a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7856170142c99391",
+    "root": "Latin",
+    "source_form": "Latin",
+    "meaning": "Latin language or Roman; relating to Latin",
+    "class": "root",
+    "origin": "English proper language name, from Latin Latinus",
+    "source_entry": "engra Latin",
+    "family_id": "g_acc0ef78b2233dd0",
+    "example": [
+      "Latin",
+      "Latinate",
+      "Latinization",
+      "Latinize"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_aad95c313aa924d2",
+    "root": "laud",
+    "source_form": "laud",
+    "meaning": "praise",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "cum laude",
+      "laud",
+      "laudable",
+      "laudation",
+      "lauds"
+    ],
+    "family_id": "g_e18c85dfc80d5dbd",
+    "related_root_ids": [],
+    "source_entry": "laud-, laus-",
+    "pending_family_examples": 5
+  },
+  {
+    "id": "r_bf7cb47aa5a99743",
+    "root": "laugh",
+    "source_form": "laugh",
+    "meaning": "laugh",
+    "class": "root",
+    "origin": "English, from Old English hlæhhan",
+    "source_entry": "engra laugh",
+    "family_id": "g_c99837fe971e97ad",
+    "example": [
+      "laugh",
+      "laughable",
+      "laughably",
+      "laugher",
+      "laughing",
+      "laughingly",
+      "laughingstock",
+      "laughter"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_efd8dfaeca04ab31",
+    "root": "launch",
+    "source_form": "launch",
+    "meaning": "to set in motion; send forth",
+    "class": "root",
+    "origin": "English via French",
+    "source_entry": "launch",
+    "family_id": "g_ac2c0bcbe9cf1361",
+    "example": [
+      "launch",
+      "launcher",
+      "launching",
+      "relaunch"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a567a88ada326947",
+    "root": "launder",
+    "source_form": "launder",
+    "meaning": "to wash or launder",
+    "class": "root",
+    "origin": "English via French",
+    "source_entry": "laund",
+    "family_id": "g_cd99a9859fca687d",
+    "example": [
+      "launder",
+      "laundered",
+      "launderer",
+      "launderette",
+      "laundering"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8a423bedeb567d71",
+    "root": "laundry",
+    "source_form": "laundry",
+    "meaning": "laundry; washing or place for washing",
+    "class": "root",
+    "origin": "English via French",
+    "source_entry": "laund",
+    "family_id": "g_27a0e6a9407b7944",
+    "example": [
+      "laundry",
+      "laundryman"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_dd6f81e838468dbf",
+    "root": "laur",
+    "source_form": "laur-",
+    "meaning": "laurel",
+    "class": "root",
+    "origin": "International Scientific Vocabulary from New Latin Laurus, ultimately Latin laurus",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04323",
+    "family_id": "g_dd6f81e838468dbf",
+    "example": [
+      "laureate"
+    ],
+    "related_root_ids": [
+      "r_f5d82adf7ba35c94"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f5d82adf7ba35c94",
+    "root": "lauro",
+    "source_form": "lauro-",
+    "meaning": "lauric acid",
+    "class": "combining_form",
+    "origin": "New Latin Laurus via lauric acid",
+    "source_entry": "merriam_webster_source_entry: lauro-",
+    "family_id": "g_dd6f81e838468dbf",
+    "example": [
+      "lauromitrile"
+    ],
+    "related_root_ids": [
+      "r_dd6f81e838468dbf"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_c_lauro_laurel",
+    "root": "lauro",
+    "source_form": "lauro-",
+    "meaning": "laurel",
+    "class": "combining_form",
+    "origin": "Latin laurus",
+    "source_entry": "lauro-",
+    "family_id": "g_pending20261126_c_lauro",
+    "example": [
+      "laurophyll"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_868851bb5623c28d",
+    "root": "lav",
+    "source_form": "lav",
+    "meaning": "wash",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lavation",
+      "lavatory",
+      "lavish",
+      "lavishly",
+      "lavishness",
+      "lave"
+    ],
+    "family_id": "g_452bbd597bfb692a",
+    "related_root_ids": [],
+    "source_entry": "lav-",
+    "pending_family_examples": 6
+  },
+  {
+    "id": "r_c80373640b519f57",
+    "root": "law",
+    "source_form": "law",
+    "meaning": "law; legal rule or system",
+    "class": "root",
+    "origin": "English from Old Norse",
+    "source_entry": "law",
+    "family_id": "g_540dae823da0779d",
+    "example": [
+      "law",
+      "lawful",
+      "lawfully",
+      "lawfulness",
+      "lawless",
+      "lawlessness",
+      "lawyer",
+      "lawyering",
+      "lawyerly",
+      "outlaw",
+      "outlawing",
+      "unlawful",
+      "unlawfully"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3c4a20a07b540be3",
+    "root": "lawn",
+    "source_form": "lawn",
+    "meaning": "lawn; mown grassy ground",
+    "class": "root",
+    "origin": "Anglo-French",
+    "source_entry": "lawn",
+    "family_id": "g_ecdc3ee9d1a5c8e6",
+    "example": [
+      "lawn",
+      "lawnmower",
+      "lawny",
+      "treelawn"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3f659b2bcc7b23a2",
+    "root": "lax",
+    "source_form": "lax",
+    "meaning": "loose, not tense, slack",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "lax",
+      "laxation",
+      "laxative",
+      "laxity",
+      "relax",
+      "relaxant",
+      "relaxation",
+      "relaxed",
+      "relaxer",
+      "relaxing"
+    ],
+    "family_id": "g_8de7ee00af665645",
+    "related_root_ids": [],
+    "source_entry": "lax-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_5236c153195debcc",
+    "root": "lay",
+    "source_form": "lay",
+    "meaning": "put or place something down, typically so it rests on a surface",
+    "class": "word_base",
+    "origin": "English verb, Middle English leien, from Old English lecgan",
+    "source_entry": "lay",
+    "family_id": "g_02d37bd5738213a6",
+    "example": [
+      "layer"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_08f74e73579b955f",
+    "root": "lead",
+    "source_form": "lead",
+    "meaning": "lead; guide; go first",
+    "class": "root",
+    "origin": "Old English laedan",
+    "source_entry": "lead",
+    "family_id": "g_9bcbc0a969ede3b4",
+    "example": [
+      "lead",
+      "leader",
+      "leadership",
+      "leading",
+      "mislead",
+      "misleading",
+      "misleadingly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3fa3889a33681005",
+    "root": "lead",
+    "source_form": "lead",
+    "meaning": "lead; soft heavy metal; treat with lead",
+    "class": "root",
+    "origin": "Old English lead",
+    "source_entry": "lead",
+    "family_id": "g_7690601d7243efc0",
+    "example": [
+      "leaded",
+      "unleaded"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f4b66cee37eae1e9",
+    "root": "leaf",
+    "source_form": "leaf",
+    "meaning": "plant leaf; leaf of a book",
+    "class": "root",
+    "origin": "English from Old English leaf",
+    "source_entry": "engra leaf",
+    "family_id": "g_0e88b9549599ba3e",
+    "example": [
+      "leaf",
+      "leafed",
+      "leafless",
+      "leaflet",
+      "leafy"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0

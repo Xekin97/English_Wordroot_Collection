@@ -1,681 +1,4 @@
 {
-  "fruticolous": [
-    {
-      "id": "r_753ea66f07c17249",
-      "root": "fruti",
-      "meaning": "shrub",
-      "peers": [
-        "fruticolous"
-      ]
-    }
-  ],
-  "fuciphagous": [
-    {
-      "id": "r_9ec0c994ef599a52",
-      "root": "fuci",
-      "meaning": "Fucus seaweed",
-      "peers": [
-        "fuciphagous"
-      ]
-    }
-  ],
-  "fucoid": [
-    {
-      "id": "r_b20261126_a_fuc_alga",
-      "root": "fuc-",
-      "meaning": "related to the seaweed genus Fucus",
-      "peers": [
-        "fucoid"
-      ]
-    }
-  ],
-  "fucoside": [
-    {
-      "id": "r_470a2c670fc1e1f1",
-      "root": "fuc",
-      "meaning": "fucose",
-      "peers": [
-        "fucoside"
-      ]
-    }
-  ],
-  "fuel": [
-    {
-      "id": "r_00bf4d6c289553d1",
-      "root": "fuel",
-      "meaning": "fuel; supply with fuel",
-      "peers": [
-        "fuel",
-        "fueled",
-        "fueling",
-        "misfuel",
-        "monofuel",
-        "refuel",
-        "refueling",
-        "synfuel"
-      ]
-    }
-  ],
-  "fueled": [
-    {
-      "id": "r_00bf4d6c289553d1",
-      "root": "fuel",
-      "meaning": "fuel; supply with fuel",
-      "peers": [
-        "fuel",
-        "fueled",
-        "fueling",
-        "misfuel",
-        "monofuel",
-        "refuel",
-        "refueling",
-        "synfuel"
-      ]
-    }
-  ],
-  "fueling": [
-    {
-      "id": "r_00bf4d6c289553d1",
-      "root": "fuel",
-      "meaning": "fuel; supply with fuel",
-      "peers": [
-        "fuel",
-        "fueled",
-        "fueling",
-        "misfuel",
-        "monofuel",
-        "refuel",
-        "refueling",
-        "synfuel"
-      ]
-    }
-  ],
-  "fugacious": [
-    {
-      "id": "r_6cd1c85b99e0a350",
-      "root": "fug",
-      "meaning": "flee",
-      "peers": [
-        "centrifugal",
-        "centrifuge",
-        "febrifugal",
-        "febrifuge",
-        "fugacious",
-        "fugacity",
-        "fugitive",
-        "insectifuge",
-        "lactifuge",
-        "lucifugous",
-        "refuge",
-        "refugee",
-        "subterfuge",
-        "vermifugal",
-        "vermifuge"
-      ]
-    }
-  ],
-  "fugacity": [
-    {
-      "id": "r_6cd1c85b99e0a350",
-      "root": "fug",
-      "meaning": "flee",
-      "peers": [
-        "centrifugal",
-        "centrifuge",
-        "febrifugal",
-        "febrifuge",
-        "fugacious",
-        "fugacity",
-        "fugitive",
-        "insectifuge",
-        "lactifuge",
-        "lucifugous",
-        "refuge",
-        "refugee",
-        "subterfuge",
-        "vermifugal",
-        "vermifuge"
-      ]
-    }
-  ],
-  "fugitive": [
-    {
-      "id": "r_6cd1c85b99e0a350",
-      "root": "fug",
-      "meaning": "flee",
-      "peers": [
-        "centrifugal",
-        "centrifuge",
-        "febrifugal",
-        "febrifuge",
-        "fugacious",
-        "fugacity",
-        "fugitive",
-        "insectifuge",
-        "lactifuge",
-        "lucifugous",
-        "refuge",
-        "refugee",
-        "subterfuge",
-        "vermifugal",
-        "vermifuge"
-      ]
-    },
-    {
-      "id": "r_8b706c8ef750a609",
-      "root": "fugit",
-      "meaning": "flee",
-      "peers": [
-        "fugitive"
-      ]
-    },
-    {
-      "id": "r_b14aa3fd7e6677e0",
-      "root": "-ive",
-      "meaning": "tending to, connected with, or performing",
-      "peers": [
-        "abortive",
-        "abrasive",
-        "abusive",
-        "accumulative",
-        "active",
-        "actively",
-        "administrative",
-        "affirmative",
-        "aggressive",
-        "alternative",
-        "attentive",
-        "attractive",
-        "captive",
-        "cognitive",
-        "combative",
-        "conclusive",
-        "curative",
-        "cursive",
-        "dative",
-        "derisive",
-        "divisive",
-        "effusive",
-        "emotive",
-        "exclusive",
-        "exhaustive",
-        "expensive",
-        "figurative",
-        "fixative",
-        "formative",
-        "fricative",
-        "fugitive",
-        "imperative",
-        "incisive",
-        "inclusive",
-        "infinitive",
-        "informative",
-        "inquisitive",
-        "interactive",
-        "laxative",
-        "native",
-        "normative",
-        "objective",
-        "permissive",
-        "plaintive",
-        "productive",
-        "protective",
-        "quantitative",
-        "relative",
-        "restive",
-        "subjective",
-        "possessive",
-        "predictive",
-        "preventive",
-        "reactive",
-        "recessive",
-        "reflective",
-        "refractive",
-        "repressive",
-        "resistive",
-        "restrictive",
-        "digestive",
-        "disruptive",
-        "elective",
-        "expressive",
-        "impressive",
-        "inductive",
-        "instructive",
-        "inventive",
-        "obsessive",
-        "obstructive",
-        "oppressive",
-        "assertive",
-        "compressive",
-        "connective",
-        "constrictive",
-        "deductive",
-        "destructive",
-        "suggestive",
-        "suppressive"
-      ]
-    }
-  ],
-  "fulfill": [
-    {
-      "id": "r_a540d96b3879c50f",
-      "root": "fill",
-      "meaning": "fill; make full",
-      "peers": [
-        "backfill",
-        "fill",
-        "filled",
-        "filler",
-        "filling",
-        "fulfill",
-        "fulfilled",
-        "fulfilling",
-        "fulfillment",
-        "infill",
-        "overfilled",
-        "refill",
-        "refillable",
-        "unfilled",
-        "unfulfillable",
-        "unfulfilled",
-        "unfulfilling",
-        "unfulfillment"
-      ]
-    }
-  ],
-  "fulfilled": [
-    {
-      "id": "r_a540d96b3879c50f",
-      "root": "fill",
-      "meaning": "fill; make full",
-      "peers": [
-        "backfill",
-        "fill",
-        "filled",
-        "filler",
-        "filling",
-        "fulfill",
-        "fulfilled",
-        "fulfilling",
-        "fulfillment",
-        "infill",
-        "overfilled",
-        "refill",
-        "refillable",
-        "unfilled",
-        "unfulfillable",
-        "unfulfilled",
-        "unfulfilling",
-        "unfulfillment"
-      ]
-    }
-  ],
-  "fulfilling": [
-    {
-      "id": "r_a540d96b3879c50f",
-      "root": "fill",
-      "meaning": "fill; make full",
-      "peers": [
-        "backfill",
-        "fill",
-        "filled",
-        "filler",
-        "filling",
-        "fulfill",
-        "fulfilled",
-        "fulfilling",
-        "fulfillment",
-        "infill",
-        "overfilled",
-        "refill",
-        "refillable",
-        "unfilled",
-        "unfulfillable",
-        "unfulfilled",
-        "unfulfilling",
-        "unfulfillment"
-      ]
-    }
-  ],
-  "fulfillment": [
-    {
-      "id": "r_a540d96b3879c50f",
-      "root": "fill",
-      "meaning": "fill; make full",
-      "peers": [
-        "backfill",
-        "fill",
-        "filled",
-        "filler",
-        "filling",
-        "fulfill",
-        "fulfilled",
-        "fulfilling",
-        "fulfillment",
-        "infill",
-        "overfilled",
-        "refill",
-        "refillable",
-        "unfilled",
-        "unfulfillable",
-        "unfulfilled",
-        "unfulfilling",
-        "unfulfillment"
-      ]
-    },
-    {
-      "id": "r_b5e7951a290aa57d",
-      "root": "-ment",
-      "meaning": "act, process, or instance of",
-      "peers": [
-        "adjustment",
-        "advertisement",
-        "agreement",
-        "amendment",
-        "announcement",
-        "annulment",
-        "argument",
-        "armament",
-        "arrangement",
-        "commandment",
-        "commitment",
-        "compartment",
-        "complement",
-        "compliment",
-        "comportment",
-        "containment",
-        "contentment",
-        "department",
-        "deportment",
-        "document",
-        "emolument",
-        "employment",
-        "enchantment",
-        "entertainment",
-        "fragment",
-        "government",
-        "impediment",
-        "improvement",
-        "indictment",
-        "investment",
-        "judgment",
-        "measurement",
-        "moment",
-        "movement",
-        "regiment",
-        "sacrament",
-        "sediment",
-        "sentiment",
-        "tenement",
-        "vestment",
-        "achievement",
-        "payment",
-        "enlistment",
-        "punishment",
-        "management",
-        "development",
-        "imprisonment",
-        "treatment",
-        "endorsement",
-        "replacement",
-        "retirement",
-        "involvement",
-        "displacement",
-        "reinforcement",
-        "infringement",
-        "harassment",
-        "confinement",
-        "enrichment",
-        "enlargement",
-        "assessment",
-        "postponement",
-        "refinement",
-        "alignment",
-        "detachment",
-        "adjournment",
-        "enforcement",
-        "entanglement",
-        "incitement",
-        "entrapment",
-        "enactment",
-        "enslavement",
-        "deferment",
-        "enrollment",
-        "encirclement",
-        "replenishment",
-        "deployment",
-        "disengagement",
-        "disagreement",
-        "fulfillment",
-        "encouragement",
-        "repayment",
-        "rearrangement",
-        "resettlement",
-        "abatement",
-        "attachment",
-        "establishment",
-        "disfigurement",
-        "discernment",
-        "discouragement",
-        "banishment",
-        "overstatement",
-        "consignment",
-        "curtailment",
-        "appointment",
-        "assignment",
-        "derailment",
-        "engagement",
-        "amusement",
-        "mismanagement",
-        "readjustment",
-        "redeployment",
-        "pronouncement",
-        "allotment",
-        "underpayment",
-        "procurement",
-        "understatement",
-        "acquirement",
-        "advisement",
-        "concealment",
-        "disappointment",
-        "disarmament",
-        "disarrangement",
-        "disenchantment",
-        "disentanglement",
-        "disestablishment",
-        "disillusionment",
-        "encampment",
-        "endearment",
-        "endowment",
-        "enjoyment",
-        "entrenchment",
-        "excitement",
-        "impalement",
-        "impingement",
-        "inducement",
-        "overpayment",
-        "preferment",
-        "rearmament",
-        "redevelopment",
-        "refreshment",
-        "requirement"
-      ]
-    }
-  ],
-  "full": [
-    {
-      "id": "r_e4d2d56f098336f4",
-      "root": "full",
-      "meaning": "full; complete",
-      "peers": [
-        "brimfull",
-        "full",
-        "fully",
-        "overfull",
-        "fullness",
-        "fuller"
-      ]
-    }
-  ],
-  "fuller": [
-    {
-      "id": "r_e4d2d56f098336f4",
-      "root": "full",
-      "meaning": "full; complete",
-      "peers": [
-        "brimfull",
-        "full",
-        "fully",
-        "overfull",
-        "fullness",
-        "fuller"
-      ]
-    }
-  ],
-  "fullness": [
-    {
-      "id": "r_e4d2d56f098336f4",
-      "root": "full",
-      "meaning": "full; complete",
-      "peers": [
-        "brimfull",
-        "full",
-        "fully",
-        "overfull",
-        "fullness",
-        "fuller"
-      ]
-    }
-  ],
-  "fully": [
-    {
-      "id": "r_e4d2d56f098336f4",
-      "root": "full",
-      "meaning": "full; complete",
-      "peers": [
-        "brimfull",
-        "full",
-        "fully",
-        "overfull",
-        "fullness",
-        "fuller"
-      ]
-    }
-  ],
-  "fulminant": [
-    {
-      "id": "r_b7d6e6d524d7b3c3",
-      "root": "fulmin",
-      "meaning": "flash",
-      "peers": [
-        "fulminant",
-        "fulminate",
-        "fulmination"
-      ]
-    }
-  ],
-  "fulminate": [
-    {
-      "id": "r_b7d6e6d524d7b3c3",
-      "root": "fulmin",
-      "meaning": "flash",
-      "peers": [
-        "fulminant",
-        "fulminate",
-        "fulmination"
-      ]
-    }
-  ],
-  "fulmination": [
-    {
-      "id": "r_b7d6e6d524d7b3c3",
-      "root": "fulmin",
-      "meaning": "flash",
-      "peers": [
-        "fulminant",
-        "fulminate",
-        "fulmination"
-      ]
-    }
-  ],
-  "fumaronitrile": [
-    {
-      "id": "r_29afdd41355befc9",
-      "root": "fumaro",
-      "meaning": "fumaric acid",
-      "peers": [
-        "fumaronitrile"
-      ]
-    }
-  ],
-  "fume": [
-    {
-      "id": "r_aaa0567c9de375a6",
-      "root": "fum",
-      "meaning": "smoke",
-      "peers": [
-        "fume",
-        "fumigant",
-        "fumigation",
-        "fuming",
-        "perfume",
-        "perfumed",
-        "perfumer",
-        "perfumery"
-      ]
-    }
-  ],
-  "fumigant": [
-    {
-      "id": "r_aaa0567c9de375a6",
-      "root": "fum",
-      "meaning": "smoke",
-      "peers": [
-        "fume",
-        "fumigant",
-        "fumigation",
-        "fuming",
-        "perfume",
-        "perfumed",
-        "perfumer",
-        "perfumery"
-      ]
-    }
-  ],
-  "fumigation": [
-    {
-      "id": "r_aaa0567c9de375a6",
-      "root": "fum",
-      "meaning": "smoke",
-      "peers": [
-        "fume",
-        "fumigant",
-        "fumigation",
-        "fuming",
-        "perfume",
-        "perfumed",
-        "perfumer",
-        "perfumery"
-      ]
-    }
-  ],
-  "fuming": [
-    {
-      "id": "r_aaa0567c9de375a6",
-      "root": "fum",
-      "meaning": "smoke",
-      "peers": [
-        "fume",
-        "fumigant",
-        "fumigation",
-        "fuming",
-        "perfume",
-        "perfumed",
-        "perfumer",
-        "perfumery"
-      ]
-    }
-  ],
   "fun": [
     {
       "id": "r_ff9e6becfc1ece72",
@@ -58511,6 +57834,1318 @@
         "hadropithecus",
         "hadrosaur",
         "hadrosaurid"
+      ]
+    }
+  ],
+  "hadropithecus": [
+    {
+      "id": "r_714a892cb9c3f69c",
+      "root": "hadr",
+      "meaning": "thick",
+      "peers": [
+        "hadrocodium",
+        "hadron",
+        "hadropithecus",
+        "hadrosaur",
+        "hadrosaurid"
+      ]
+    }
+  ],
+  "hadrosaur": [
+    {
+      "id": "r_714a892cb9c3f69c",
+      "root": "hadr",
+      "meaning": "thick",
+      "peers": [
+        "hadrocodium",
+        "hadron",
+        "hadropithecus",
+        "hadrosaur",
+        "hadrosaurid"
+      ]
+    }
+  ],
+  "hadrosaurid": [
+    {
+      "id": "r_714a892cb9c3f69c",
+      "root": "hadr",
+      "meaning": "thick",
+      "peers": [
+        "hadrocodium",
+        "hadron",
+        "hadropithecus",
+        "hadrosaur",
+        "hadrosaurid"
+      ]
+    }
+  ],
+  "haedine": [
+    {
+      "id": "r_df7c136975b8ef96",
+      "root": "haed",
+      "meaning": "young goat; kid (rare)",
+      "peers": [
+        "haedine"
+      ]
+    }
+  ],
+  "haemacytometer": [
+    {
+      "id": "r_9964e81bc3e47134",
+      "root": "haema",
+      "meaning": "blood",
+      "peers": [
+        "haemacytometer"
+      ]
+    }
+  ],
+  "haemangioma": [
+    {
+      "id": "r_7d6a13314c6f3be4",
+      "root": "haemangio",
+      "meaning": "blood vessel",
+      "peers": [
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    }
+  ],
+  "haematemesis": [
+    {
+      "id": "r_c5ba35a56fdd2088",
+      "root": "eme",
+      "meaning": "vomit",
+      "peers": [
+        "antiemetic",
+        "emesis",
+        "emetic",
+        "emetine",
+        "emetophobia",
+        "haematemesis"
+      ]
+    },
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    }
+  ],
+  "haematophagous": [
+    {
+      "id": "r_22b4903044dc2671",
+      "root": "haemato",
+      "meaning": "blood",
+      "peers": [
+        "haematopoiesis",
+        "haematophagous"
+      ]
+    }
+  ],
+  "haematopoiesis": [
+    {
+      "id": "r_22b4903044dc2671",
+      "root": "haemato",
+      "meaning": "blood",
+      "peers": [
+        "haematopoiesis",
+        "haematophagous"
+      ]
+    },
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    }
+  ],
+  "haematuria": [
+    {
+      "id": "r_cc5004f984e97ee5",
+      "root": "haemat",
+      "meaning": "blood",
+      "peers": [
+        "haematuria"
+      ]
+    },
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    }
+  ],
+  "haemochromatosis": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemolytic": [
+    {
+      "id": "r_5648e2270271bb6e",
+      "root": "ly",
+      "meaning": "dissolving",
+      "peers": [
+        "analyse",
+        "analysis",
+        "analytic",
+        "autolysis",
+        "catalyse",
+        "catalysis",
+        "catalyst",
+        "catalytic",
+        "cytolysis",
+        "dialysis",
+        "electrolysis",
+        "electrolyte",
+        "electrolytic",
+        "haemolytic",
+        "hemolytic",
+        "hydrolysis",
+        "hydrolyte",
+        "hydrolytic",
+        "lyophilised",
+        "lyophilize",
+        "lysis",
+        "lysosome",
+        "lytic",
+        "meta-analysis",
+        "paralyse",
+        "paralysis",
+        "paralytic",
+        "plasmolysis",
+        "polyelectrolyte",
+        "proteolysis",
+        "proteolytic",
+        "lysigeny",
+        "lysine",
+        "aparalytic",
+        "lyase"
+      ]
+    },
+    {
+      "id": "r_76f637de33afd3c5",
+      "root": "-lytic",
+      "meaning": "dissolving",
+      "peers": [
+        "analytic",
+        "catalytic",
+        "dialytic",
+        "electrolytic",
+        "haemolytic",
+        "hemolytic",
+        "hydrolytic",
+        "paralytic",
+        "proteolytic",
+        "aparalytic"
+      ]
+    },
+    {
+      "id": "r_df4785f5272f07e8",
+      "root": "lyt",
+      "meaning": "break down, disintegrate",
+      "peers": [
+        "analyte",
+        "analytic",
+        "analytical",
+        "analytically",
+        "analytics",
+        "aparalytic",
+        "catalytic",
+        "electrolyte",
+        "electrolytic",
+        "haemolytic",
+        "hemolytic",
+        "hydrolyte",
+        "hydrolytic",
+        "lytic",
+        "polyelectrolyte",
+        "proteolytic",
+        "paralytic"
+      ]
+    }
+  ],
+  "haemophilia": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemophobia": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemoptysis": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemorrhage": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemorrhagic": [
+    {
+      "id": "r_b5824927ea525dec",
+      "root": "-rrhagic",
+      "meaning": "flow",
+      "peers": [
+        "haemorrhagic"
+      ]
+    }
+  ],
+  "haemorrhoid": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemosiderosis": [
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "haemostatic": [
+    {
+      "id": "r_7e9e513967416ed8",
+      "root": "static",
+      "meaning": "relating to a state or position; stopping or controlling a process",
+      "peers": [
+        "acrostatic",
+        "electrostatic",
+        "eustatic",
+        "haemostatic",
+        "hemostatic",
+        "hydrostatic"
+      ]
+    },
+    {
+      "id": "r_c8aea32514e2d66a",
+      "root": "sta",
+      "meaning": "stand, standing, stabilize",
+      "peers": [
+        "acrostatic",
+        "aerostat",
+        "aerostatics",
+        "antistatic",
+        "apostasy",
+        "apostate",
+        "astatine",
+        "circumstance",
+        "constant",
+        "ecstasy",
+        "ecstatic",
+        "electrostatic",
+        "establish",
+        "eustatic",
+        "geostatic",
+        "gyrostatic",
+        "haemostatic",
+        "hemostatic",
+        "homeostasis",
+        "homeostatic",
+        "hydrostatic",
+        "instability",
+        "obstacle",
+        "photostat",
+        "pyrostat",
+        "rheostat",
+        "stabile",
+        "stability",
+        "stabilize",
+        "stable",
+        "stamina",
+        "static",
+        "station",
+        "stationary",
+        "statistic",
+        "statue",
+        "status",
+        "statute",
+        "substance",
+        "substate",
+        "substation",
+        "thermostat",
+        "stanza",
+        "stanchion"
+      ]
+    },
+    {
+      "id": "r_cecb9778aa85b5e0",
+      "root": "haem",
+      "meaning": "blood",
+      "peers": [
+        "haematemesis",
+        "haematopoiesis",
+        "haematuria",
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic",
+        "polycythaemia",
+        "hyphaema",
+        "haemangioma"
+      ]
+    },
+    {
+      "id": "r_dd511342d1c3bc2d",
+      "root": "stat",
+      "meaning": "stand, standing, stabilize",
+      "peers": [
+        "acrostatic",
+        "aerostat",
+        "aerostatics",
+        "antistatic",
+        "apostate",
+        "astatine",
+        "ecstatic",
+        "electrostatic",
+        "geostatic",
+        "geostationary",
+        "hydrostatic",
+        "misstate",
+        "overstate",
+        "restate",
+        "restatement",
+        "rheostat",
+        "state",
+        "stated",
+        "statement",
+        "statesman",
+        "statewide",
+        "static",
+        "statically",
+        "statics",
+        "station",
+        "stationary",
+        "stationer",
+        "stationery",
+        "stationing",
+        "stationmaster",
+        "statistic",
+        "statistical",
+        "statuary",
+        "statue",
+        "statuesque",
+        "statuette",
+        "status",
+        "statute",
+        "statutory",
+        "substation",
+        "superstation",
+        "thermostat",
+        "thermostatic",
+        "thermostatically",
+        "understate",
+        "workstation",
+        "biostatistics",
+        "estate",
+        "eustatic",
+        "gyrostatic",
+        "haemostatic",
+        "hemostatic",
+        "homeostatic",
+        "misstatement",
+        "overstated",
+        "overstatement",
+        "photostat",
+        "prostate",
+        "prostatectomy",
+        "prostatic",
+        "prostatitis",
+        "pyrostat",
+        "statesmanship",
+        "statical",
+        "statistically",
+        "statistician",
+        "statistics",
+        "stature",
+        "statutorily",
+        "substate",
+        "understated",
+        "understatement"
+      ]
+    },
+    {
+      "id": "r_f931f0c96a599542",
+      "root": "haemo",
+      "meaning": "blood",
+      "peers": [
+        "haemochromatosis",
+        "haemophilia",
+        "haemophobia",
+        "haemoptysis",
+        "haemorrhage",
+        "haemorrhoid",
+        "haemosiderosis",
+        "haemostatic"
+      ]
+    }
+  ],
+  "hagiarchy": [
+    {
+      "id": "r_c0b4f919c3348c8b",
+      "root": "hagi",
+      "meaning": "holy; saint",
+      "peers": [
+        "hagiarchy"
+      ]
+    }
+  ],
+  "hagiographer": [
+    {
+      "id": "r_ec2ca43e28d99c4e",
+      "root": "hagio",
+      "meaning": "holy",
+      "peers": [
+        "hagiographer",
+        "hagiography",
+        "hagiolatry",
+        "hagiology",
+        "hagioscope"
+      ]
+    }
+  ],
+  "hagiography": [
+    {
+      "id": "r_7205234065a3e70d",
+      "root": "-graphy",
+      "meaning": "writing, drawing, recording",
+      "peers": [
+        "arteriography",
+        "autobiography",
+        "bibliography",
+        "biogeography",
+        "biography",
+        "cacography",
+        "calligraphy",
+        "cartography",
+        "chirography",
+        "choreography",
+        "chromolithography",
+        "cinematography",
+        "cosmography",
+        "cryptography",
+        "crystallography",
+        "dactylography",
+        "demography",
+        "discography",
+        "epigraphy",
+        "ethnography",
+        "geography",
+        "hagiography",
+        "holography",
+        "hydrography",
+        "iconography",
+        "lexicography",
+        "lithography",
+        "oceanography",
+        "orthography",
+        "paleography",
+        "petrography",
+        "phonography",
+        "photography",
+        "physiography",
+        "planography",
+        "pseudepigraphy",
+        "pyrography",
+        "roentgenography",
+        "stenography",
+        "technography",
+        "telegraphy",
+        "telephotography",
+        "tomography",
+        "topography",
+        "typography",
+        "xerography",
+        "zoography"
+      ]
+    },
+    {
+      "id": "r_dc21d11f32778f92",
+      "root": "graph",
+      "meaning": "writing, drawing, recording",
+      "peers": [
+        "anemograph",
+        "anepigraphic",
+        "arteriography",
+        "autobiography",
+        "autograph",
+        "autographed",
+        "autoradiograph",
+        "barograph",
+        "bibliography",
+        "biogeography",
+        "biography",
+        "cacography",
+        "calligraphy",
+        "cardiograph",
+        "cartography",
+        "chirography",
+        "choreograph",
+        "choreographer",
+        "choreographic",
+        "choreography",
+        "chromolithography",
+        "chronograph",
+        "cinematography",
+        "cosmography",
+        "cryptography",
+        "crystallography",
+        "cyclograph",
+        "dactylography",
+        "demography",
+        "digraph",
+        "discography",
+        "electrocardiograph",
+        "electroencephalograph",
+        "epigraph",
+        "epigraphic",
+        "epigraphy",
+        "ethnography",
+        "geography",
+        "grapheme",
+        "graphemics",
+        "graphene",
+        "graphic",
+        "graphical",
+        "graphically",
+        "graphics",
+        "graphing",
+        "graphite",
+        "graphologist",
+        "graphology",
+        "graphomania",
+        "graphometer",
+        "hagiography",
+        "heterograph",
+        "historiographer",
+        "historiographic",
+        "historiographical",
+        "historiography",
+        "holograph",
+        "homograph",
+        "hydrography",
+        "iconographic",
+        "iconographical",
+        "iconography",
+        "ideograph",
+        "lexicography",
+        "lithography",
+        "macrograph",
+        "meteorograph",
+        "micrograph",
+        "microphotograph",
+        "mimeograph",
+        "monograph",
+        "monographic",
+        "monography",
+        "myocardiograph",
+        "oceanography",
+        "orthography",
+        "oscillograph",
+        "paleography",
+        "pantograph",
+        "paragraph",
+        "paragrapher",
+        "paragraphic",
+        "paragraphical",
+        "petrography",
+        "phonograph",
+        "phonography",
+        "photograph",
+        "photographic",
+        "photography",
+        "photomicrograph",
+        "physiography",
+        "pictograph",
+        "planography",
+        "polygraph",
+        "polygrapher",
+        "pornographer",
+        "pornographic",
+        "pornography",
+        "pyrography",
+        "radiograph",
+        "radiotelegraph",
+        "roentgenography",
+        "seismograph",
+        "spectrograph",
+        "spectroheliograph",
+        "stenography",
+        "stereograph",
+        "technography",
+        "telegraph",
+        "telegrapher",
+        "telegraphic",
+        "telegraphy",
+        "telephotography",
+        "tetragraph",
+        "thermograph",
+        "tomographic",
+        "tomography",
+        "topography",
+        "trigraph",
+        "typography",
+        "xerography",
+        "zoography",
+        "graph",
+        "hexagraph",
+        "holography",
+        "logographic",
+        "pseudepigraphy",
+        "pseudograph",
+        "photographer",
+        "photographically",
+        "photolithography",
+        "radiography",
+        "bibliographer",
+        "stenograph"
+      ]
+    },
+    {
+      "id": "r_ec2ca43e28d99c4e",
+      "root": "hagio",
+      "meaning": "holy",
+      "peers": [
+        "hagiographer",
+        "hagiography",
+        "hagiolatry",
+        "hagiology",
+        "hagioscope"
+      ]
+    }
+  ],
+  "hagiolatry": [
+    {
+      "id": "r_4cb92f99ca79f9f1",
+      "root": "-latry",
+      "meaning": "worship",
+      "peers": [
+        "anthropolatry",
+        "arborolatry",
+        "astrolatry",
+        "bardolatry",
+        "bibliolatry",
+        "cosmolatry",
+        "demonolatry",
+        "diabolatry",
+        "gyneolatry",
+        "hagiolatry",
+        "heliolatry",
+        "hierolatry",
+        "ichthyolatry",
+        "iconolatry",
+        "idiolatry",
+        "idolatry",
+        "ophiolatry"
+      ]
+    },
+    {
+      "id": "r_ec2ca43e28d99c4e",
+      "root": "hagio",
+      "meaning": "holy",
+      "peers": [
+        "hagiographer",
+        "hagiography",
+        "hagiolatry",
+        "hagiology",
+        "hagioscope"
+      ]
+    }
+  ],
+  "hagiology": [
+    {
+      "id": "r_01bf58f4c2221d8c",
+      "root": "-logy",
+      "meaning": "study of, science of; written work; structure or principle",
+      "peers": [
+        "aerobiology",
+        "aerology",
+        "agrobiology",
+        "anesthesiology",
+        "anthropology",
+        "archeology",
+        "astrology",
+        "audiology",
+        "axiology",
+        "bacteriology",
+        "biology",
+        "bryology",
+        "cardiology",
+        "chronology",
+        "climatology",
+        "conchology",
+        "cosmetology",
+        "cosmology",
+        "craniology",
+        "criminology",
+        "cytology",
+        "demonology",
+        "dendrology",
+        "dermatology",
+        "ecology",
+        "embryology",
+        "endocrinology",
+        "entomology",
+        "enzymology",
+        "epistemology",
+        "ethnology",
+        "ethnomusicology",
+        "ethology",
+        "etiology",
+        "etymology",
+        "exobiology",
+        "gemology",
+        "genealogy",
+        "geochronology",
+        "geology",
+        "geomorphology",
+        "gerontology",
+        "glaciology",
+        "graphology",
+        "gynecology",
+        "hagiology",
+        "hematology",
+        "herpetology",
+        "histology",
+        "horology",
+        "hypnology",
+        "ichthyology",
+        "iconology",
+        "ideology",
+        "immunology",
+        "kinesiology",
+        "lithology",
+        "malacology",
+        "mammalogy",
+        "martyrology",
+        "meteorology",
+        "methodology",
+        "microbiology",
+        "mineralogy",
+        "morphology",
+        "musicology",
+        "mycology",
+        "nephrology",
+        "neurology",
+        "numerology",
+        "oceanology",
+        "odontology",
+        "oenology",
+        "oncology",
+        "ontology",
+        "oology",
+        "ophiology",
+        "ornithology",
+        "osteology",
+        "otology",
+        "paleethnology",
+        "paleontology",
+        "parapsychology",
+        "pathology",
+        "penology",
+        "petrology",
+        "pharmacology",
+        "phenomenology",
+        "phonology",
+        "phrenology",
+        "physiology",
+        "pomology",
+        "primatology",
+        "proctology",
+        "psychology",
+        "psychopathology",
+        "psychopharmacology",
+        "radiobiology",
+        "radiology",
+        "scatology",
+        "seismology",
+        "serology",
+        "sexology",
+        "sinology",
+        "sociobiology",
+        "sociology",
+        "somatology",
+        "speleology",
+        "symbology",
+        "symptomatology",
+        "technology",
+        "teleology",
+        "teratology",
+        "thanatology",
+        "theology",
+        "topology",
+        "toxicology",
+        "tropology",
+        "typology",
+        "urbanology",
+        "urology",
+        "virology",
+        "zoology",
+        "zymology",
+        "Egyptology"
+      ]
+    },
+    {
+      "id": "r_a26b2e2b91a79bfb",
+      "root": "-ology",
+      "meaning": "study of, science of; written work; structure or principle",
+      "peers": [
+        "aerobiology",
+        "aerology",
+        "agrobiology",
+        "anesthesiology",
+        "anthropology",
+        "archeology",
+        "astrology",
+        "audiology",
+        "axiology",
+        "bacteriology",
+        "biology",
+        "bryology",
+        "cardiology",
+        "chronology",
+        "climatology",
+        "conchology",
+        "cosmetology",
+        "cosmology",
+        "craniology",
+        "criminology",
+        "cytology",
+        "demonology",
+        "dendrology",
+        "dermatology",
+        "ecology",
+        "embryology",
+        "endocrinology",
+        "entomology",
+        "enzymology",
+        "epistemology",
+        "ethnology",
+        "ethnomusicology",
+        "ethology",
+        "etiology",
+        "etymology",
+        "exobiology",
+        "gemology",
+        "geochronology",
+        "geology",
+        "geomorphology",
+        "gerontology",
+        "glaciology",
+        "graphology",
+        "gynecology",
+        "hagiology",
+        "hematology",
+        "herpetology",
+        "histology",
+        "horology",
+        "hypnology",
+        "ichthyology",
+        "iconology",
+        "ideology",
+        "immunology",
+        "kinesiology",
+        "lithology",
+        "malacology",
+        "martyrology",
+        "meteorology",
+        "methodology",
+        "microbiology",
+        "morphology",
+        "musicology",
+        "mycology",
+        "mythology",
+        "necrology",
+        "nephrology",
+        "neurology",
+        "numerology",
+        "oceanology",
+        "odontology",
+        "oenology",
+        "oncology",
+        "ontology",
+        "oology",
+        "ophiology",
+        "ornithology",
+        "osteology",
+        "otology",
+        "paleethnology",
+        "paleontology",
+        "parapsychology",
+        "pathology",
+        "penology",
+        "petrology",
+        "pharmacology",
+        "phenomenology",
+        "philology",
+        "phonology",
+        "phraseology",
+        "phrenology",
+        "physiology",
+        "pomology",
+        "primatology",
+        "proctology",
+        "psychology",
+        "psychopathology",
+        "psychopharmacology",
+        "radiobiology",
+        "radiology",
+        "scatology",
+        "seismology",
+        "serology",
+        "sexology",
+        "sinology",
+        "sociobiology",
+        "sociology",
+        "somatology",
+        "speleology",
+        "symbology",
+        "symptomatology",
+        "technology",
+        "teleology",
+        "teratology",
+        "terminology",
+        "thanatology",
+        "theology",
+        "topology",
+        "toxicology",
+        "tropology",
+        "typology",
+        "urbanology",
+        "urology",
+        "virology",
+        "zoology",
+        "zymology",
+        "Egyptology",
+        "mixology"
+      ]
+    },
+    {
+      "id": "r_ec2ca43e28d99c4e",
+      "root": "hagio",
+      "meaning": "holy",
+      "peers": [
+        "hagiographer",
+        "hagiography",
+        "hagiolatry",
+        "hagiology",
+        "hagioscope"
+      ]
+    }
+  ],
+  "hagioscope": [
+    {
+      "id": "r_ec2ca43e28d99c4e",
+      "root": "hagio",
+      "meaning": "holy",
+      "peers": [
+        "hagiographer",
+        "hagiography",
+        "hagiolatry",
+        "hagiology",
+        "hagioscope"
       ]
     }
   ]

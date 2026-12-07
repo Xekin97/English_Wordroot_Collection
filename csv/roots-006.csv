@@ -1,30 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_e0deeca6c9757fe7,last,last,final; following all others,root,"English, from Old English superlative of late",engra last,lastly
-r_3ee554795f2f473a,lat,lat,"broad, wide",root,Latin,lat,dilatate | dilatation | dilate | dilated | dilation | dilator | laticlave | latifoliate | latifundium | latitude | latitudinal | latitudinarian | latitudinous | vasodilation
-r_597fce10c132816a,lat,lat2,"carry, bring",root,Latin,"fer, lat2, -late",ablate | ablation | collate | collation | correlate | dilatory | elate | elated | elation | legislative | prelate | relate | relation | relative | translate | translation
-r_99e32898f06f7931,lat,lat1,side,root,Latin,lat1,bilateral | collateral | equilateral | lateral | quadrilateral | unilateral
-r_5c85ed7e226c948d,late,late,"late, delayed; recent",root,English from Old English læt,engra late,belated | belatedly | belatedness | late | lately | lateness | later | latest
-r_5a682045792252ef,later,-later-,side,root,Latin,later-,ambilateral | ambilaterality | bilateral | bilateralism | bilaterality | bilaterally | collateral | collateralize | collateralized | contralateral | equilateral | extralateral | inequilateral | ipsilateral | laterad | lateral | laterality | lateralization | lateralize | laterally | matrilateral | multilateral | nonlateral | patrilateral | plurilateral | quadrilateral | septilateral | trilateral | unilateral | unilateralism | unilateralist | unilaterally
-r_87e7169d04eebceb,lateri,lateri-,side; sideways,combining_form,"Latin latus, later-",Merriam-Webster combining forms: lateri-,laterigrade
-r_8ea72ff73c2ceb04,latero,latero-,side; to one side,combining_form,"Latin latus, later-",Merriam-Webster combining forms: latero-,lateroversion
-r_8e93faba78760762,lati,lati-,broad; wide,combining_form,Latin latus,Merriam-Webster combining forms: lati-,latifundium
-r_7856170142c99391,Latin,Latin,Latin language or Roman; relating to Latin,root,"English proper language name, from Latin Latinus",engra Latin,Latin | Latinate | Latinization | Latinize
-r_aad95c313aa924d2,laud,laud,praise,root,Latin,"laud-, laus-",cum laude | laud | laudable | laudation | lauds
-r_bf7cb47aa5a99743,laugh,laugh,laugh,root,"English, from Old English hlæhhan",engra laugh,laugh | laughable | laughably | laugher | laughing | laughingly | laughingstock | laughter
-r_efd8dfaeca04ab31,launch,launch,to set in motion; send forth,root,English via French,launch,launch | launcher | launching | relaunch
-r_a567a88ada326947,launder,launder,to wash or launder,root,English via French,laund,launder | laundered | launderer | launderette | laundering
-r_8a423bedeb567d71,laundry,laundry,laundry; washing or place for washing,root,English via French,laund,laundry | laundryman
-r_dd6f81e838468dbf,laur,laur-,laurel,root,"International Scientific Vocabulary from New Latin Laurus, ultimately Latin laurus","Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04323",laureate
-r_f5d82adf7ba35c94,lauro,lauro-,lauric acid,combining_form,New Latin Laurus via lauric acid,merriam_webster_source_entry: lauro-,lauromitrile
-r_pending20261126_c_lauro_laurel,lauro,lauro-,laurel,combining_form,Latin laurus,lauro-,laurophyll
-r_868851bb5623c28d,lav,lav,wash,root,Latin,lav-,lavation | lavatory | lavish | lavishly | lavishness | lave
-r_c80373640b519f57,law,law,law; legal rule or system,root,English from Old Norse,law,law | lawful | lawfully | lawfulness | lawless | lawlessness | lawyer | lawyering | lawyerly | outlaw | outlawing | unlawful | unlawfully
-r_3c4a20a07b540be3,lawn,lawn,lawn; mown grassy ground,root,Anglo-French,lawn,lawn | lawnmower | lawny | treelawn
-r_3f659b2bcc7b23a2,lax,lax,"loose, not tense, slack",root,Latin,lax-,lax | laxation | laxative | laxity | relax | relaxant | relaxation | relaxed | relaxer | relaxing
-r_5236c153195debcc,lay,lay,"put or place something down, typically so it rests on a surface",word_base,"English verb, Middle English leien, from Old English lecgan",lay,layer
-r_08f74e73579b955f,lead,lead,lead; guide; go first,root,Old English laedan,lead,lead | leader | leadership | leading | mislead | misleading | misleadingly
-r_3fa3889a33681005,lead,lead,lead; soft heavy metal; treat with lead,root,Old English lead,lead,leaded | unleaded
-r_f4b66cee37eae1e9,leaf,leaf,plant leaf; leaf of a book,root,English from Old English leaf,engra leaf,leaf | leafed | leafless | leaflet | leafy
 r_31c43957911d0be4,league,league,alliance or association,root,English from French ligue and Italian lega,independent lexicographical correction,league | leaguer
 r_e5bfe02989ca8fde,leak,leak,leak; allow fluid or information to escape,root,English from Dutch or Old Norse,engra leak,leak | leakage | leaked | leaker | leaking | leaky
 r_7189775fa9172ae2,lean,lean,thin; having little fat,root,English from Old English hlæne,engra lean,leanness
@@ -355,9 +329,7 @@ r_9f2233eaa7533598,maxim,maxim-,"greatest, large",root,Latin,maxi,maxim | maxima
 r_4d61eca4d3f5a496,mayor,mayor,mayor; chief municipal officer,root,Latin maior through French maire,mayor,mayor | mayoral | mayoralty | mayoress
 r_ac59c8016d19c8f4,maz,maz,confuse; bewilder; maze,root,"English maze/amaze family, deeper origin uncertain",engra maz,amaze | amazed | amazement | amazing | amazingly | maze | mazy
 r_a313702339acf457,mazo,mazo-,breast,combining_form,"Greek mazos, dialectal form of mastos",kaikki-prefix-02298-sense-01,mazopexy
-r_58507cca37c01143,Mc,Mc-,forms humorous mock names from descriptive words,prefix,play on Scottish and Irish Mc- surnames,kaikki-prefix-00622-sense-02,McSteamy
 r_7fa817de4933999d,Mc,Mc-,"son of, in Scottish or Irish surnames",prefix,Irish and Scottish Gaelic mac son,kaikki-prefix-00622-sense-01,McNeill
-r_8916a6024a9a9427,Mc,Mc-,forms names of McDonald’s products,prefix,from the McDonald’s name,kaikki-prefix-00622-sense-03,McMuffin
 r_916d94720d8829c1,mc,mc-,"standardized, mass-produced or low-quality",prefix,"McDonald’s, by association",Merriam-Webster combining forms: mc-,McMansion
 r_dd371952afb13ffb,meal,meal,ground grain; coarse flour,root,"Old English melu, Germanic",engra meal,mealy | oatmeal
 r_37da7a2f590cd325,mean,-mean-,drive; lead; threaten,root,Latin minari via French mener and Old English spelling of demean,morphemes mean and generated-roots mean,demeanor | misdemeanor
@@ -999,3 +971,31 @@ r_6472e3ce4abdbc6e,ophthalm,ophthalm,"eye, visual condition, vision, sight, insp
 r_26415edf950d9919,ophthalmo,ophthalmo,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",ophthalmologic | ophthalmologist | ophthalmology | ophthalmoparesis | ophthalmoplegia | ophthalmoscope | ophthalmoscopy | exophthalmos
 r_27bc29a8b7238dbc,opin-,opin,suppose; think,root,"Latin opinari think, suppose; historical/teaching stem","Kennedy 1890, p. 145, Opin = suppose; Membean opin = think, suppose",opinion
 r_92a1062304497990,opio,opio-,opium,combining_form,Greek opion,opio-,opiomania
+r_4c38ca9904a40d8d,opis,opis-,behind,combining_form,Greek opisthen,kaikki-prefix-02335-sense-01,opisthenar
+r_48f9afc8c093a9cc,opisth,opisth-,behind; back,combining_form,Greek opisthen,Wiktionary: opisth-,opisthognathous
+r_340aa429242a2d44,opistho,opistho,behind,root,Greek,opisth-,anopisthograph | opisthobranch | opisthodomos | opisthoglyphous | opisthognathous | opisthograph | opisthokont | opisthosoma | opisthotonus
+r_84bb76b5c9a7261a,opo,opo-,juice; sap,combining_form,Greek,Merriam-Webster: opo-,opotherapy
+r_d03de97e8c69b8db,oppositi,oppositi-,situated opposite; having corresponding parts opposite,combining_form,Latin,Merriam-Webster: oppositi-,oppositisepalous
+r_c83dc89e2a074419,ops,ops,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",autopsy | biopsy | cyclops | hemianopsia | opsoclonus | rhodopsin | synopsis | synopsize
+r_8b25e5c289d79512,opsi,opsi,late,root,Greek,opsi-,opsimath
+r_1633c4414ca6dbf4,opson,opson,prepare for eating,root,Greek,opson-,opsonin | opsonoid
+r_3bae4f1a7270bada,opsono,opsono-,opsonin,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: opsono-,opsonophagocytosis
+r_4c0e7e56e8f0dc2f,opt,opt2,choose,root,Latin,opt2,adopt | adoptee | adoption | adoptive | co-option | coopt | cooptation | nonoptional | opt | optation | optative | option | optional | optionality
+r_d8744a9b01edaaa7,opt,opt,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",autoptic | catadioptrics | catoptrics | catoptromancy | catoptrophobia | diopter | dioptre | dioptrics | optic | optical | optically | optician | opticist | optics | optokinetic | optometrist | optometry | panoptic | panopticon | pleoptics | synoptic | synoptical | eisoptrophobia
+r_fc6ac5fb5c0afdf5,optic,optic,of or relating to sight or the eye,root,English,optic,optic | panopticon | pleoptics | synoptic | optical | optically
+r_6584264abe784cb8,optico,optico-,optic and,combining_form,"French optico-, from Greek optikos",Merriam-Webster combining forms: optico-,opticospinal
+r_4067ecd7540d9ef6,optim,optim,best,root,Latin,optim-,optimal | optimally | optimism | optimist | optimistic | optimistically | optimization | optimize | optimized | optimizing | optimum | suboptimal
+r_68080c9348a09bb1,opto,opto,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",optokinetic | optometrist | optometry | optoelectronics
+r_40e0d60b3c0cb0de,opulent,opulent,wealthy; exhibiting wealth,root,English,opulent,opulence | opulent | opulently
+r_0d7b3fb5b041d2fa,or,or,"address, pray",root,Latin,or,adorable | adorably | adoration | adoratory | adore | adored | adorer | adoring | adoringly | inexorable | oracle | oratory | orison | peroration
+r_1bd074c5a7c8bac4,or,or,mouth,root,Latin,or,intraoral | oral | orally | orifice | peroral | transoral
+r_c5868c3c64d31bf2,ora,ora,"pray, plead, address, speak",root,Latin,ora-,adoration | exorable | inexorable | oracle | orate | oration | orator | oratorio | oratory | perorate | peroration | perorator
+r_dd42056118ea2331,orat,orat,"pray, plead, address, speak",root,Latin,ora-,adoration | orate | oration | oratorio | perorate | peroration | perorator | orator | oratory
+r_367793a75ee86b87,orb,orb,"wheel, circle",root,Latin,orb,orb | orbed | orbicular | exorbitant | orbit | suborbital
+r_da7db2f2ef63f590,orbit,orbit,orbit; course; wheel track,root,Latin orbita through English orbit,orbit,exorbitance | exorbitancy | exorbitantly | orbital | orbiter | orbiting | orbit | suborbital
+r_e301ca83b906d460,orbito,orbito-,eye socket; orbit,combining_form,Latin orbita plus connecting vowel,Wiktionary English prefix: orbito-,orbitofrontal
+r_287f097a2ea1582e,orch,orch,testicle,root,Greek,orch-,anorchia | cryptorchidism | monorchism | orchid | orchiectomy | orchiopexy | orchis | polyorchidism
+r_af4d4cad0b17931f,orches,orches,dance,root,Greek,orches-,orchestra
+r_07e951e6b3e85496,ord,ord,begin; begin to weave,root,Latin ordiri,ord,primordial
+r_d2ce97b34a2f4663,ord,ord,"row, rank, order",root,Latin,"ord, ordin",coordinate | disorder | extraordinary | grandorder | infraorder | magnorder | mirorder | ordain | ordainment | order | orderly | ordinal | ordinance | ordinary | ordnance | parvorder | preordain | preorder | quasiorder | reordain | reorder | suborder | subordinate | superordain | superorder
+r_fd1b780a5b138abe,ordain,ordain,ordain; decree; appoint to religious office,root,English via French and Latin,ordain,ordain | preordain | preordained

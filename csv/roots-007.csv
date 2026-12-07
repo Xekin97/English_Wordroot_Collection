@@ -1,32 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_4c38ca9904a40d8d,opis,opis-,behind,combining_form,Greek opisthen,kaikki-prefix-02335-sense-01,opisthenar
-r_48f9afc8c093a9cc,opisth,opisth-,behind; back,combining_form,Greek opisthen,Wiktionary: opisth-,opisthognathous
-r_340aa429242a2d44,opistho,opistho,behind,root,Greek,opisth-,anopisthograph | opisthobranch | opisthodomos | opisthoglyphous | opisthognathous | opisthograph | opisthokont | opisthosoma | opisthotonus
-r_84bb76b5c9a7261a,opo,opo-,juice; sap,combining_form,Greek,Merriam-Webster: opo-,opotherapy
-r_d03de97e8c69b8db,oppositi,oppositi-,situated opposite; having corresponding parts opposite,combining_form,Latin,Merriam-Webster: oppositi-,oppositisepalous
-r_c83dc89e2a074419,ops,ops,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",autopsy | biopsy | cyclops | hemianopsia | opsoclonus | rhodopsin | synopsis | synopsize
-r_8b25e5c289d79512,opsi,opsi,late,root,Greek,opsi-,opsimath
-r_1633c4414ca6dbf4,opson,opson,prepare for eating,root,Greek,opson-,opsonin | opsonoid
-r_3bae4f1a7270bada,opsono,opsono-,opsonin,combining_form,Greek or Latin; see reviewed source,Merriam-Webster combining forms: opsono-,opsonophagocytosis
-r_4c0e7e56e8f0dc2f,opt,opt2,choose,root,Latin,opt2,adopt | adoptee | adoption | adoptive | co-option | coopt | cooptation | nonoptional | opt | optation | optative | option | optional | optionality
-r_d8744a9b01edaaa7,opt,opt,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",autoptic | catadioptrics | catoptrics | catoptromancy | catoptrophobia | diopter | dioptre | dioptrics | optic | optical | optically | optician | opticist | optics | optokinetic | optometrist | optometry | panoptic | panopticon | pleoptics | synoptic | synoptical | eisoptrophobia
-r_fc6ac5fb5c0afdf5,optic,optic,of or relating to sight or the eye,root,English,optic,optic | panopticon | pleoptics | synoptic | optical | optically
-r_6584264abe784cb8,optico,optico-,optic and,combining_form,"French optico-, from Greek optikos",Merriam-Webster combining forms: optico-,opticospinal
-r_4067ecd7540d9ef6,optim,optim,best,root,Latin,optim-,optimal | optimally | optimism | optimist | optimistic | optimistically | optimization | optimize | optimized | optimizing | optimum | suboptimal
-r_68080c9348a09bb1,opto,opto,"eye, visual condition, vision, sight, inspection",root,Greek,"op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",optokinetic | optometrist | optometry | optoelectronics
-r_40e0d60b3c0cb0de,opulent,opulent,wealthy; exhibiting wealth,root,English,opulent,opulence | opulent | opulently
-r_0d7b3fb5b041d2fa,or,or,"address, pray",root,Latin,or,adorable | adorably | adoration | adoratory | adore | adored | adorer | adoring | adoringly | inexorable | oracle | oratory | orison | peroration
-r_1bd074c5a7c8bac4,or,or,mouth,root,Latin,or,intraoral | oral | orally | orifice | peroral | transoral
-r_c5868c3c64d31bf2,ora,ora,"pray, plead, address, speak",root,Latin,ora-,adoration | exorable | inexorable | oracle | orate | oration | orator | oratorio | oratory | perorate | peroration | perorator
-r_dd42056118ea2331,orat,orat,"pray, plead, address, speak",root,Latin,ora-,adoration | orate | oration | oratorio | perorate | peroration | perorator | orator | oratory
-r_367793a75ee86b87,orb,orb,"wheel, circle",root,Latin,orb,orb | orbed | orbicular | exorbitant | orbit | suborbital
-r_da7db2f2ef63f590,orbit,orbit,orbit; course; wheel track,root,Latin orbita through English orbit,orbit,exorbitance | exorbitancy | exorbitantly | orbital | orbiter | orbiting | orbit | suborbital
-r_e301ca83b906d460,orbito,orbito-,eye socket; orbit,combining_form,Latin orbita plus connecting vowel,Wiktionary English prefix: orbito-,orbitofrontal
-r_287f097a2ea1582e,orch,orch,testicle,root,Greek,orch-,anorchia | cryptorchidism | monorchism | orchid | orchiectomy | orchiopexy | orchis | polyorchidism
-r_af4d4cad0b17931f,orches,orches,dance,root,Greek,orches-,orchestra
-r_07e951e6b3e85496,ord,ord,begin; begin to weave,root,Latin ordiri,ord,primordial
-r_d2ce97b34a2f4663,ord,ord,"row, rank, order",root,Latin,"ord, ordin",coordinate | disorder | extraordinary | grandorder | infraorder | magnorder | mirorder | ordain | ordainment | order | orderly | ordinal | ordinance | ordinary | ordnance | parvorder | preordain | preorder | quasiorder | reordain | reorder | suborder | subordinate | superordain | superorder
-r_fd1b780a5b138abe,ordain,ordain,ordain; decree; appoint to religious office,root,English via French and Latin,ordain,ordain | preordain | preordained
 r_822fb562c4a56dd0,order,order,order; arrange; give a command,root,English via French and Latin,order,disorder | disordered | disorderly | order | ordered | ordering | orderliness | orderly | reorder | reordering | unordered
 r_3f17bdcd73bcbde2,ordin,ordin,"row, rank, order",root,Latin,"ord, ordin",co-ordinate | coordinal | coordinate | coordinated | coordinating | coordination | coordinator | extraordinaire | extraordinarily | extraordinary | incoordinate | incoordination | inordinate | inordinately | inordination | insubordinate | insubordination | ordinal | ordinance | ordinand | ordinariate | ordinarily | ordinariness | ordinary | ordinate | ordination | ordinative | preordination | reordination | subordinary | subordinate | subordinated | subordination | superordinate | superordination | uncoordinated
 r_9d9199c32b32f8a8,ore,ore-,mountain,combining_form,"Greek oros, mountain",Merriam-Webster combining forms: ore-,Oreamnos
@@ -999,3 +971,31 @@ r_70fbbdb68c64cdbb,relat,relat,carry back,root,Latin,relat,correlate | correlati
 r_5d97bc1bd25a2b54,release,release,to let go; free,root,English / see evidence,leas,releasable | release | released | unreleased
 r_faf63a4836902526,religio,religio-,religion,combining_form,religion,merriam_webster_source_entry: religio-,religiocentric | religiophilosophical
 r_ba3b6e91e2a8ac24,religion,religion,religion; religious belief or practice,root,English via French from Latin religio,independent lexicographical correction,irreligion | religion | religionist | religionize
+r_ce7628e9276edf17,religious,religious,pertaining to religion; devout,root,English from French and Latin religiosus,independent lexicographical correction,interreligious | irreligious | religious | religiously | religiousness | socioreligious | religiosity
+r_495c164c9d054510,rely,rely,depend; trust,root,"English from Old French relier, Latin religare",independent lexicographical correction,rely | misrely
+r_f2ea0ed1e29d1413,rem,rem,oar,root,Latin,rem-,bireme | trireme
+r_bf08d7f6c7f76953,remi,remi-,oar,combining_form,Latin,Merriam-Webster combining forms: remi-,remiped
+r_7eb735f753145910,ren,ren,kidney,root,Latin,ren-,renal
+r_31fccf1ac251ce87,rend,rend,"to give back, deliver or surrender",root,French,rend,render | rendezvous | surrender
+r_5b9fdee2c77dcd40,reno,reno-,kidney,combining_form,Latin ren,MorphoQuantics source reno-,renogram
+r_dfc4405f1b4360e4,rep,rep,crawl,root,Latin,"rep-, rept-",reptile
+r_c636765980cd2fd8,repro,repro-,reproduction,combining_form,clipping of reproduction,kaikki-prefix-02259-sense-01,reprogenetics
+r_0072f04b5848bee7,reproach,reproach,to blame or express disapproval; blame,root,English via Old French reprochier,reproach,irreproachable | reproach | reproachable | reproachful | reproachfully
+r_a2a5d73fc8416144,rept,rept,"crawl, creep",root,Latin,"rep-, rept-",reptile | reptilian
+r_14fc9d0c821c005c,resemble,resemble,to look like; be similar to,root,English via Old French resembler from Latin similare and similis,resemble,resemble | resemblance | resemblant
+r_f4cf0cad06983da8,resid,resid,left behind,root,Latin,resid-,reside | residence | resident | residual | residue
+r_31b47cbfa237028a,resino,resino-,resin,combining_form,Latin resina (resin),merriam_webster_source_entry: resino-,resinogenous
+r_b693e4cb52627fc3,resource,resource,a source of supply or a means of meeting a need,root,English resource from Old French resourse and Latin resurgere,resource,resourcefulness | resourceless
+r_428b83366b01c781,respiro,respiro-,respiration; breathing,combining_form,Latin respirare,en-respiro--en-prefix-6Pd6tYio,respirometer
+r_940e5aeab7982efe,rest,rest,rest; repose; cease work,root,English,rest,rest | rested | restful | resting | restless | restlessly | restlessness | restroom | unrest | restfulness
+r_a42588b412079fc5,ret,ret,net,root,Latin,ret-,reticle | reticulocyte | reticulosis | reticulum | retina
+r_be8643e97021bcb2,retic,retic,net,root,Latin,ret-,reticle | reticulocyte | reticulosis | reticulum
+r_4d8f3b4972bc2ad0,reticul,reticul,"net, network",root,Latin,reticul,reticulosis
+r_5e6bb7c14002c1c3,reticulo,reticulo,net,root,Latin,ret-,reticulocyte
+r_b20261126_a_reticulo_er,reticulo-,reticulo-,endoplasmic reticulum,combining_form,"Latin reticulum little net, anatomical term",pending_894269ec626cb32a4a18,reticulophagy
+r_0488960b00e48245,retin,retin-,retina,combining_form,English retina,Merriam-Webster combining forms: retin-,retinitis
+r_3cb62187ba5953b3,retin,retin-,resin,combining_form,"Greek rhētinē, resin",Merriam-Webster combining forms: retin-,Retinispora
+r_8839697a437fd8e2,retina,retina-,resin,combining_form,Greek rētinē,merriam_webster_source_entry: retina-,retinalite
+r_c4ed35e3d8b0da20,retini,retini-,resin,combining_form,New Latin from Greek rhētinē resin,merriam_webster_source_entry: retini-,Retinispora
+r_ad2d49338026988e,retino,retino-,retina,combining_form,Latin retina,Merriam-Webster combining forms: retino-,retinoscope
+r_0edbfb6ed2423239,retro,retro-,in a style evoking an earlier era,prefix,"shortened from retrospective, from Latin retro backward",kaikki-prefix-00295-sense-05,retrofuturism

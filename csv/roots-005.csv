@@ -1,29 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_116eb28cbb3094bd,folk,folk,"people, community",root,"English, from Old English folc",folk,folk | folklore | folkloric | folklorist | folksong | folksy | folktale | gentlefolk
-r_8fe624d2d81bf6d9,folliculo,folliculo-,follicle,combining_form,follicle + -o-,kaikki-prefix-02216-sense-01,folliculogenesis
-r_969ab3c658c4d748,follow,follow,follow; go after; accompany,root,Old English,follow,follow | follower | following
-r_6ffa478ee5c71710,fon,fon,be foolish; foolish person,root,Middle English,fon,fond | fondly | fondness
-r_ae6c7e94f8985dc3,font,font-,spring,root,Latin,font-,font | fontal | fontanelle
-r_d39ce4bd5d53c317,food,food,food; nourishment,root,Old English,food,food | foodie | foodstuff | seafood
-r_bc409e1b51ee36b9,fool,fool,fool; foolish person,root,Old French,fool,fool | foolish | foolishly | foolishness | foolproof
-r_f26bd756dd0d3ecc,foot,foot,foot; lower part; measure of length,root,Old English,foot,afoot | foot | footage | footed | footer | footing | footstep | underfoot | barefoot
-r_b6dc8f702d73a639,for-,for-,before; earlier; in front of,prefix,Old English; Middle English,fore,forebode | forecast | foreman | foremost | foresee | foreword | forebear | forbear
-r_cfba22a1e35b2161,for-,for-,"outside; beyond, amiss",prefix,"French for-, from Latin foris",kaikki-prefix-00162-sense-01,forfeit
-r_ff236504c834fb1c,for-,for-,"away, negative, destructive, or intensive force in older English word formation",prefix,"Old English for-, from Germanic",kaikki-prefix-00160-sense-01,forcast | forwander | fordo | forworship | forblack | forbid | forsake | forgrow | forslug
-r_a6ba54f5461afa8d,forc,-forc-,strong,root,Latin via Old French,forc,counterforce | enforce | enforceability | enforceable | enforced | enforcement | enforcer | force | forced | forceful | forcefully | forcefulness | forcible | forcibly | forcing | reinforce | reinforced | reinforcement | reinforcer | reinforcing | unenforceable | unforced | unreinforced | workforce
-r_62e224ef1e26826c,fore-,fore-,"before, in time or position",prefix,Old English,fore-,forearm | forebear | forecast | forecheck | forego | foregone | foreground | forehead | foreknow | foreman | forerun | foresail | foresee | foreshadow | foreshock | foretaste | foretell | forethought | forewarn | forebode | forestall | foreword | foreday | foredawn | foregear | forecabin | forebrain | forecourt | foredune | forebeach | forehearth | forecited | forefinger | forefather
-r_pending20261126_b_fore_omit,fore-,fore-,"going without; omission, variant of for-",prefix,variant spelling of Old English for-,b page 08 source,forego
-r_pending20261126_b_fore_out,fore-,fore-,out; outside,prefix,"Old French for- outside, spelling influenced by English fore-",b page 08 source,foreclose
-r_918b2f6ddecbcd42,forest,forest,forest; woodland,root,Middle English via Old French,forest,afforest | afforestation | deforest | deforestation | deforested | disafforest | disafforestation | disforest | forest | forestation | forested | forester | forestland | forestry | reafforest | reafforestation | reforest | reforestation | unforested
-r_7cbebcc8fd2ae037,form,form,"shape, form",root,Latin,form,aliform | antiformalist | antireform | auriform | bioinformatics | coliform | conform | conformable | conformal | conformance | conformation | conformism | conformist | conformity | cross-platform | cruciform | cubiform | cuneiform | deform | deformation | deformed | deformity | disinformation | form | formal | formalism | formalist | formalistic | formality | formalization | formalize | formalized | formally | format | formation | formative | formatting | formed | forming | formless | formlessness | formula | formulaic | formularize | formulary | formulate | formulated | formulation | formulize | fusiform | inform | informal | informality | informally | informant | informatics | information | informational | informative | informed | informer | informing | landform | large-format | malformation | malformed | misinform | misinformation | misinformed | multiform | napiform | non-conforming | nonconformism | nonconformist | nonconformity | nonuniform | oviform | piciform | piliform | piriform | platform | reform | reformat | reformation | reformatory | reformed | reformer | reforming | reformism | reformist | reformulate | reformulated | reformulation | reniform | semiformal | spongiform | transform | transformation | transformational | transformative | transformed | transformer | unformed | uniform | uniformed | uniformitarian | uniformitarianism | uniformity | uniformly | uninformative | uninformed | unreformed | untransformed | variform | vermiform | waveform | log-transformed
-r_c4c078a7f4298896,form,form-,formic acid,combining_form,"from formic acid, ultimately Latin formica ant",kaikki-prefix-01707-sense-01,formamide
-r_846035f88067859c,formic,-formic-,ant,root,Latin,formic-,formic acid
-r_9c0ad1a296311705,formid,formid,fear,root,Latin,formid,formidability | formidable
-r_189861e292be4835,fornic,fornic-,vault,root,Latin,fornic-,fornication
-r_18c29aaab4bf7a55,fort,fort2,strong,root,Latin,fort2,comfort | comfortable | comfortably | comforter | comforting | comfortingly | comfortless | discomfort | discomforting | effort | effortful | effortless | effortlessly | effortlessness | fort | forte | fortification | fortified | fortifier | fortify | fortitude | fortitudinous | fortress | uncomfortable | uncomfortably
-r_4fd2ae4738027252,fort,fort1,"luck, chance",root,Latin,fort1,fortuitous | fortuity | fortunate | fortune | misfortune | unfortunate
-r_b19fa31f267b94d5,forth,forth,"forward, onward, out",root,"English, from Old English forð",forth,forth | forthcoming | forthright
-r_88a01bf4286ab2ef,fortu,fortu,"chance, luck",root,Latin chance family; instructional form,fortu,fortuitous | fortunate | fortunately | fortune | fortuneteller | fortunetelling
 r_11ca0fc21410f707,fortun,fortun-,luck,root,Latin,fortun,fortunate | fortunately | fortune | fortuneteller | fortunetelling | misfortune
 r_3b5378d911990638,fortuna,fortuna-,luck,root,Latin,fortun,fortunate | fortunately
 r_cf3ba817cb8c6491,fortune,fortune,"fortune; chance, fate, wealth",root,Old French / Latin,fortune,fortune | fortuneteller | fortunetelling | misfortune
@@ -950,7 +925,6 @@ r_6d6bc4888e711856,kreo,kreo-,flesh; meat,combining_form,"Greek kreas, flesh",Me
 r_86dc19f70b17d376,kudo,kudo,a single expression of praise,root,English back-formation from Greek kudos,kudo-,kudos
 r_9cb5b0b31d1d189c,kymo,kymo-,wave,combining_form,Greek kyma,Merriam-Webster combining forms: kymo-,kymograph
 r_12c1a39425d80a71,kypho,kypho-,humped,combining_form,Greek,kypho-,kyphosis | kyphotic
-r_6ef9bb754aedcdd2,La,La-,used to form African-American female given names,prefix,African-American English name-forming prefix,kaikki-prefix-01243-sense-01,LaKisha
 r_0cae21b3adf2b246,lab,lab,to work,root,Latin,"labor, laborat, lab",belabor | collaborate | elaborate | labor | laboratory | laborer | laborious
 r_990889a67038852e,lab,lab-,"slide, slip",root,Latin,"lab-, laps-",labile
 r_eb8914e816d4302e,lab,lab-,"grasp, seize, take",root,Greek,"lab-, lep-",disyllabic | disyllable | monosyllabic | monosyllable | octosyllabic | polysyllabic | polysyllable | syllabary | syllabic | syllabism | syllable | syllabogram | trisyllabic | trisyllable
@@ -999,3 +973,29 @@ r_4a9a1bbea2bf5a72,laryng,laryng,larynx,combining_form,Greek,-laryng-,laryngeal 
 r_44b0229623fe20fc,laryngo,laryngo-,larynx,root,"New Latin, from Greek",laryngo-,laryngopharyngitis | laryngopharynx | laryngoscope | laryngospasm
 r_b2e12547ab42be37,lass,lass,"faint, weary",root,Latin,lass,lassitude
 r_0789163d9ab55e91,last,last,to continue; endure,root,English,last,everlasting | last | lasting | outlast
+r_e0deeca6c9757fe7,last,last,final; following all others,root,"English, from Old English superlative of late",engra last,lastly
+r_3ee554795f2f473a,lat,lat,"broad, wide",root,Latin,lat,dilatate | dilatation | dilate | dilated | dilation | dilator | laticlave | latifoliate | latifundium | latitude | latitudinal | latitudinarian | latitudinous | vasodilation
+r_597fce10c132816a,lat,lat2,"carry, bring",root,Latin,"fer, lat2, -late",ablate | ablation | collate | collation | correlate | dilatory | elate | elated | elation | legislative | prelate | relate | relation | relative | translate | translation
+r_99e32898f06f7931,lat,lat1,side,root,Latin,lat1,bilateral | collateral | equilateral | lateral | quadrilateral | unilateral
+r_5c85ed7e226c948d,late,late,"late, delayed; recent",root,English from Old English læt,engra late,belated | belatedly | belatedness | late | lately | lateness | later | latest
+r_5a682045792252ef,later,-later-,side,root,Latin,later-,ambilateral | ambilaterality | bilateral | bilateralism | bilaterality | bilaterally | collateral | collateralize | collateralized | contralateral | equilateral | extralateral | inequilateral | ipsilateral | laterad | lateral | laterality | lateralization | lateralize | laterally | matrilateral | multilateral | nonlateral | patrilateral | plurilateral | quadrilateral | septilateral | trilateral | unilateral | unilateralism | unilateralist | unilaterally
+r_87e7169d04eebceb,lateri,lateri-,side; sideways,combining_form,"Latin latus, later-",Merriam-Webster combining forms: lateri-,laterigrade
+r_8ea72ff73c2ceb04,latero,latero-,side; to one side,combining_form,"Latin latus, later-",Merriam-Webster combining forms: latero-,lateroversion
+r_8e93faba78760762,lati,lati-,broad; wide,combining_form,Latin latus,Merriam-Webster combining forms: lati-,latifundium
+r_7856170142c99391,Latin,Latin,Latin language or Roman; relating to Latin,root,"English proper language name, from Latin Latinus",engra Latin,Latin | Latinate | Latinization | Latinize
+r_aad95c313aa924d2,laud,laud,praise,root,Latin,"laud-, laus-",cum laude | laud | laudable | laudation | lauds
+r_bf7cb47aa5a99743,laugh,laugh,laugh,root,"English, from Old English hlæhhan",engra laugh,laugh | laughable | laughably | laugher | laughing | laughingly | laughingstock | laughter
+r_efd8dfaeca04ab31,launch,launch,to set in motion; send forth,root,English via French,launch,launch | launcher | launching | relaunch
+r_a567a88ada326947,launder,launder,to wash or launder,root,English via French,laund,launder | laundered | launderer | launderette | laundering
+r_8a423bedeb567d71,laundry,laundry,laundry; washing or place for washing,root,English via French,laund,laundry | laundryman
+r_dd6f81e838468dbf,laur,laur-,laurel,root,"International Scientific Vocabulary from New Latin Laurus, ultimately Latin laurus","Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page32-line04323",laureate
+r_f5d82adf7ba35c94,lauro,lauro-,lauric acid,combining_form,New Latin Laurus via lauric acid,merriam_webster_source_entry: lauro-,lauromitrile
+r_pending20261126_c_lauro_laurel,lauro,lauro-,laurel,combining_form,Latin laurus,lauro-,laurophyll
+r_868851bb5623c28d,lav,lav,wash,root,Latin,lav-,lavation | lavatory | lavish | lavishly | lavishness | lave
+r_c80373640b519f57,law,law,law; legal rule or system,root,English from Old Norse,law,law | lawful | lawfully | lawfulness | lawless | lawlessness | lawyer | lawyering | lawyerly | outlaw | outlawing | unlawful | unlawfully
+r_3c4a20a07b540be3,lawn,lawn,lawn; mown grassy ground,root,Anglo-French,lawn,lawn | lawnmower | lawny | treelawn
+r_3f659b2bcc7b23a2,lax,lax,"loose, not tense, slack",root,Latin,lax-,lax | laxation | laxative | laxity | relax | relaxant | relaxation | relaxed | relaxer | relaxing
+r_5236c153195debcc,lay,lay,"put or place something down, typically so it rests on a surface",word_base,"English verb, Middle English leien, from Old English lecgan",lay,layer
+r_08f74e73579b955f,lead,lead,lead; guide; go first,root,Old English laedan,lead,lead | leader | leadership | leading | mislead | misleading | misleadingly
+r_3fa3889a33681005,lead,lead,lead; soft heavy metal; treat with lead,root,Old English lead,lead,leaded | unleaded
+r_f4b66cee37eae1e9,leaf,leaf,plant leaf; leaf of a book,root,English from Old English leaf,engra leaf,leaf | leafed | leafless | leaflet | leafy

@@ -1,254 +1,5 @@
 [
   {
-    "id": "r_7e0479e9f431bd26",
-    "root": "-morphi",
-    "source_form": "-morphi",
-    "meaning": "ones having a specified form in fish taxa larger than a genus",
-    "class": "suffix",
-    "origin": "New Latin, from Greek",
-    "source_entry": "Merriam-Webster: -morphi",
-    "family_id": "g_d7e4947eae9b8ec7",
-    "example": [
-      "Halecomorphi"
-    ],
-    "related_root_ids": [
-      "r_1b062b7167b668e6",
-      "r_d7e4947eae9b8ec7"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8bb15eafcec420cd",
-    "root": "-morphic",
-    "source_form": "-morphic",
-    "meaning": "form",
-    "class": "suffix",
-    "origin": "Greek",
-    "example": [
-      "actinomorphic",
-      "allelomorphic",
-      "allomorphic",
-      "anamorphic",
-      "anthropomorphic",
-      "dimorphic",
-      "dysmorphic",
-      "ectomorphic",
-      "enantiomorphic",
-      "endomorphic",
-      "epimorphic",
-      "gynandromorphic",
-      "hemimorphic",
-      "holomorphic",
-      "hemimetamorphic"
-    ],
-    "family_id": "g_ca38fe64a4af5a12",
-    "related_root_ids": [
-      "r_446db706db8936cf",
-      "r_7f323ade0678ffd5",
-      "r_92b79d8583f93719",
-      "r_bd83ced28e85d336",
-      "r_f9485316fab6bbce",
-      "r_pending20261126_b_morph_linguistic"
-    ],
-    "source_entry": "morph/o",
-    "pending_family_examples": 1
-  },
-  {
-    "id": "r_92b79d8583f93719",
-    "root": "-morphism",
-    "source_form": "-morphism",
-    "meaning": "state or quality of having a form",
-    "class": "suffix",
-    "origin": "Greek morphe",
-    "source_entry": "Merriam-Webster combining forms: -morphism",
-    "family_id": "g_ca38fe64a4af5a12",
-    "example": [
-      "isomorphism"
-    ],
-    "related_root_ids": [
-      "r_446db706db8936cf",
-      "r_7f323ade0678ffd5",
-      "r_8bb15eafcec420cd",
-      "r_bd83ced28e85d336",
-      "r_f9485316fab6bbce",
-      "r_pending20261126_b_morph_linguistic"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f9485316fab6bbce",
-    "root": "-morphosis",
-    "source_form": "-morphosis",
-    "meaning": "change of form",
-    "class": "historical_stem",
-    "origin": "Latin from Greek morphōsis; historical/teaching index, not claimed as a productive English affix in the example",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page36-line05009",
-    "family_id": "g_ca38fe64a4af5a12",
-    "example": [
-      "metamorphosis"
-    ],
-    "related_root_ids": [
-      "r_446db706db8936cf",
-      "r_7f323ade0678ffd5",
-      "r_8bb15eafcec420cd",
-      "r_92b79d8583f93719",
-      "r_bd83ced28e85d336",
-      "r_pending20261126_b_morph_linguistic"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_446db706db8936cf",
-    "root": "-morphous",
-    "source_form": "-morphous",
-    "meaning": "form",
-    "class": "suffix",
-    "origin": "Greek",
-    "example": [
-      "amorphous",
-      "isomorphous"
-    ],
-    "family_id": "g_ca38fe64a4af5a12",
-    "related_root_ids": [
-      "r_7f323ade0678ffd5",
-      "r_8bb15eafcec420cd",
-      "r_92b79d8583f93719",
-      "r_bd83ced28e85d336",
-      "r_f9485316fab6bbce",
-      "r_pending20261126_b_morph_linguistic"
-    ],
-    "source_entry": "morph/o",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_5fe73b2e967093bd",
-    "root": "-morphy",
-    "source_form": "-morphy",
-    "meaning": "state of having a specified form",
-    "class": "suffix",
-    "origin": "Greek morphē through -morph and -y",
-    "source_entry": "Merriam-Webster combining forms: -morphy",
-    "family_id": "g_5fe73b2e967093bd",
-    "example": [
-      "isomorphy"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ab75f4ca9e47d9eb",
-    "root": "-most",
-    "source_form": "-most",
-    "meaning": "the furthest",
-    "class": "suffix",
-    "origin": "Old English -mest, assimilated to most",
-    "source_entry": "extrem-",
-    "family_id": "g_ab75f4ca9e47d9eb",
-    "example": [
-      "inmost",
-      "easternmost"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_51cc43b47df39233",
-    "root": "-motide",
-    "source_form": "-motide",
-    "meaning": "peptide immunological agent for active immunization",
-    "class": "suffix",
-    "origin": "pharmaceutical peptide naming stem -tide",
-    "source_entry": "wiktionary_sense: -motide",
-    "family_id": "g_51cc43b47df39233",
-    "example": [
-      "tecemotide"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3f89da4f6bb12959",
-    "root": "-motor",
-    "source_form": "-motor",
-    "meaning": "motion; motor function",
-    "class": "suffix",
-    "origin": "Latin motor",
-    "source_entry": "Wiktionary: -motor",
-    "family_id": "g_3f89da4f6bb12959",
-    "example": [
-      "vasomotor"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7d75042cfe6266dc",
-    "root": "-mya",
-    "source_form": "-mya",
-    "meaning": "creatures having specified musculature in higher taxa of mollusks",
-    "class": "suffix",
-    "origin": "New Latin, from Greek",
-    "source_entry": "Merriam-Webster: -mya",
-    "family_id": "g_7d75042cfe6266dc",
-    "example": [
-      "Heteromya"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1c4c1d61e16104e3",
-    "root": "-myces",
-    "source_form": "-myces",
-    "meaning": "fungus, in scientific names",
-    "class": "suffix",
-    "origin": "Greek mykes",
-    "source_entry": "Merriam-Webster combining forms: -myces",
-    "family_id": "g_db70b4d37f681cc1",
-    "example": [
-      "Actinomyces"
-    ],
-    "related_root_ids": [
-      "r_db70b4d37f681cc1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_37accf993475625a",
-    "root": "-mycete",
-    "source_form": "-mycete",
-    "meaning": "fungus",
-    "class": "suffix",
-    "origin": "Greek",
-    "example": [
-      "ascomycete",
-      "basidiomycete",
-      "zygomycete"
-    ],
-    "family_id": "g_37accf993475625a",
-    "related_root_ids": [],
-    "source_entry": "mycet-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_87efc1675fe721ed",
-    "root": "-mycin",
-    "source_form": "-mycin",
-    "meaning": "fungus",
-    "class": "suffix",
-    "origin": "Greek",
-    "example": [
-      "mycomycin",
-      "neomycin"
-    ],
-    "family_id": "g_87efc1675fe721ed",
-    "related_root_ids": [
-      "r_a2c54b3e2503e806"
-    ],
-    "source_entry": "mycet-",
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_a2c54b3e2503e806",
     "root": "-mycin",
     "source_form": "-mycin",
@@ -10167,21 +9918,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_pending20261126_b_son_patronymic",
-    "root": "-son",
-    "source_form": "-son",
-    "meaning": "son or descendant of the named parent, in surnames",
-    "class": "suffix",
-    "origin": "English son in patronymics",
-    "source_entry": "kaikki-suffix-00229-sense-01",
-    "family_id": "g_pending20261126_b_son_patronymic",
-    "example": [
-      "Johnson"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_3b5c15e5f2240837",
     "root": "-sona",
     "source_form": "-sona",
@@ -10787,21 +10523,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_ebb8cb31a8bd5100",
-    "root": "-sson",
-    "source_form": "-sson",
-    "meaning": "Patronymic surname ending, an alternative form of -son (chiefly names of Scandinavian origin).",
-    "class": "suffix",
-    "origin": "Scandinavian genitive -s plus son",
-    "source_entry": "-sson",
-    "family_id": "g_ebb8cb31a8bd5100",
-    "example": [
-      "Jansson"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_f9cb0f89f9e4c563",
     "root": "-st",
     "source_form": "-st",
@@ -11059,21 +10780,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_4515f24e574456d8",
-    "root": "-stein",
-    "source_form": "-stein",
-    "meaning": "surname-forming element sometimes added to a personal name (patronymic or matronymic)",
-    "class": "suffix",
-    "origin": "German -stein",
-    "source_entry": "-stein",
-    "family_id": "g_4515f24e574456d8",
-    "example": [
-      "Brandstein"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_aaeaa279e6e2ef05",
     "root": "-steine",
     "source_form": "-steine",
@@ -11147,26 +10853,7 @@
     "example": [
       "gangster"
     ],
-    "related_root_ids": [
-      "r_pending20261126_b_ster_nickname"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_b_ster_nickname",
-    "root": "-ster",
-    "source_form": "-ster",
-    "meaning": "playful or affectionate suffix attached to a personal name",
-    "class": "suffix",
-    "origin": "English nickname-forming use",
-    "source_entry": "kaikki-suffix-00330-sense-02",
-    "family_id": "g_9aec994d0711f36b",
-    "example": [
-      "Mikester"
-    ],
-    "related_root_ids": [
-      "r_9aec994d0711f36b"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -12523,21 +12210,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_8ec57f1ce4ccd31b",
-    "root": "-Tok",
-    "source_form": "-Tok",
-    "meaning": "TikTok community or content topic",
-    "class": "suffix",
-    "origin": "English TikTok",
-    "source_entry": "Wiktionary English suffix: -Tok",
-    "family_id": "g_8ec57f1ce4ccd31b",
-    "example": [
-      "BookTok"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_7eb085e76ade283d",
     "root": "-tokous",
     "source_form": "-tokous",
@@ -13504,55 +13176,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_d9f06ec77e86d6f7",
-    "root": "-Tube",
-    "source_form": "-Tube",
-    "meaning": "YouTube community or video genre designated by a preceding topic",
-    "class": "suffix",
-    "origin": "YouTube",
-    "source_entry": "-Tube",
-    "family_id": "g_d9f06ec77e86d6f7",
-    "example": [
-      "BookTube"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261126_c_Tuber_video",
-    "root": "-Tuber",
-    "source_form": "-Tuber",
-    "meaning": "YouTube-style creator of specified kind",
-    "class": "suffix",
-    "origin": "back-formation from YouTuber",
-    "source_entry": "pending_2ed57817f12c0c2704f2",
-    "family_id": "g_b20261126_c_tuber_video",
-    "example": [
-      "VTuber"
-    ],
-    "related_root_ids": [
-      "r_b20261126_c_tuber_video"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261126_c_tuber_video",
-    "root": "-tuber",
-    "source_form": "-tuber",
-    "meaning": "YouTube-style creator of specified kind",
-    "class": "suffix",
-    "origin": "back-formation from YouTuber",
-    "source_entry": "pending_f73fad7a46f423c40cfc",
-    "family_id": "g_b20261126_c_tuber_video",
-    "example": [
-      "vtuber"
-    ],
-    "related_root_ids": [
-      "r_b20261126_c_Tuber_video"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_745a878d31d83205",
     "root": "-tude",
     "source_form": "-tude",
@@ -13627,21 +13250,6 @@
     "related_root_ids": [
       "r_3f2169dc71dbf5c6"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_897615bee4c9276d",
-    "root": "-twt",
-    "source_form": "-twt",
-    "meaning": "Twitter community or genre of posts",
-    "class": "suffix",
-    "origin": "clipped from Twitter",
-    "source_entry": "wiktionary_sense: -twt",
-    "family_id": "g_897615bee4c9276d",
-    "example": [
-      "booktwt"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -15799,23 +15407,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_1286339fc13994e3",
-    "root": "-z",
-    "source_form": "-z",
-    "meaning": "forms an informal nickname from a personal name (nonstandard spelling)",
-    "class": "suffix",
-    "origin": "rhotic-to-z transformation in familiar names",
-    "source_entry": "wiktionary_alternative_sense: -z",
-    "family_id": "g_1286339fc13994e3",
-    "example": [
-      "Baz"
-    ],
-    "related_root_ids": [
-      "r_a19096527564fee7"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_a19096527564fee7",
     "root": "-z",
     "source_form": "-z",
@@ -15827,9 +15418,7 @@
     "example": [
       "soz"
     ],
-    "related_root_ids": [
-      "r_1286339fc13994e3"
-    ],
+    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -16089,21 +15678,6 @@
       "r_af985d12aae17be7",
       "r_rem20261125_b_zygous_pair"
     ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ab341db077e6be0a",
-    "root": "-zza",
-    "source_form": "-zza",
-    "meaning": "Forms nicknames, especially of personal names (originally Australian English).",
-    "class": "suffix",
-    "origin": "Australian English alteration of -er and -a",
-    "source_entry": "-zza",
-    "family_id": "g_ab341db077e6be0a",
-    "example": [
-      "Gazza"
-    ],
-    "related_root_ids": [],
     "pending_family_examples": 0
   },
   {
@@ -20638,6 +20212,458 @@
       "r_10eb21298f52caca",
       "r_8fc05c98294c142b",
       "r_af27ec55043c8770"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2417230e9594b5a0",
+    "root": "amelo",
+    "source_form": "amelo-",
+    "meaning": "involving tooth enamel",
+    "class": "prefix",
+    "origin": "enamel plus -o-",
+    "source_entry": "amelo-",
+    "family_id": "g_2417230e9594b5a0",
+    "example": [
+      "ameloblast"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_74d358b9f4a2db47",
+    "root": "amen",
+    "source_form": "amen",
+    "meaning": "pleasant, agreeable",
+    "class": "root",
+    "origin": "historical Scots amen, variant of amene",
+    "source_entry": "amen",
+    "family_id": "g_e7f9e959d6fb3e00",
+    "example": [
+      "amenity"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_76dbbd7b5a4fde35",
+    "root": "amer",
+    "source_form": "amer-",
+    "meaning": "American and",
+    "class": "combining_form",
+    "origin": "American",
+    "source_entry": "merriam_webster_source_entry: amer-",
+    "family_id": "g_76dbbd7b5a4fde35",
+    "example": [
+      "Amerasian"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f410f421ea236a8e",
+    "root": "amic",
+    "source_form": "amic",
+    "meaning": "friend, love",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amicability",
+      "amicable"
+    ],
+    "family_id": "g_b8bc76ecaa4934a8",
+    "related_root_ids": [
+      "r_018b1e85798df1b1",
+      "r_2ed4886efd7c64c3",
+      "r_3b99d809f0a090a7",
+      "r_56f8d6bd25e53776",
+      "r_ef0bc7d75a5703b5"
+    ],
+    "source_entry": "amic",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b20261126_a_amido",
+    "root": "amido-",
+    "source_form": "amido-",
+    "meaning": "containing an amide group",
+    "class": "combining form",
+    "origin": "from amide",
+    "source_entry": "pending_437f02f270b652b8a54e",
+    "family_id": "g_b20261126_a_amido",
+    "example": [
+      "amidosulfuric acid"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_93ef81dd69f6e7d2",
+    "root": "amino",
+    "source_form": "amino-",
+    "meaning": "amino group (chemistry)",
+    "class": "combining_form",
+    "origin": "amine",
+    "source_entry": "en-amino--en-prefix-BZzGTkc5",
+    "family_id": "g_93ef81dd69f6e7d2",
+    "example": [
+      "aminobenzene"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_da59dc0d2d9c4cb2",
+    "root": "ammonio",
+    "source_form": "ammonio-",
+    "meaning": "ammonium; ammonium analogue of a mineral",
+    "class": "combining_form",
+    "origin": "ammonium",
+    "source_entry": "kaikki-prefix-01339-sense-01",
+    "family_id": "g_da59dc0d2d9c4cb2",
+    "example": [
+      "ammoniojarosite"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6c682670faca422b",
+    "root": "ammono",
+    "source_form": "ammono-",
+    "meaning": "ammonia",
+    "class": "combining_form",
+    "origin": "International scientific terminology, from ammonia",
+    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00361",
+    "family_id": "g_6c682670faca422b",
+    "example": [
+      "ammonolysis",
+      "ammonocarbonic acid"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ca9ea375c1cca536",
+    "root": "amni",
+    "source_form": "amni/o",
+    "meaning": "amnion; fetal membrane",
+    "class": "root",
+    "origin": "Greek amnion",
+    "source_entry": "medical combining form amni/o",
+    "family_id": "g_56b04b8b1948f699",
+    "example": [
+      "amniocentesis",
+      "amnioscope",
+      "amniote",
+      "amniotic",
+      "anamniote"
+    ],
+    "related_root_ids": [
+      "r_4f670906e0f11177"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4f670906e0f11177",
+    "root": "amnio",
+    "source_form": "amnio-",
+    "meaning": "amnion; fetal membrane",
+    "class": "combining_form",
+    "origin": "Greek amnion",
+    "source_entry": "Merriam-Webster dictionary, amnio-",
+    "family_id": "g_56b04b8b1948f699",
+    "example": [
+      "amniocentesis"
+    ],
+    "related_root_ids": [
+      "r_ca9ea375c1cca536"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_10eb21298f52caca",
+    "root": "amoeb",
+    "source_form": "amoeb-",
+    "meaning": "amoeba",
+    "class": "combining_form",
+    "origin": "Greek via amoeba",
+    "source_entry": "wiktionary_sense: amoeb-",
+    "family_id": "g_fc5bdfb1ae993a0f",
+    "example": [
+      "amoebiasis"
+    ],
+    "related_root_ids": [
+      "r_8fc05c98294c142b",
+      "r_af27ec55043c8770",
+      "r_f1016153325fd2a1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8fc05c98294c142b",
+    "root": "amoebo",
+    "source_form": "amoebo-",
+    "meaning": "amoeba",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Wiktionary English prefix: amoebo-",
+    "family_id": "g_fc5bdfb1ae993a0f",
+    "example": [
+      "amoebocyte"
+    ],
+    "related_root_ids": [
+      "r_10eb21298f52caca",
+      "r_af27ec55043c8770",
+      "r_f1016153325fd2a1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3b99d809f0a090a7",
+    "root": "amor",
+    "source_form": "amor",
+    "meaning": "love, friendship",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amorous",
+      "enamor"
+    ],
+    "family_id": "g_b8bc76ecaa4934a8",
+    "related_root_ids": [
+      "r_018b1e85798df1b1",
+      "r_2ed4886efd7c64c3",
+      "r_56f8d6bd25e53776",
+      "r_ef0bc7d75a5703b5",
+      "r_f410f421ea236a8e"
+    ],
+    "source_entry": "am, ama, amor",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_fd40578d4b9dcc22",
+    "root": "amorph",
+    "source_form": "amorph-",
+    "meaning": "amorphous",
+    "class": "combining_form",
+    "origin": "Greek amorphos (amorphous)",
+    "source_entry": "merriam_webster_source_entry: amorph-",
+    "family_id": "g_fd40578d4b9dcc22",
+    "example": [
+      "amorphism"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0fc006f7fc0bdebf",
+    "root": "ampel",
+    "source_form": "ampel-",
+    "meaning": "grapevine",
+    "class": "combining_form",
+    "origin": "Greek ampelos vine",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",
+    "family_id": "g_8dae61afb03257e6",
+    "example": [
+      "ampelography"
+    ],
+    "related_root_ids": [
+      "r_65c1b948c717595e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_65c1b948c717595e",
+    "root": "ampelo",
+    "source_form": "ampelo-",
+    "meaning": "grapevine",
+    "class": "combining_form",
+    "origin": "Greek ampelos vine",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",
+    "family_id": "g_8dae61afb03257e6",
+    "example": [
+      "ampelography"
+    ],
+    "related_root_ids": [
+      "r_0fc006f7fc0bdebf"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_115574178e63eb22",
+    "root": "amph",
+    "source_form": "amph",
+    "meaning": "both, on both sides",
+    "class": "prefix",
+    "origin": "Greek amph-, variant of amphi-",
+    "source_entry": "amph",
+    "family_id": "g_0f099155f6cc5078",
+    "example": [
+      "amphitheatre",
+      "amphimacer",
+      "amphibian",
+      "amphibolic",
+      "amphibious",
+      "amphibole",
+      "amphoterism",
+      "amphistyly",
+      "Amphipoda"
+    ],
+    "related_root_ids": [
+      "r_6f5b8121e0def554",
+      "r_a43ad166cd8e1d97",
+      "r_e10ab4050b40cd85"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6f5b8121e0def554",
+    "root": "amphi",
+    "source_form": "amphi-",
+    "meaning": "around; surrounding",
+    "class": "combining_form",
+    "origin": "Greek amphi",
+    "source_entry": "amphi- around; surrounding",
+    "family_id": "g_0f099155f6cc5078",
+    "example": [
+      "amphivasal"
+    ],
+    "related_root_ids": [
+      "r_115574178e63eb22",
+      "r_a43ad166cd8e1d97",
+      "r_e10ab4050b40cd85"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a43ad166cd8e1d97",
+    "root": "amphi",
+    "source_form": "amphi-",
+    "meaning": "both, on both sides of, both kinds",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "amphibian",
+      "amphibious",
+      "amphibole",
+      "amphibolic",
+      "amphipoda",
+      "amphistyly",
+      "amphitheater",
+      "amphitheatre",
+      "amphiprostyle",
+      "amphimacer",
+      "amphicoelous",
+      "amphiprotic",
+      "amphimixis",
+      "amphiarthrosis"
+    ],
+    "family_id": "g_0f099155f6cc5078",
+    "related_root_ids": [
+      "r_115574178e63eb22",
+      "r_6f5b8121e0def554",
+      "r_e10ab4050b40cd85"
+    ],
+    "source_entry": "amph-, amphi-",
+    "pending_family_examples": 5
+  },
+  {
+    "id": "r_e10ab4050b40cd85",
+    "root": "ampho",
+    "source_form": "ampho-",
+    "meaning": "both; on both sides",
+    "class": "prefix",
+    "origin": "Greek ampho",
+    "source_entry": "ampho-",
+    "family_id": "g_0f099155f6cc5078",
+    "example": [
+      "amphoteric",
+      "amphora"
+    ],
+    "related_root_ids": [
+      "r_115574178e63eb22",
+      "r_6f5b8121e0def554",
+      "r_a43ad166cd8e1d97"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0f0cc9f05aabd95f",
+    "root": "ampl",
+    "source_form": "ampl",
+    "meaning": "large, spacious",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "amplification",
+      "amplify",
+      "amplitude",
+      "amplifier",
+      "amplified",
+      "amply",
+      "ample"
+    ],
+    "family_id": "g_015bdad32553599f",
+    "related_root_ids": [],
+    "source_entry": "ampl",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9b9f44de13c63342",
+    "root": "amuse",
+    "source_form": "amuse",
+    "meaning": "divert or entertain",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "amuse",
+    "family_id": "g_3fefcbec1a5ef888",
+    "example": [
+      "amuse",
+      "amused",
+      "amusement",
+      "unamused",
+      "amusedly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_41995c0a2c526e1f",
+    "root": "amygdal",
+    "source_form": "amygdal",
+    "meaning": "almond",
+    "class": "root",
+    "origin": "Greek",
+    "example": [
+      "amygdala",
+      "amygdale",
+      "amygdalin",
+      "amygdaloid"
+    ],
+    "family_id": "g_29a8d5fe94dbc47d",
+    "related_root_ids": [
+      "r_2bb7f0885a8eada2",
+      "r_pending20261126_b_amygdal_tonsil"
+    ],
+    "source_entry": "amygdal-",
+    "pending_family_examples": 2
+  },
+  {
+    "id": "r_pending20261126_b_amygdal_tonsil",
+    "root": "amygdal",
+    "source_form": "amygdal-",
+    "meaning": "tonsil; amygdala",
+    "class": "combining_form",
+    "origin": "Greek amygdale almond, tonsil",
+    "source_entry": "amygdal-",
+    "family_id": "g_29a8d5fe94dbc47d",
+    "example": [
+      "amygdalectomy"
+    ],
+    "related_root_ids": [
+      "r_2bb7f0885a8eada2",
+      "r_41995c0a2c526e1f"
     ],
     "pending_family_examples": 0
   }

@@ -1,929 +1,4 @@
 {
-  "liar": [
-    {
-      "id": "r_bd22e26c6de4375f",
-      "root": "-ar",
-      "meaning": "a person or thing that does",
-      "peers": [
-        "bursar",
-        "liar",
-        "carrier",
-        "farmer",
-        "burglar"
-      ]
-    }
-  ],
-  "liberal": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberalism": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberalist": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberality": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    },
-    {
-      "id": "r_b7cdcb90d9054f03",
-      "root": "-ity",
-      "meaning": "state or quality of being",
-      "peers": [
-        "abnormality",
-        "absorptivity",
-        "ambiguity",
-        "amity",
-        "annuity",
-        "asperity",
-        "authenticity",
-        "bestiality",
-        "brutality",
-        "captivity",
-        "celebrity",
-        "clarity",
-        "constitutionality",
-        "credulity",
-        "dignity",
-        "divinity",
-        "duplicity",
-        "elasticity",
-        "enormity",
-        "extremity",
-        "fidelity",
-        "finality",
-        "hostility",
-        "humility",
-        "incredulity",
-        "ingenuity",
-        "majority",
-        "minority",
-        "promiscuity",
-        "prosperity",
-        "quality",
-        "validity",
-        "velocity",
-        "versatility",
-        "acidity",
-        "similarity",
-        "toxicity",
-        "virginity",
-        "mortality",
-        "immortality",
-        "superiority",
-        "peculiarity",
-        "plasticity",
-        "formality",
-        "originality",
-        "popularity",
-        "plurality",
-        "timidity",
-        "equality",
-        "humidity",
-        "rapidity",
-        "normality",
-        "practicality",
-        "familiarity",
-        "stupidity",
-        "universality",
-        "totality",
-        "triviality",
-        "vulgarity",
-        "eccentricity",
-        "sensuality",
-        "legality",
-        "irrationality",
-        "invalidity",
-        "rationality",
-        "punctuality",
-        "confidentiality",
-        "artificiality",
-        "informality",
-        "immorality",
-        "impartiality",
-        "particularity",
-        "laxity",
-        "nationality",
-        "bisexuality",
-        "morality",
-        "sexuality",
-        "modernity",
-        "actuality",
-        "domesticity",
-        "periodicity",
-        "infirmity",
-        "lucidity",
-        "tranquility",
-        "mentality",
-        "liberality",
-        "geniality",
-        "generality",
-        "centrality",
-        "conventionality",
-        "inhumanity",
-        "mutuality",
-        "banality",
-        "morbidity",
-        "specificity",
-        "amorality",
-        "absurdity",
-        "seniority",
-        "heterosexuality",
-        "homosexuality",
-        "frugality",
-        "civility",
-        "modality",
-        "angularity",
-        "atonality",
-        "avidity",
-        "carnality",
-        "catholicity",
-        "causality",
-        "corporeality",
-        "criticality",
-        "directionality",
-        "dissimilarity",
-        "effectuality",
-        "egocentricity",
-        "electricity",
-        "fatality",
-        "frigidity",
-        "illiberality",
-        "impracticality",
-        "inequality",
-        "instrumentality",
-        "insularity",
-        "intellectuality",
-        "irregularity",
-        "jocularity",
-        "locality",
-        "nasality",
-        "perplexity",
-        "personality",
-        "publicity",
-        "regularity",
-        "rotundity",
-        "tepidity",
-        "tonality",
-        "turbidity",
-        "typicality",
-        "vitality"
-      ]
-    }
-  ],
-  "liberalize": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberate": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    },
-    {
-      "id": "r_7240156d8749caab",
-      "root": "ate",
-      "meaning": "to make, cause, do",
-      "peers": [
-        "consecrate",
-        "navigate",
-        "expurgate",
-        "vacate",
-        "dictate",
-        "decapitate",
-        "liberate",
-        "aerate",
-        "associate",
-        "interpellate",
-        "concentrate",
-        "abbreviate",
-        "dissociate",
-        "formulate",
-        "terminate",
-        "dominate",
-        "innovate",
-        "gradate",
-        "illuminate",
-        "rotate",
-        "implicate",
-        "animate",
-        "cooperate",
-        "affiliate",
-        "duplicate",
-        "subjugate",
-        "derogate",
-        "eradicate",
-        "proliferate",
-        "agglomerate",
-        "congregate",
-        "exasperate",
-        "irrigate",
-        "accommodate",
-        "populate",
-        "consummate",
-        "annotate",
-        "palpate",
-        "circulate",
-        "operate",
-        "dislocate",
-        "dedicate",
-        "participate",
-        "agglutinate",
-        "exfoliate",
-        "orate",
-        "elevate",
-        "prognosticate",
-        "equate",
-        "illustrate",
-        "administrate",
-        "equivocate",
-        "regulate",
-        "motivate",
-        "obliterate",
-        "legislate",
-        "generate",
-        "emasculate",
-        "domesticate",
-        "elongate",
-        "activate",
-        "commemorate",
-        "narrate",
-        "calibrate",
-        "elucidate",
-        "abnegate",
-        "dissimulate",
-        "aggravate",
-        "locate",
-        "educate",
-        "agitate",
-        "abdicate",
-        "desecrate",
-        "indoctrinate",
-        "adjudicate",
-        "dehydrate",
-        "contraindicate",
-        "decelerate",
-        "annihilate",
-        "donate",
-        "decerebrate",
-        "divagate",
-        "advocate",
-        "negate",
-        "alienate",
-        "arrogate",
-        "deliberate",
-        "disintegrate",
-        "collocate",
-        "accumulate",
-        "accelerate",
-        "emigrate",
-        "segregate",
-        "decimate",
-        "assimilate",
-        "capitulate",
-        "coordinate",
-        "simulate",
-        "originate",
-        "evacuate",
-        "fluctuate",
-        "ovulate",
-        "alternate",
-        "graduate",
-        "interrogate",
-        "complicate",
-        "radiate",
-        "placate",
-        "gyrate",
-        "irradiate",
-        "enervate",
-        "validate",
-        "enunciate",
-        "resonate",
-        "nominate",
-        "incorporate",
-        "cerebrate",
-        "elaborate",
-        "aspirate",
-        "mediate",
-        "collaborate"
-      ]
-    }
-  ],
-  "liberation": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberator": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "libertarian": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    },
-    {
-      "id": "r_b7e0efd41b762681",
-      "root": "-arian",
-      "meaning": "person associated with, advocate of, or person of an age",
-      "peers": [
-        "authoritarian",
-        "nonagenarian",
-        "octogenarian",
-        "antiquarian",
-        "librarian",
-        "disciplinarian",
-        "libertarian",
-        "centenarian",
-        "septuagenarian"
-      ]
-    }
-  ],
-  "liberticide": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "libertinage": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "libertine": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    }
-  ],
-  "liberty": [
-    {
-      "id": "r_2ec7806fa7486e89",
-      "root": "liber",
-      "meaning": "free",
-      "peers": [
-        "illiberal",
-        "illiberality",
-        "liberal",
-        "liberalism",
-        "liberalist",
-        "liberality",
-        "liberalize",
-        "liberate",
-        "liberation",
-        "liberator",
-        "libertarian",
-        "liberticide",
-        "libertinage",
-        "libertine",
-        "liberty",
-        "postliberation",
-        "preliberation",
-        "ultraliberal",
-        "Liberia"
-      ]
-    },
-    {
-      "id": "r_f09c8a53bd3c5e70",
-      "root": "-ty",
-      "meaning": "state, condition, quality",
-      "peers": [
-        "abnormality",
-        "ambiguity",
-        "amity",
-        "annuity",
-        "asperity",
-        "authenticity",
-        "bestiality",
-        "brutality",
-        "constitutionality",
-        "credulity",
-        "dignity",
-        "divinity",
-        "duplicity",
-        "elasticity",
-        "enormity",
-        "extremity",
-        "fealty",
-        "finality",
-        "hostility",
-        "humility",
-        "incredulity",
-        "ingenuity",
-        "liberty",
-        "loyalty",
-        "majority",
-        "minority",
-        "plenty",
-        "poverty",
-        "promiscuity",
-        "prosperity",
-        "versatility",
-        "beauty",
-        "dainty",
-        "subtlety"
-      ]
-    }
-  ],
-  "librarian": [
-    {
-      "id": "r_b7e0efd41b762681",
-      "root": "-arian",
-      "meaning": "person associated with, advocate of, or person of an age",
-      "peers": [
-        "authoritarian",
-        "nonagenarian",
-        "octogenarian",
-        "antiquarian",
-        "librarian",
-        "disciplinarian",
-        "libertarian",
-        "centenarian",
-        "septuagenarian"
-      ]
-    },
-    {
-      "id": "r_c140a84cdb2fb04f",
-      "root": "libr",
-      "meaning": "book",
-      "peers": [
-        "interlibrary",
-        "librarian",
-        "library",
-        "libretto"
-      ]
-    }
-  ],
-  "library": [
-    {
-      "id": "r_a23546b210931afc",
-      "root": "-ary",
-      "meaning": "a person, thing, or place associated with",
-      "peers": [
-        "vespiary",
-        "secretary",
-        "library",
-        "infirmary",
-        "dictionary",
-        "vestiary",
-        "apiary",
-        "vocabulary",
-        "syllabary",
-        "beneficiary",
-        "aviary",
-        "depositary",
-        "emissary",
-        "adversary",
-        "mortuary",
-        "commissary",
-        "formulary"
-      ]
-    },
-    {
-      "id": "r_c140a84cdb2fb04f",
-      "root": "libr",
-      "meaning": "book",
-      "peers": [
-        "interlibrary",
-        "librarian",
-        "library",
-        "libretto"
-      ]
-    }
-  ],
-  "libretto": [
-    {
-      "id": "r_c140a84cdb2fb04f",
-      "root": "libr",
-      "meaning": "book",
-      "peers": [
-        "interlibrary",
-        "librarian",
-        "library",
-        "libretto"
-      ]
-    }
-  ],
-  "librophile": [
-    {
-      "id": "r_5249b2a3d8ad0b02",
-      "root": "libro",
-      "meaning": "book (rare formations)",
-      "peers": [
-        "librophile"
-      ]
-    }
-  ],
-  "libtard": [
-    {
-      "id": "r_rem20261125_b_tard_pejorative",
-      "root": "-tard",
-      "meaning": "contempt or doubt over a person's intelligence",
-      "peers": [
-        "libtard"
-      ]
-    }
-  ],
-  "libtarded": [
-    {
-      "id": "r_07472aac7211a14e",
-      "root": "-tarded",
-      "meaning": "Used to form adjectives conveying an attitude of contempt or doubt over the subject's intelligence. (offensive)",
-      "peers": [
-        "libtarded"
-      ]
-    }
-  ],
-  "license": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "licensed": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "licensee": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "licenser": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "licensing": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "licensure": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
   "licentious": [
     {
       "id": "r_2a93ca276458a6c0",
@@ -56476,6 +55551,690 @@
         "megastar",
         "megawatt",
         "mega-rich"
+      ]
+    }
+  ],
+  "megawatt": [
+    {
+      "id": "r_cc6592752e25e3c8",
+      "root": "mega",
+      "meaning": "large, great, million",
+      "peers": [
+        "acromegaly",
+        "adenomegaly",
+        "cardiomegaly",
+        "dactylomegaly",
+        "hepatomegaly",
+        "megabyte",
+        "megacephalous",
+        "megacycle",
+        "megadeath",
+        "megahertz",
+        "megalith",
+        "megalithic",
+        "megalomania",
+        "megalopolis",
+        "megalosaur",
+        "megaphone",
+        "megapod",
+        "megascope",
+        "megascopic",
+        "megaton",
+        "splenomegaly",
+        "megastar",
+        "megawatt",
+        "mega-rich"
+      ]
+    }
+  ],
+  "megohm": [
+    {
+      "id": "r_bnew20261125_meg_million",
+      "root": "meg-",
+      "meaning": "one million, before a vowel",
+      "peers": [
+        "megohm"
+      ]
+    }
+  ],
+  "meiobenthos": [
+    {
+      "id": "r_4b7ddd7f534a8973",
+      "root": "meio",
+      "meaning": "less",
+      "peers": [
+        "ameiosis",
+        "ameiotic",
+        "meiobenthos",
+        "meiofauna",
+        "meiosis",
+        "meiotic"
+      ]
+    }
+  ],
+  "meiofauna": [
+    {
+      "id": "r_4b7ddd7f534a8973",
+      "root": "meio",
+      "meaning": "less",
+      "peers": [
+        "ameiosis",
+        "ameiotic",
+        "meiobenthos",
+        "meiofauna",
+        "meiosis",
+        "meiotic"
+      ]
+    },
+    {
+      "id": "r_69678f8e2b5b8e63",
+      "root": "meio-",
+      "meaning": "small; little",
+      "peers": [
+        "meiofauna"
+      ]
+    }
+  ],
+  "meiosis": [
+    {
+      "id": "r_4b7ddd7f534a8973",
+      "root": "meio",
+      "meaning": "less",
+      "peers": [
+        "ameiosis",
+        "ameiotic",
+        "meiobenthos",
+        "meiofauna",
+        "meiosis",
+        "meiotic"
+      ]
+    }
+  ],
+  "meiospore": [
+    {
+      "id": "r_37a9d6f5cb52ee03",
+      "root": "meio-",
+      "meaning": "meiosis; meiotic division",
+      "peers": [
+        "meiospore"
+      ]
+    }
+  ],
+  "meiotic": [
+    {
+      "id": "r_4b7ddd7f534a8973",
+      "root": "meio",
+      "meaning": "less",
+      "peers": [
+        "ameiosis",
+        "ameiotic",
+        "meiobenthos",
+        "meiofauna",
+        "meiosis",
+        "meiotic"
+      ]
+    }
+  ],
+  "meladiorite": [
+    {
+      "id": "r_043ce376cd7902f1",
+      "root": "mela",
+      "meaning": "dark; black (petrology)",
+      "peers": [
+        "meladiorite"
+      ]
+    }
+  ],
+  "melancholia": [
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melancholic": [
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melancholy": [
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanin": [
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanism": [
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanoblastoma": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanocyte": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanoderma": [
+    {
+      "id": "r_34c58c1e48a0f656",
+      "root": "derma",
+      "meaning": "skin",
+      "peers": [
+        "bromoderma",
+        "dermatitis",
+        "dermatology",
+        "dermatophyte",
+        "dermatosis",
+        "erythroderma",
+        "leukoderma",
+        "melanoderma",
+        "xeroderma",
+        "scleroderma",
+        "keratoderma",
+        "staphyloderma",
+        "dermaplaning"
+      ]
+    },
+    {
+      "id": "r_b6a760130b20291d",
+      "root": "derm",
+      "meaning": "skin; skin or tissue layer",
+      "peers": [
+        "bromoderma",
+        "dermatitis",
+        "dermatology",
+        "dermatophyte",
+        "dermatosis",
+        "dermis",
+        "echinoderm",
+        "ectoderm",
+        "endoderm",
+        "epidermis",
+        "erythroderma",
+        "hypodermic",
+        "hypodermis",
+        "keratoderma",
+        "leukoderma",
+        "melanoderma",
+        "mesoderm",
+        "pachyderm",
+        "scleroderma",
+        "staphyloderma",
+        "taxidermy",
+        "xeroderma",
+        "dermal"
+      ]
+    }
+  ],
+  "melanogenesis": [
+    {
+      "id": "r_b20261126_a_melano_melanin",
+      "root": "melano-",
+      "meaning": "melanin or its formation",
+      "peers": [
+        "melanogenesis"
+      ]
+    }
+  ],
+  "melanoma": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    },
+    {
+      "id": "r_8c2a1fc7e885bec8",
+      "root": "-oma",
+      "meaning": "morbid growth",
+      "peers": [
+        "melanoma"
+      ]
+    }
+  ],
+  "melanophobia": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "melanophore": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    },
+    {
+      "id": "r_51f7fb2f2b540b71",
+      "root": "phor",
+      "meaning": "carry, bear",
+      "peers": [
+        "amphora",
+        "anaphora",
+        "antheridiophore",
+        "anthophore",
+        "carpophore",
+        "chromatophore",
+        "chromophore",
+        "conidiophore",
+        "ctenophore",
+        "cyanophore",
+        "diaphoresis",
+        "dysphoria",
+        "erythrophore",
+        "euphoria",
+        "euphoric",
+        "gametophore",
+        "gynophore",
+        "hymenophore",
+        "leucophore",
+        "melanophore",
+        "metaphor",
+        "metaphoric",
+        "metaphorical",
+        "metaphorically",
+        "odontophore",
+        "oophorectomy",
+        "phosphorescence",
+        "phosphorus",
+        "pyrophoric",
+        "semaphore",
+        "ionophor"
+      ]
+    },
+    {
+      "id": "r_dd77d2592f519666",
+      "root": "-phore",
+      "meaning": "carry, bear",
+      "peers": [
+        "antheridiophore",
+        "anthophore",
+        "carpophore",
+        "chromatophore",
+        "chromophore",
+        "conidiophore",
+        "ctenophore",
+        "diaphoresis",
+        "erythrophore",
+        "gametophore",
+        "gynophore",
+        "hymenophore",
+        "leucophore",
+        "melanophore",
+        "odontophore",
+        "oophorectomy",
+        "phosphorescence",
+        "cyanophore",
+        "sporophore"
+      ]
+    }
+  ],
+  "melanosis": [
+    {
+      "id": "r_0c32f4d068cedc83",
+      "root": "melano",
+      "meaning": "black",
+      "peers": [
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis"
+      ]
+    },
+    {
+      "id": "r_40eb164e603c7172",
+      "root": "melan",
+      "meaning": "black",
+      "peers": [
+        "amelanism",
+        "eumelanin",
+        "hypermelanic",
+        "melancholia",
+        "melancholic",
+        "melancholy",
+        "melanin",
+        "melanism",
+        "melanoblastoma",
+        "melanocyte",
+        "melanoma",
+        "melanophobia",
+        "melanophore",
+        "melanosis",
+        "neuromelanin",
+        "pheomelanin",
+        "aphaeomelanism"
+      ]
+    }
+  ],
+  "meld": [
+    {
+      "id": "r_23a5b432b3f43b96",
+      "root": "meld",
+      "meaning": "blend, merge",
+      "peers": [
+        "meld",
+        "melding"
+      ]
+    }
+  ],
+  "melding": [
+    {
+      "id": "r_23a5b432b3f43b96",
+      "root": "meld",
+      "meaning": "blend, merge",
+      "peers": [
+        "meld",
+        "melding"
+      ]
+    }
+  ],
+  "melilite": [
+    {
+      "id": "r_2fb273662484a182",
+      "root": "meli",
+      "meaning": "honey",
+      "peers": [
+        "melilite"
+      ]
+    }
+  ],
+  "meliorism": [
+    {
+      "id": "r_a05f1d72f52af832",
+      "root": "melior",
+      "meaning": "better",
+      "peers": [
+        "ameliorate",
+        "amelioration",
+        "meliorism"
+      ]
+    }
+  ],
+  "melissic": [
+    {
+      "id": "r_e8677afe30df7fb2",
+      "root": "meliss",
+      "meaning": "bee",
+      "peers": [
+        "melissophobia",
+        "melissic"
       ]
     }
   ]

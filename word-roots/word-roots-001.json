@@ -233,16 +233,6 @@
       ]
     }
   ],
-  "Adalynn": [
-    {
-      "id": "r_pending20261126_c_lynn_name",
-      "root": "-lynn",
-      "meaning": "female given-name ending",
-      "peers": [
-        "Adalynn"
-      ]
-    }
-  ],
   "Adventist": [
     {
       "id": "r_bfd249cbe6760d6c",
@@ -997,26 +987,6 @@
       ]
     }
   ],
-  "Baz": [
-    {
-      "id": "r_1286339fc13994e3",
-      "root": "-z",
-      "meaning": "forms an informal nickname from a personal name (nonstandard spelling)",
-      "peers": [
-        "Baz"
-      ]
-    }
-  ],
-  "Belinda": [
-    {
-      "id": "r_1974c4ee51456d5f",
-      "root": "-inda",
-      "meaning": "component of some female given names",
-      "peers": [
-        "Belinda"
-      ]
-    }
-  ],
   "Belmont": [
     {
       "id": "r_7b4a5a5952492808",
@@ -1092,26 +1062,6 @@
       ]
     }
   ],
-  "BookTok": [
-    {
-      "id": "r_8ec57f1ce4ccd31b",
-      "root": "-Tok",
-      "meaning": "TikTok community or content topic",
-      "peers": [
-        "BookTok"
-      ]
-    }
-  ],
-  "BookTube": [
-    {
-      "id": "r_d9f06ec77e86d6f7",
-      "root": "-Tube",
-      "meaning": "YouTube community or video genre designated by a preceding topic",
-      "peers": [
-        "BookTube"
-      ]
-    }
-  ],
   "Bookapalooza": [
     {
       "id": "r_43b43a4620acfc45",
@@ -1119,16 +1069,6 @@
       "meaning": "forms the name of a promotional event",
       "peers": [
         "Bookapalooza"
-      ]
-    }
-  ],
-  "Bookly": [
-    {
-      "id": "r_pending20261126_c_ly_brand",
-      "root": "-ly",
-      "meaning": "brand-name forming element",
-      "peers": [
-        "Bookly"
       ]
     }
   ],
@@ -1169,16 +1109,6 @@
       "meaning": "animal or group having a specified tail",
       "peers": [
         "Brachyura"
-      ]
-    }
-  ],
-  "Brandstein": [
-    {
-      "id": "r_4515f24e574456d8",
-      "root": "-stein",
-      "meaning": "surname-forming element sometimes added to a personal name (patronymic or matronymic)",
-      "peers": [
-        "Brandstein"
       ]
     }
   ],
@@ -2284,16 +2214,6 @@
       ]
     }
   ],
-  "CornHub": [
-    {
-      "id": "r_6bf726baa7d27acf",
-      "root": "-Hub",
-      "meaning": "humorous website name alluding to a content-sharing site",
-      "peers": [
-        "CornHub"
-      ]
-    }
-  ],
   "Corynocarpus": [
     {
       "id": "r_64096ea485def237",
@@ -2600,16 +2520,6 @@
       ]
     }
   ],
-  "Davidian": [
-    {
-      "id": "r_pending20261126_c_ian_armenian",
-      "root": "-ian",
-      "meaning": "Armenian patronymic suffix in romanized names",
-      "peers": [
-        "Davidian"
-      ]
-    }
-  ],
   "Davo": [
     {
       "id": "r_bnew20261125_o_colloquial",
@@ -2620,16 +2530,6 @@
         "arvo",
         "Davo",
         "weirdo"
-      ]
-    }
-  ],
-  "DeAndre": [
-    {
-      "id": "r_5bfe0672f953eb42",
-      "root": "De",
-      "meaning": "given-name formative used in African American naming",
-      "peers": [
-        "DeAndre"
       ]
     }
   ],
@@ -2974,16 +2874,6 @@
       "meaning": "higher taxon with a specified type of eyes",
       "peers": [
         "Edriophthalma"
-      ]
-    }
-  ],
-  "Edwardia": [
-    {
-      "id": "r_pending20261126_c_ia_female_name",
-      "root": "-ia",
-      "meaning": "female given name formation",
-      "peers": [
-        "Edwardia"
       ]
     }
   ],
@@ -3798,16 +3688,6 @@
       ]
     }
   ],
-  "Gazza": [
-    {
-      "id": "r_ab341db077e6be0a",
-      "root": "-zza",
-      "meaning": "Forms nicknames, especially of personal names (originally Australian English).",
-      "peers": [
-        "Gazza"
-      ]
-    }
-  ],
   "Geissorhiza": [
     {
       "id": "r_87f12d9eb27d1449",
@@ -3905,16 +3785,6 @@
       "meaning": "skill or mastery in a specified activity",
       "peers": [
         "Google-fu"
-      ]
-    }
-  ],
-  "Gracelyn": [
-    {
-      "id": "r_949df6260b0b06f9",
-      "root": "-lyn",
-      "meaning": "Suffix forming given names, usually female.",
-      "peers": [
-        "Gracelyn"
       ]
     }
   ],
@@ -4680,16 +4550,6 @@
       ]
     }
   ],
-  "Jansson": [
-    {
-      "id": "r_ebb8cb31a8bd5100",
-      "root": "-sson",
-      "meaning": "Patronymic surname ending, an alternative form of -son (chiefly names of Scandinavian origin).",
-      "peers": [
-        "Jansson"
-      ]
-    }
-  ],
   "Japanese": [
     {
       "id": "r_129b70f653a66960",
@@ -4743,26 +4603,6 @@
       ]
     }
   ],
-  "Joelle": [
-    {
-      "id": "r_b20261126_a_elle_names",
-      "root": "-elle",
-      "meaning": "forms feminine given names",
-      "peers": [
-        "Joelle"
-      ]
-    }
-  ],
-  "Johnson": [
-    {
-      "id": "r_pending20261126_b_son_patronymic",
-      "root": "-son",
-      "meaning": "son or descendant of the named parent, in surnames",
-      "peers": [
-        "Johnson"
-      ]
-    }
-  ],
   "Judaica": [
     {
       "id": "r_aa7e68ace10bc9c9",
@@ -4793,16 +4633,6 @@
       ]
     }
   ],
-  "Kleenex": [
-    {
-      "id": "r_pending20261126_c_ex_brand",
-      "root": "-ex",
-      "meaning": "brand-name forming suffix",
-      "peers": [
-        "Kleenex"
-      ]
-    }
-  ],
   "Krabimeryx": [
     {
       "id": "r_435f88f2e821f95c",
@@ -4810,16 +4640,6 @@
       "meaning": "ruminant, especially in fossil genera",
       "peers": [
         "Krabimeryx"
-      ]
-    }
-  ],
-  "LaKisha": [
-    {
-      "id": "r_6ef9bb754aedcdd2",
-      "root": "La",
-      "meaning": "used to form African-American female given names",
-      "peers": [
-        "LaKisha"
       ]
     }
   ],
@@ -5382,16 +5202,6 @@
       ]
     }
   ],
-  "Marietta": [
-    {
-      "id": "r_e5b2372d92bfd424",
-      "root": "-etta",
-      "meaning": "forms female given names",
-      "peers": [
-        "Marietta"
-      ]
-    }
-  ],
   "Maroonwash": [
     {
       "id": "r_rem20261125_b_wash_victory",
@@ -5538,16 +5348,6 @@
       ]
     }
   ],
-  "McMuffin": [
-    {
-      "id": "r_8916a6024a9a9427",
-      "root": "Mc",
-      "meaning": "forms names of McDonald’s products",
-      "peers": [
-        "McMuffin"
-      ]
-    }
-  ],
   "McNeill": [
     {
       "id": "r_7fa817de4933999d",
@@ -5555,16 +5355,6 @@
       "meaning": "son of, in Scottish or Irish surnames",
       "peers": [
         "McNeill"
-      ]
-    }
-  ],
-  "McSteamy": [
-    {
-      "id": "r_58507cca37c01143",
-      "root": "Mc",
-      "meaning": "forms humorous mock names from descriptive words",
-      "peers": [
-        "McSteamy"
       ]
     }
   ],
@@ -5753,16 +5543,6 @@
       "meaning": "fortified place; in English place names",
       "peers": [
         "Middlesbrough"
-      ]
-    }
-  ],
-  "Mikester": [
-    {
-      "id": "r_pending20261126_b_ster_nickname",
-      "root": "-ster",
-      "meaning": "playful or affectionate suffix attached to a personal name",
-      "peers": [
-        "Mikester"
       ]
     }
   ],
@@ -6325,16 +6105,6 @@
         "Cartesian",
         "Newtonian",
         "musician"
-      ]
-    }
-  ],
-  "Nicki": [
-    {
-      "id": "r_bnew20261125_i_diminutive",
-      "root": "-i",
-      "meaning": "diminutive of a given name",
-      "peers": [
-        "Nicki"
       ]
     }
   ],
@@ -7663,16 +7433,6 @@
       ]
     }
   ],
-  "Richmeister": [
-    {
-      "id": "r_9e166835de4ed4fe",
-      "root": "-meister",
-      "meaning": "playful or ironic title added to a personal name",
-      "peers": [
-        "Richmeister"
-      ]
-    }
-  ],
   "Rogerene": [
     {
       "id": "r_d017182ad76ae19b",
@@ -8710,16 +8470,6 @@
         "ursine",
         "Ursus",
         "Ursa Major"
-      ]
-    }
-  ],
-  "VTuber": [
-    {
-      "id": "r_b20261126_c_Tuber_video",
-      "root": "-Tuber",
-      "meaning": "YouTube-style creator of specified kind",
-      "peers": [
-        "VTuber"
       ]
     }
   ],
@@ -40745,6 +40495,1876 @@
         "hyperacid",
         "polyacid",
         "subacid"
+      ]
+    }
+  ],
+  "acute": [
+    {
+      "id": "r_d6846ea928d6e1cc",
+      "root": "acu",
+      "meaning": "sharp, pointed",
+      "peers": [
+        "acupuncture",
+        "acute",
+        "acumen",
+        "acutifoliate"
+      ]
+    },
+    {
+      "id": "r_d8fe6f09ef9a6f87",
+      "root": "acut",
+      "meaning": "sharp, pointed",
+      "peers": [
+        "acute",
+        "acutifoliate"
+      ]
+    },
+    {
+      "id": "r_dffedf70e58c6f8c",
+      "root": "ac",
+      "meaning": "sharp, bitter, sour",
+      "peers": [
+        "acerbic",
+        "acerbity",
+        "acid",
+        "acidic",
+        "acidification",
+        "acidifier",
+        "acidify",
+        "acidimeter",
+        "acidity",
+        "acidly",
+        "acidosis",
+        "acidulate",
+        "acidulous",
+        "acrid",
+        "acrimony",
+        "acuity",
+        "acupuncture",
+        "acupuncturist",
+        "acute",
+        "acutely",
+        "acuteness",
+        "antacid",
+        "hyperacid",
+        "polyacid",
+        "subacid"
+      ]
+    }
+  ],
+  "acutely": [
+    {
+      "id": "r_dffedf70e58c6f8c",
+      "root": "ac",
+      "meaning": "sharp, bitter, sour",
+      "peers": [
+        "acerbic",
+        "acerbity",
+        "acid",
+        "acidic",
+        "acidification",
+        "acidifier",
+        "acidify",
+        "acidimeter",
+        "acidity",
+        "acidly",
+        "acidosis",
+        "acidulate",
+        "acidulous",
+        "acrid",
+        "acrimony",
+        "acuity",
+        "acupuncture",
+        "acupuncturist",
+        "acute",
+        "acutely",
+        "acuteness",
+        "antacid",
+        "hyperacid",
+        "polyacid",
+        "subacid"
+      ]
+    }
+  ],
+  "acuteness": [
+    {
+      "id": "r_2e94b10a5733577d",
+      "root": "-ness",
+      "meaning": "state or quality of",
+      "peers": [
+        "airiness",
+        "brightness",
+        "business",
+        "carelessness",
+        "consciousness",
+        "darkness",
+        "fitness",
+        "goodness",
+        "hardness",
+        "heaviness",
+        "highness",
+        "illness",
+        "kindness",
+        "likeness",
+        "madness",
+        "preparedness",
+        "restlessness",
+        "sickness",
+        "witness",
+        "weakness",
+        "helpfulness",
+        "quickness",
+        "truthfulness",
+        "correctness",
+        "usefulness",
+        "willingness",
+        "completeness",
+        "seriousness",
+        "softness",
+        "thankfulness",
+        "sweetness",
+        "thickness",
+        "openness",
+        "eagerness",
+        "selfishness",
+        "freshness",
+        "cheerfulness",
+        "gentleness",
+        "loudness",
+        "tiredness",
+        "slowness",
+        "quietness",
+        "nervousness",
+        "boldness",
+        "stillness",
+        "newness",
+        "narrowness",
+        "roundness",
+        "abruptness",
+        "acuteness",
+        "agreeableness",
+        "aimlessness",
+        "appropriateness",
+        "assertiveness",
+        "attentiveness",
+        "attractiveness",
+        "awareness",
+        "awkwardness",
+        "blackness",
+        "breathlessness",
+        "briskness",
+        "busyness",
+        "cautiousness",
+        "cheapness",
+        "clearness",
+        "closeness",
+        "competitiveness",
+        "comprehensiveness",
+        "coolness",
+        "creativeness",
+        "dampness",
+        "deafness",
+        "directness",
+        "distinctiveness",
+        "distinctness",
+        "effectiveness",
+        "effortlessness",
+        "evenness",
+        "expansiveness",
+        "explicitness",
+        "expressiveness",
+        "faithfulness",
+        "faithlessness",
+        "fearfulness",
+        "fearlessness",
+        "feebleness",
+        "fondness",
+        "foolishness",
+        "forcefulness",
+        "forgetfulness",
+        "formlessness",
+        "frankness",
+        "fruitfulness",
+        "genuineness",
+        "gladness",
+        "graciousness",
+        "gratefulness",
+        "greatness",
+        "harmfulness",
+        "heartlessness",
+        "helplessness",
+        "hopefulness",
+        "hopelessness",
+        "impulsiveness",
+        "incompleteness",
+        "incorrectness",
+        "ineffectiveness",
+        "inventiveness",
+        "absoluteness",
+        "acquisitiveness",
+        "aloneness",
+        "aptness",
+        "artfulness",
+        "articulateness",
+        "bigness",
+        "blueness",
+        "boundlessness",
+        "boyishness",
+        "casualness",
+        "classlessness",
+        "compulsiveness",
+        "conscientiousness",
+        "contentiousness",
+        "crispness",
+        "crookedness",
+        "deliberateness",
+        "descriptiveness",
+        "discursiveness",
+        "dryness",
+        "dumbness",
+        "evasiveness",
+        "exclusiveness",
+        "extensiveness",
+        "falseness",
+        "gayness",
+        "girlishness",
+        "godlessness",
+        "grandness",
+        "gregariousness",
+        "grossness",
+        "guiltlessness",
+        "hatefulness",
+        "hugeness",
+        "inappropriateness",
+        "inarticulateness",
+        "painfulness",
+        "passiveness",
+        "permissiveness",
+        "persuasiveness",
+        "pervasiveness",
+        "playfulness",
+        "pleasantness",
+        "pointlessness",
+        "poorness",
+        "porousness",
+        "possessiveness",
+        "powerlessness",
+        "preciousness",
+        "pretentiousness",
+        "progressiveness",
+        "promptness",
+        "inattentiveness",
+        "inclusiveness",
+        "indebtedness",
+        "interconnectedness",
+        "joblessness",
+        "joyfulness",
+        "justness",
+        "largeness",
+        "lavishness",
+        "lawfulness",
+        "lawlessness",
+        "relentlessness",
+        "remoteness",
+        "resoluteness",
+        "resourcefulness",
+        "responsiveness",
+        "restfulness",
+        "restiveness",
+        "revengefulness",
+        "richness",
+        "righteousness",
+        "rightness",
+        "robustness",
+        "roguishness",
+        "rootlessness",
+        "rudeness",
+        "sacredness",
+        "secretiveness",
+        "seductiveness",
+        "selflessness",
+        "senselessness",
+        "separateness",
+        "shallowness",
+        "shamefulness",
+        "shamelessness",
+        "shapelessness",
+        "leanness",
+        "lifelessness",
+        "limitlessness",
+        "literalness",
+        "littleness",
+        "looseness",
+        "massiveness",
+        "mellowness",
+        "mildness",
+        "mindfulness",
+        "mindlessness",
+        "mournfulness",
+        "naturalness",
+        "nearness",
+        "niceness",
+        "noiselessness",
+        "noxiousness",
+        "obviousness",
+        "oppressiveness",
+        "protectiveness",
+        "purposelessness",
+        "rawness",
+        "realness",
+        "reasonableness",
+        "rebelliousness",
+        "stylishness",
+        "submissiveness",
+        "suddenness",
+        "suppleness",
+        "sureness",
+        "talkativeness",
+        "tallness",
+        "tastefulness",
+        "tenaciousness",
+        "thanklessness",
+        "thinness",
+        "thoroughness",
+        "timelessness",
+        "toughness",
+        "unawareness",
+        "unconsciousness",
+        "unevenness",
+        "unfaithfulness",
+        "unpleasantness",
+        "unreasonableness",
+        "unwillingness",
+        "uprightness",
+        "vagueness",
+        "vastness",
+        "viciousness",
+        "sheepishness",
+        "shiftlessness",
+        "shortsightedness",
+        "skillfulness",
+        "sleeplessness",
+        "slightness",
+        "sluggishness",
+        "smallness",
+        "smoothness",
+        "smugness",
+        "snobbishness",
+        "soreness",
+        "sorrowfulness",
+        "soulfulness",
+        "soullessness",
+        "sparseness",
+        "spinelessness",
+        "spitefulness",
+        "spotlessness",
+        "squareness",
+        "stiffness",
+        "straightness",
+        "strangeness",
+        "strictness",
+        "stubbornness",
+        "vileness",
+        "vindictiveness",
+        "vividness",
+        "wakefulness",
+        "wastefulness",
+        "watchfulness",
+        "weightlessness",
+        "weirdness",
+        "wholesomeness",
+        "wildness",
+        "wonderfulness",
+        "worthlessness",
+        "yellowness",
+        "zealousness",
+        "muchness",
+        "happiness",
+        "thatness"
+      ]
+    },
+    {
+      "id": "r_dffedf70e58c6f8c",
+      "root": "ac",
+      "meaning": "sharp, bitter, sour",
+      "peers": [
+        "acerbic",
+        "acerbity",
+        "acid",
+        "acidic",
+        "acidification",
+        "acidifier",
+        "acidify",
+        "acidimeter",
+        "acidity",
+        "acidly",
+        "acidosis",
+        "acidulate",
+        "acidulous",
+        "acrid",
+        "acrimony",
+        "acuity",
+        "acupuncture",
+        "acupuncturist",
+        "acute",
+        "acutely",
+        "acuteness",
+        "antacid",
+        "hyperacid",
+        "polyacid",
+        "subacid"
+      ]
+    }
+  ],
+  "acutifoliate": [
+    {
+      "id": "r_d6846ea928d6e1cc",
+      "root": "acu",
+      "meaning": "sharp, pointed",
+      "peers": [
+        "acupuncture",
+        "acute",
+        "acumen",
+        "acutifoliate"
+      ]
+    },
+    {
+      "id": "r_d8fe6f09ef9a6f87",
+      "root": "acut",
+      "meaning": "sharp, pointed",
+      "peers": [
+        "acute",
+        "acutifoliate"
+      ]
+    },
+    {
+      "id": "r_f547830e93955e48",
+      "root": "acuti",
+      "meaning": "sharp-pointed",
+      "peers": [
+        "acutifoliate"
+      ]
+    }
+  ],
+  "acyclic": [
+    {
+      "id": "r_957893a8b750e682",
+      "root": "cycl",
+      "meaning": "wheel, circle",
+      "peers": [
+        "acyclic",
+        "anticyclone",
+        "anticyclonic",
+        "autocycle",
+        "bicycle",
+        "bicycling",
+        "bicyclist",
+        "cycle",
+        "cyclic",
+        "cyclical",
+        "cyclically",
+        "cycling",
+        "cyclist",
+        "cyclograph",
+        "cycloid",
+        "cyclometer",
+        "cyclone",
+        "cyclonic",
+        "cyclopedia",
+        "cyclops",
+        "cyclorama",
+        "cyclosis",
+        "cyclotomic",
+        "dicyclic",
+        "eccyclema",
+        "encyclical",
+        "encyclopaedia",
+        "encyclopaedic",
+        "encyclopaedical",
+        "encyclopedia",
+        "encyclopedic",
+        "encyclopedical",
+        "encyclopedist",
+        "epicycle",
+        "epicycloid",
+        "hemicycle",
+        "hemicyclium",
+        "heterocyclic",
+        "homocyclic",
+        "hypocycloid",
+        "isocyclic",
+        "mesocyclone",
+        "monocyclic",
+        "polycyclic",
+        "recyclability",
+        "recyclable",
+        "recycle",
+        "recycler",
+        "recycling",
+        "tetracyclic",
+        "tetracycline",
+        "tricycle",
+        "tricyclic",
+        "unicycle",
+        "cyclide",
+        "hypercycle",
+        "encyclopaedist",
+        "encyclopaedism",
+        "pseudocyclosis"
+      ]
+    }
+  ],
+  "ad hominem": [
+    {
+      "id": "r_a4047c675e4b2800",
+      "root": "homin",
+      "meaning": "human",
+      "peers": [
+        "hominid",
+        "ad hominem"
+      ]
+    }
+  ],
+  "adalimumab": [
+    {
+      "id": "r_93ef7e67d96cf566",
+      "root": "-umab",
+      "meaning": "human monoclonal antibody",
+      "peers": [
+        "adalimumab"
+      ]
+    }
+  ],
+  "adapt": [
+    {
+      "id": "r_50201d0688510151",
+      "root": "ad",
+      "meaning": "to, toward",
+      "peers": [
+        "adherent",
+        "administrative",
+        "adopt",
+        "adjust",
+        "addict",
+        "adduce",
+        "addiction",
+        "adjective",
+        "adverb",
+        "adoption",
+        "admissible",
+        "advertise",
+        "advert",
+        "adjure",
+        "advertent",
+        "administer",
+        "adjacent",
+        "adjunct",
+        "adverse",
+        "adit",
+        "administrator",
+        "advent",
+        "adversary",
+        "add",
+        "admit",
+        "adapt",
+        "adequate",
+        "admission",
+        "adhere",
+        "advocate",
+        "adversity",
+        "admonish",
+        "adjourned",
+        "adventurous",
+        "inadvertent",
+        "adaxial",
+        "admix",
+        "adduction"
+      ]
+    },
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaptability": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaptable": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    },
+    {
+      "id": "r_d17c8c06b3351d59",
+      "root": "-able",
+      "meaning": "capable of being, doing, or undergoing",
+      "peers": [
+        "dependable",
+        "comparable",
+        "biodegradable",
+        "recognizable",
+        "incurable",
+        "indomitable",
+        "conversable",
+        "perishable",
+        "impalpable",
+        "usable",
+        "approachable",
+        "believable",
+        "incapable",
+        "flammable",
+        "inexorable",
+        "disagreeable",
+        "insuperable",
+        "navigable",
+        "inevitable",
+        "cognizable",
+        "likable",
+        "irreparable",
+        "bearable",
+        "curable",
+        "inescapable",
+        "potable",
+        "tractable",
+        "affordable",
+        "impregnable",
+        "indescribable",
+        "ineluctable",
+        "imponderable",
+        "inconceivable",
+        "intractable",
+        "disposable",
+        "conformable",
+        "sustainable",
+        "tenable",
+        "explicable",
+        "imperturbable",
+        "impermeable",
+        "impeccable",
+        "irrevocable",
+        "renewable",
+        "imaginable",
+        "calculable",
+        "lovable",
+        "inseparable",
+        "manageable",
+        "palpable",
+        "implacable",
+        "ineradicable",
+        "movable",
+        "avoidable",
+        "superable",
+        "inexpiable",
+        "immovable",
+        "inexplicable",
+        "tolerable",
+        "predictable",
+        "measurable",
+        "immutable",
+        "interminable",
+        "illimitable",
+        "invaluable",
+        "invariable",
+        "incalculable",
+        "reliable",
+        "durable",
+        "irrefragable",
+        "conceivable",
+        "washable",
+        "incommunicable",
+        "opposable",
+        "placable",
+        "inalienable",
+        "semipermeable",
+        "unsupportable",
+        "acceptable",
+        "inimitable",
+        "drinkable",
+        "detectable",
+        "eatable",
+        "impassable",
+        "viable",
+        "irrefutable",
+        "disputable",
+        "unshakable",
+        "allowable",
+        "remarkable",
+        "inscrutable",
+        "comfortable",
+        "agreeable",
+        "capable",
+        "portable",
+        "adorable",
+        "creditable",
+        "despicable",
+        "adaptable",
+        "adjustable",
+        "alterable",
+        "ascertainable",
+        "assailable",
+        "assignable",
+        "available",
+        "detachable",
+        "detestable",
+        "discreditable",
+        "distinguishable",
+        "employable",
+        "enforceable",
+        "enjoyable",
+        "expandable",
+        "expendable",
+        "foreseeable",
+        "forgettable",
+        "governable",
+        "indictable",
+        "inhabitable",
+        "interchangeable",
+        "maintainable",
+        "obtainable",
+        "payable",
+        "playable",
+        "ponderable",
+        "preventable",
+        "printable",
+        "pronounceable",
+        "punishable",
+        "readable",
+        "redeemable",
+        "repayable",
+        "replaceable",
+        "retractable",
+        "singable",
+        "spreadable",
+        "stretchable",
+        "sufferable",
+        "supportable",
+        "surmountable",
+        "teachable",
+        "thinkable",
+        "touchable",
+        "transplantable",
+        "treatable",
+        "understandable",
+        "workable"
+      ]
+    }
+  ],
+  "adaptation": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adapted": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adapter": [
+    {
+      "id": "r_3d066a6c1d03a643",
+      "root": "-er",
+      "meaning": "a person or thing that does",
+      "peers": [
+        "baker",
+        "broiler",
+        "builder",
+        "carrier",
+        "cleaner",
+        "commissioner",
+        "computer",
+        "consumer",
+        "container",
+        "dancer",
+        "diner",
+        "drinker",
+        "driver",
+        "employer",
+        "farmer",
+        "freezer",
+        "laborer",
+        "lecher",
+        "manager",
+        "miller",
+        "player",
+        "potter",
+        "preacher",
+        "reader",
+        "reporter",
+        "runner",
+        "scribbler",
+        "seller",
+        "singer",
+        "speaker",
+        "teacher",
+        "user",
+        "washer",
+        "worker",
+        "writer",
+        "batter",
+        "painter",
+        "pitcher",
+        "absorber",
+        "abstainer",
+        "adapter",
+        "adjuster",
+        "admirer",
+        "adorer",
+        "advertiser",
+        "adviser",
+        "ambler",
+        "analyzer",
+        "angler",
+        "announcer",
+        "appraiser",
+        "atomizer",
+        "avenger",
+        "bather",
+        "beholder",
+        "believer",
+        "besieger",
+        "betrayer",
+        "binder",
+        "biter",
+        "blinder",
+        "breather",
+        "caterer",
+        "cleanser",
+        "comer",
+        "commuter",
+        "composer",
+        "condenser",
+        "conjurer",
+        "contender",
+        "convener",
+        "crafter",
+        "creeper",
+        "finder",
+        "fisher",
+        "follower",
+        "founder",
+        "gainer",
+        "grabber",
+        "grower",
+        "hardener",
+        "healer",
+        "hearer",
+        "helper",
+        "hijacker",
+        "hitchhiker",
+        "impeller",
+        "improviser",
+        "indexer",
+        "curler",
+        "dazzler",
+        "dealer",
+        "deceiver",
+        "decoder",
+        "defender",
+        "defroster",
+        "deliverer",
+        "determiner",
+        "developer",
+        "digger",
+        "invader",
+        "keeper",
+        "knitter",
+        "launcher",
+        "learner",
+        "lover",
+        "mourner",
+        "mower",
+        "nitpicker",
+        "offender",
+        "overseer",
+        "pardoner",
+        "payer",
+        "poster",
+        "pretender",
+        "procurer",
+        "producer",
+        "promoter",
+        "proofreader",
+        "propeller",
+        "proposer",
+        "publisher",
+        "puncher",
+        "dispenser",
+        "disturber",
+        "dreamer",
+        "dumper",
+        "dweller",
+        "earner",
+        "eater",
+        "eavesdropper",
+        "enchanter",
+        "entertainer",
+        "eraser",
+        "explorer",
+        "extruder",
+        "fastener",
+        "feeder",
+        "feeler",
+        "fender",
+        "fertilizer",
+        "fighter",
+        "informer",
+        "inquirer",
+        "insurer",
+        "interrupter",
+        "intruder",
+        "shaker",
+        "sharpener",
+        "shaver",
+        "shutter",
+        "sitter",
+        "sketcher",
+        "skydiver",
+        "sleeper",
+        "sleepwalker",
+        "smuggler",
+        "snatcher",
+        "softener",
+        "solver",
+        "sparkler",
+        "spender",
+        "spoiler",
+        "sprinkler",
+        "squeezer",
+        "stabilizer",
+        "stealer",
+        "striver",
+        "subscriber",
+        "sufferer",
+        "sunbather",
+        "pursuer",
+        "quitter",
+        "raiser",
+        "receiver",
+        "redeemer",
+        "reducer",
+        "refiner",
+        "refresher",
+        "reminder",
+        "remover",
+        "reproducer",
+        "resister",
+        "restorer",
+        "retriever",
+        "saver",
+        "scanner",
+        "scraper",
+        "searcher",
+        "seducer",
+        "seeker",
+        "suspender",
+        "sweetener",
+        "swimmer",
+        "sympathizer",
+        "synthesizer",
+        "taker",
+        "teller",
+        "tempter",
+        "thickener",
+        "thinker",
+        "thruster",
+        "toucher",
+        "tranquilizer",
+        "transmitter",
+        "undertaker",
+        "underwriter",
+        "upholder",
+        "wader",
+        "wearer",
+        "wiggler",
+        "wildcatter",
+        "wrestler",
+        "cricketer"
+      ]
+    },
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaption": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaptive": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaptor": [
+    {
+      "id": "r_9035dafbe0765316",
+      "root": "apt",
+      "meaning": "fit for",
+      "peers": [
+        "adapt",
+        "adaptability",
+        "adaptable",
+        "adaptation",
+        "adapted",
+        "adapter",
+        "adaption",
+        "adaptive",
+        "adaptor",
+        "apt",
+        "aptitude",
+        "aptly",
+        "aptness",
+        "inapt",
+        "maladaptive"
+      ]
+    }
+  ],
+  "adaxial": [
+    {
+      "id": "r_50201d0688510151",
+      "root": "ad",
+      "meaning": "to, toward",
+      "peers": [
+        "adherent",
+        "administrative",
+        "adopt",
+        "adjust",
+        "addict",
+        "adduce",
+        "addiction",
+        "adjective",
+        "adverb",
+        "adoption",
+        "admissible",
+        "advertise",
+        "advert",
+        "adjure",
+        "advertent",
+        "administer",
+        "adjacent",
+        "adjunct",
+        "adverse",
+        "adit",
+        "administrator",
+        "advent",
+        "adversary",
+        "add",
+        "admit",
+        "adapt",
+        "adequate",
+        "admission",
+        "adhere",
+        "advocate",
+        "adversity",
+        "admonish",
+        "adjourned",
+        "adventurous",
+        "inadvertent",
+        "adaxial",
+        "admix",
+        "adduction"
+      ]
+    }
+  ],
+  "add": [
+    {
+      "id": "r_50201d0688510151",
+      "root": "ad",
+      "meaning": "to, toward",
+      "peers": [
+        "adherent",
+        "administrative",
+        "adopt",
+        "adjust",
+        "addict",
+        "adduce",
+        "addiction",
+        "adjective",
+        "adverb",
+        "adoption",
+        "admissible",
+        "advertise",
+        "advert",
+        "adjure",
+        "advertent",
+        "administer",
+        "adjacent",
+        "adjunct",
+        "adverse",
+        "adit",
+        "administrator",
+        "advent",
+        "adversary",
+        "add",
+        "admit",
+        "adapt",
+        "adequate",
+        "admission",
+        "adhere",
+        "advocate",
+        "adversity",
+        "admonish",
+        "adjourned",
+        "adventurous",
+        "inadvertent",
+        "adaxial",
+        "admix",
+        "adduction"
+      ]
+    },
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
+      ]
+    }
+  ],
+  "added": [
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
+      ]
+    }
+  ],
+  "addend": [
+    {
+      "id": "r_53807bd77bb3fead",
+      "root": "-end",
+      "meaning": "form noun",
+      "peers": [
+        "addend",
+        "adherend",
+        "augend"
+      ]
+    },
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
+      ]
+    }
+  ],
+  "addendum": [
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
+      ]
+    }
+  ],
+  "addict": [
+    {
+      "id": "r_4a07d0b359052c7d",
+      "root": "dict",
+      "meaning": "speak, declare",
+      "peers": [
+        "addict",
+        "addicted",
+        "addicting",
+        "addiction",
+        "addictive",
+        "benediction",
+        "benedictory",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "dictaphone",
+        "dictate",
+        "dictated",
+        "dictation",
+        "dictator",
+        "dictatorial",
+        "dictatorship",
+        "dictatory",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indict",
+        "indictable",
+        "indicted",
+        "indictee",
+        "indictment",
+        "indictor",
+        "interdict",
+        "interdiction",
+        "jurisdiction",
+        "malediction",
+        "predict",
+        "predictability",
+        "predictable",
+        "predictably",
+        "predicted",
+        "prediction",
+        "predictive",
+        "predictor",
+        "unpredictability",
+        "unpredictable",
+        "unpredictably",
+        "unpredicted",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "interdictory",
+        "maledictory",
+        "unindicted"
+      ]
+    },
+    {
+      "id": "r_50201d0688510151",
+      "root": "ad",
+      "meaning": "to, toward",
+      "peers": [
+        "adherent",
+        "administrative",
+        "adopt",
+        "adjust",
+        "addict",
+        "adduce",
+        "addiction",
+        "adjective",
+        "adverb",
+        "adoption",
+        "admissible",
+        "advertise",
+        "advert",
+        "adjure",
+        "advertent",
+        "administer",
+        "adjacent",
+        "adjunct",
+        "adverse",
+        "adit",
+        "administrator",
+        "advent",
+        "adversary",
+        "add",
+        "admit",
+        "adapt",
+        "adequate",
+        "admission",
+        "adhere",
+        "advocate",
+        "adversity",
+        "admonish",
+        "adjourned",
+        "adventurous",
+        "inadvertent",
+        "adaxial",
+        "admix",
+        "adduction"
+      ]
+    },
+    {
+      "id": "r_f66725b40bd7c59d",
+      "root": "dic",
+      "meaning": "speak, declare",
+      "peers": [
+        "abdicate",
+        "addict",
+        "addiction",
+        "benediction",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "contraindicate",
+        "dedicate",
+        "dedicated",
+        "dedication",
+        "dedicatory",
+        "dictaphone",
+        "dictate",
+        "dictation",
+        "dictator",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indicate",
+        "indication",
+        "indicative",
+        "indicator",
+        "indict",
+        "indictment",
+        "interdict",
+        "jurisdiction",
+        "malediction",
+        "predicate",
+        "predict",
+        "predictable",
+        "prediction",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "veridical",
+        "vindicate",
+        "vindictive",
+        "vindication",
+        "vindictiveness",
+        "vindicated",
+        "vindicator",
+        "interdiction"
+      ]
+    }
+  ],
+  "addicted": [
+    {
+      "id": "r_4a07d0b359052c7d",
+      "root": "dict",
+      "meaning": "speak, declare",
+      "peers": [
+        "addict",
+        "addicted",
+        "addicting",
+        "addiction",
+        "addictive",
+        "benediction",
+        "benedictory",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "dictaphone",
+        "dictate",
+        "dictated",
+        "dictation",
+        "dictator",
+        "dictatorial",
+        "dictatorship",
+        "dictatory",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indict",
+        "indictable",
+        "indicted",
+        "indictee",
+        "indictment",
+        "indictor",
+        "interdict",
+        "interdiction",
+        "jurisdiction",
+        "malediction",
+        "predict",
+        "predictability",
+        "predictable",
+        "predictably",
+        "predicted",
+        "prediction",
+        "predictive",
+        "predictor",
+        "unpredictability",
+        "unpredictable",
+        "unpredictably",
+        "unpredicted",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "interdictory",
+        "maledictory",
+        "unindicted"
+      ]
+    }
+  ],
+  "addicting": [
+    {
+      "id": "r_4a07d0b359052c7d",
+      "root": "dict",
+      "meaning": "speak, declare",
+      "peers": [
+        "addict",
+        "addicted",
+        "addicting",
+        "addiction",
+        "addictive",
+        "benediction",
+        "benedictory",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "dictaphone",
+        "dictate",
+        "dictated",
+        "dictation",
+        "dictator",
+        "dictatorial",
+        "dictatorship",
+        "dictatory",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indict",
+        "indictable",
+        "indicted",
+        "indictee",
+        "indictment",
+        "indictor",
+        "interdict",
+        "interdiction",
+        "jurisdiction",
+        "malediction",
+        "predict",
+        "predictability",
+        "predictable",
+        "predictably",
+        "predicted",
+        "prediction",
+        "predictive",
+        "predictor",
+        "unpredictability",
+        "unpredictable",
+        "unpredictably",
+        "unpredicted",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "interdictory",
+        "maledictory",
+        "unindicted"
+      ]
+    }
+  ],
+  "addiction": [
+    {
+      "id": "r_4a07d0b359052c7d",
+      "root": "dict",
+      "meaning": "speak, declare",
+      "peers": [
+        "addict",
+        "addicted",
+        "addicting",
+        "addiction",
+        "addictive",
+        "benediction",
+        "benedictory",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "dictaphone",
+        "dictate",
+        "dictated",
+        "dictation",
+        "dictator",
+        "dictatorial",
+        "dictatorship",
+        "dictatory",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indict",
+        "indictable",
+        "indicted",
+        "indictee",
+        "indictment",
+        "indictor",
+        "interdict",
+        "interdiction",
+        "jurisdiction",
+        "malediction",
+        "predict",
+        "predictability",
+        "predictable",
+        "predictably",
+        "predicted",
+        "prediction",
+        "predictive",
+        "predictor",
+        "unpredictability",
+        "unpredictable",
+        "unpredictably",
+        "unpredicted",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "interdictory",
+        "maledictory",
+        "unindicted"
+      ]
+    },
+    {
+      "id": "r_50201d0688510151",
+      "root": "ad",
+      "meaning": "to, toward",
+      "peers": [
+        "adherent",
+        "administrative",
+        "adopt",
+        "adjust",
+        "addict",
+        "adduce",
+        "addiction",
+        "adjective",
+        "adverb",
+        "adoption",
+        "admissible",
+        "advertise",
+        "advert",
+        "adjure",
+        "advertent",
+        "administer",
+        "adjacent",
+        "adjunct",
+        "adverse",
+        "adit",
+        "administrator",
+        "advent",
+        "adversary",
+        "add",
+        "admit",
+        "adapt",
+        "adequate",
+        "admission",
+        "adhere",
+        "advocate",
+        "adversity",
+        "admonish",
+        "adjourned",
+        "adventurous",
+        "inadvertent",
+        "adaxial",
+        "admix",
+        "adduction"
+      ]
+    },
+    {
+      "id": "r_94f841adb5ced61a",
+      "root": "-ion",
+      "meaning": "the act, process, or result of",
+      "peers": [
+        "ablation",
+        "abrasion",
+        "accession",
+        "action",
+        "addiction",
+        "addition",
+        "admission",
+        "adoption",
+        "affection",
+        "affliction",
+        "aggression",
+        "ambition",
+        "attention",
+        "attraction",
+        "audition",
+        "cancellation",
+        "commission",
+        "commissioner",
+        "compassion",
+        "compassionate",
+        "conclusion",
+        "condition",
+        "confusion",
+        "congestion",
+        "construction",
+        "contagion",
+        "crenellation",
+        "diction",
+        "dictionary",
+        "direction",
+        "exclusion",
+        "expedition",
+        "fusion",
+        "illusion",
+        "immersion",
+        "incision",
+        "infection",
+        "inquisition",
+        "interaction",
+        "mission",
+        "nation",
+        "omission",
+        "passion",
+        "passionate",
+        "permission",
+        "prediction",
+        "prescription",
+        "question",
+        "reaction",
+        "reflection",
+        "rendition",
+        "revolution",
+        "satisfaction",
+        "section",
+        "session",
+        "solution",
+        "television",
+        "transaction",
+        "destruction",
+        "detection",
+        "digestion",
+        "digression",
+        "disaffection",
+        "disconnection",
+        "disinfection",
+        "dispossession",
+        "disruption",
+        "dissection",
+        "distortion",
+        "constriction",
+        "contortion",
+        "contradiction",
+        "conviction",
+        "counteraction",
+        "decompression",
+        "deduction",
+        "deflection",
+        "dejection",
+        "depiction",
+        "depression",
+        "abduction",
+        "assertion",
+        "bisection",
+        "circumvention",
+        "compression",
+        "connection",
+        "distraction",
+        "subjection"
+      ]
+    },
+    {
+      "id": "r_f66725b40bd7c59d",
+      "root": "dic",
+      "meaning": "speak, declare",
+      "peers": [
+        "abdicate",
+        "addict",
+        "addiction",
+        "benediction",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "contraindicate",
+        "dedicate",
+        "dedicated",
+        "dedication",
+        "dedicatory",
+        "dictaphone",
+        "dictate",
+        "dictation",
+        "dictator",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indicate",
+        "indication",
+        "indicative",
+        "indicator",
+        "indict",
+        "indictment",
+        "interdict",
+        "jurisdiction",
+        "malediction",
+        "predicate",
+        "predict",
+        "predictable",
+        "prediction",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "veridical",
+        "vindicate",
+        "vindictive",
+        "vindication",
+        "vindictiveness",
+        "vindicated",
+        "vindicator",
+        "interdiction"
       ]
     }
   ]

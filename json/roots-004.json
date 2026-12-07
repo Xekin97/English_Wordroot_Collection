@@ -1,534 +1,5 @@
 [
   {
-    "id": "r_c17057725068aec4",
-    "root": "click",
-    "source_form": "click",
-    "meaning": "make a short sound; press and release a computer button",
-    "class": "root",
-    "origin": "English free verb/noun",
-    "source_entry": "click",
-    "family_id": "g_70044b8da86e00f8",
-    "example": [
-      "clicker",
-      "clicking",
-      "click"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_23a7ec642bb2a084",
-    "root": "clim",
-    "source_form": "clim-",
-    "meaning": "slope, zone; ladder",
-    "class": "root",
-    "origin": "Greek klima, klimax",
-    "source_entry": "clim-",
-    "family_id": "g_390cdb74b9f726f2",
-    "example": [
-      "climacteric",
-      "climatologist",
-      "climatically",
-      "climactic",
-      "climatic",
-      "climax",
-      "climatology",
-      "climate",
-      "climatical",
-      "acclimate",
-      "acclimatized",
-      "climatological",
-      "microclimate",
-      "macroclimate",
-      "clime",
-      "climate change",
-      "climatic zone"
-    ],
-    "related_root_ids": [
-      "r_086980ebdc707c0a"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_918e592d99d91366",
-    "root": "climato",
-    "source_form": "climato-",
-    "meaning": "climate",
-    "class": "combining_form",
-    "origin": "climate + -o-",
-    "source_entry": "kaikki-prefix-02277-sense-01",
-    "family_id": "g_918e592d99d91366",
-    "example": [
-      "climatotherapy"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a9eaa32961539535",
-    "root": "climb",
-    "source_form": "climb",
-    "meaning": "ascend; go upward",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "climb",
-    "family_id": "g_5395b08447014e16",
-    "example": [
-      "climbing",
-      "climber",
-      "climb"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_086980ebdc707c0a",
-    "root": "climo",
-    "source_form": "climo-",
-    "meaning": "climate; weather patterns",
-    "class": "combining_form",
-    "origin": "climate",
-    "source_entry": "wiktionary_sense: climo-",
-    "family_id": "g_390cdb74b9f726f2",
-    "example": [
-      "climograph"
-    ],
-    "related_root_ids": [
-      "r_23a7ec642bb2a084"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_86e364ed85f0608b",
-    "root": "clin",
-    "source_form": "clin",
-    "meaning": "lean, slope",
-    "class": "root",
-    "origin": "Latin; Greek",
-    "example": [
-      "anticline",
-      "clinometer",
-      "declinal",
-      "declinate",
-      "declination",
-      "decline",
-      "declining",
-      "disinclination",
-      "disincline",
-      "disinclined",
-      "inclinable",
-      "inclination",
-      "inclinator",
-      "incline",
-      "inclined",
-      "isocline",
-      "monocline",
-      "monoclinous",
-      "reclinate",
-      "reclination",
-      "recline",
-      "recliner",
-      "reclining",
-      "syncline",
-      "thermocline",
-      "subclinical",
-      "clinic",
-      "clinician",
-      "clinical",
-      "clinically",
-      "preclinical",
-      "clinique"
-    ],
-    "family_id": "g_b63a5c72ea5e92a6",
-    "related_root_ids": [
-      "r_485a395ab292d58a",
-      "r_7098eface33abb18",
-      "r_be91174630538ca6",
-      "r_c4c8e674a6b08a95",
-      "r_d1550e6081f2a9d1"
-    ],
-    "source_entry": "clin, cline",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d1550e6081f2a9d1",
-    "root": "clina",
-    "source_form": "-clina-",
-    "meaning": "lean, incline",
-    "class": "root",
-    "origin": "Latin clinare",
-    "source_entry": "-clina-",
-    "family_id": "g_b63a5c72ea5e92a6",
-    "example": [
-      "declination",
-      "inclination"
-    ],
-    "related_root_ids": [
-      "r_485a395ab292d58a",
-      "r_7098eface33abb18",
-      "r_86e364ed85f0608b",
-      "r_be91174630538ca6",
-      "r_c4c8e674a6b08a95"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7098eface33abb18",
-    "root": "cline",
-    "source_form": "cline",
-    "meaning": "lean, slope",
-    "class": "root",
-    "origin": "Latin; Greek",
-    "example": [
-      "anticline",
-      "decline",
-      "disincline",
-      "incline",
-      "isocline",
-      "monocline",
-      "recline",
-      "syncline",
-      "thermocline",
-      "inclined",
-      "disinclined"
-    ],
-    "family_id": "g_b63a5c72ea5e92a6",
-    "related_root_ids": [
-      "r_485a395ab292d58a",
-      "r_86e364ed85f0608b",
-      "r_be91174630538ca6",
-      "r_c4c8e674a6b08a95",
-      "r_d1550e6081f2a9d1"
-    ],
-    "source_entry": "clin, cline",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d461d454dbec2287",
-    "root": "cling",
-    "source_form": "cling",
-    "meaning": "hold fast; adhere closely",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "cling",
-    "family_id": "g_0ae8ffbeaf263092",
-    "example": [
-      "clinging",
-      "clingy",
-      "cling"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_eff1c5a3777ba68d",
-    "root": "clinico",
-    "source_form": "clinico-",
-    "meaning": "clinical",
-    "class": "combining_form",
-    "origin": "Greek via English clinical",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clinico-",
-    "family_id": "g_eff1c5a3777ba68d",
-    "example": [
-      "clinicopathology"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_485a395ab292d58a",
-    "root": "clino",
-    "source_form": "clino-",
-    "meaning": "incline, bend",
-    "class": "root",
-    "origin": "Greek klinein",
-    "source_entry": "clino-",
-    "family_id": "g_b63a5c72ea5e92a6",
-    "example": [
-      "clinodactyly",
-      "clinometer",
-      "clinocephaly"
-    ],
-    "related_root_ids": [
-      "r_7098eface33abb18",
-      "r_86e364ed85f0608b",
-      "r_be91174630538ca6",
-      "r_c4c8e674a6b08a95",
-      "r_d1550e6081f2a9d1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_clino_bed",
-    "root": "clino",
-    "source_form": "clino-",
-    "meaning": "bed; reclining",
-    "class": "combining_form",
-    "origin": "Greek kline bed, klinein to lean",
-    "source_entry": "clino-",
-    "family_id": "g_pending20261126_c_clino",
-    "example": [
-      "clinomania"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ad6eac5c8790daaf",
-    "root": "clist",
-    "source_form": "clist-",
-    "meaning": "closed",
-    "class": "combining_form",
-    "origin": "Greek",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clist-",
-    "family_id": "g_f5e77089ab902288",
-    "example": [
-      "clistogamy"
-    ],
-    "related_root_ids": [
-      "r_0192016211f8c2a2",
-      "r_41aff336861359e0",
-      "r_bae3aeaec7721f48"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_41aff336861359e0",
-    "root": "clisto",
-    "source_form": "clisto-",
-    "meaning": "closed",
-    "class": "combining_form",
-    "origin": "Greek",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clisto-",
-    "family_id": "g_f5e77089ab902288",
-    "example": [
-      "clistogamy"
-    ],
-    "related_root_ids": [
-      "r_0192016211f8c2a2",
-      "r_ad6eac5c8790daaf",
-      "r_bae3aeaec7721f48"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_bc96de288f820bda",
-    "root": "clitoro",
-    "source_form": "clitoro-",
-    "meaning": "clitoris (medical anatomy)",
-    "class": "combining_form",
-    "origin": "clitoris + -o-",
-    "source_entry": "en-clitoro--en-prefix-6Ry6pxAL",
-    "family_id": "g_bc96de288f820bda",
-    "example": [
-      "clitoromegaly"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d2d60b4e6c181d2e",
-    "root": "cliv",
-    "source_form": "cliv",
-    "meaning": "slope",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "acclivity",
-      "declivity",
-      "proclivity"
-    ],
-    "family_id": "g_ef7f71a154899342",
-    "related_root_ids": [],
-    "source_entry": "cliv",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f2cb7dbfb1f23ca8",
-    "root": "clock",
-    "source_form": "clock",
-    "meaning": "timekeeping device; measure or record time",
-    "class": "root",
-    "origin": "Dutch or Low German",
-    "source_entry": "clock",
-    "family_id": "g_e05b11d250318c8f",
-    "example": [
-      "counterclockwise",
-      "clockwise",
-      "clocking",
-      "clock",
-      "clockwork"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7e7fbe2e03091ac7",
-    "root": "clois",
-    "source_form": "clois-",
-    "meaning": "close, shut",
-    "class": "historical_lookup",
-    "origin": "Old French clore, clois",
-    "source_entry": "clois-",
-    "family_id": "g_bac90cf40203bb06",
-    "example": [
-      "cloister"
-    ],
-    "related_root_ids": [
-      "r_045be07d819eefbd",
-      "r_3e2d54dc44c9f053",
-      "r_3eae3e8c801c3ca3",
-      "r_5b4444abd0ca6a0b",
-      "r_cdbc3cebe55e84c3"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9cabfe05865249b4",
-    "root": "clon",
-    "source_form": "clon",
-    "meaning": "a group of genetically identical organisms or cells produced asexually",
-    "class": "root",
-    "origin": "Greek, via English scientific coinage",
-    "source_entry": "clon",
-    "family_id": "g_d55b3bb1a667603e",
-    "example": [
-      "clonal",
-      "cloned",
-      "cloning",
-      "clone"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_pending20261126_c_clono_clone",
-    "root": "clono",
-    "source_form": "clono-",
-    "meaning": "clone; cloning",
-    "class": "combining_form",
-    "origin": "Clone plus combining vowel",
-    "source_entry": "clono-",
-    "family_id": "g_pending20261126_c_clono",
-    "example": [
-      "clonogenic"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3e2d54dc44c9f053",
-    "root": "clos",
-    "source_form": "clos",
-    "meaning": "to close",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "closet",
-      "closeted",
-      "closure",
-      "disclose",
-      "disclosure",
-      "enclose",
-      "enclosed",
-      "enclosure",
-      "undisclosed",
-      "closely",
-      "closest",
-      "close",
-      "closing",
-      "foreclosure",
-      "closer",
-      "closed",
-      "closeness",
-      "foreclose"
-    ],
-    "family_id": "g_bac90cf40203bb06",
-    "related_root_ids": [
-      "r_045be07d819eefbd",
-      "r_3eae3e8c801c3ca3",
-      "r_5b4444abd0ca6a0b",
-      "r_7e7fbe2e03091ac7",
-      "r_cdbc3cebe55e84c3"
-    ],
-    "source_entry": "claus, clos, clud, clus",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_cdbc3cebe55e84c3",
-    "root": "close",
-    "source_form": "close-",
-    "meaning": "close, shut; tight",
-    "class": "word_base",
-    "origin": "English close",
-    "source_entry": "close-",
-    "family_id": "g_bac90cf40203bb06",
-    "example": [
-      "closefisted",
-      "closemouthed",
-      "closelipped",
-      "enclose"
-    ],
-    "related_root_ids": [
-      "r_045be07d819eefbd",
-      "r_3e2d54dc44c9f053",
-      "r_3eae3e8c801c3ca3",
-      "r_5b4444abd0ca6a0b",
-      "r_7e7fbe2e03091ac7"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_77819ef065a7fc0f",
-    "root": "cloth",
-    "source_form": "cloth",
-    "meaning": "cloth, fabric; clothing",
-    "class": "root",
-    "origin": "English cloth",
-    "source_entry": "cloth",
-    "family_id": "g_1ceaff2b2ba0c32b",
-    "example": [
-      "clothier",
-      "clothesline",
-      "clothespin",
-      "unclothed",
-      "underclothing",
-      "nightclothes",
-      "underclothes",
-      "clothing",
-      "clothed",
-      "clotheshorse",
-      "clothe",
-      "clothes",
-      "cloth"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6f5852b76488ae3f",
-    "root": "cloud",
-    "source_form": "cloud",
-    "meaning": "a visible mass of water droplets in the sky",
-    "class": "root",
-    "origin": "English free noun and verb",
-    "source_entry": "cloud",
-    "family_id": "g_52835f39565a24ab",
-    "example": [
-      "cloudburst",
-      "cloudy",
-      "unclouded",
-      "cloudless",
-      "clouded",
-      "clouding",
-      "thundercloud",
-      "cloudiness",
-      "cloud"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_c73e43f7ebc72bf2",
     "root": "clown",
     "source_form": "clown",
@@ -7721,21 +7192,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_5bfe0672f953eb42",
-    "root": "De",
-    "source_form": "De-",
-    "meaning": "given-name formative used in African American naming",
-    "class": "combining_form",
-    "origin": "modern American personal naming",
-    "source_entry": "De- given-name formative used in African American naming",
-    "family_id": "g_5bfe0672f953eb42",
-    "example": [
-      "DeAndre"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_baa1c696b01d5d70",
     "root": "de",
     "source_form": "de-",
@@ -14287,7 +13743,6 @@
     ],
     "related_root_ids": [
       "r_6c02c9935890fe92",
-      "r_b20261126_a_elle_names",
       "r_fae9accc1740b679"
     ],
     "pending_family_examples": 0
@@ -22894,6 +22349,677 @@
       "r_ee11d8fd8e2125a6"
     ],
     "source_entry": "foli, foil",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_116eb28cbb3094bd",
+    "root": "folk",
+    "source_form": "folk",
+    "meaning": "people, community",
+    "class": "root",
+    "origin": "English, from Old English folc",
+    "source_entry": "folk",
+    "family_id": "g_9ce34b68352c1986",
+    "example": [
+      "folk",
+      "folklore",
+      "folkloric",
+      "folklorist",
+      "folksong",
+      "folksy",
+      "folktale",
+      "gentlefolk"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8fe624d2d81bf6d9",
+    "root": "folliculo",
+    "source_form": "folliculo-",
+    "meaning": "follicle",
+    "class": "combining_form",
+    "origin": "follicle + -o-",
+    "source_entry": "kaikki-prefix-02216-sense-01",
+    "family_id": "g_8fe624d2d81bf6d9",
+    "example": [
+      "folliculogenesis"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_969ab3c658c4d748",
+    "root": "follow",
+    "source_form": "follow",
+    "meaning": "follow; go after; accompany",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "follow",
+    "family_id": "g_17639593d18b0d9e",
+    "example": [
+      "follow",
+      "follower",
+      "following"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6ffa478ee5c71710",
+    "root": "fon",
+    "source_form": "fon",
+    "meaning": "be foolish; foolish person",
+    "class": "root",
+    "origin": "Middle English",
+    "source_entry": "fon",
+    "family_id": "g_0e45866843a246a4",
+    "example": [
+      "fond",
+      "fondly",
+      "fondness"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ae6c7e94f8985dc3",
+    "root": "font",
+    "source_form": "font-",
+    "meaning": "spring",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "font",
+      "fontal",
+      "fontanelle"
+    ],
+    "family_id": "g_5b2e650ba2e0e8a6",
+    "related_root_ids": [],
+    "source_entry": "font-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d39ce4bd5d53c317",
+    "root": "food",
+    "source_form": "food",
+    "meaning": "food; nourishment",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "food",
+    "family_id": "g_b5aafad2306929ef",
+    "example": [
+      "food",
+      "foodie",
+      "foodstuff",
+      "seafood"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bc409e1b51ee36b9",
+    "root": "fool",
+    "source_form": "fool",
+    "meaning": "fool; foolish person",
+    "class": "root",
+    "origin": "Old French",
+    "source_entry": "fool",
+    "family_id": "g_4b221ce7eebbe467",
+    "example": [
+      "fool",
+      "foolish",
+      "foolishly",
+      "foolishness",
+      "foolproof"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f26bd756dd0d3ecc",
+    "root": "foot",
+    "source_form": "foot",
+    "meaning": "foot; lower part; measure of length",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "foot",
+    "family_id": "g_ffab1bf1e6796de2",
+    "example": [
+      "afoot",
+      "foot",
+      "footage",
+      "footed",
+      "footer",
+      "footing",
+      "footstep",
+      "underfoot",
+      "barefoot"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b6dc8f702d73a639",
+    "root": "for-",
+    "source_form": "for-",
+    "meaning": "before; earlier; in front of",
+    "class": "prefix",
+    "origin": "Old English; Middle English",
+    "source_entry": "fore",
+    "family_id": "g_d706c9858dfc3756",
+    "example": [
+      "forebode",
+      "forecast",
+      "foreman",
+      "foremost",
+      "foresee",
+      "foreword",
+      "forebear",
+      "forbear"
+    ],
+    "related_root_ids": [
+      "r_62e224ef1e26826c"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cfba22a1e35b2161",
+    "root": "for-",
+    "source_form": "for-",
+    "meaning": "outside; beyond, amiss",
+    "class": "prefix",
+    "origin": "French for-, from Latin foris",
+    "source_entry": "kaikki-prefix-00162-sense-01",
+    "family_id": "g_ec0527fe6050ce5a",
+    "example": [
+      "forfeit"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ff236504c834fb1c",
+    "root": "for-",
+    "source_form": "for-",
+    "meaning": "away, negative, destructive, or intensive force in older English word formation",
+    "class": "prefix",
+    "origin": "Old English for-, from Germanic",
+    "source_entry": "kaikki-prefix-00160-sense-01",
+    "family_id": "g_d94f90237d508585",
+    "example": [
+      "forcast",
+      "forwander",
+      "fordo",
+      "forworship",
+      "forblack",
+      "forbid",
+      "forsake",
+      "forgrow",
+      "forslug"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a6ba54f5461afa8d",
+    "root": "forc",
+    "source_form": "-forc-",
+    "meaning": "strong",
+    "class": "root",
+    "origin": "Latin via Old French",
+    "example": [
+      "counterforce",
+      "enforce",
+      "enforceability",
+      "enforceable",
+      "enforced",
+      "enforcement",
+      "enforcer",
+      "force",
+      "forced",
+      "forceful",
+      "forcefully",
+      "forcefulness",
+      "forcible",
+      "forcibly",
+      "forcing",
+      "reinforce",
+      "reinforced",
+      "reinforcement",
+      "reinforcer",
+      "reinforcing",
+      "unenforceable",
+      "unforced",
+      "unreinforced",
+      "workforce"
+    ],
+    "family_id": "g_a2af61d141530ef7",
+    "related_root_ids": [
+      "r_18c29aaab4bf7a55"
+    ],
+    "source_entry": "forc",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_62e224ef1e26826c",
+    "root": "fore-",
+    "source_form": "fore-",
+    "meaning": "before, in time or position",
+    "class": "prefix",
+    "origin": "Old English",
+    "example": [
+      "forearm",
+      "forebear",
+      "forecast",
+      "forecheck",
+      "forego",
+      "foregone",
+      "foreground",
+      "forehead",
+      "foreknow",
+      "foreman",
+      "forerun",
+      "foresail",
+      "foresee",
+      "foreshadow",
+      "foreshock",
+      "foretaste",
+      "foretell",
+      "forethought",
+      "forewarn",
+      "forebode",
+      "forestall",
+      "foreword",
+      "foreday",
+      "foredawn",
+      "foregear",
+      "forecabin",
+      "forebrain",
+      "forecourt",
+      "foredune",
+      "forebeach",
+      "forehearth",
+      "forecited",
+      "forefinger",
+      "forefather"
+    ],
+    "family_id": "g_d706c9858dfc3756",
+    "related_root_ids": [
+      "r_b6dc8f702d73a639"
+    ],
+    "source_entry": "fore-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_fore_omit",
+    "root": "fore-",
+    "source_form": "fore-",
+    "meaning": "going without; omission, variant of for-",
+    "class": "prefix",
+    "origin": "variant spelling of Old English for-",
+    "source_entry": "b page 08 source",
+    "family_id": "g_pending20261126_b_fore_omit",
+    "example": [
+      "forego"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_b_fore_out",
+    "root": "fore-",
+    "source_form": "fore-",
+    "meaning": "out; outside",
+    "class": "prefix",
+    "origin": "Old French for- outside, spelling influenced by English fore-",
+    "source_entry": "b page 08 source",
+    "family_id": "g_pending20261126_b_fore_out",
+    "example": [
+      "foreclose"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_918b2f6ddecbcd42",
+    "root": "forest",
+    "source_form": "forest",
+    "meaning": "forest; woodland",
+    "class": "root",
+    "origin": "Middle English via Old French",
+    "source_entry": "forest",
+    "family_id": "g_918b2f6ddecbcd42",
+    "example": [
+      "afforest",
+      "afforestation",
+      "deforest",
+      "deforestation",
+      "deforested",
+      "disafforest",
+      "disafforestation",
+      "disforest",
+      "forest",
+      "forestation",
+      "forested",
+      "forester",
+      "forestland",
+      "forestry",
+      "reafforest",
+      "reafforestation",
+      "reforest",
+      "reforestation",
+      "unforested"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7cbebcc8fd2ae037",
+    "root": "form",
+    "source_form": "form",
+    "meaning": "shape, form",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "aliform",
+      "antiformalist",
+      "antireform",
+      "auriform",
+      "bioinformatics",
+      "coliform",
+      "conform",
+      "conformable",
+      "conformal",
+      "conformance",
+      "conformation",
+      "conformism",
+      "conformist",
+      "conformity",
+      "cross-platform",
+      "cruciform",
+      "cubiform",
+      "cuneiform",
+      "deform",
+      "deformation",
+      "deformed",
+      "deformity",
+      "disinformation",
+      "form",
+      "formal",
+      "formalism",
+      "formalist",
+      "formalistic",
+      "formality",
+      "formalization",
+      "formalize",
+      "formalized",
+      "formally",
+      "format",
+      "formation",
+      "formative",
+      "formatting",
+      "formed",
+      "forming",
+      "formless",
+      "formlessness",
+      "formula",
+      "formulaic",
+      "formularize",
+      "formulary",
+      "formulate",
+      "formulated",
+      "formulation",
+      "formulize",
+      "fusiform",
+      "inform",
+      "informal",
+      "informality",
+      "informally",
+      "informant",
+      "informatics",
+      "information",
+      "informational",
+      "informative",
+      "informed",
+      "informer",
+      "informing",
+      "landform",
+      "large-format",
+      "malformation",
+      "malformed",
+      "misinform",
+      "misinformation",
+      "misinformed",
+      "multiform",
+      "napiform",
+      "non-conforming",
+      "nonconformism",
+      "nonconformist",
+      "nonconformity",
+      "nonuniform",
+      "oviform",
+      "piciform",
+      "piliform",
+      "piriform",
+      "platform",
+      "reform",
+      "reformat",
+      "reformation",
+      "reformatory",
+      "reformed",
+      "reformer",
+      "reforming",
+      "reformism",
+      "reformist",
+      "reformulate",
+      "reformulated",
+      "reformulation",
+      "reniform",
+      "semiformal",
+      "spongiform",
+      "transform",
+      "transformation",
+      "transformational",
+      "transformative",
+      "transformed",
+      "transformer",
+      "unformed",
+      "uniform",
+      "uniformed",
+      "uniformitarian",
+      "uniformitarianism",
+      "uniformity",
+      "uniformly",
+      "uninformative",
+      "uninformed",
+      "unreformed",
+      "untransformed",
+      "variform",
+      "vermiform",
+      "waveform",
+      "log-transformed"
+    ],
+    "family_id": "g_07397d633f25a710",
+    "related_root_ids": [
+      "r_402a13c07d914182",
+      "r_93a2deb20d3c84aa",
+      "r_b5915fb7d38d27b1"
+    ],
+    "source_entry": "form",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c4c078a7f4298896",
+    "root": "form",
+    "source_form": "form-",
+    "meaning": "formic acid",
+    "class": "combining_form",
+    "origin": "from formic acid, ultimately Latin formica ant",
+    "source_entry": "kaikki-prefix-01707-sense-01",
+    "family_id": "g_45fed18386a1eddf",
+    "example": [
+      "formamide"
+    ],
+    "related_root_ids": [
+      "r_846035f88067859c",
+      "r_88949d86ce6347c7"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_846035f88067859c",
+    "root": "formic",
+    "source_form": "-formic-",
+    "meaning": "ant",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "formic acid"
+    ],
+    "family_id": "g_45fed18386a1eddf",
+    "related_root_ids": [
+      "r_88949d86ce6347c7",
+      "r_c4c078a7f4298896"
+    ],
+    "source_entry": "formic-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_9c0ad1a296311705",
+    "root": "formid",
+    "source_form": "formid",
+    "meaning": "fear",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "formidability",
+      "formidable"
+    ],
+    "family_id": "g_e8a3c9c46f7f2567",
+    "related_root_ids": [],
+    "source_entry": "formid",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_189861e292be4835",
+    "root": "fornic",
+    "source_form": "fornic-",
+    "meaning": "vault",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "fornication"
+    ],
+    "family_id": "g_189861e292be4835",
+    "related_root_ids": [],
+    "source_entry": "fornic-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_18c29aaab4bf7a55",
+    "root": "fort",
+    "source_form": "fort2",
+    "meaning": "strong",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "comfort",
+      "comfortable",
+      "comfortably",
+      "comforter",
+      "comforting",
+      "comfortingly",
+      "comfortless",
+      "discomfort",
+      "discomforting",
+      "effort",
+      "effortful",
+      "effortless",
+      "effortlessly",
+      "effortlessness",
+      "fort",
+      "forte",
+      "fortification",
+      "fortified",
+      "fortifier",
+      "fortify",
+      "fortitude",
+      "fortitudinous",
+      "fortress",
+      "uncomfortable",
+      "uncomfortably"
+    ],
+    "family_id": "g_a2af61d141530ef7",
+    "related_root_ids": [
+      "r_a6ba54f5461afa8d"
+    ],
+    "source_entry": "fort2",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4fd2ae4738027252",
+    "root": "fort",
+    "source_form": "fort1",
+    "meaning": "luck, chance",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "fortuitous",
+      "fortuity",
+      "fortunate",
+      "fortune",
+      "misfortune",
+      "unfortunate"
+    ],
+    "family_id": "g_02110895174ed7d5",
+    "related_root_ids": [
+      "r_11ca0fc21410f707",
+      "r_3b5378d911990638",
+      "r_88a01bf4286ab2ef"
+    ],
+    "source_entry": "fort1",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b19fa31f267b94d5",
+    "root": "forth",
+    "source_form": "forth",
+    "meaning": "forward, onward, out",
+    "class": "root",
+    "origin": "English, from Old English forð",
+    "source_entry": "forth",
+    "family_id": "g_b19fa31f267b94d5",
+    "example": [
+      "forth",
+      "forthcoming",
+      "forthright"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_88a01bf4286ab2ef",
+    "root": "fortu",
+    "source_form": "fortu",
+    "meaning": "chance, luck",
+    "class": "root",
+    "origin": "Latin chance family; instructional form",
+    "source_entry": "fortu",
+    "family_id": "g_02110895174ed7d5",
+    "example": [
+      "fortuitous",
+      "fortunate",
+      "fortunately",
+      "fortune",
+      "fortuneteller",
+      "fortunetelling"
+    ],
+    "related_root_ids": [
+      "r_11ca0fc21410f707",
+      "r_3b5378d911990638",
+      "r_4fd2ae4738027252"
+    ],
     "pending_family_examples": 0
   }
 ]

@@ -1,28 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_c17057725068aec4,click,click,make a short sound; press and release a computer button,root,English free verb/noun,click,clicker | clicking | click
-r_23a7ec642bb2a084,clim,clim-,"slope, zone; ladder",root,"Greek klima, klimax",clim-,climacteric | climatologist | climatically | climactic | climatic | climax | climatology | climate | climatical | acclimate | acclimatized | climatological | microclimate | macroclimate | clime | climate change | climatic zone
-r_918e592d99d91366,climato,climato-,climate,combining_form,climate + -o-,kaikki-prefix-02277-sense-01,climatotherapy
-r_a9eaa32961539535,climb,climb,ascend; go upward,root,Old English,climb,climbing | climber | climb
-r_086980ebdc707c0a,climo,climo-,climate; weather patterns,combining_form,climate,wiktionary_sense: climo-,climograph
-r_86e364ed85f0608b,clin,clin,"lean, slope",root,Latin; Greek,"clin, cline",anticline | clinometer | declinal | declinate | declination | decline | declining | disinclination | disincline | disinclined | inclinable | inclination | inclinator | incline | inclined | isocline | monocline | monoclinous | reclinate | reclination | recline | recliner | reclining | syncline | thermocline | subclinical | clinic | clinician | clinical | clinically | preclinical | clinique
-r_d1550e6081f2a9d1,clina,-clina-,"lean, incline",root,Latin clinare,-clina-,declination | inclination
-r_7098eface33abb18,cline,cline,"lean, slope",root,Latin; Greek,"clin, cline",anticline | decline | disincline | incline | isocline | monocline | recline | syncline | thermocline | inclined | disinclined
-r_d461d454dbec2287,cling,cling,hold fast; adhere closely,root,Old English,cling,clinging | clingy | cling
-r_eff1c5a3777ba68d,clinico,clinico-,clinical,combining_form,Greek via English clinical,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clinico-",clinicopathology
-r_485a395ab292d58a,clino,clino-,"incline, bend",root,Greek klinein,clino-,clinodactyly | clinometer | clinocephaly
-r_pending20261126_c_clino_bed,clino,clino-,bed; reclining,combining_form,"Greek kline bed, klinein to lean",clino-,clinomania
-r_ad6eac5c8790daaf,clist,clist-,closed,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clist-",clistogamy
-r_41aff336861359e0,clisto,clisto-,closed,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clisto-",clistogamy
-r_bc96de288f820bda,clitoro,clitoro-,clitoris (medical anatomy),combining_form,clitoris + -o-,en-clitoro--en-prefix-6Ry6pxAL,clitoromegaly
-r_d2d60b4e6c181d2e,cliv,cliv,slope,root,Latin,cliv,acclivity | declivity | proclivity
-r_f2cb7dbfb1f23ca8,clock,clock,timekeeping device; measure or record time,root,Dutch or Low German,clock,counterclockwise | clockwise | clocking | clock | clockwork
-r_7e7fbe2e03091ac7,clois,clois-,"close, shut",historical_lookup,"Old French clore, clois",clois-,cloister
-r_9cabfe05865249b4,clon,clon,a group of genetically identical organisms or cells produced asexually,root,"Greek, via English scientific coinage",clon,clonal | cloned | cloning | clone
-r_pending20261126_c_clono_clone,clono,clono-,clone; cloning,combining_form,Clone plus combining vowel,clono-,clonogenic
-r_3e2d54dc44c9f053,clos,clos,to close,root,Latin,"claus, clos, clud, clus",closet | closeted | closure | disclose | disclosure | enclose | enclosed | enclosure | undisclosed | closely | closest | close | closing | foreclosure | closer | closed | closeness | foreclose
-r_cdbc3cebe55e84c3,close,close-,"close, shut; tight",word_base,English close,close-,closefisted | closemouthed | closelipped | enclose
-r_77819ef065a7fc0f,cloth,cloth,"cloth, fabric; clothing",root,English cloth,cloth,clothier | clothesline | clothespin | unclothed | underclothing | nightclothes | underclothes | clothing | clothed | clotheshorse | clothe | clothes | cloth
-r_6f5852b76488ae3f,cloud,cloud,a visible mass of water droplets in the sky,root,English free noun and verb,cloud,cloudburst | cloudy | unclouded | cloudless | clouded | clouding | thundercloud | cloudiness | cloud
 r_c73e43f7ebc72bf2,clown,clown,a comic performer; act in a comical way,root,English free noun and verb,clown,clownery | clowning | clownism | clownage | clownish | clown
 r_16324426f23e4b85,club,club,a heavy stick; a group of people,root,English free noun and verb,club,clubbed | clubby | club | nightclub
 r_045be07d819eefbd,clud,clud,to close,root,Latin,"claus, clos, clud, clus",conclude | exclude | excluded | excluder | excluding | include | included | including | occlude | preclude | seclude | secluded | concluding
@@ -341,7 +317,6 @@ r_5042b128f7b89b07,dawn,dawn,beginning of daylight; become day,root,English free
 r_b2b2ac2b109ae82e,day,day,a day; the interval of daylight or 24 hours,root,Old English,day,friday | holiday | yesterday | birthday | tuesday | thursday | wednesday | midday | sunday | weekday | saturday | monday | nowadays | today | daylight | day | daily
 r_b94e83b7ee09a525,daz,daz,"stun, bewilder; dazzle",root,Middle English,daz,dazzler | dazzled | daze | dazzlingly | dazedly | dazed | bedazzle | dazzle | bedazzled | dazzling
 r_591404ebe15acc74,de,de-,"completely, thoroughly",prefix,Latin,de-,desolate | deliberate | destination | defraud
-r_5bfe0672f953eb42,De,De-,given-name formative used in African American naming,combining_form,modern American personal naming,De- given-name formative used in African American naming,DeAndre
 r_baa1c696b01d5d70,de,de-,"from; away from; down from; reverse, negate.",prefix,Latin,de-,detect | debate | demagnetize | deject | description | deduct | degrade | devolve | detach | decision | deform | despise | deplete | describe | deport | defoliant | delete | despicable | depend | decriminalize | defer | desegregate | depose | debase | decode | dehydrate | demote | demoralize | defend | derogatory | decompose | deletion | delude | deduce | desecrate | dedicate | destroy | dementia | depress | demarcate | detract | decay | decide | descend | decline | deficiency | delusion | dedication | delegation | destructive | independence | indescribable | indestructible | design | deverbal
 r_493e86fae0e2a4c3,dead,dead,no longer alive,root,"Old English dēad, from Germanic participial adjective; related to die",dead,deadly
 r_6ee66eecf2c9aae4,deaf,deaf,"deaf, unable to hear",root,English,deaf,deafened | deafen | deafening | deafeningly | deafness | deaf | profoundly deaf
@@ -999,3 +974,28 @@ r_00bba64a4e77d35b,foeto,foeto-,fetal and,combining_form,Latin fetus,"Merriam-We
 r_ee11d8fd8e2125a6,foil,foil,"leaf, page",root,Latin,"foli, foil",cinquefoil | foil | quatrefoil | trefoil | hydrofoil
 r_b62bd558be7868ee,fold,fold,"bend, double or wrap",root,"English, from Old English fealdan",fold,enfold | fold | foldable | folded | folder | folding | unfold | unfolded | unfolding
 r_27c7f5d6e1305392,foli,foli,"leaf, page",root,Latin,"foli, foil",defoliant | defoliate | exfoliate | foliaceous | foliage | foliar | foliation | folic | folic acid | folio | foliose | portfolio
+r_116eb28cbb3094bd,folk,folk,"people, community",root,"English, from Old English folc",folk,folk | folklore | folkloric | folklorist | folksong | folksy | folktale | gentlefolk
+r_8fe624d2d81bf6d9,folliculo,folliculo-,follicle,combining_form,follicle + -o-,kaikki-prefix-02216-sense-01,folliculogenesis
+r_969ab3c658c4d748,follow,follow,follow; go after; accompany,root,Old English,follow,follow | follower | following
+r_6ffa478ee5c71710,fon,fon,be foolish; foolish person,root,Middle English,fon,fond | fondly | fondness
+r_ae6c7e94f8985dc3,font,font-,spring,root,Latin,font-,font | fontal | fontanelle
+r_d39ce4bd5d53c317,food,food,food; nourishment,root,Old English,food,food | foodie | foodstuff | seafood
+r_bc409e1b51ee36b9,fool,fool,fool; foolish person,root,Old French,fool,fool | foolish | foolishly | foolishness | foolproof
+r_f26bd756dd0d3ecc,foot,foot,foot; lower part; measure of length,root,Old English,foot,afoot | foot | footage | footed | footer | footing | footstep | underfoot | barefoot
+r_b6dc8f702d73a639,for-,for-,before; earlier; in front of,prefix,Old English; Middle English,fore,forebode | forecast | foreman | foremost | foresee | foreword | forebear | forbear
+r_cfba22a1e35b2161,for-,for-,"outside; beyond, amiss",prefix,"French for-, from Latin foris",kaikki-prefix-00162-sense-01,forfeit
+r_ff236504c834fb1c,for-,for-,"away, negative, destructive, or intensive force in older English word formation",prefix,"Old English for-, from Germanic",kaikki-prefix-00160-sense-01,forcast | forwander | fordo | forworship | forblack | forbid | forsake | forgrow | forslug
+r_a6ba54f5461afa8d,forc,-forc-,strong,root,Latin via Old French,forc,counterforce | enforce | enforceability | enforceable | enforced | enforcement | enforcer | force | forced | forceful | forcefully | forcefulness | forcible | forcibly | forcing | reinforce | reinforced | reinforcement | reinforcer | reinforcing | unenforceable | unforced | unreinforced | workforce
+r_62e224ef1e26826c,fore-,fore-,"before, in time or position",prefix,Old English,fore-,forearm | forebear | forecast | forecheck | forego | foregone | foreground | forehead | foreknow | foreman | forerun | foresail | foresee | foreshadow | foreshock | foretaste | foretell | forethought | forewarn | forebode | forestall | foreword | foreday | foredawn | foregear | forecabin | forebrain | forecourt | foredune | forebeach | forehearth | forecited | forefinger | forefather
+r_pending20261126_b_fore_omit,fore-,fore-,"going without; omission, variant of for-",prefix,variant spelling of Old English for-,b page 08 source,forego
+r_pending20261126_b_fore_out,fore-,fore-,out; outside,prefix,"Old French for- outside, spelling influenced by English fore-",b page 08 source,foreclose
+r_918b2f6ddecbcd42,forest,forest,forest; woodland,root,Middle English via Old French,forest,afforest | afforestation | deforest | deforestation | deforested | disafforest | disafforestation | disforest | forest | forestation | forested | forester | forestland | forestry | reafforest | reafforestation | reforest | reforestation | unforested
+r_7cbebcc8fd2ae037,form,form,"shape, form",root,Latin,form,aliform | antiformalist | antireform | auriform | bioinformatics | coliform | conform | conformable | conformal | conformance | conformation | conformism | conformist | conformity | cross-platform | cruciform | cubiform | cuneiform | deform | deformation | deformed | deformity | disinformation | form | formal | formalism | formalist | formalistic | formality | formalization | formalize | formalized | formally | format | formation | formative | formatting | formed | forming | formless | formlessness | formula | formulaic | formularize | formulary | formulate | formulated | formulation | formulize | fusiform | inform | informal | informality | informally | informant | informatics | information | informational | informative | informed | informer | informing | landform | large-format | malformation | malformed | misinform | misinformation | misinformed | multiform | napiform | non-conforming | nonconformism | nonconformist | nonconformity | nonuniform | oviform | piciform | piliform | piriform | platform | reform | reformat | reformation | reformatory | reformed | reformer | reforming | reformism | reformist | reformulate | reformulated | reformulation | reniform | semiformal | spongiform | transform | transformation | transformational | transformative | transformed | transformer | unformed | uniform | uniformed | uniformitarian | uniformitarianism | uniformity | uniformly | uninformative | uninformed | unreformed | untransformed | variform | vermiform | waveform | log-transformed
+r_c4c078a7f4298896,form,form-,formic acid,combining_form,"from formic acid, ultimately Latin formica ant",kaikki-prefix-01707-sense-01,formamide
+r_846035f88067859c,formic,-formic-,ant,root,Latin,formic-,formic acid
+r_9c0ad1a296311705,formid,formid,fear,root,Latin,formid,formidability | formidable
+r_189861e292be4835,fornic,fornic-,vault,root,Latin,fornic-,fornication
+r_18c29aaab4bf7a55,fort,fort2,strong,root,Latin,fort2,comfort | comfortable | comfortably | comforter | comforting | comfortingly | comfortless | discomfort | discomforting | effort | effortful | effortless | effortlessly | effortlessness | fort | forte | fortification | fortified | fortifier | fortify | fortitude | fortitudinous | fortress | uncomfortable | uncomfortably
+r_4fd2ae4738027252,fort,fort1,"luck, chance",root,Latin,fort1,fortuitous | fortuity | fortunate | fortune | misfortune | unfortunate
+r_b19fa31f267b94d5,forth,forth,"forward, onward, out",root,"English, from Old English forð",forth,forth | forthcoming | forthright
+r_88a01bf4286ab2ef,fortu,fortu,"chance, luck",root,Latin chance family; instructional form,fortu,fortuitous | fortunate | fortunately | fortune | fortuneteller | fortunetelling

@@ -1,6 +1,6 @@
 {
   "description": "从主表移出的具体词根与例词关系；隔离不表示单词或历史词源错误，同词根其余例词不受影响。",
-  "roots_sha256": "9899544f6a31ffad16c70fdd08236f3bb1b7c9f4a141f8e5c4ede7e55091d033",
+  "roots_sha256": "39c1f06e3db687a5b3cd06cd1710ec6ce6e7e09980d5042cd7914d672b1ef763",
   "record_count": 3,
   "records": [
     {

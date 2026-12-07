@@ -1,457 +1,5 @@
 [
   {
-    "id": "r_2417230e9594b5a0",
-    "root": "amelo",
-    "source_form": "amelo-",
-    "meaning": "involving tooth enamel",
-    "class": "prefix",
-    "origin": "enamel plus -o-",
-    "source_entry": "amelo-",
-    "family_id": "g_2417230e9594b5a0",
-    "example": [
-      "ameloblast"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_74d358b9f4a2db47",
-    "root": "amen",
-    "source_form": "amen",
-    "meaning": "pleasant, agreeable",
-    "class": "root",
-    "origin": "historical Scots amen, variant of amene",
-    "source_entry": "amen",
-    "family_id": "g_e7f9e959d6fb3e00",
-    "example": [
-      "amenity"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_76dbbd7b5a4fde35",
-    "root": "amer",
-    "source_form": "amer-",
-    "meaning": "American and",
-    "class": "combining_form",
-    "origin": "American",
-    "source_entry": "merriam_webster_source_entry: amer-",
-    "family_id": "g_76dbbd7b5a4fde35",
-    "example": [
-      "Amerasian"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_f410f421ea236a8e",
-    "root": "amic",
-    "source_form": "amic",
-    "meaning": "friend, love",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amicability",
-      "amicable"
-    ],
-    "family_id": "g_b8bc76ecaa4934a8",
-    "related_root_ids": [
-      "r_018b1e85798df1b1",
-      "r_2ed4886efd7c64c3",
-      "r_3b99d809f0a090a7",
-      "r_56f8d6bd25e53776",
-      "r_ef0bc7d75a5703b5"
-    ],
-    "source_entry": "amic",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_b20261126_a_amido",
-    "root": "amido-",
-    "source_form": "amido-",
-    "meaning": "containing an amide group",
-    "class": "combining form",
-    "origin": "from amide",
-    "source_entry": "pending_437f02f270b652b8a54e",
-    "family_id": "g_b20261126_a_amido",
-    "example": [
-      "amidosulfuric acid"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_93ef81dd69f6e7d2",
-    "root": "amino",
-    "source_form": "amino-",
-    "meaning": "amino group (chemistry)",
-    "class": "combining_form",
-    "origin": "amine",
-    "source_entry": "en-amino--en-prefix-BZzGTkc5",
-    "family_id": "g_93ef81dd69f6e7d2",
-    "example": [
-      "aminobenzene"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_da59dc0d2d9c4cb2",
-    "root": "ammonio",
-    "source_form": "ammonio-",
-    "meaning": "ammonium; ammonium analogue of a mineral",
-    "class": "combining_form",
-    "origin": "ammonium",
-    "source_entry": "kaikki-prefix-01339-sense-01",
-    "family_id": "g_da59dc0d2d9c4cb2",
-    "example": [
-      "ammoniojarosite"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6c682670faca422b",
-    "root": "ammono",
-    "source_form": "ammono-",
-    "meaning": "ammonia",
-    "class": "combining_form",
-    "origin": "International scientific terminology, from ammonia",
-    "source_entry": "Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00361",
-    "family_id": "g_6c682670faca422b",
-    "example": [
-      "ammonolysis",
-      "ammonocarbonic acid"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_ca9ea375c1cca536",
-    "root": "amni",
-    "source_form": "amni/o",
-    "meaning": "amnion; fetal membrane",
-    "class": "root",
-    "origin": "Greek amnion",
-    "source_entry": "medical combining form amni/o",
-    "family_id": "g_56b04b8b1948f699",
-    "example": [
-      "amniocentesis",
-      "amnioscope",
-      "amniote",
-      "amniotic",
-      "anamniote"
-    ],
-    "related_root_ids": [
-      "r_4f670906e0f11177"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4f670906e0f11177",
-    "root": "amnio",
-    "source_form": "amnio-",
-    "meaning": "amnion; fetal membrane",
-    "class": "combining_form",
-    "origin": "Greek amnion",
-    "source_entry": "Merriam-Webster dictionary, amnio-",
-    "family_id": "g_56b04b8b1948f699",
-    "example": [
-      "amniocentesis"
-    ],
-    "related_root_ids": [
-      "r_ca9ea375c1cca536"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_10eb21298f52caca",
-    "root": "amoeb",
-    "source_form": "amoeb-",
-    "meaning": "amoeba",
-    "class": "combining_form",
-    "origin": "Greek via amoeba",
-    "source_entry": "wiktionary_sense: amoeb-",
-    "family_id": "g_fc5bdfb1ae993a0f",
-    "example": [
-      "amoebiasis"
-    ],
-    "related_root_ids": [
-      "r_8fc05c98294c142b",
-      "r_af27ec55043c8770",
-      "r_f1016153325fd2a1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8fc05c98294c142b",
-    "root": "amoebo",
-    "source_form": "amoebo-",
-    "meaning": "amoeba",
-    "class": "combining_form",
-    "origin": "Greek",
-    "source_entry": "Wiktionary English prefix: amoebo-",
-    "family_id": "g_fc5bdfb1ae993a0f",
-    "example": [
-      "amoebocyte"
-    ],
-    "related_root_ids": [
-      "r_10eb21298f52caca",
-      "r_af27ec55043c8770",
-      "r_f1016153325fd2a1"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3b99d809f0a090a7",
-    "root": "amor",
-    "source_form": "amor",
-    "meaning": "love, friendship",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amorous",
-      "enamor"
-    ],
-    "family_id": "g_b8bc76ecaa4934a8",
-    "related_root_ids": [
-      "r_018b1e85798df1b1",
-      "r_2ed4886efd7c64c3",
-      "r_56f8d6bd25e53776",
-      "r_ef0bc7d75a5703b5",
-      "r_f410f421ea236a8e"
-    ],
-    "source_entry": "am, ama, amor",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fd40578d4b9dcc22",
-    "root": "amorph",
-    "source_form": "amorph-",
-    "meaning": "amorphous",
-    "class": "combining_form",
-    "origin": "Greek amorphos (amorphous)",
-    "source_entry": "merriam_webster_source_entry: amorph-",
-    "family_id": "g_fd40578d4b9dcc22",
-    "example": [
-      "amorphism"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0fc006f7fc0bdebf",
-    "root": "ampel",
-    "source_form": "ampel-",
-    "meaning": "grapevine",
-    "class": "combining_form",
-    "origin": "Greek ampelos vine",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",
-    "family_id": "g_8dae61afb03257e6",
-    "example": [
-      "ampelography"
-    ],
-    "related_root_ids": [
-      "r_65c1b948c717595e"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_65c1b948c717595e",
-    "root": "ampelo",
-    "source_form": "ampelo-",
-    "meaning": "grapevine",
-    "class": "combining_form",
-    "origin": "Greek ampelos vine",
-    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",
-    "family_id": "g_8dae61afb03257e6",
-    "example": [
-      "ampelography"
-    ],
-    "related_root_ids": [
-      "r_0fc006f7fc0bdebf"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_115574178e63eb22",
-    "root": "amph",
-    "source_form": "amph",
-    "meaning": "both, on both sides",
-    "class": "prefix",
-    "origin": "Greek amph-, variant of amphi-",
-    "source_entry": "amph",
-    "family_id": "g_0f099155f6cc5078",
-    "example": [
-      "amphitheatre",
-      "amphimacer",
-      "amphibian",
-      "amphibolic",
-      "amphibious",
-      "amphibole",
-      "amphoterism",
-      "amphistyly",
-      "Amphipoda"
-    ],
-    "related_root_ids": [
-      "r_6f5b8121e0def554",
-      "r_a43ad166cd8e1d97",
-      "r_e10ab4050b40cd85"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6f5b8121e0def554",
-    "root": "amphi",
-    "source_form": "amphi-",
-    "meaning": "around; surrounding",
-    "class": "combining_form",
-    "origin": "Greek amphi",
-    "source_entry": "amphi- around; surrounding",
-    "family_id": "g_0f099155f6cc5078",
-    "example": [
-      "amphivasal"
-    ],
-    "related_root_ids": [
-      "r_115574178e63eb22",
-      "r_a43ad166cd8e1d97",
-      "r_e10ab4050b40cd85"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_a43ad166cd8e1d97",
-    "root": "amphi",
-    "source_form": "amphi-",
-    "meaning": "both, on both sides of, both kinds",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "amphibian",
-      "amphibious",
-      "amphibole",
-      "amphibolic",
-      "amphipoda",
-      "amphistyly",
-      "amphitheater",
-      "amphitheatre",
-      "amphiprostyle",
-      "amphimacer",
-      "amphicoelous",
-      "amphiprotic",
-      "amphimixis",
-      "amphiarthrosis"
-    ],
-    "family_id": "g_0f099155f6cc5078",
-    "related_root_ids": [
-      "r_115574178e63eb22",
-      "r_6f5b8121e0def554",
-      "r_e10ab4050b40cd85"
-    ],
-    "source_entry": "amph-, amphi-",
-    "pending_family_examples": 5
-  },
-  {
-    "id": "r_e10ab4050b40cd85",
-    "root": "ampho",
-    "source_form": "ampho-",
-    "meaning": "both; on both sides",
-    "class": "prefix",
-    "origin": "Greek ampho",
-    "source_entry": "ampho-",
-    "family_id": "g_0f099155f6cc5078",
-    "example": [
-      "amphoteric",
-      "amphora"
-    ],
-    "related_root_ids": [
-      "r_115574178e63eb22",
-      "r_6f5b8121e0def554",
-      "r_a43ad166cd8e1d97"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0f0cc9f05aabd95f",
-    "root": "ampl",
-    "source_form": "ampl",
-    "meaning": "large, spacious",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "amplification",
-      "amplify",
-      "amplitude",
-      "amplifier",
-      "amplified",
-      "amply",
-      "ample"
-    ],
-    "family_id": "g_015bdad32553599f",
-    "related_root_ids": [],
-    "source_entry": "ampl",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9b9f44de13c63342",
-    "root": "amuse",
-    "source_form": "amuse",
-    "meaning": "divert or entertain",
-    "class": "root",
-    "origin": "English",
-    "source_entry": "amuse",
-    "family_id": "g_3fefcbec1a5ef888",
-    "example": [
-      "amuse",
-      "amused",
-      "amusement",
-      "unamused",
-      "amusedly"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_41995c0a2c526e1f",
-    "root": "amygdal",
-    "source_form": "amygdal",
-    "meaning": "almond",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "amygdala",
-      "amygdale",
-      "amygdalin",
-      "amygdaloid"
-    ],
-    "family_id": "g_29a8d5fe94dbc47d",
-    "related_root_ids": [
-      "r_2bb7f0885a8eada2",
-      "r_pending20261126_b_amygdal_tonsil"
-    ],
-    "source_entry": "amygdal-",
-    "pending_family_examples": 2
-  },
-  {
-    "id": "r_pending20261126_b_amygdal_tonsil",
-    "root": "amygdal",
-    "source_form": "amygdal-",
-    "meaning": "tonsil; amygdala",
-    "class": "combining_form",
-    "origin": "Greek amygdale almond, tonsil",
-    "source_entry": "amygdal-",
-    "family_id": "g_29a8d5fe94dbc47d",
-    "example": [
-      "amygdalectomy"
-    ],
-    "related_root_ids": [
-      "r_2bb7f0885a8eada2",
-      "r_41995c0a2c526e1f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_2bb7f0885a8eada2",
     "root": "amygdalo",
     "source_form": "amygdalo-",
@@ -21878,6 +21426,535 @@
     "family_id": "g_483581add31079c9",
     "example": [
       "clericofascist"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c17057725068aec4",
+    "root": "click",
+    "source_form": "click",
+    "meaning": "make a short sound; press and release a computer button",
+    "class": "root",
+    "origin": "English free verb/noun",
+    "source_entry": "click",
+    "family_id": "g_70044b8da86e00f8",
+    "example": [
+      "clicker",
+      "clicking",
+      "click"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_23a7ec642bb2a084",
+    "root": "clim",
+    "source_form": "clim-",
+    "meaning": "slope, zone; ladder",
+    "class": "root",
+    "origin": "Greek klima, klimax",
+    "source_entry": "clim-",
+    "family_id": "g_390cdb74b9f726f2",
+    "example": [
+      "climacteric",
+      "climatologist",
+      "climatically",
+      "climactic",
+      "climatic",
+      "climax",
+      "climatology",
+      "climate",
+      "climatical",
+      "acclimate",
+      "acclimatized",
+      "climatological",
+      "microclimate",
+      "macroclimate",
+      "clime",
+      "climate change",
+      "climatic zone"
+    ],
+    "related_root_ids": [
+      "r_086980ebdc707c0a"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_918e592d99d91366",
+    "root": "climato",
+    "source_form": "climato-",
+    "meaning": "climate",
+    "class": "combining_form",
+    "origin": "climate + -o-",
+    "source_entry": "kaikki-prefix-02277-sense-01",
+    "family_id": "g_918e592d99d91366",
+    "example": [
+      "climatotherapy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a9eaa32961539535",
+    "root": "climb",
+    "source_form": "climb",
+    "meaning": "ascend; go upward",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "climb",
+    "family_id": "g_5395b08447014e16",
+    "example": [
+      "climbing",
+      "climber",
+      "climb"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_086980ebdc707c0a",
+    "root": "climo",
+    "source_form": "climo-",
+    "meaning": "climate; weather patterns",
+    "class": "combining_form",
+    "origin": "climate",
+    "source_entry": "wiktionary_sense: climo-",
+    "family_id": "g_390cdb74b9f726f2",
+    "example": [
+      "climograph"
+    ],
+    "related_root_ids": [
+      "r_23a7ec642bb2a084"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_86e364ed85f0608b",
+    "root": "clin",
+    "source_form": "clin",
+    "meaning": "lean, slope",
+    "class": "root",
+    "origin": "Latin; Greek",
+    "example": [
+      "anticline",
+      "clinometer",
+      "declinal",
+      "declinate",
+      "declination",
+      "decline",
+      "declining",
+      "disinclination",
+      "disincline",
+      "disinclined",
+      "inclinable",
+      "inclination",
+      "inclinator",
+      "incline",
+      "inclined",
+      "isocline",
+      "monocline",
+      "monoclinous",
+      "reclinate",
+      "reclination",
+      "recline",
+      "recliner",
+      "reclining",
+      "syncline",
+      "thermocline",
+      "subclinical",
+      "clinic",
+      "clinician",
+      "clinical",
+      "clinically",
+      "preclinical",
+      "clinique"
+    ],
+    "family_id": "g_b63a5c72ea5e92a6",
+    "related_root_ids": [
+      "r_485a395ab292d58a",
+      "r_7098eface33abb18",
+      "r_be91174630538ca6",
+      "r_c4c8e674a6b08a95",
+      "r_d1550e6081f2a9d1"
+    ],
+    "source_entry": "clin, cline",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d1550e6081f2a9d1",
+    "root": "clina",
+    "source_form": "-clina-",
+    "meaning": "lean, incline",
+    "class": "root",
+    "origin": "Latin clinare",
+    "source_entry": "-clina-",
+    "family_id": "g_b63a5c72ea5e92a6",
+    "example": [
+      "declination",
+      "inclination"
+    ],
+    "related_root_ids": [
+      "r_485a395ab292d58a",
+      "r_7098eface33abb18",
+      "r_86e364ed85f0608b",
+      "r_be91174630538ca6",
+      "r_c4c8e674a6b08a95"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7098eface33abb18",
+    "root": "cline",
+    "source_form": "cline",
+    "meaning": "lean, slope",
+    "class": "root",
+    "origin": "Latin; Greek",
+    "example": [
+      "anticline",
+      "decline",
+      "disincline",
+      "incline",
+      "isocline",
+      "monocline",
+      "recline",
+      "syncline",
+      "thermocline",
+      "inclined",
+      "disinclined"
+    ],
+    "family_id": "g_b63a5c72ea5e92a6",
+    "related_root_ids": [
+      "r_485a395ab292d58a",
+      "r_86e364ed85f0608b",
+      "r_be91174630538ca6",
+      "r_c4c8e674a6b08a95",
+      "r_d1550e6081f2a9d1"
+    ],
+    "source_entry": "clin, cline",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d461d454dbec2287",
+    "root": "cling",
+    "source_form": "cling",
+    "meaning": "hold fast; adhere closely",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "cling",
+    "family_id": "g_0ae8ffbeaf263092",
+    "example": [
+      "clinging",
+      "clingy",
+      "cling"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_eff1c5a3777ba68d",
+    "root": "clinico",
+    "source_form": "clinico-",
+    "meaning": "clinical",
+    "class": "combining_form",
+    "origin": "Greek via English clinical",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clinico-",
+    "family_id": "g_eff1c5a3777ba68d",
+    "example": [
+      "clinicopathology"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_485a395ab292d58a",
+    "root": "clino",
+    "source_form": "clino-",
+    "meaning": "incline, bend",
+    "class": "root",
+    "origin": "Greek klinein",
+    "source_entry": "clino-",
+    "family_id": "g_b63a5c72ea5e92a6",
+    "example": [
+      "clinodactyly",
+      "clinometer",
+      "clinocephaly"
+    ],
+    "related_root_ids": [
+      "r_7098eface33abb18",
+      "r_86e364ed85f0608b",
+      "r_be91174630538ca6",
+      "r_c4c8e674a6b08a95",
+      "r_d1550e6081f2a9d1"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_c_clino_bed",
+    "root": "clino",
+    "source_form": "clino-",
+    "meaning": "bed; reclining",
+    "class": "combining_form",
+    "origin": "Greek kline bed, klinein to lean",
+    "source_entry": "clino-",
+    "family_id": "g_pending20261126_c_clino",
+    "example": [
+      "clinomania"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ad6eac5c8790daaf",
+    "root": "clist",
+    "source_form": "clist-",
+    "meaning": "closed",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clist-",
+    "family_id": "g_f5e77089ab902288",
+    "example": [
+      "clistogamy"
+    ],
+    "related_root_ids": [
+      "r_0192016211f8c2a2",
+      "r_41aff336861359e0",
+      "r_bae3aeaec7721f48"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_41aff336861359e0",
+    "root": "clisto",
+    "source_form": "clisto-",
+    "meaning": "closed",
+    "class": "combining_form",
+    "origin": "Greek",
+    "source_entry": "Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clisto-",
+    "family_id": "g_f5e77089ab902288",
+    "example": [
+      "clistogamy"
+    ],
+    "related_root_ids": [
+      "r_0192016211f8c2a2",
+      "r_ad6eac5c8790daaf",
+      "r_bae3aeaec7721f48"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bc96de288f820bda",
+    "root": "clitoro",
+    "source_form": "clitoro-",
+    "meaning": "clitoris (medical anatomy)",
+    "class": "combining_form",
+    "origin": "clitoris + -o-",
+    "source_entry": "en-clitoro--en-prefix-6Ry6pxAL",
+    "family_id": "g_bc96de288f820bda",
+    "example": [
+      "clitoromegaly"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_d2d60b4e6c181d2e",
+    "root": "cliv",
+    "source_form": "cliv",
+    "meaning": "slope",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "acclivity",
+      "declivity",
+      "proclivity"
+    ],
+    "family_id": "g_ef7f71a154899342",
+    "related_root_ids": [],
+    "source_entry": "cliv",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f2cb7dbfb1f23ca8",
+    "root": "clock",
+    "source_form": "clock",
+    "meaning": "timekeeping device; measure or record time",
+    "class": "root",
+    "origin": "Dutch or Low German",
+    "source_entry": "clock",
+    "family_id": "g_e05b11d250318c8f",
+    "example": [
+      "counterclockwise",
+      "clockwise",
+      "clocking",
+      "clock",
+      "clockwork"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7e7fbe2e03091ac7",
+    "root": "clois",
+    "source_form": "clois-",
+    "meaning": "close, shut",
+    "class": "historical_lookup",
+    "origin": "Old French clore, clois",
+    "source_entry": "clois-",
+    "family_id": "g_bac90cf40203bb06",
+    "example": [
+      "cloister"
+    ],
+    "related_root_ids": [
+      "r_045be07d819eefbd",
+      "r_3e2d54dc44c9f053",
+      "r_3eae3e8c801c3ca3",
+      "r_5b4444abd0ca6a0b",
+      "r_cdbc3cebe55e84c3"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9cabfe05865249b4",
+    "root": "clon",
+    "source_form": "clon",
+    "meaning": "a group of genetically identical organisms or cells produced asexually",
+    "class": "root",
+    "origin": "Greek, via English scientific coinage",
+    "source_entry": "clon",
+    "family_id": "g_d55b3bb1a667603e",
+    "example": [
+      "clonal",
+      "cloned",
+      "cloning",
+      "clone"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_pending20261126_c_clono_clone",
+    "root": "clono",
+    "source_form": "clono-",
+    "meaning": "clone; cloning",
+    "class": "combining_form",
+    "origin": "Clone plus combining vowel",
+    "source_entry": "clono-",
+    "family_id": "g_pending20261126_c_clono",
+    "example": [
+      "clonogenic"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3e2d54dc44c9f053",
+    "root": "clos",
+    "source_form": "clos",
+    "meaning": "to close",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "closet",
+      "closeted",
+      "closure",
+      "disclose",
+      "disclosure",
+      "enclose",
+      "enclosed",
+      "enclosure",
+      "undisclosed",
+      "closely",
+      "closest",
+      "close",
+      "closing",
+      "foreclosure",
+      "closer",
+      "closed",
+      "closeness",
+      "foreclose"
+    ],
+    "family_id": "g_bac90cf40203bb06",
+    "related_root_ids": [
+      "r_045be07d819eefbd",
+      "r_3eae3e8c801c3ca3",
+      "r_5b4444abd0ca6a0b",
+      "r_7e7fbe2e03091ac7",
+      "r_cdbc3cebe55e84c3"
+    ],
+    "source_entry": "claus, clos, clud, clus",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_cdbc3cebe55e84c3",
+    "root": "close",
+    "source_form": "close-",
+    "meaning": "close, shut; tight",
+    "class": "word_base",
+    "origin": "English close",
+    "source_entry": "close-",
+    "family_id": "g_bac90cf40203bb06",
+    "example": [
+      "closefisted",
+      "closemouthed",
+      "closelipped",
+      "enclose"
+    ],
+    "related_root_ids": [
+      "r_045be07d819eefbd",
+      "r_3e2d54dc44c9f053",
+      "r_3eae3e8c801c3ca3",
+      "r_5b4444abd0ca6a0b",
+      "r_7e7fbe2e03091ac7"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_77819ef065a7fc0f",
+    "root": "cloth",
+    "source_form": "cloth",
+    "meaning": "cloth, fabric; clothing",
+    "class": "root",
+    "origin": "English cloth",
+    "source_entry": "cloth",
+    "family_id": "g_1ceaff2b2ba0c32b",
+    "example": [
+      "clothier",
+      "clothesline",
+      "clothespin",
+      "unclothed",
+      "underclothing",
+      "nightclothes",
+      "underclothes",
+      "clothing",
+      "clothed",
+      "clotheshorse",
+      "clothe",
+      "clothes",
+      "cloth"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_6f5852b76488ae3f",
+    "root": "cloud",
+    "source_form": "cloud",
+    "meaning": "a visible mass of water droplets in the sky",
+    "class": "root",
+    "origin": "English free noun and verb",
+    "source_entry": "cloud",
+    "family_id": "g_52835f39565a24ab",
+    "example": [
+      "cloudburst",
+      "cloudy",
+      "unclouded",
+      "cloudless",
+      "clouded",
+      "clouding",
+      "thundercloud",
+      "cloudiness",
+      "cloud"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0

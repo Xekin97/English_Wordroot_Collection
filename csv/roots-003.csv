@@ -1,28 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_2417230e9594b5a0,amelo,amelo-,involving tooth enamel,prefix,enamel plus -o-,amelo-,ameloblast
-r_74d358b9f4a2db47,amen,amen,"pleasant, agreeable",root,"historical Scots amen, variant of amene",amen,amenity
-r_76dbbd7b5a4fde35,amer,amer-,American and,combining_form,American,merriam_webster_source_entry: amer-,Amerasian
-r_f410f421ea236a8e,amic,amic,"friend, love",root,Latin,amic,amicability | amicable
-r_b20261126_a_amido,amido-,amido-,containing an amide group,combining form,from amide,pending_437f02f270b652b8a54e,amidosulfuric acid
-r_93ef81dd69f6e7d2,amino,amino-,amino group (chemistry),combining_form,amine,en-amino--en-prefix-BZzGTkc5,aminobenzene
-r_da59dc0d2d9c4cb2,ammonio,ammonio-,ammonium; ammonium analogue of a mineral,combining_form,ammonium,kaikki-prefix-01339-sense-01,ammoniojarosite
-r_6c682670faca422b,ammono,ammono-,ammonia,combining_form,"International scientific terminology, from ammonia","Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00361",ammonolysis | ammonocarbonic acid
-r_ca9ea375c1cca536,amni,amni/o,amnion; fetal membrane,root,Greek amnion,medical combining form amni/o,amniocentesis | amnioscope | amniote | amniotic | anamniote
-r_4f670906e0f11177,amnio,amnio-,amnion; fetal membrane,combining_form,Greek amnion,"Merriam-Webster dictionary, amnio-",amniocentesis
-r_10eb21298f52caca,amoeb,amoeb-,amoeba,combining_form,Greek via amoeba,wiktionary_sense: amoeb-,amoebiasis
-r_8fc05c98294c142b,amoebo,amoebo-,amoeba,combining_form,Greek,Wiktionary English prefix: amoebo-,amoebocyte
-r_3b99d809f0a090a7,amor,amor,"love, friendship",root,Latin,"am, ama, amor",amorous | enamor
-r_fd40578d4b9dcc22,amorph,amorph-,amorphous,combining_form,Greek amorphos (amorphous),merriam_webster_source_entry: amorph-,amorphism
-r_0fc006f7fc0bdebf,ampel,ampel-,grapevine,combining_form,Greek ampelos vine,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",ampelography
-r_65c1b948c717595e,ampelo,ampelo-,grapevine,combining_form,Greek ampelos vine,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page05-line00369",ampelography
-r_115574178e63eb22,amph,amph,"both, on both sides",prefix,"Greek amph-, variant of amphi-",amph,amphitheatre | amphimacer | amphibian | amphibolic | amphibious | amphibole | amphoterism | amphistyly | Amphipoda
-r_6f5b8121e0def554,amphi,amphi-,around; surrounding,combining_form,Greek amphi,amphi- around; surrounding,amphivasal
-r_a43ad166cd8e1d97,amphi,amphi-,"both, on both sides of, both kinds",root,Greek,"amph-, amphi-",amphibian | amphibious | amphibole | amphibolic | amphipoda | amphistyly | amphitheater | amphitheatre | amphiprostyle | amphimacer | amphicoelous | amphiprotic | amphimixis | amphiarthrosis
-r_e10ab4050b40cd85,ampho,ampho-,both; on both sides,prefix,Greek ampho,ampho-,amphoteric | amphora
-r_0f0cc9f05aabd95f,ampl,ampl,"large, spacious",root,Latin,ampl,amplification | amplify | amplitude | amplifier | amplified | amply | ample
-r_9b9f44de13c63342,amuse,amuse,divert or entertain,root,English,amuse,amuse | amused | amusement | unamused | amusedly
-r_41995c0a2c526e1f,amygdal,amygdal,almond,root,Greek,amygdal-,amygdala | amygdale | amygdalin | amygdaloid
-r_pending20261126_b_amygdal_tonsil,amygdal,amygdal-,tonsil; amygdala,combining_form,"Greek amygdale almond, tonsil",amygdal-,amygdalectomy
 r_2bb7f0885a8eada2,amygdalo,amygdalo-,amygdala and (neuroanatomy),combining_form,Latin amygdala,en-amygdalo--en-prefix-E6VStv~E,amygdalohippocampal
 r_eb34361b6ffa552a,amyl,amyl,starch,root,Greek,amylo-,amylaceous | amylase | amyloid | amyloidal | amyloidosis | amylolysis | amylolytic | amylopectin | amylophagia | amyloplast | amylose | amylum
 r_da5f6954a0622a32,amylo,amylo,starch,root,Greek,amylo-,amylolysis | amylolytic | amylopectin | amyloplast | amyloid | amyloidosis | amylose | amyloidal | amylophagia
@@ -999,3 +975,27 @@ r_f0dd664a6e0014b6,clemen,clemen,"mild, gentle, calm, merciful",lookup_alias,"La
 r_66944c0b7ac90f72,clement,clement-,mild,root,Latin,clement-,inclement
 r_837010d4eb37eedc,clepto,clepto-,stealing; theft,combining_form,Greek through Latin,Wiktionary English prefix: clepto-,cleptomania
 r_483581add31079c9,clerico,clerico-,clerical and; relating to clergy,combining_form,Late Latin clericus,Merriam-Webster combining forms: clerico-,clericofascist
+r_c17057725068aec4,click,click,make a short sound; press and release a computer button,root,English free verb/noun,click,clicker | clicking | click
+r_23a7ec642bb2a084,clim,clim-,"slope, zone; ladder",root,"Greek klima, klimax",clim-,climacteric | climatologist | climatically | climactic | climatic | climax | climatology | climate | climatical | acclimate | acclimatized | climatological | microclimate | macroclimate | clime | climate change | climatic zone
+r_918e592d99d91366,climato,climato-,climate,combining_form,climate + -o-,kaikki-prefix-02277-sense-01,climatotherapy
+r_a9eaa32961539535,climb,climb,ascend; go upward,root,Old English,climb,climbing | climber | climb
+r_086980ebdc707c0a,climo,climo-,climate; weather patterns,combining_form,climate,wiktionary_sense: climo-,climograph
+r_86e364ed85f0608b,clin,clin,"lean, slope",root,Latin; Greek,"clin, cline",anticline | clinometer | declinal | declinate | declination | decline | declining | disinclination | disincline | disinclined | inclinable | inclination | inclinator | incline | inclined | isocline | monocline | monoclinous | reclinate | reclination | recline | recliner | reclining | syncline | thermocline | subclinical | clinic | clinician | clinical | clinically | preclinical | clinique
+r_d1550e6081f2a9d1,clina,-clina-,"lean, incline",root,Latin clinare,-clina-,declination | inclination
+r_7098eface33abb18,cline,cline,"lean, slope",root,Latin; Greek,"clin, cline",anticline | decline | disincline | incline | isocline | monocline | recline | syncline | thermocline | inclined | disinclined
+r_d461d454dbec2287,cling,cling,hold fast; adhere closely,root,Old English,cling,clinging | clingy | cling
+r_eff1c5a3777ba68d,clinico,clinico-,clinical,combining_form,Greek via English clinical,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clinico-",clinicopathology
+r_485a395ab292d58a,clino,clino-,"incline, bend",root,Greek klinein,clino-,clinodactyly | clinometer | clinocephaly
+r_pending20261126_c_clino_bed,clino,clino-,bed; reclining,combining_form,"Greek kline bed, klinein to lean",clino-,clinomania
+r_ad6eac5c8790daaf,clist,clist-,closed,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clist-",clistogamy
+r_41aff336861359e0,clisto,clisto-,closed,combining_form,Greek,"Merriam-Webster Dictionary of Prefixes, Suffixes, and Combining Forms: clisto-",clistogamy
+r_bc96de288f820bda,clitoro,clitoro-,clitoris (medical anatomy),combining_form,clitoris + -o-,en-clitoro--en-prefix-6Ry6pxAL,clitoromegaly
+r_d2d60b4e6c181d2e,cliv,cliv,slope,root,Latin,cliv,acclivity | declivity | proclivity
+r_f2cb7dbfb1f23ca8,clock,clock,timekeeping device; measure or record time,root,Dutch or Low German,clock,counterclockwise | clockwise | clocking | clock | clockwork
+r_7e7fbe2e03091ac7,clois,clois-,"close, shut",historical_lookup,"Old French clore, clois",clois-,cloister
+r_9cabfe05865249b4,clon,clon,a group of genetically identical organisms or cells produced asexually,root,"Greek, via English scientific coinage",clon,clonal | cloned | cloning | clone
+r_pending20261126_c_clono_clone,clono,clono-,clone; cloning,combining_form,Clone plus combining vowel,clono-,clonogenic
+r_3e2d54dc44c9f053,clos,clos,to close,root,Latin,"claus, clos, clud, clus",closet | closeted | closure | disclose | disclosure | enclose | enclosed | enclosure | undisclosed | closely | closest | close | closing | foreclosure | closer | closed | closeness | foreclose
+r_cdbc3cebe55e84c3,close,close-,"close, shut; tight",word_base,English close,close-,closefisted | closemouthed | closelipped | enclose
+r_77819ef065a7fc0f,cloth,cloth,"cloth, fabric; clothing",root,English cloth,cloth,clothier | clothesline | clothespin | unclothed | underclothing | nightclothes | underclothes | clothing | clothed | clotheshorse | clothe | clothes | cloth
+r_6f5852b76488ae3f,cloud,cloud,a visible mass of water droplets in the sky,root,English free noun and verb,cloud,cloudburst | cloudy | unclouded | cloudless | clouded | clouding | thundercloud | cloudiness | cloud

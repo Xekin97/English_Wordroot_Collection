@@ -1,633 +1,5 @@
 [
   {
-    "id": "r_4c38ca9904a40d8d",
-    "root": "opis",
-    "source_form": "opis-",
-    "meaning": "behind",
-    "class": "combining_form",
-    "origin": "Greek opisthen",
-    "source_entry": "kaikki-prefix-02335-sense-01",
-    "family_id": "g_340aa429242a2d44",
-    "example": [
-      "opisthenar"
-    ],
-    "related_root_ids": [
-      "r_340aa429242a2d44",
-      "r_48f9afc8c093a9cc"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_48f9afc8c093a9cc",
-    "root": "opisth",
-    "source_form": "opisth-",
-    "meaning": "behind; back",
-    "class": "combining_form",
-    "origin": "Greek opisthen",
-    "source_entry": "Wiktionary: opisth-",
-    "family_id": "g_340aa429242a2d44",
-    "example": [
-      "opisthognathous"
-    ],
-    "related_root_ids": [
-      "r_340aa429242a2d44",
-      "r_4c38ca9904a40d8d"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_340aa429242a2d44",
-    "root": "opistho",
-    "source_form": "opistho",
-    "meaning": "behind",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "anopisthograph",
-      "opisthobranch",
-      "opisthodomos",
-      "opisthoglyphous",
-      "opisthognathous",
-      "opisthograph",
-      "opisthokont",
-      "opisthosoma",
-      "opisthotonus"
-    ],
-    "family_id": "g_340aa429242a2d44",
-    "related_root_ids": [
-      "r_48f9afc8c093a9cc",
-      "r_4c38ca9904a40d8d"
-    ],
-    "source_entry": "opisth-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_84bb76b5c9a7261a",
-    "root": "opo",
-    "source_form": "opo-",
-    "meaning": "juice; sap",
-    "class": "combining_form",
-    "origin": "Greek",
-    "source_entry": "Merriam-Webster: opo-",
-    "family_id": "g_84bb76b5c9a7261a",
-    "example": [
-      "opotherapy"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d03de97e8c69b8db",
-    "root": "oppositi",
-    "source_form": "oppositi-",
-    "meaning": "situated opposite; having corresponding parts opposite",
-    "class": "combining_form",
-    "origin": "Latin",
-    "source_entry": "Merriam-Webster: oppositi-",
-    "family_id": "g_d03de97e8c69b8db",
-    "example": [
-      "oppositisepalous"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c83dc89e2a074419",
-    "root": "ops",
-    "source_form": "ops",
-    "meaning": "eye, visual condition, vision, sight, inspection",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "autopsy",
-      "biopsy",
-      "cyclops",
-      "hemianopsia",
-      "opsoclonus",
-      "rhodopsin",
-      "synopsis",
-      "synopsize"
-    ],
-    "family_id": "g_81893a03576a307c",
-    "related_root_ids": [
-      "r_0221f697b46a2160",
-      "r_032590c26c7d2e74",
-      "r_26415edf950d9919",
-      "r_26e054ef6018cd06",
-      "r_6472e3ce4abdbc6e",
-      "r_68080c9348a09bb1",
-      "r_9e4dd92c17d2d574",
-      "r_a5d8d56a92545ecd",
-      "r_d8744a9b01edaaa7"
-    ],
-    "source_entry": "op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8b25e5c289d79512",
-    "root": "opsi",
-    "source_form": "opsi",
-    "meaning": "late",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "opsimath"
-    ],
-    "family_id": "g_8b25e5c289d79512",
-    "related_root_ids": [],
-    "source_entry": "opsi-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1633c4414ca6dbf4",
-    "root": "opson",
-    "source_form": "opson",
-    "meaning": "prepare for eating",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "opsonin",
-      "opsonoid"
-    ],
-    "family_id": "g_1633c4414ca6dbf4",
-    "related_root_ids": [
-      "r_3bae4f1a7270bada"
-    ],
-    "source_entry": "opson-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3bae4f1a7270bada",
-    "root": "opsono",
-    "source_form": "opsono-",
-    "meaning": "opsonin",
-    "class": "combining_form",
-    "origin": "Greek or Latin; see reviewed source",
-    "source_entry": "Merriam-Webster combining forms: opsono-",
-    "family_id": "g_1633c4414ca6dbf4",
-    "example": [
-      "opsonophagocytosis"
-    ],
-    "related_root_ids": [
-      "r_1633c4414ca6dbf4"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4c0e7e56e8f0dc2f",
-    "root": "opt",
-    "source_form": "opt2",
-    "meaning": "choose",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "adopt",
-      "adoptee",
-      "adoption",
-      "adoptive",
-      "co-option",
-      "coopt",
-      "cooptation",
-      "nonoptional",
-      "opt",
-      "optation",
-      "optative",
-      "option",
-      "optional",
-      "optionality"
-    ],
-    "family_id": "g_d036c9f4b880ed6c",
-    "related_root_ids": [],
-    "source_entry": "opt2",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d8744a9b01edaaa7",
-    "root": "opt",
-    "source_form": "opt",
-    "meaning": "eye, visual condition, vision, sight, inspection",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "autoptic",
-      "catadioptrics",
-      "catoptrics",
-      "catoptromancy",
-      "catoptrophobia",
-      "diopter",
-      "dioptre",
-      "dioptrics",
-      "optic",
-      "optical",
-      "optically",
-      "optician",
-      "opticist",
-      "optics",
-      "optokinetic",
-      "optometrist",
-      "optometry",
-      "panoptic",
-      "panopticon",
-      "pleoptics",
-      "synoptic",
-      "synoptical",
-      "eisoptrophobia"
-    ],
-    "family_id": "g_81893a03576a307c",
-    "related_root_ids": [
-      "r_0221f697b46a2160",
-      "r_032590c26c7d2e74",
-      "r_26415edf950d9919",
-      "r_26e054ef6018cd06",
-      "r_6472e3ce4abdbc6e",
-      "r_68080c9348a09bb1",
-      "r_9e4dd92c17d2d574",
-      "r_a5d8d56a92545ecd",
-      "r_c83dc89e2a074419"
-    ],
-    "source_entry": "op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fc6ac5fb5c0afdf5",
-    "root": "optic",
-    "source_form": "optic",
-    "meaning": "of or relating to sight or the eye",
-    "class": "root",
-    "origin": "English",
-    "source_entry": "optic",
-    "family_id": "g_296b8ec2c7783589",
-    "example": [
-      "optic",
-      "panopticon",
-      "pleoptics",
-      "synoptic",
-      "optical",
-      "optically"
-    ],
-    "related_root_ids": [
-      "r_6584264abe784cb8"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_6584264abe784cb8",
-    "root": "optico",
-    "source_form": "optico-",
-    "meaning": "optic and",
-    "class": "combining_form",
-    "origin": "French optico-, from Greek optikos",
-    "source_entry": "Merriam-Webster combining forms: optico-",
-    "family_id": "g_296b8ec2c7783589",
-    "example": [
-      "opticospinal"
-    ],
-    "related_root_ids": [
-      "r_fc6ac5fb5c0afdf5"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_4067ecd7540d9ef6",
-    "root": "optim",
-    "source_form": "optim",
-    "meaning": "best",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "optimal",
-      "optimally",
-      "optimism",
-      "optimist",
-      "optimistic",
-      "optimistically",
-      "optimization",
-      "optimize",
-      "optimized",
-      "optimizing",
-      "optimum",
-      "suboptimal"
-    ],
-    "family_id": "g_2f02baa542518008",
-    "related_root_ids": [],
-    "source_entry": "optim-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_68080c9348a09bb1",
-    "root": "opto",
-    "source_form": "opto",
-    "meaning": "eye, visual condition, vision, sight, inspection",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "optokinetic",
-      "optometrist",
-      "optometry",
-      "optoelectronics"
-    ],
-    "family_id": "g_81893a03576a307c",
-    "related_root_ids": [
-      "r_0221f697b46a2160",
-      "r_032590c26c7d2e74",
-      "r_26415edf950d9919",
-      "r_26e054ef6018cd06",
-      "r_6472e3ce4abdbc6e",
-      "r_9e4dd92c17d2d574",
-      "r_a5d8d56a92545ecd",
-      "r_c83dc89e2a074419",
-      "r_d8744a9b01edaaa7"
-    ],
-    "source_entry": "op, ops, opt, opto, ophthalm, ophthalmo, -opia, -opsy",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_40e0d60b3c0cb0de",
-    "root": "opulent",
-    "source_form": "opulent",
-    "meaning": "wealthy; exhibiting wealth",
-    "class": "root",
-    "origin": "English",
-    "source_entry": "opulent",
-    "family_id": "g_668eadc543bd863f",
-    "example": [
-      "opulence",
-      "opulent",
-      "opulently"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_0d7b3fb5b041d2fa",
-    "root": "or",
-    "source_form": "or",
-    "meaning": "address, pray",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "adorable",
-      "adorably",
-      "adoration",
-      "adoratory",
-      "adore",
-      "adored",
-      "adorer",
-      "adoring",
-      "adoringly",
-      "inexorable",
-      "oracle",
-      "oratory",
-      "orison",
-      "peroration"
-    ],
-    "family_id": "g_0d7b3fb5b041d2fa",
-    "related_root_ids": [],
-    "source_entry": "or",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1bd074c5a7c8bac4",
-    "root": "or",
-    "source_form": "or",
-    "meaning": "mouth",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "intraoral",
-      "oral",
-      "orally",
-      "orifice",
-      "peroral",
-      "transoral"
-    ],
-    "family_id": "g_1bd074c5a7c8bac4",
-    "related_root_ids": [],
-    "source_entry": "or",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_c5868c3c64d31bf2",
-    "root": "ora",
-    "source_form": "ora",
-    "meaning": "pray, plead, address, speak",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "adoration",
-      "exorable",
-      "inexorable",
-      "oracle",
-      "orate",
-      "oration",
-      "orator",
-      "oratorio",
-      "oratory",
-      "perorate",
-      "peroration",
-      "perorator"
-    ],
-    "family_id": "g_c5868c3c64d31bf2",
-    "related_root_ids": [],
-    "source_entry": "ora-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_dd42056118ea2331",
-    "root": "orat",
-    "source_form": "orat",
-    "meaning": "pray, plead, address, speak",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "adoration",
-      "orate",
-      "oration",
-      "oratorio",
-      "perorate",
-      "peroration",
-      "perorator",
-      "orator",
-      "oratory"
-    ],
-    "family_id": "g_1275bd0bd9f2af15",
-    "related_root_ids": [],
-    "source_entry": "ora-",
-    "pending_family_examples": 10
-  },
-  {
-    "id": "r_367793a75ee86b87",
-    "root": "orb",
-    "source_form": "orb",
-    "meaning": "wheel, circle",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "orb",
-      "orbed",
-      "orbicular",
-      "exorbitant",
-      "orbit",
-      "suborbital"
-    ],
-    "family_id": "g_8597d34ca4c425f5",
-    "related_root_ids": [],
-    "source_entry": "orb",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_da7db2f2ef63f590",
-    "root": "orbit",
-    "source_form": "orbit",
-    "meaning": "orbit; course; wheel track",
-    "class": "root",
-    "origin": "Latin orbita through English orbit",
-    "source_entry": "orbit",
-    "family_id": "g_8638636c8191a0e2",
-    "example": [
-      "exorbitance",
-      "exorbitancy",
-      "exorbitantly",
-      "orbital",
-      "orbiter",
-      "orbiting",
-      "orbit",
-      "suborbital"
-    ],
-    "related_root_ids": [
-      "r_e301ca83b906d460"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_e301ca83b906d460",
-    "root": "orbito",
-    "source_form": "orbito-",
-    "meaning": "eye socket; orbit",
-    "class": "combining_form",
-    "origin": "Latin orbita plus connecting vowel",
-    "source_entry": "Wiktionary English prefix: orbito-",
-    "family_id": "g_8638636c8191a0e2",
-    "example": [
-      "orbitofrontal"
-    ],
-    "related_root_ids": [
-      "r_da7db2f2ef63f590"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_287f097a2ea1582e",
-    "root": "orch",
-    "source_form": "orch",
-    "meaning": "testicle",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "anorchia",
-      "cryptorchidism",
-      "monorchism",
-      "orchid",
-      "orchiectomy",
-      "orchiopexy",
-      "orchis",
-      "polyorchidism"
-    ],
-    "family_id": "g_287f097a2ea1582e",
-    "related_root_ids": [],
-    "source_entry": "orch-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_af4d4cad0b17931f",
-    "root": "orches",
-    "source_form": "orches",
-    "meaning": "dance",
-    "class": "root",
-    "origin": "Greek",
-    "example": [
-      "orchestra"
-    ],
-    "family_id": "g_af4d4cad0b17931f",
-    "related_root_ids": [],
-    "source_entry": "orches-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_07e951e6b3e85496",
-    "root": "ord",
-    "source_form": "ord",
-    "meaning": "begin; begin to weave",
-    "class": "root",
-    "origin": "Latin ordiri",
-    "source_entry": "ord",
-    "family_id": "g_195743067c5b2c7c",
-    "example": [
-      "primordial"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_d2ce97b34a2f4663",
-    "root": "ord",
-    "source_form": "ord",
-    "meaning": "row, rank, order",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "coordinate",
-      "disorder",
-      "extraordinary",
-      "grandorder",
-      "infraorder",
-      "magnorder",
-      "mirorder",
-      "ordain",
-      "ordainment",
-      "order",
-      "orderly",
-      "ordinal",
-      "ordinance",
-      "ordinary",
-      "ordnance",
-      "parvorder",
-      "preordain",
-      "preorder",
-      "quasiorder",
-      "reordain",
-      "reorder",
-      "suborder",
-      "subordinate",
-      "superordain",
-      "superorder"
-    ],
-    "family_id": "g_7173594e859a3448",
-    "related_root_ids": [
-      "r_3f17bdcd73bcbde2",
-      "r_cf364277b76d697b"
-    ],
-    "source_entry": "ord, ordin",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_fd1b780a5b138abe",
-    "root": "ordain",
-    "source_form": "ordain",
-    "meaning": "ordain; decree; appoint to religious office",
-    "class": "root",
-    "origin": "English via French and Latin",
-    "source_entry": "ordain",
-    "family_id": "g_94a97650c042155d",
-    "example": [
-      "ordain",
-      "preordain",
-      "preordained"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_822fb562c4a56dd0",
     "root": "order",
     "source_form": "order",
@@ -22503,6 +21875,504 @@
       "religionize"
     ],
     "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ce7628e9276edf17",
+    "root": "religious",
+    "source_form": "religious",
+    "meaning": "pertaining to religion; devout",
+    "class": "root",
+    "origin": "English from French and Latin religiosus",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_58de47d1cf07fdf1",
+    "example": [
+      "interreligious",
+      "irreligious",
+      "religious",
+      "religiously",
+      "religiousness",
+      "socioreligious",
+      "religiosity"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_495c164c9d054510",
+    "root": "rely",
+    "source_form": "rely",
+    "meaning": "depend; trust",
+    "class": "root",
+    "origin": "English from Old French relier, Latin religare",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_663392dd4f198d1a",
+    "example": [
+      "rely",
+      "misrely"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f2ea0ed1e29d1413",
+    "root": "rem",
+    "source_form": "rem",
+    "meaning": "oar",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "bireme",
+      "trireme"
+    ],
+    "family_id": "g_f2ea0ed1e29d1413",
+    "related_root_ids": [
+      "r_bf08d7f6c7f76953"
+    ],
+    "source_entry": "rem-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_bf08d7f6c7f76953",
+    "root": "remi",
+    "source_form": "remi-",
+    "meaning": "oar",
+    "class": "combining_form",
+    "origin": "Latin",
+    "source_entry": "Merriam-Webster combining forms: remi-",
+    "family_id": "g_f2ea0ed1e29d1413",
+    "example": [
+      "remiped"
+    ],
+    "related_root_ids": [
+      "r_f2ea0ed1e29d1413"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7eb735f753145910",
+    "root": "ren",
+    "source_form": "ren",
+    "meaning": "kidney",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "renal"
+    ],
+    "family_id": "g_7eb735f753145910",
+    "related_root_ids": [
+      "r_5b9fdee2c77dcd40"
+    ],
+    "source_entry": "ren-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_31fccf1ac251ce87",
+    "root": "rend",
+    "source_form": "rend",
+    "meaning": "to give back, deliver or surrender",
+    "class": "root",
+    "origin": "French",
+    "source_entry": "rend",
+    "family_id": "g_d099f0bb71b0035f",
+    "example": [
+      "render",
+      "rendezvous",
+      "surrender"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5b9fdee2c77dcd40",
+    "root": "reno",
+    "source_form": "reno-",
+    "meaning": "kidney",
+    "class": "combining_form",
+    "origin": "Latin ren",
+    "source_entry": "MorphoQuantics source reno-",
+    "family_id": "g_7eb735f753145910",
+    "example": [
+      "renogram"
+    ],
+    "related_root_ids": [
+      "r_7eb735f753145910"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_dfc4405f1b4360e4",
+    "root": "rep",
+    "source_form": "rep",
+    "meaning": "crawl",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reptile"
+    ],
+    "family_id": "g_dfc4405f1b4360e4",
+    "related_root_ids": [],
+    "source_entry": "rep-, rept-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c636765980cd2fd8",
+    "root": "repro",
+    "source_form": "repro-",
+    "meaning": "reproduction",
+    "class": "combining_form",
+    "origin": "clipping of reproduction",
+    "source_entry": "kaikki-prefix-02259-sense-01",
+    "family_id": "g_c636765980cd2fd8",
+    "example": [
+      "reprogenetics"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0072f04b5848bee7",
+    "root": "reproach",
+    "source_form": "reproach",
+    "meaning": "to blame or express disapproval; blame",
+    "class": "root",
+    "origin": "English via Old French reprochier",
+    "source_entry": "reproach",
+    "family_id": "g_5958043114cb1f07",
+    "example": [
+      "irreproachable",
+      "reproach",
+      "reproachable",
+      "reproachful",
+      "reproachfully"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a2a5d73fc8416144",
+    "root": "rept",
+    "source_form": "rept",
+    "meaning": "crawl, creep",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reptile",
+      "reptilian"
+    ],
+    "family_id": "g_cebdf1b481220673",
+    "related_root_ids": [],
+    "source_entry": "rep-, rept-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_14fc9d0c821c005c",
+    "root": "resemble",
+    "source_form": "resemble",
+    "meaning": "to look like; be similar to",
+    "class": "root",
+    "origin": "English via Old French resembler from Latin similare and similis",
+    "source_entry": "resemble",
+    "family_id": "g_433f703164bc4f12",
+    "example": [
+      "resemble",
+      "resemblance",
+      "resemblant"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_f4cf0cad06983da8",
+    "root": "resid",
+    "source_form": "resid",
+    "meaning": "left behind",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reside",
+      "residence",
+      "resident",
+      "residual",
+      "residue"
+    ],
+    "family_id": "g_f4cf0cad06983da8",
+    "related_root_ids": [],
+    "source_entry": "resid-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_31b47cbfa237028a",
+    "root": "resino",
+    "source_form": "resino-",
+    "meaning": "resin",
+    "class": "combining_form",
+    "origin": "Latin resina (resin)",
+    "source_entry": "merriam_webster_source_entry: resino-",
+    "family_id": "g_31b47cbfa237028a",
+    "example": [
+      "resinogenous"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_b693e4cb52627fc3",
+    "root": "resource",
+    "source_form": "resource",
+    "meaning": "a source of supply or a means of meeting a need",
+    "class": "root",
+    "origin": "English resource from Old French resourse and Latin resurgere",
+    "source_entry": "resource",
+    "family_id": "g_97e57f13aaf1ee1e",
+    "example": [
+      "resourcefulness",
+      "resourceless"
+    ],
+    "related_root_ids": [
+      "r_98ffac148f2fb521"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_428b83366b01c781",
+    "root": "respiro",
+    "source_form": "respiro-",
+    "meaning": "respiration; breathing",
+    "class": "combining_form",
+    "origin": "Latin respirare",
+    "source_entry": "en-respiro--en-prefix-6Pd6tYio",
+    "family_id": "g_edd2968a9707e869",
+    "example": [
+      "respirometer"
+    ],
+    "related_root_ids": [
+      "r_6971ecd79ab6860d",
+      "r_e642b909362d3608"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_940e5aeab7982efe",
+    "root": "rest",
+    "source_form": "rest",
+    "meaning": "rest; repose; cease work",
+    "class": "root",
+    "origin": "English",
+    "source_entry": "rest",
+    "family_id": "g_03879e5a1c00ad9b",
+    "example": [
+      "rest",
+      "rested",
+      "restful",
+      "resting",
+      "restless",
+      "restlessly",
+      "restlessness",
+      "restroom",
+      "unrest",
+      "restfulness"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_a42588b412079fc5",
+    "root": "ret",
+    "source_form": "ret",
+    "meaning": "net",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reticle",
+      "reticulocyte",
+      "reticulosis",
+      "reticulum",
+      "retina"
+    ],
+    "family_id": "g_a42588b412079fc5",
+    "related_root_ids": [
+      "r_5e6bb7c14002c1c3",
+      "r_be8643e97021bcb2"
+    ],
+    "source_entry": "ret-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_be8643e97021bcb2",
+    "root": "retic",
+    "source_form": "retic",
+    "meaning": "net",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reticle",
+      "reticulocyte",
+      "reticulosis",
+      "reticulum"
+    ],
+    "family_id": "g_a42588b412079fc5",
+    "related_root_ids": [
+      "r_5e6bb7c14002c1c3",
+      "r_a42588b412079fc5"
+    ],
+    "source_entry": "ret-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_4d8f3b4972bc2ad0",
+    "root": "reticul",
+    "source_form": "reticul",
+    "meaning": "net, network",
+    "class": "root",
+    "origin": "Latin",
+    "source_entry": "reticul",
+    "family_id": "g_a975cd7cd67fead8",
+    "example": [
+      "reticulosis"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_5e6bb7c14002c1c3",
+    "root": "reticulo",
+    "source_form": "reticulo",
+    "meaning": "net",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "reticulocyte"
+    ],
+    "family_id": "g_a42588b412079fc5",
+    "related_root_ids": [
+      "r_a42588b412079fc5",
+      "r_be8643e97021bcb2"
+    ],
+    "source_entry": "ret-",
+    "pending_family_examples": 1
+  },
+  {
+    "id": "r_b20261126_a_reticulo_er",
+    "root": "reticulo-",
+    "source_form": "reticulo-",
+    "meaning": "endoplasmic reticulum",
+    "class": "combining_form",
+    "origin": "Latin reticulum little net, anatomical term",
+    "source_entry": "pending_894269ec626cb32a4a18",
+    "family_id": "g_5e6bb7c14002c1c3",
+    "example": [
+      "reticulophagy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0488960b00e48245",
+    "root": "retin",
+    "source_form": "retin-",
+    "meaning": "retina",
+    "class": "combining_form",
+    "origin": "English retina",
+    "source_entry": "Merriam-Webster combining forms: retin-",
+    "family_id": "g_ad2d49338026988e",
+    "example": [
+      "retinitis"
+    ],
+    "related_root_ids": [
+      "r_14d4743d577505fa",
+      "r_ad2d49338026988e"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3cb62187ba5953b3",
+    "root": "retin",
+    "source_form": "retin-",
+    "meaning": "resin",
+    "class": "combining_form",
+    "origin": "Greek rhētinē, resin",
+    "source_entry": "Merriam-Webster combining forms: retin-",
+    "family_id": "g_57f03381c81c5908",
+    "example": [
+      "Retinispora"
+    ],
+    "related_root_ids": [
+      "r_8839697a437fd8e2",
+      "r_c4ed35e3d8b0da20"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8839697a437fd8e2",
+    "root": "retina",
+    "source_form": "retina-",
+    "meaning": "resin",
+    "class": "combining_form",
+    "origin": "Greek rētinē",
+    "source_entry": "merriam_webster_source_entry: retina-",
+    "family_id": "g_57f03381c81c5908",
+    "example": [
+      "retinalite"
+    ],
+    "related_root_ids": [
+      "r_3cb62187ba5953b3",
+      "r_c4ed35e3d8b0da20"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c4ed35e3d8b0da20",
+    "root": "retini",
+    "source_form": "retini-",
+    "meaning": "resin",
+    "class": "combining_form",
+    "origin": "New Latin from Greek rhētinē resin",
+    "source_entry": "merriam_webster_source_entry: retini-",
+    "family_id": "g_57f03381c81c5908",
+    "example": [
+      "Retinispora"
+    ],
+    "related_root_ids": [
+      "r_3cb62187ba5953b3",
+      "r_8839697a437fd8e2"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_ad2d49338026988e",
+    "root": "retino",
+    "source_form": "retino-",
+    "meaning": "retina",
+    "class": "combining_form",
+    "origin": "Latin retina",
+    "source_entry": "Merriam-Webster combining forms: retino-",
+    "family_id": "g_ad2d49338026988e",
+    "example": [
+      "retinoscope"
+    ],
+    "related_root_ids": [
+      "r_0488960b00e48245",
+      "r_14d4743d577505fa"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_0edbfb6ed2423239",
+    "root": "retro",
+    "source_form": "retro-",
+    "meaning": "in a style evoking an earlier era",
+    "class": "prefix",
+    "origin": "shortened from retrospective, from Latin retro backward",
+    "source_entry": "kaikki-prefix-00295-sense-05",
+    "family_id": "g_544738b237ca130f",
+    "example": [
+      "retrofuturism"
+    ],
+    "related_root_ids": [
+      "r_1ed52f8bbbd9b6fa",
+      "r_544738b237ca130f"
+    ],
     "pending_family_examples": 0
   }
 ]
