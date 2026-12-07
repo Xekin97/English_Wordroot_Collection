@@ -1,29 +1,5 @@
 [
   {
-    "id": "r_11ca0fc21410f707",
-    "root": "fortun",
-    "source_form": "fortun-",
-    "meaning": "luck",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "fortunate",
-      "fortunately",
-      "fortune",
-      "fortuneteller",
-      "fortunetelling",
-      "misfortune"
-    ],
-    "family_id": "g_02110895174ed7d5",
-    "related_root_ids": [
-      "r_3b5378d911990638",
-      "r_4fd2ae4738027252",
-      "r_88a01bf4286ab2ef"
-    ],
-    "source_entry": "fortun",
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_3b5378d911990638",
     "root": "fortuna",
     "source_form": "fortuna-",
@@ -22631,6 +22607,22 @@
       "leafless",
       "leaflet",
       "leafy"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_31c43957911d0be4",
+    "root": "league",
+    "source_form": "league",
+    "meaning": "alliance or association",
+    "class": "root",
+    "origin": "English from French ligue and Italian lega",
+    "source_entry": "independent lexicographical correction",
+    "family_id": "g_fb6ff9a6704e9838",
+    "example": [
+      "league",
+      "leaguer"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0

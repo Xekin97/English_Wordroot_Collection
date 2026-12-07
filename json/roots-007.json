@@ -1,100 +1,5 @@
 [
   {
-    "id": "r_822fb562c4a56dd0",
-    "root": "order",
-    "source_form": "order",
-    "meaning": "order; arrange; give a command",
-    "class": "root",
-    "origin": "English via French and Latin",
-    "source_entry": "order",
-    "family_id": "g_fdd828e1743636ff",
-    "example": [
-      "disorder",
-      "disordered",
-      "disorderly",
-      "order",
-      "ordered",
-      "ordering",
-      "orderliness",
-      "orderly",
-      "reorder",
-      "reordering",
-      "unordered"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_3f17bdcd73bcbde2",
-    "root": "ordin",
-    "source_form": "ordin",
-    "meaning": "row, rank, order",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "co-ordinate",
-      "coordinal",
-      "coordinate",
-      "coordinated",
-      "coordinating",
-      "coordination",
-      "coordinator",
-      "extraordinaire",
-      "extraordinarily",
-      "extraordinary",
-      "incoordinate",
-      "incoordination",
-      "inordinate",
-      "inordinately",
-      "inordination",
-      "insubordinate",
-      "insubordination",
-      "ordinal",
-      "ordinance",
-      "ordinand",
-      "ordinariate",
-      "ordinarily",
-      "ordinariness",
-      "ordinary",
-      "ordinate",
-      "ordination",
-      "ordinative",
-      "preordination",
-      "reordination",
-      "subordinary",
-      "subordinate",
-      "subordinated",
-      "subordination",
-      "superordinate",
-      "superordination",
-      "uncoordinated"
-    ],
-    "family_id": "g_7173594e859a3448",
-    "related_root_ids": [
-      "r_cf364277b76d697b",
-      "r_d2ce97b34a2f4663"
-    ],
-    "source_entry": "ord, ordin",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_9d9199c32b32f8a8",
-    "root": "ore",
-    "source_form": "ore-",
-    "meaning": "mountain",
-    "class": "combining_form",
-    "origin": "Greek oros, mountain",
-    "source_entry": "Merriam-Webster combining forms: ore-",
-    "family_id": "g_7f28d1f5457dfebd",
-    "example": [
-      "Oreamnos"
-    ],
-    "related_root_ids": [
-      "r_7f28d1f5457dfebd"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_7f28d1f5457dfebd",
     "root": "oreo",
     "source_form": "oreo-",
@@ -22373,6 +22278,72 @@
       "r_1ed52f8bbbd9b6fa",
       "r_544738b237ca130f"
     ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1ed52f8bbbd9b6fa",
+    "root": "retro",
+    "source_form": "retro-",
+    "meaning": "backward in time; relating to an earlier time",
+    "class": "prefix",
+    "origin": "Latin retro backward or formerly",
+    "source_entry": "kaikki-prefix-00295-sense-04",
+    "family_id": "g_544738b237ca130f",
+    "example": [
+      "retroactive"
+    ],
+    "related_root_ids": [
+      "r_0edbfb6ed2423239",
+      "r_544738b237ca130f"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_544738b237ca130f",
+    "root": "retro",
+    "source_form": "retro",
+    "meaning": "back, backward, behind",
+    "class": "prefix",
+    "origin": "Latin",
+    "example": [
+      "retroactive",
+      "retrocede",
+      "retrofit",
+      "retroflex",
+      "retrograde",
+      "retrogress",
+      "retrorocket",
+      "retrorse",
+      "retrospect",
+      "retrospective",
+      "retrovirus",
+      "retroauricular"
+    ],
+    "family_id": "g_544738b237ca130f",
+    "related_root_ids": [
+      "r_0edbfb6ed2423239",
+      "r_1ed52f8bbbd9b6fa"
+    ],
+    "source_entry": "retro-",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_7b98789832642f5e",
+    "root": "rever",
+    "source_form": "rever",
+    "meaning": "stand in awe of",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "revere",
+      "reverence",
+      "reverend",
+      "revered",
+      "reverencer"
+    ],
+    "family_id": "g_7b98789832642f5e",
+    "related_root_ids": [],
+    "source_entry": "rever",
     "pending_family_examples": 0
   }
 ]

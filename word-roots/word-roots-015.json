@@ -1,56 +1,4 @@
 {
-  "hail": [
-    {
-      "id": "r_1c1d5de4fa3bc38c",
-      "root": "hail",
-      "meaning": "hail; frozen precipitation",
-      "peers": [
-        "hail",
-        "hailstone",
-        "hailstorm",
-        "haily"
-      ]
-    }
-  ],
-  "hailstone": [
-    {
-      "id": "r_1c1d5de4fa3bc38c",
-      "root": "hail",
-      "meaning": "hail; frozen precipitation",
-      "peers": [
-        "hail",
-        "hailstone",
-        "hailstorm",
-        "haily"
-      ]
-    }
-  ],
-  "hailstorm": [
-    {
-      "id": "r_1c1d5de4fa3bc38c",
-      "root": "hail",
-      "meaning": "hail; frozen precipitation",
-      "peers": [
-        "hail",
-        "hailstone",
-        "hailstorm",
-        "haily"
-      ]
-    }
-  ],
-  "haily": [
-    {
-      "id": "r_1c1d5de4fa3bc38c",
-      "root": "hail",
-      "meaning": "hail; frozen precipitation",
-      "peers": [
-        "hail",
-        "hailstone",
-        "hailstorm",
-        "haily"
-      ]
-    }
-  ],
   "hair": [
     {
       "id": "r_7a4bc9f98a2eeeb0",
@@ -56756,6 +56704,269 @@
         "humus",
         "inhumation",
         "inhume"
+      ]
+    }
+  ],
+  "humility": [
+    {
+      "id": "r_9144ec49feea5bc6",
+      "root": "hum",
+      "meaning": "ground",
+      "peers": [
+        "disinhume",
+        "exhumation",
+        "exhume",
+        "humate",
+        "humation",
+        "humble",
+        "humbled",
+        "humbleness",
+        "humbling",
+        "humbly",
+        "humic",
+        "humicolous",
+        "humiliate",
+        "humiliated",
+        "humiliating",
+        "humiliation",
+        "humiliator",
+        "humiliatory",
+        "humility",
+        "humus",
+        "inhumation",
+        "inhume"
+      ]
+    },
+    {
+      "id": "r_b7cdcb90d9054f03",
+      "root": "-ity",
+      "meaning": "state or quality of being",
+      "peers": [
+        "abnormality",
+        "absorptivity",
+        "ambiguity",
+        "amity",
+        "annuity",
+        "asperity",
+        "authenticity",
+        "bestiality",
+        "brutality",
+        "captivity",
+        "celebrity",
+        "clarity",
+        "constitutionality",
+        "credulity",
+        "dignity",
+        "divinity",
+        "duplicity",
+        "elasticity",
+        "enormity",
+        "extremity",
+        "fidelity",
+        "finality",
+        "hostility",
+        "humility",
+        "incredulity",
+        "ingenuity",
+        "majority",
+        "minority",
+        "promiscuity",
+        "prosperity",
+        "quality",
+        "validity",
+        "velocity",
+        "versatility",
+        "acidity",
+        "similarity",
+        "toxicity",
+        "virginity",
+        "mortality",
+        "immortality",
+        "superiority",
+        "peculiarity",
+        "plasticity",
+        "formality",
+        "originality",
+        "popularity",
+        "plurality",
+        "timidity",
+        "equality",
+        "humidity",
+        "rapidity",
+        "normality",
+        "practicality",
+        "familiarity",
+        "stupidity",
+        "universality",
+        "totality",
+        "triviality",
+        "vulgarity",
+        "eccentricity",
+        "sensuality",
+        "legality",
+        "irrationality",
+        "invalidity",
+        "rationality",
+        "punctuality",
+        "confidentiality",
+        "artificiality",
+        "informality",
+        "immorality",
+        "impartiality",
+        "particularity",
+        "laxity",
+        "nationality",
+        "bisexuality",
+        "morality",
+        "sexuality",
+        "modernity",
+        "actuality",
+        "domesticity",
+        "periodicity",
+        "infirmity",
+        "lucidity",
+        "tranquility",
+        "mentality",
+        "liberality",
+        "geniality",
+        "generality",
+        "centrality",
+        "conventionality",
+        "inhumanity",
+        "mutuality",
+        "banality",
+        "morbidity",
+        "specificity",
+        "amorality",
+        "absurdity",
+        "seniority",
+        "heterosexuality",
+        "homosexuality",
+        "frugality",
+        "civility",
+        "modality",
+        "angularity",
+        "atonality",
+        "avidity",
+        "carnality",
+        "catholicity",
+        "causality",
+        "corporeality",
+        "criticality",
+        "directionality",
+        "dissimilarity",
+        "effectuality",
+        "egocentricity",
+        "electricity",
+        "fatality",
+        "frigidity",
+        "illiberality",
+        "impracticality",
+        "inequality",
+        "instrumentality",
+        "insularity",
+        "intellectuality",
+        "irregularity",
+        "jocularity",
+        "locality",
+        "nasality",
+        "perplexity",
+        "personality",
+        "publicity",
+        "regularity",
+        "rotundity",
+        "tepidity",
+        "tonality",
+        "turbidity",
+        "typicality",
+        "vitality"
+      ]
+    },
+    {
+      "id": "r_f09c8a53bd3c5e70",
+      "root": "-ty",
+      "meaning": "state, condition, quality",
+      "peers": [
+        "abnormality",
+        "ambiguity",
+        "amity",
+        "annuity",
+        "asperity",
+        "authenticity",
+        "bestiality",
+        "brutality",
+        "constitutionality",
+        "credulity",
+        "dignity",
+        "divinity",
+        "duplicity",
+        "elasticity",
+        "enormity",
+        "extremity",
+        "fealty",
+        "finality",
+        "hostility",
+        "humility",
+        "incredulity",
+        "ingenuity",
+        "liberty",
+        "loyalty",
+        "majority",
+        "minority",
+        "plenty",
+        "poverty",
+        "promiscuity",
+        "prosperity",
+        "versatility",
+        "beauty",
+        "dainty",
+        "subtlety"
+      ]
+    }
+  ],
+  "hummingbird": [
+    {
+      "id": "r_4b12aa3ea58f4419",
+      "root": "bird",
+      "meaning": "bird, a feathered animal",
+      "peers": [
+        "birdie",
+        "hummingbird",
+        "birder",
+        "bird",
+        "seabird"
+      ]
+    }
+  ],
+  "humor": [
+    {
+      "id": "r_97d5cae76cfdb05c",
+      "root": "humor",
+      "meaning": "body fluid; mood; humor; amusement",
+      "peers": [
+        "humor",
+        "humoral",
+        "humorist",
+        "humorless",
+        "humorlessly",
+        "humorous",
+        "humorously"
+      ]
+    }
+  ],
+  "humoral": [
+    {
+      "id": "r_97d5cae76cfdb05c",
+      "root": "humor",
+      "meaning": "body fluid; mood; humor; amusement",
+      "peers": [
+        "humor",
+        "humoral",
+        "humorist",
+        "humorless",
+        "humorlessly",
+        "humorous",
+        "humorously"
       ]
     }
   ]

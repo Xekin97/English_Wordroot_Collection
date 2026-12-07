@@ -1,65 +1,4 @@
 {
-  "licentious": [
-    {
-      "id": "r_2a93ca276458a6c0",
-      "root": "lic",
-      "meaning": "permissible, unrestrained",
-      "peers": [
-        "illicit",
-        "license",
-        "licensed",
-        "licensee",
-        "licenser",
-        "licensing",
-        "licensure",
-        "licentious",
-        "unlicensed"
-      ]
-    }
-  ],
-  "lichenology": [
-    {
-      "id": "r_1ef38e4f83957cb8",
-      "root": "licheno",
-      "meaning": "lichen",
-      "peers": [
-        "lichenology"
-      ]
-    }
-  ],
-  "lidocaine": [
-    {
-      "id": "r_16b8e67f4b249a7d",
-      "root": "-caine",
-      "meaning": "local anesthetic",
-      "peers": [
-        "lidocaine",
-        "benzocaine",
-        "procaine"
-      ]
-    }
-  ],
-  "lien": [
-    {
-      "id": "r_2f4491c6fb44aea4",
-      "root": "li",
-      "meaning": "bind; hold; tie",
-      "peers": [
-        "alliance",
-        "allied",
-        "liability",
-        "liable",
-        "liaison",
-        "lien",
-        "reliability",
-        "reliable",
-        "reliance",
-        "reliant",
-        "unreliability",
-        "unreliable"
-      ]
-    }
-  ],
   "lienorenal": [
     {
       "id": "r_9a446c4b225a170e",
@@ -56235,6 +56174,59 @@
       "peers": [
         "melissophobia",
         "melissic"
+      ]
+    }
+  ],
+  "melissopalynology": [
+    {
+      "id": "r_20d9e736fb99a036",
+      "root": "melisso",
+      "meaning": "bee; honey (specialist)",
+      "peers": [
+        "melissopalynology"
+      ]
+    }
+  ],
+  "melissophobia": [
+    {
+      "id": "r_e8677afe30df7fb2",
+      "root": "meliss",
+      "meaning": "bee",
+      "peers": [
+        "melissophobia",
+        "melissic"
+      ]
+    }
+  ],
+  "melliferous": [
+    {
+      "id": "r_ba427c115629e85b",
+      "root": "mell",
+      "meaning": "honey",
+      "peers": [
+        "melliferous",
+        "mellific",
+        "mellifluence",
+        "mellifluent",
+        "mellifluous",
+        "melliloquent",
+        "mellivorous"
+      ]
+    }
+  ],
+  "mellific": [
+    {
+      "id": "r_ba427c115629e85b",
+      "root": "mell",
+      "meaning": "honey",
+      "peers": [
+        "melliferous",
+        "mellific",
+        "mellifluence",
+        "mellifluent",
+        "mellifluous",
+        "melliloquent",
+        "mellivorous"
       ]
     }
   ]

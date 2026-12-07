@@ -1,7 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_822fb562c4a56dd0,order,order,order; arrange; give a command,root,English via French and Latin,order,disorder | disordered | disorderly | order | ordered | ordering | orderliness | orderly | reorder | reordering | unordered
-r_3f17bdcd73bcbde2,ordin,ordin,"row, rank, order",root,Latin,"ord, ordin",co-ordinate | coordinal | coordinate | coordinated | coordinating | coordination | coordinator | extraordinaire | extraordinarily | extraordinary | incoordinate | incoordination | inordinate | inordinately | inordination | insubordinate | insubordination | ordinal | ordinance | ordinand | ordinariate | ordinarily | ordinariness | ordinary | ordinate | ordination | ordinative | preordination | reordination | subordinary | subordinate | subordinated | subordination | superordinate | superordination | uncoordinated
-r_9d9199c32b32f8a8,ore,ore-,mountain,combining_form,"Greek oros, mountain",Merriam-Webster combining forms: ore-,Oreamnos
 r_7f28d1f5457dfebd,oreo,oreo-,mountain,combining_form,Greek oros,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page40-line05629",Oreophasis
 r_c53a3b29e4d34e12,org,org,"work, effect",root,Greek,"erg-, org-, urg-",heterorganic | homorganic | microorganism | organ | organic | organism | organist | organize | organogenesis | organoid | organoleptic
 r_36e40c1a51e76517,organ,organ-,"organ, instrument, tool",root,Greek,organ-,organic | organism | organogenesis | microorganism
@@ -999,3 +996,6 @@ r_8839697a437fd8e2,retina,retina-,resin,combining_form,Greek rētinē,merriam_we
 r_c4ed35e3d8b0da20,retini,retini-,resin,combining_form,New Latin from Greek rhētinē resin,merriam_webster_source_entry: retini-,Retinispora
 r_ad2d49338026988e,retino,retino-,retina,combining_form,Latin retina,Merriam-Webster combining forms: retino-,retinoscope
 r_0edbfb6ed2423239,retro,retro-,in a style evoking an earlier era,prefix,"shortened from retrospective, from Latin retro backward",kaikki-prefix-00295-sense-05,retrofuturism
+r_1ed52f8bbbd9b6fa,retro,retro-,backward in time; relating to an earlier time,prefix,Latin retro backward or formerly,kaikki-prefix-00295-sense-04,retroactive
+r_544738b237ca130f,retro,retro,"back, backward, behind",prefix,Latin,retro-,retroactive | retrocede | retrofit | retroflex | retrograde | retrogress | retrorocket | retrorse | retrospect | retrospective | retrovirus | retroauricular
+r_7b98789832642f5e,rever,rever,stand in awe of,root,Latin,rever,revere | reverence | reverend | revered | reverencer

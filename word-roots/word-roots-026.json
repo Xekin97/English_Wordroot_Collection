@@ -1,112 +1,4 @@
 {
-  "protege": [
-    {
-      "id": "r_9f45b0d56ea97520",
-      "root": "tege",
-      "meaning": "to cover",
-      "peers": [
-        "protege"
-      ]
-    },
-    {
-      "id": "r_e7c9670ef3e85022",
-      "root": "teg",
-      "meaning": "cover",
-      "peers": [
-        "integument",
-        "integumentary",
-        "protege",
-        "protegee",
-        "tegmen",
-        "tegmental",
-        "tegula",
-        "tegular",
-        "tegument"
-      ]
-    }
-  ],
-  "protegee": [
-    {
-      "id": "r_e7c9670ef3e85022",
-      "root": "teg",
-      "meaning": "cover",
-      "peers": [
-        "integument",
-        "integumentary",
-        "protege",
-        "protegee",
-        "tegmen",
-        "tegmental",
-        "tegula",
-        "tegular",
-        "tegument"
-      ]
-    }
-  ],
-  "protein": [
-    {
-      "id": "r_7e686d59a4485e21",
-      "root": "prot",
-      "meaning": "first, original, primitive",
-      "peers": [
-        "amphiprotic",
-        "antiproton",
-        "glycoprotein",
-        "lipoprotein",
-        "protagonist",
-        "protanomaly",
-        "protanopia",
-        "protease",
-        "protein",
-        "proteinuria",
-        "proteomics",
-        "protist",
-        "protocol",
-        "protohuman",
-        "proton",
-        "protoplasm",
-        "prototype",
-        "prototypic",
-        "prototypical",
-        "prototypically",
-        "prototyping",
-        "protozoa",
-        "protozoan"
-      ]
-    }
-  ],
-  "proteinuria": [
-    {
-      "id": "r_7e686d59a4485e21",
-      "root": "prot",
-      "meaning": "first, original, primitive",
-      "peers": [
-        "amphiprotic",
-        "antiproton",
-        "glycoprotein",
-        "lipoprotein",
-        "protagonist",
-        "protanomaly",
-        "protanopia",
-        "protease",
-        "protein",
-        "proteinuria",
-        "proteomics",
-        "protist",
-        "protocol",
-        "protohuman",
-        "proton",
-        "protoplasm",
-        "prototype",
-        "prototypic",
-        "prototypical",
-        "prototypically",
-        "prototyping",
-        "protozoa",
-        "protozoan"
-      ]
-    }
-  ],
   "protend": [
     {
       "id": "r_15decca3bc391700",
@@ -50455,6 +50347,133 @@
         "discharged",
         "charge",
         "undercharge"
+      ]
+    }
+  ],
+  "rechargeable": [
+    {
+      "id": "r_90538c5bec82c7c1",
+      "root": "charge",
+      "meaning": "load or fill; impose a burden, price, or electrical charge",
+      "peers": [
+        "chargeable",
+        "charged",
+        "discharge",
+        "supercharged",
+        "charger",
+        "supercharger",
+        "discharger",
+        "recharged",
+        "supercharge",
+        "recharger",
+        "overcharge",
+        "uncharged",
+        "turbocharge",
+        "turbocharged",
+        "turbocharger",
+        "surcharge",
+        "recharge",
+        "rechargeable",
+        "discharged",
+        "charge",
+        "undercharge"
+      ]
+    }
+  ],
+  "recharged": [
+    {
+      "id": "r_90538c5bec82c7c1",
+      "root": "charge",
+      "meaning": "load or fill; impose a burden, price, or electrical charge",
+      "peers": [
+        "chargeable",
+        "charged",
+        "discharge",
+        "supercharged",
+        "charger",
+        "supercharger",
+        "discharger",
+        "recharged",
+        "supercharge",
+        "recharger",
+        "overcharge",
+        "uncharged",
+        "turbocharge",
+        "turbocharged",
+        "turbocharger",
+        "surcharge",
+        "recharge",
+        "rechargeable",
+        "discharged",
+        "charge",
+        "undercharge"
+      ]
+    }
+  ],
+  "recharger": [
+    {
+      "id": "r_90538c5bec82c7c1",
+      "root": "charge",
+      "meaning": "load or fill; impose a burden, price, or electrical charge",
+      "peers": [
+        "chargeable",
+        "charged",
+        "discharge",
+        "supercharged",
+        "charger",
+        "supercharger",
+        "discharger",
+        "recharged",
+        "supercharge",
+        "recharger",
+        "overcharge",
+        "uncharged",
+        "turbocharge",
+        "turbocharged",
+        "turbocharger",
+        "surcharge",
+        "recharge",
+        "rechargeable",
+        "discharged",
+        "charge",
+        "undercharge"
+      ]
+    }
+  ],
+  "recidivism": [
+    {
+      "id": "r_26557c17de99c8be",
+      "root": "cid",
+      "meaning": "to fall",
+      "peers": [
+        "accident",
+        "accidental",
+        "accidentally",
+        "coincide",
+        "coincidence",
+        "deciduous",
+        "incidence",
+        "incident",
+        "incidental",
+        "occidental",
+        "recidivism",
+        "incidentally",
+        "coincidentally",
+        "coincidently",
+        "coincidental",
+        "coincident",
+        "deciduate",
+        "decidua",
+        "accidence",
+        "recidivous",
+        "nonincidental",
+        "procidentia",
+        "nonaccidental",
+        "nondeciduous",
+        "decidual",
+        "deciduation",
+        "postaccident",
+        "semelincident"
       ]
     }
   ]

@@ -1,124 +1,4 @@
 {
-  "biker": [
-    {
-      "id": "r_546c38de6f2b3ae7",
-      "root": "bike",
-      "meaning": "bicycle, cycle",
-      "peers": [
-        "biker",
-        "bike",
-        "biking",
-        "motorbike"
-      ]
-    }
-  ],
-  "biking": [
-    {
-      "id": "r_546c38de6f2b3ae7",
-      "root": "bike",
-      "meaning": "bicycle, cycle",
-      "peers": [
-        "biker",
-        "bike",
-        "biking",
-        "motorbike"
-      ]
-    }
-  ],
-  "bilabial": [
-    {
-      "id": "r_56aabee87d1e9ce9",
-      "root": "-labial",
-      "meaning": "relating to a lip or the lips",
-      "peers": [
-        "bilabial",
-        "infralabial",
-        "sublabial",
-        "supralabial"
-      ]
-    },
-    {
-      "id": "r_a0991291a2ee2752",
-      "root": "labi",
-      "meaning": "lip",
-      "peers": [
-        "bilabial",
-        "bilabiate",
-        "infralabial",
-        "labial",
-        "labiate",
-        "labium",
-        "sublabial",
-        "supralabial"
-      ]
-    },
-    {
-      "id": "r_d5cf7ba1766bb85e",
-      "root": "bi",
-      "meaning": "two, twice, double",
-      "peers": [
-        "bicameral",
-        "bicentennial",
-        "biceps",
-        "biconcave",
-        "bicycle",
-        "biennial",
-        "bifocal",
-        "bigamy",
-        "bilabial",
-        "bilateral",
-        "bilingual",
-        "billion",
-        "binary",
-        "bipartisan",
-        "bipartite",
-        "biped",
-        "biplane",
-        "bipolar",
-        "biracial",
-        "bisect",
-        "bisexual",
-        "biweekly",
-        "bicuspid",
-        "biathlon",
-        "bimanual",
-        "biconvex",
-        "biaxial",
-        "biyearly",
-        "binocular",
-        "bilobate",
-        "bivalent",
-        "biannual",
-        "binomial",
-        "bifurcate",
-        "bifid",
-        "bidentate",
-        "binaural",
-        "bichloride",
-        "biscotti",
-        "binoculars",
-        "biangular",
-        "bifarious"
-      ]
-    }
-  ],
-  "bilabiate": [
-    {
-      "id": "r_a0991291a2ee2752",
-      "root": "labi",
-      "meaning": "lip",
-      "peers": [
-        "bilabial",
-        "bilabiate",
-        "infralabial",
-        "labial",
-        "labiate",
-        "labium",
-        "sublabial",
-        "supralabial"
-      ]
-    }
-  ],
   "bilaminar": [
     {
       "id": "r_cacbbdd08fa540cf",
@@ -53211,6 +53091,60 @@
         "magnetize",
         "terrorize",
         "modernize"
+      ]
+    }
+  ],
+  "carbamazepine": [
+    {
+      "id": "r_723c95b1de48d7a3",
+      "root": "-zepine",
+      "meaning": "names of certain tricyclic drugs",
+      "peers": [
+        "carbamazepine"
+      ]
+    }
+  ],
+  "carbide": [
+    {
+      "id": "r_d5aa9834c4b8f025",
+      "root": "carb",
+      "meaning": "carbon",
+      "peers": [
+        "carbon",
+        "carbonic",
+        "carbonization",
+        "carbonized",
+        "carbonize",
+        "carbide"
+      ]
+    }
+  ],
+  "carbineer": [
+    {
+      "id": "r_99009c4c78552a29",
+      "root": "-eer",
+      "meaning": "one who does or is related to; engaged in something; associated with something",
+      "peers": [
+        "auctioneer",
+        "balladeer",
+        "buccaneer",
+        "cameleer",
+        "carbineer",
+        "charioteer",
+        "engineer",
+        "mutineer",
+        "profiteer",
+        "volunteer"
+      ]
+    }
+  ],
+  "carbocisteine": [
+    {
+      "id": "r_aaeaa279e6e2ef05",
+      "root": "-steine",
+      "meaning": "mucolytics other than bromhexine derivatives",
+      "peers": [
+        "carbocisteine"
       ]
     }
   ]

@@ -1,167 +1,4 @@
 {
-  "assoil": [
-    {
-      "id": "r_b20261126_a_as_away",
-      "root": "as-",
-      "meaning": "away from",
-      "peers": [
-        "assoil"
-      ]
-    }
-  ],
-  "assonance": [
-    {
-      "id": "r_dc48c9deebcb69e7",
-      "root": "son",
-      "meaning": "sound",
-      "peers": [
-        "absonant",
-        "ambisonic",
-        "assonance",
-        "assonant",
-        "assonate",
-        "consonance",
-        "consonant",
-        "consonous",
-        "dissonance",
-        "dissonant",
-        "hypersonic",
-        "inconsonance",
-        "inconsonant",
-        "infrasonic",
-        "magnisonant",
-        "resonance",
-        "resonant",
-        "resonate",
-        "resonating",
-        "resonator",
-        "sonance",
-        "sonant",
-        "sonata",
-        "sonic",
-        "sonics",
-        "sonnet",
-        "sonorant",
-        "sonority",
-        "sonorous",
-        "subsonic",
-        "supersonic",
-        "supersonics",
-        "transonic",
-        "triconsonantal",
-        "ultrasonic",
-        "ultrasonics",
-        "unison",
-        "unisonal",
-        "unisonance",
-        "unisonant",
-        "unisonous",
-        "stereosonic"
-      ]
-    }
-  ],
-  "assonant": [
-    {
-      "id": "r_dc48c9deebcb69e7",
-      "root": "son",
-      "meaning": "sound",
-      "peers": [
-        "absonant",
-        "ambisonic",
-        "assonance",
-        "assonant",
-        "assonate",
-        "consonance",
-        "consonant",
-        "consonous",
-        "dissonance",
-        "dissonant",
-        "hypersonic",
-        "inconsonance",
-        "inconsonant",
-        "infrasonic",
-        "magnisonant",
-        "resonance",
-        "resonant",
-        "resonate",
-        "resonating",
-        "resonator",
-        "sonance",
-        "sonant",
-        "sonata",
-        "sonic",
-        "sonics",
-        "sonnet",
-        "sonorant",
-        "sonority",
-        "sonorous",
-        "subsonic",
-        "supersonic",
-        "supersonics",
-        "transonic",
-        "triconsonantal",
-        "ultrasonic",
-        "ultrasonics",
-        "unison",
-        "unisonal",
-        "unisonance",
-        "unisonant",
-        "unisonous",
-        "stereosonic"
-      ]
-    }
-  ],
-  "assonate": [
-    {
-      "id": "r_dc48c9deebcb69e7",
-      "root": "son",
-      "meaning": "sound",
-      "peers": [
-        "absonant",
-        "ambisonic",
-        "assonance",
-        "assonant",
-        "assonate",
-        "consonance",
-        "consonant",
-        "consonous",
-        "dissonance",
-        "dissonant",
-        "hypersonic",
-        "inconsonance",
-        "inconsonant",
-        "infrasonic",
-        "magnisonant",
-        "resonance",
-        "resonant",
-        "resonate",
-        "resonating",
-        "resonator",
-        "sonance",
-        "sonant",
-        "sonata",
-        "sonic",
-        "sonics",
-        "sonnet",
-        "sonorant",
-        "sonority",
-        "sonorous",
-        "subsonic",
-        "supersonic",
-        "supersonics",
-        "transonic",
-        "triconsonantal",
-        "ultrasonic",
-        "ultrasonics",
-        "unison",
-        "unisonal",
-        "unisonance",
-        "unisonant",
-        "unisonous",
-        "stereosonic"
-      ]
-    }
-  ],
   "assort": [
     {
       "id": "r_bf5158912653d4f5",
@@ -33961,7 +33798,6 @@
       "meaning": "forming diminutives or familiar names",
       "peers": [
         "granny",
-        "Andy",
         "baldy",
         "telly",
         "preppy"
@@ -55908,6 +55744,126 @@
         "bike",
         "biking",
         "motorbike"
+      ]
+    }
+  ],
+  "biker": [
+    {
+      "id": "r_546c38de6f2b3ae7",
+      "root": "bike",
+      "meaning": "bicycle, cycle",
+      "peers": [
+        "biker",
+        "bike",
+        "biking",
+        "motorbike"
+      ]
+    }
+  ],
+  "biking": [
+    {
+      "id": "r_546c38de6f2b3ae7",
+      "root": "bike",
+      "meaning": "bicycle, cycle",
+      "peers": [
+        "biker",
+        "bike",
+        "biking",
+        "motorbike"
+      ]
+    }
+  ],
+  "bilabial": [
+    {
+      "id": "r_56aabee87d1e9ce9",
+      "root": "-labial",
+      "meaning": "relating to a lip or the lips",
+      "peers": [
+        "bilabial",
+        "infralabial",
+        "sublabial",
+        "supralabial"
+      ]
+    },
+    {
+      "id": "r_a0991291a2ee2752",
+      "root": "labi",
+      "meaning": "lip",
+      "peers": [
+        "bilabial",
+        "bilabiate",
+        "infralabial",
+        "labial",
+        "labiate",
+        "labium",
+        "sublabial",
+        "supralabial"
+      ]
+    },
+    {
+      "id": "r_d5cf7ba1766bb85e",
+      "root": "bi",
+      "meaning": "two, twice, double",
+      "peers": [
+        "bicameral",
+        "bicentennial",
+        "biceps",
+        "biconcave",
+        "bicycle",
+        "biennial",
+        "bifocal",
+        "bigamy",
+        "bilabial",
+        "bilateral",
+        "bilingual",
+        "billion",
+        "binary",
+        "bipartisan",
+        "bipartite",
+        "biped",
+        "biplane",
+        "bipolar",
+        "biracial",
+        "bisect",
+        "bisexual",
+        "biweekly",
+        "bicuspid",
+        "biathlon",
+        "bimanual",
+        "biconvex",
+        "biaxial",
+        "biyearly",
+        "binocular",
+        "bilobate",
+        "bivalent",
+        "biannual",
+        "binomial",
+        "bifurcate",
+        "bifid",
+        "bidentate",
+        "binaural",
+        "bichloride",
+        "biscotti",
+        "binoculars",
+        "biangular",
+        "bifarious"
+      ]
+    }
+  ],
+  "bilabiate": [
+    {
+      "id": "r_a0991291a2ee2752",
+      "root": "labi",
+      "meaning": "lip",
+      "peers": [
+        "bilabial",
+        "bilabiate",
+        "infralabial",
+        "labial",
+        "labiate",
+        "labium",
+        "sublabial",
+        "supralabial"
       ]
     }
   ]

@@ -1,7 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_1ed52f8bbbd9b6fa,retro,retro-,backward in time; relating to an earlier time,prefix,Latin retro backward or formerly,kaikki-prefix-00295-sense-04,retroactive
-r_544738b237ca130f,retro,retro,"back, backward, behind",prefix,Latin,retro-,retroactive | retrocede | retrofit | retroflex | retrograde | retrogress | retrorocket | retrorse | retrospect | retrospective | retrovirus | retroauricular
-r_7b98789832642f5e,rever,rever,stand in awe of,root,Latin,rever,revere | reverence | reverend | revered | reverencer
 r_670fa451649a7a2c,rex,rex,king,root,Latin,rex,rex | interrex
 r_4107882c1814196f,rhabd,rhabd,rod,root,Greek,rhabd,rhabdoid
 r_106aea0cca534bb7,rhabdo,rhabdo,rod,root,Greek,rhabd-,rhabdom | rhabdomancy | rhabdome | rhabdomyolysis | rhabdomyosarcoma
@@ -999,3 +996,6 @@ r_b70a8d62dcfdc714,tantal,tantal-,tantalum,combining_form,New Latin tantalum,Mer
 r_320cef398cbb45f3,tantali,tantali-,tantalum,prefix,New Latin tantalum,tantali-,tantaliferous
 r_428322d845fc9b85,tantalo,tantalo-,tantalum (mineralogical and chemical terminology),prefix,New Latin tantalum,tantalo-,tantaloniobate
 r_447db98678610820,tany,tany-,stretched out,combining_form,Greek tanyein (stretch),merriam_webster_source_entry: tany-,tanystomous
+r_899a20f6e2abd96f,tap,tap,a spigot or plug; to draw liquid from a container,root,Old English,tap,tap | tapped | untapped | wiretap | wiretapped | wiretapping | tapper | tapping
+r_8e21f1729e05b62e,tap,tap,to strike or touch lightly; a light blow,root,"English, likely imitative or via French",tap,tap | tapped | tapper | tapping
+r_1afa579e6c2cf264,taper,taper,become gradually narrower or smaller,root,English; Old English taper candle,taper,taper | tapered | tapering

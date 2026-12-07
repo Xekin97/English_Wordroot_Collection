@@ -1,145 +1,4 @@
 {
-  "somnambulist": [
-    {
-      "id": "r_343f92cc8a4195ac",
-      "root": "somn",
-      "meaning": "sleep",
-      "peers": [
-        "insomnia",
-        "insomniac",
-        "somnambulate",
-        "somnambulist",
-        "somnifacient",
-        "somniferous",
-        "somnific",
-        "somniloquy",
-        "somnolence",
-        "somnolent"
-      ]
-    },
-    {
-      "id": "r_7a05856742af2a0a",
-      "root": "ambul",
-      "meaning": "walk",
-      "peers": [
-        "ambulance",
-        "ambulatory",
-        "funambulist",
-        "perambulate",
-        "perambulator",
-        "somnambulist",
-        "ambulant",
-        "ambulate",
-        "ambulation",
-        "circumambulate",
-        "circumambulation",
-        "preambulate"
-      ]
-    },
-    {
-      "id": "r_b7a6f7ef90d2272e",
-      "root": "somnambul",
-      "meaning": "sleepwalking; sleepwalker",
-      "peers": [
-        "somnambulism",
-        "somnambulist"
-      ]
-    },
-    {
-      "id": "r_d3909d2279a267c6",
-      "root": "-ambulist",
-      "meaning": "walker, one who walks",
-      "peers": [
-        "somnambulist"
-      ]
-    }
-  ],
-  "somnial": [
-    {
-      "id": "r_fb9d82d7bbb3d5f6",
-      "root": "somni",
-      "meaning": "dream; sleep",
-      "peers": [
-        "somnial",
-        "somniferous"
-      ]
-    }
-  ],
-  "somnifacient": [
-    {
-      "id": "r_030e8cabc10c157c",
-      "root": "-facient",
-      "meaning": "making; causing",
-      "peers": [
-        "somnifacient"
-      ]
-    },
-    {
-      "id": "r_343f92cc8a4195ac",
-      "root": "somn",
-      "meaning": "sleep",
-      "peers": [
-        "insomnia",
-        "insomniac",
-        "somnambulate",
-        "somnambulist",
-        "somnifacient",
-        "somniferous",
-        "somnific",
-        "somniloquy",
-        "somnolence",
-        "somnolent"
-      ]
-    }
-  ],
-  "somniferous": [
-    {
-      "id": "r_343f92cc8a4195ac",
-      "root": "somn",
-      "meaning": "sleep",
-      "peers": [
-        "insomnia",
-        "insomniac",
-        "somnambulate",
-        "somnambulist",
-        "somnifacient",
-        "somniferous",
-        "somnific",
-        "somniloquy",
-        "somnolence",
-        "somnolent"
-      ]
-    },
-    {
-      "id": "r_900d61afc334bea6",
-      "root": "-iferous",
-      "meaning": "producing, bearing, carrying",
-      "peers": [
-        "argentiferous",
-        "auriferous",
-        "calciferous",
-        "carboniferous",
-        "coniferous",
-        "floriferous",
-        "fructiferous",
-        "luminiferous",
-        "metalliferous",
-        "odoriferous",
-        "pestiferous",
-        "resiniferous",
-        "somniferous"
-      ]
-    },
-    {
-      "id": "r_fb9d82d7bbb3d5f6",
-      "root": "somni",
-      "meaning": "dream; sleep",
-      "peers": [
-        "somnial",
-        "somniferous"
-      ]
-    }
-  ],
   "somnific": [
     {
       "id": "r_343f92cc8a4195ac",
@@ -51983,6 +51842,186 @@
         "transmarine",
         "ultramarine",
         "supersubmarine"
+      ]
+    }
+  ],
+  "submariner": [
+    {
+      "id": "r_c8ea0c92c6186d8a",
+      "root": "mar",
+      "meaning": "sea",
+      "peers": [
+        "aeromarine",
+        "antisubmarine",
+        "aquamarine",
+        "mariculture",
+        "marigraph",
+        "marina",
+        "marinade",
+        "marinara",
+        "marinate",
+        "marinated",
+        "marination",
+        "marine",
+        "mariner",
+        "maritime",
+        "submarine",
+        "submariner",
+        "transmarine",
+        "ultramarine",
+        "supersubmarine"
+      ]
+    }
+  ],
+  "submaximal": [
+    {
+      "id": "r_183b0830b7237990",
+      "root": "maxi",
+      "meaning": "largest",
+      "peers": [
+        "maxim",
+        "maximal",
+        "maximize",
+        "maximum",
+        "maxiskirt",
+        "submaximal"
+      ]
+    },
+    {
+      "id": "r_9f2233eaa7533598",
+      "root": "maxim",
+      "meaning": "greatest, large",
+      "peers": [
+        "maxim",
+        "maximal",
+        "maximum",
+        "submaximal",
+        "maximally"
+      ]
+    },
+    {
+      "id": "r_e9ede687b469009c",
+      "root": "max",
+      "meaning": "maximum; greatest; to reach the limit",
+      "peers": [
+        "max",
+        "maximal",
+        "maximally",
+        "maximization",
+        "maximize",
+        "maximum",
+        "submaximal",
+        "Panamax",
+        "looksmax"
+      ]
+    }
+  ],
+  "submediant": [
+    {
+      "id": "r_7e8d0ef9803149ac",
+      "root": "medi",
+      "meaning": "middle",
+      "peers": [
+        "immediate",
+        "immediately",
+        "intermediary",
+        "intermediate",
+        "media",
+        "mediaeval",
+        "medial",
+        "median",
+        "mediant",
+        "mediate",
+        "mediation",
+        "mediator",
+        "medieval",
+        "mediocre",
+        "mediolateral",
+        "mediterranean",
+        "medium",
+        "multimedia",
+        "submediant"
+      ]
+    }
+  ],
+  "submerge": [
+    {
+      "id": "r_2a392c4738f76e0d",
+      "root": "sub",
+      "meaning": "under; below",
+      "peers": [
+        "subaqueous",
+        "subcategory",
+        "subclass",
+        "subcompact",
+        "subconscious",
+        "subcontract",
+        "subcontractor",
+        "subdivide",
+        "subdivision",
+        "subdue",
+        "subgroup",
+        "subject",
+        "subjugate",
+        "sublease",
+        "submission",
+        "subordinate",
+        "subscribe",
+        "subscript",
+        "subscription",
+        "substance",
+        "substandard",
+        "subterranean",
+        "subtopic",
+        "subversive",
+        "subway",
+        "submarine",
+        "submerge"
+      ]
+    },
+    {
+      "id": "r_c56bb259f4504c3c",
+      "root": "merg",
+      "meaning": "dip, plunge",
+      "peers": [
+        "demerge",
+        "emerge",
+        "emergence",
+        "emergency",
+        "emergent",
+        "emerging",
+        "immerge",
+        "immergence",
+        "merge",
+        "merged",
+        "merger",
+        "merging",
+        "reemerge",
+        "reemergence",
+        "submerge",
+        "submerged",
+        "submergence",
+        "submergible"
+      ]
+    },
+    {
+      "id": "r_d23da8e0269a24c5",
+      "root": "merge",
+      "meaning": "sink, dip, dive",
+      "peers": [
+        "demerge",
+        "emerge",
+        "emergence",
+        "emergency",
+        "emergent",
+        "immerge",
+        "immergence",
+        "merge",
+        "merger",
+        "reemerge",
+        "reemergence",
+        "submerge",
+        "submergence"
       ]
     }
   ]

@@ -1,131 +1,4 @@
 {
-  "rechargeable": [
-    {
-      "id": "r_90538c5bec82c7c1",
-      "root": "charge",
-      "meaning": "load or fill; impose a burden, price, or electrical charge",
-      "peers": [
-        "chargeable",
-        "charged",
-        "discharge",
-        "supercharged",
-        "charger",
-        "supercharger",
-        "discharger",
-        "recharged",
-        "supercharge",
-        "recharger",
-        "overcharge",
-        "uncharged",
-        "turbocharge",
-        "turbocharged",
-        "turbocharger",
-        "surcharge",
-        "recharge",
-        "rechargeable",
-        "discharged",
-        "charge",
-        "undercharge"
-      ]
-    }
-  ],
-  "recharged": [
-    {
-      "id": "r_90538c5bec82c7c1",
-      "root": "charge",
-      "meaning": "load or fill; impose a burden, price, or electrical charge",
-      "peers": [
-        "chargeable",
-        "charged",
-        "discharge",
-        "supercharged",
-        "charger",
-        "supercharger",
-        "discharger",
-        "recharged",
-        "supercharge",
-        "recharger",
-        "overcharge",
-        "uncharged",
-        "turbocharge",
-        "turbocharged",
-        "turbocharger",
-        "surcharge",
-        "recharge",
-        "rechargeable",
-        "discharged",
-        "charge",
-        "undercharge"
-      ]
-    }
-  ],
-  "recharger": [
-    {
-      "id": "r_90538c5bec82c7c1",
-      "root": "charge",
-      "meaning": "load or fill; impose a burden, price, or electrical charge",
-      "peers": [
-        "chargeable",
-        "charged",
-        "discharge",
-        "supercharged",
-        "charger",
-        "supercharger",
-        "discharger",
-        "recharged",
-        "supercharge",
-        "recharger",
-        "overcharge",
-        "uncharged",
-        "turbocharge",
-        "turbocharged",
-        "turbocharger",
-        "surcharge",
-        "recharge",
-        "rechargeable",
-        "discharged",
-        "charge",
-        "undercharge"
-      ]
-    }
-  ],
-  "recidivism": [
-    {
-      "id": "r_26557c17de99c8be",
-      "root": "cid",
-      "meaning": "to fall",
-      "peers": [
-        "accident",
-        "accidental",
-        "accidentally",
-        "coincide",
-        "coincidence",
-        "deciduous",
-        "incidence",
-        "incident",
-        "incidental",
-        "occidental",
-        "recidivism",
-        "incidentally",
-        "coincidentally",
-        "coincidently",
-        "coincidental",
-        "coincident",
-        "deciduate",
-        "decidua",
-        "accidence",
-        "recidivous",
-        "nonincidental",
-        "procidentia",
-        "nonaccidental",
-        "nondeciduous",
-        "decidual",
-        "deciduation",
-        "postaccident",
-        "semelincident"
-      ]
-    }
-  ],
   "recidivous": [
     {
       "id": "r_26557c17de99c8be",
@@ -62111,6 +61984,194 @@
         "equivalently",
         "equivalence",
         "nonequivalent"
+      ]
+    }
+  ],
+  "revelation": [
+    {
+      "id": "r_1f9d2540597ec822",
+      "root": "vela",
+      "meaning": "cover, veil",
+      "peers": [
+        "revelation",
+        "revelator",
+        "velate"
+      ]
+    },
+    {
+      "id": "r_e4b34f4f4113ede7",
+      "root": "vel",
+      "meaning": "cover, veil",
+      "peers": [
+        "revelation",
+        "revelator",
+        "velate"
+      ]
+    }
+  ],
+  "revelator": [
+    {
+      "id": "r_1f9d2540597ec822",
+      "root": "vela",
+      "meaning": "cover, veil",
+      "peers": [
+        "revelation",
+        "revelator",
+        "velate"
+      ]
+    },
+    {
+      "id": "r_e4b34f4f4113ede7",
+      "root": "vel",
+      "meaning": "cover, veil",
+      "peers": [
+        "revelation",
+        "revelator",
+        "velate"
+      ]
+    }
+  ],
+  "revenge": [
+    {
+      "id": "r_323ed4de045b4cb6",
+      "root": "veng",
+      "meaning": "avenge, take revenge",
+      "peers": [
+        "avenge",
+        "avenger",
+        "avenging",
+        "revenge",
+        "revengeful",
+        "revengefully",
+        "unrevenged"
+      ]
+    },
+    {
+      "id": "r_964c0fcea062c739",
+      "root": "venge",
+      "meaning": "avenge, take revenge",
+      "peers": [
+        "avenger",
+        "revenge",
+        "revengeful",
+        "revengefully",
+        "revengefulness"
+      ]
+    }
+  ],
+  "revengeful": [
+    {
+      "id": "r_323ed4de045b4cb6",
+      "root": "veng",
+      "meaning": "avenge, take revenge",
+      "peers": [
+        "avenge",
+        "avenger",
+        "avenging",
+        "revenge",
+        "revengeful",
+        "revengefully",
+        "unrevenged"
+      ]
+    },
+    {
+      "id": "r_8e7eafaba7e19e15",
+      "root": "-ful",
+      "meaning": "full of",
+      "peers": [
+        "awful",
+        "beautiful",
+        "boastful",
+        "careful",
+        "cheerful",
+        "colorful",
+        "deceitful",
+        "delightful",
+        "disgraceful",
+        "disrespectful",
+        "doubtful",
+        "dutiful",
+        "faithful",
+        "fearful",
+        "flavorful",
+        "frightful",
+        "fruitful",
+        "gleeful",
+        "graceful",
+        "grateful",
+        "harmful",
+        "helpful",
+        "hopeful",
+        "insightful",
+        "joyful",
+        "meaningful",
+        "merciful",
+        "mournful",
+        "painful",
+        "peaceful",
+        "playful",
+        "plentiful",
+        "powerful",
+        "prayerful",
+        "purposeful",
+        "regretful",
+        "resentful",
+        "resourceful",
+        "respectful",
+        "scornful",
+        "skilful",
+        "skillful",
+        "sorrowful",
+        "stressful",
+        "successful",
+        "tactful",
+        "tasteful",
+        "tearful",
+        "thankful",
+        "thoughtful",
+        "trustful",
+        "uneventful",
+        "unmerciful",
+        "useful",
+        "wasteful",
+        "brimfull",
+        "spiteful",
+        "forceful",
+        "truthful",
+        "wishful",
+        "remorseful",
+        "hateful",
+        "reproachful",
+        "revengeful",
+        "untruthful",
+        "disdainful",
+        "mistrustful",
+        "eventful",
+        "artful",
+        "distasteful",
+        "distressful",
+        "healthful",
+        "ireful",
+        "needful",
+        "neglectful",
+        "restful",
+        "tuneful",
+        "watchful",
+        "wonderful",
+        "wrongful",
+        "sinful"
+      ]
+    },
+    {
+      "id": "r_964c0fcea062c739",
+      "root": "venge",
+      "meaning": "avenge, take revenge",
+      "peers": [
+        "avenger",
+        "revenge",
+        "revengeful",
+        "revengefully",
+        "revengefulness"
       ]
     }
   ]

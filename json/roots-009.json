@@ -1,62 +1,5 @@
 [
   {
-    "id": "r_899a20f6e2abd96f",
-    "root": "tap",
-    "source_form": "tap",
-    "meaning": "a spigot or plug; to draw liquid from a container",
-    "class": "root",
-    "origin": "Old English",
-    "source_entry": "tap",
-    "family_id": "g_1ce919dbb3744e36",
-    "example": [
-      "tap",
-      "tapped",
-      "untapped",
-      "wiretap",
-      "wiretapped",
-      "wiretapping",
-      "tapper",
-      "tapping"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_8e21f1729e05b62e",
-    "root": "tap",
-    "source_form": "tap",
-    "meaning": "to strike or touch lightly; a light blow",
-    "class": "root",
-    "origin": "English, likely imitative or via French",
-    "source_entry": "tap",
-    "family_id": "g_8d483fa0a3b524ee",
-    "example": [
-      "tap",
-      "tapped",
-      "tapper",
-      "tapping"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_1afa579e6c2cf264",
-    "root": "taper",
-    "source_form": "taper",
-    "meaning": "become gradually narrower or smaller",
-    "class": "root",
-    "origin": "English; Old English taper candle",
-    "source_entry": "taper",
-    "family_id": "g_19ac2a47bd2681a7",
-    "example": [
-      "taper",
-      "tapered",
-      "tapering"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_65def403d8fabcb8",
     "root": "tapet",
     "source_form": "tapet",
@@ -18884,7 +18827,6 @@
     "family_id": "g_bb722c8a88101ece",
     "example": [
       "granny",
-      "Andy",
       "baldy",
       "telly",
       "preppy"

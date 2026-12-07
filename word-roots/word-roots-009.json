@@ -1,70 +1,4 @@
 {
-  "dawn": [
-    {
-      "id": "r_5042b128f7b89b07",
-      "root": "dawn",
-      "meaning": "beginning of daylight; become day",
-      "peers": [
-        "dawning",
-        "dawn"
-      ]
-    }
-  ],
-  "dawning": [
-    {
-      "id": "r_5042b128f7b89b07",
-      "root": "dawn",
-      "meaning": "beginning of daylight; become day",
-      "peers": [
-        "dawning",
-        "dawn"
-      ]
-    }
-  ],
-  "day": [
-    {
-      "id": "r_b2b2ac2b109ae82e",
-      "root": "day",
-      "meaning": "a day; the interval of daylight or 24 hours",
-      "peers": [
-        "friday",
-        "holiday",
-        "yesterday",
-        "birthday",
-        "tuesday",
-        "thursday",
-        "wednesday",
-        "midday",
-        "sunday",
-        "weekday",
-        "saturday",
-        "monday",
-        "nowadays",
-        "today",
-        "daylight",
-        "day",
-        "daily"
-      ]
-    }
-  ],
-  "daydream": [
-    {
-      "id": "r_44792be01f06abeb",
-      "root": "dream",
-      "meaning": "sleeping vision; imaginative reverie",
-      "peers": [
-        "dreamily",
-        "dreaminess",
-        "dreamy",
-        "dreamlike",
-        "dreamer",
-        "daydreaming",
-        "dreamless",
-        "daydream",
-        "dream"
-      ]
-    }
-  ],
   "daydreaming": [
     {
       "id": "r_44792be01f06abeb",
@@ -69874,6 +69808,71 @@
       "meaning": "two chlorine atoms, chiefly before a vowel",
       "peers": [
         "dichloramine"
+      ]
+    }
+  ],
+  "dichloride": [
+    {
+      "id": "r_1c760597d2312fac",
+      "root": "di",
+      "meaning": "two, double",
+      "peers": [
+        "diatomic",
+        "dioxide",
+        "diphthong",
+        "dipole",
+        "disyllable",
+        "distich",
+        "dichromatic",
+        "dilemma",
+        "dioecious",
+        "dichloride",
+        "diploid",
+        "dihedral",
+        "diploma",
+        "divalent",
+        "dichromate",
+        "dipterous",
+        "dicephalous",
+        "digamy",
+        "dicot",
+        "diode",
+        "digraph",
+        "dialetheism"
+      ]
+    }
+  ],
+  "dichloromethane": [
+    {
+      "id": "r_c55af5d5f34e3a91",
+      "root": "dichloro",
+      "meaning": "two chlorine substituents",
+      "peers": [
+        "dichloromethane"
+      ]
+    }
+  ],
+  "dichogamy": [
+    {
+      "id": "r_c61975a9f70c8f57",
+      "root": "dicho",
+      "meaning": "in two parts, paired",
+      "peers": [
+        "dichogamy",
+        "dichotomy",
+        "dichotic"
+      ]
+    }
+  ],
+  "dichotic": [
+    {
+      "id": "r_c61975a9f70c8f57",
+      "root": "dicho",
+      "meaning": "in two parts, paired",
+      "peers": [
+        "dichogamy",
+        "dichotomy",
+        "dichotic"
       ]
     }
   ]

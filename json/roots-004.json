@@ -1,25 +1,5 @@
 [
   {
-    "id": "r_c73e43f7ebc72bf2",
-    "root": "clown",
-    "source_form": "clown",
-    "meaning": "a comic performer; act in a comical way",
-    "class": "root",
-    "origin": "English free noun and verb",
-    "source_entry": "clown",
-    "family_id": "g_51d3ad6d67c98337",
-    "example": [
-      "clownery",
-      "clowning",
-      "clownism",
-      "clownage",
-      "clownish",
-      "clown"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_16324426f23e4b85",
     "root": "club",
     "source_form": "club",
@@ -23020,6 +23000,30 @@
       "r_3b5378d911990638",
       "r_4fd2ae4738027252"
     ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_11ca0fc21410f707",
+    "root": "fortun",
+    "source_form": "fortun-",
+    "meaning": "luck",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "fortunate",
+      "fortunately",
+      "fortune",
+      "fortuneteller",
+      "fortunetelling",
+      "misfortune"
+    ],
+    "family_id": "g_02110895174ed7d5",
+    "related_root_ids": [
+      "r_3b5378d911990638",
+      "r_4fd2ae4738027252",
+      "r_88a01bf4286ab2ef"
+    ],
+    "source_entry": "fortun",
     "pending_family_examples": 0
   }
 ]

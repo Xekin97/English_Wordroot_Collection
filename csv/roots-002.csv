@@ -64,7 +64,6 @@ r_728da4fe42bc41e0,-oecia,-oecia,"plants of an indicated kind, in botanical taxo
 r_1b187ac5001a8e88,-oecious,-oecious,having a specified host or hosts,suffix,"Greek oikia, house, plus -ous",kaikki-suffix-00752-sense-02,heteroecious
 r_2d37df11b8ae4068,-oecious,-oecious,flowers’ stamens and pistils in botany,suffix,Greek,-oecium,dioecious | gynodioecious | monoecious | trioecious
 r_6e32d411d824aa26,-oecium,-oecium,flowers’ stamens and pistils in botany,suffix,Greek,-oecium,androecium | gynoecium
-r_26d827b82230bd20,-off,-off,variant of -ov in surnames,suffix,"Russian surname -ov, via transliteration",kaikki-suffix-00442-sense-01,Romanoff
 r_dd8de0abb59383d8,-off,-off,competition involving the specified activity,suffix,English off; extracted from formations such as playoff,kaikki-suffix-00441-sense-01,dance-off
 r_4bdf9484387ff104,-oh,-oh,informal Australian suffix used in occupational and other colloquial nouns,suffix,variant of -o,-oh,bottle-oh
 r_264dc47e7518cd08,-oholic,-oholic,person exceedingly fond of,suffix,English splinter abstracted from alcoholic,-holic,chocoholic
@@ -999,3 +998,4 @@ r_0f0cc9f05aabd95f,ampl,ampl,"large, spacious",root,Latin,ampl,amplification | a
 r_9b9f44de13c63342,amuse,amuse,divert or entertain,root,English,amuse,amuse | amused | amusement | unamused | amusedly
 r_41995c0a2c526e1f,amygdal,amygdal,almond,root,Greek,amygdal-,amygdala | amygdale | amygdalin | amygdaloid
 r_pending20261126_b_amygdal_tonsil,amygdal,amygdal-,tonsil; amygdala,combining_form,"Greek amygdale almond, tonsil",amygdal-,amygdalectomy
+r_2bb7f0885a8eada2,amygdalo,amygdalo-,amygdala and (neuroanatomy),combining_form,Latin amygdala,en-amygdalo--en-prefix-E6VStv~E,amygdalohippocampal

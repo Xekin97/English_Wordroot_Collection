@@ -1155,7 +1155,7 @@
       ]
     }
   ],
-  "roots_sha256": "39c1f06e3db687a5b3cd06cd1710ec6ce6e7e09980d5042cd7914d672b1ef763",
+  "roots_sha256": "a4f883ddc1868550200b61314718896c4cf397e986cf2a5e71b6a483bf515cde",
   "canonical_root_aliases": [
     {
       "alias_id": "r_a6fbd12efdd62661",
@@ -12517,6 +12517,822 @@
       },
       {
         "original": {
+          "id": "r_626ab4ae881e0222",
+          "root": "-blr",
+          "source_form": "-blr",
+          "meaning": "Tumblr community or genre of posts",
+          "class": "suffix",
+          "origin": "clipped from Tumblr",
+          "source_entry": "wiktionary_sense: -blr",
+          "family_id": "g_626ab4ae881e0222",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_626ab4ae881e0222",
+        "root": "-blr",
+        "meaning": "Tumblr community or genre of posts",
+        "withdrawn_examples": [
+          "studyblr"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/studyblr",
+          "https://www.flowjournal.org/2015/04/your-tumblr-makes-me-want-to-study/"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_6bf726baa7d27acf",
+          "root": "-Hub",
+          "source_form": "-Hub",
+          "meaning": "humorous website name alluding to a content-sharing site",
+          "class": "suffix",
+          "origin": "clipping of Pornhub",
+          "source_entry": "wiktionary_alternative_sense: -Hub",
+          "family_id": "g_6bf726baa7d27acf",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_6bf726baa7d27acf",
+        "root": "-Hub",
+        "meaning": "humorous website name alluding to a content-sharing site",
+        "withdrawn_examples": [
+          "CornHub"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/-hub",
+          "https://spoilednyc.com/pornhub-cornhub-april-fools-prank/",
+          "https://www.cbsnews.com/detroit/news/porn-website-pulls-april-fools-joke-on-its-viewers-photo/"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_8ec57f1ce4ccd31b",
+          "root": "-Tok",
+          "source_form": "-Tok",
+          "meaning": "TikTok community or content topic",
+          "class": "suffix",
+          "origin": "English TikTok",
+          "source_entry": "Wiktionary English suffix: -Tok",
+          "family_id": "g_8ec57f1ce4ccd31b",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_8ec57f1ce4ccd31b",
+        "root": "-Tok",
+        "meaning": "TikTok community or content topic",
+        "withdrawn_examples": [
+          "BookTok"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://www.publishers.org.uk/wp-content/uploads/2022/11/BookTok-for-WEBSITE.pdf",
+          "https://journals.sagepub.com/doi/full/10.1177/20563051241309499"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_d9f06ec77e86d6f7",
+          "root": "-Tube",
+          "source_form": "-Tube",
+          "meaning": "YouTube community or video genre designated by a preceding topic",
+          "class": "suffix",
+          "origin": "YouTube",
+          "source_entry": "-Tube",
+          "family_id": "g_d9f06ec77e86d6f7",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_d9f06ec77e86d6f7",
+        "root": "-Tube",
+        "meaning": "YouTube community or video genre designated by a preceding topic",
+        "withdrawn_examples": [
+          "BookTube"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/BookTube",
+          "https://journals.library.torontomu.ca/index.php/InteractiveFilmMedia/article/view/2405",
+          "https://en.wiktionary.org/wiki/-Tube"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_b20261126_c_Tuber_video",
+          "root": "-Tuber",
+          "source_form": "-Tuber",
+          "meaning": "YouTube-style creator of specified kind",
+          "class": "suffix",
+          "origin": "back-formation from YouTuber",
+          "source_entry": "pending_2ed57817f12c0c2704f2",
+          "family_id": "g_b20261126_c_tuber_video",
+          "example": [],
+          "related_root_ids": [
+            "r_b20261126_c_tuber_video"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_b20261126_c_Tuber_video",
+        "root": "-Tuber",
+        "meaning": "YouTube-style creator of specified kind",
+        "withdrawn_examples": [
+          "VTuber"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://www.oxfordlearnersdictionaries.com/us/definition/english/vtuber",
+          "https://en.wiktionary.org/wiki/-Tuber"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_b20261126_c_tuber_video",
+          "root": "-tuber",
+          "source_form": "-tuber",
+          "meaning": "YouTube-style creator of specified kind",
+          "class": "suffix",
+          "origin": "back-formation from YouTuber",
+          "source_entry": "pending_f73fad7a46f423c40cfc",
+          "family_id": "g_b20261126_c_tuber_video",
+          "example": [],
+          "related_root_ids": [
+            "r_b20261126_c_Tuber_video"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_b20261126_c_tuber_video",
+        "root": "-tuber",
+        "meaning": "YouTube-style creator of specified kind",
+        "withdrawn_examples": [
+          "vtuber"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://www.pcgamer.com/gaming-industry/partying-with-hololive-vtubers-is-finally-possible-with-an-app-that-is-basically-vrchat-for-fans-of-anime-girl-streamers/",
+          "https://en.wiktionary.org/wiki/-Tuber"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_897615bee4c9276d",
+          "root": "-twt",
+          "source_form": "-twt",
+          "meaning": "Twitter community or genre of posts",
+          "class": "suffix",
+          "origin": "clipped from Twitter",
+          "source_entry": "wiktionary_sense: -twt",
+          "family_id": "g_897615bee4c9276d",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_897615bee4c9276d",
+        "root": "-twt",
+        "meaning": "Twitter community or genre of posts",
+        "withdrawn_examples": [
+          "booktwt"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes platform-name and informal community-name clippings from the project root and affix scope; this retains the historical evidence and does not assert that the word or other senses are invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/-twt",
+          "https://booktwt.carrd.co/"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_6ef9bb754aedcdd2",
+          "root": "La",
+          "source_form": "La-",
+          "meaning": "used to form African-American female given names",
+          "class": "prefix",
+          "origin": "African-American English name-forming prefix",
+          "source_entry": "kaikki-prefix-01243-sense-01",
+          "family_id": "g_6ef9bb754aedcdd2",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_6ef9bb754aedcdd2",
+        "root": "La",
+        "meaning": "used to form African-American female given names",
+        "withdrawn_examples": [
+          "LaKisha"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes this given-name-forming La- sense and its LaKisha example from the product root-and-affix scope; this does not assert the personal name or any other La/-la sense is invalid.",
+        "evidence_urls": [
+          "https://ans-names.pitt.edu/ans/article/download/1457/1456/2916",
+          "https://www.uni-muenster.de/imperia/md/content/germanistik/lehrende/lehrende/balbach_a/tagungsposter_2019.pdf",
+          "https://www.behindthename.com/names/gender/feminine/usage/african-american/start/la%2Clu%2Cly"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_b20261126_a_elle_names",
+          "root": "-elle",
+          "source_form": "-elle",
+          "meaning": "forms feminine given names",
+          "class": "suffix",
+          "origin": "French feminine name ending",
+          "source_entry": "pending_5b345bf08ecc3d38c946",
+          "family_id": "g_18ae79fac1952555",
+          "example": [],
+          "related_root_ids": [
+            "r_6c02c9935890fe92",
+            "r_727fe63735975681",
+            "r_fae9accc1740b679"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_b20261126_a_elle_names",
+        "root": "-elle",
+        "meaning": "forms feminine given names",
+        "withdrawn_examples": [
+          "Joelle"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This recorded sense forms personal given names, nicknames, or surnames, within the user’s explicit naming-form exclusion; preserve distinct, independently supported homographic senses.",
+        "evidence_urls": [
+          "https://www.thinkbabynames.com/meaning/0/Joelle",
+          "https://babynames.com/name/joelle"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_e5b2372d92bfd424",
+          "root": "-etta",
+          "source_form": "-etta",
+          "meaning": "forms female given names",
+          "class": "suffix",
+          "origin": "Italian diminutive ending",
+          "source_entry": "wiktionary_sense: -etta",
+          "family_id": "g_e5b2372d92bfd424",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_e5b2372d92bfd424",
+        "root": "-etta",
+        "meaning": "forms female given names",
+        "withdrawn_examples": [
+          "Marietta"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This recorded sense forms personal given names, nicknames, or surnames, within the user’s explicit naming-form exclusion; preserve distinct, independently supported homographic senses.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/Marietta",
+          "https://www.behindthename.com/name/marietta"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_bnew20261125_i_diminutive",
+          "root": "-i",
+          "source_form": "-i",
+          "meaning": "diminutive of a given name",
+          "class": "suffix",
+          "origin": "variant spelling of diminutive -ie",
+          "source_entry": "-i",
+          "family_id": "g_5c0088ae738e75c2",
+          "example": [],
+          "related_root_ids": [
+            "r_5c0088ae738e75c2",
+            "r_bnew20261125_ie_adjective_noun",
+            "r_bnew20261125_ie_affection",
+            "r_bnew20261125_ie_clipping",
+            "r_bnew20261125_ie_interjection",
+            "r_bnew20261125_ie_person"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_bnew20261125_i_diminutive",
+        "root": "-i",
+        "meaning": "diminutive of a given name",
+        "withdrawn_examples": [
+          "Nicki"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This recorded sense forms personal given names, nicknames, or surnames, within the user’s explicit naming-form exclusion; preserve distinct, independently supported homographic senses.",
+        "evidence_urls": [
+          "https://www.behindthename.com/name/Nicki",
+          "https://www.degruyterbrill.com/document/doi/10.1515/9783110668476-002/pdf?licenseType=open-access"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_c_ia_female_name",
+          "root": "-ia",
+          "source_form": "-ia",
+          "meaning": "female given name formation",
+          "class": "suffix",
+          "origin": "female given-name ending",
+          "source_entry": "-ia",
+          "family_id": "g_pending20261126_c_ia",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_c_ia_female_name",
+        "root": "-ia",
+        "meaning": "female given name formation",
+        "withdrawn_examples": [
+          "Edwardia"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This recorded sense forms personal given names, nicknames, or surnames, within the user’s explicit naming-form exclusion; preserve distinct, independently supported homographic senses.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/Edwardia",
+          "https://www.babynamespedia.com/meaning/Eduarda"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_c_ian_armenian",
+          "root": "-ian",
+          "source_form": "-ian",
+          "meaning": "Armenian patronymic suffix in romanized names",
+          "class": "suffix",
+          "origin": "Romanization of Armenian surname ending",
+          "source_entry": "-ian",
+          "family_id": "g_pending20261126_c_ian",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_c_ian_armenian",
+        "root": "-ian",
+        "meaning": "Armenian patronymic suffix in romanized names",
+        "withdrawn_examples": [
+          "Davidian"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This recorded sense forms personal given names, nicknames, or surnames, within the user’s explicit naming-form exclusion; preserve distinct, independently supported homographic senses.",
+        "evidence_urls": [
+          "https://tert.nla.am/archive/NLA%20TERT/Armenian%20weekly/2002/24_ocr.pdf",
+          "https://nnty.fun/downloads/books/TAEL/ARTS/WRITING/STORYTELLING/CHARACTER/The%20Writer%E2%80%99s%20Digest%20Character%20Naming%20Sourcebook%202nd%20Edition%20-%20Writers%20Digest%20Books.%20Sherrilyn%20Kenyon%20%282005%29.pdf"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_1974c4ee51456d5f",
+          "root": "-inda",
+          "source_form": "-inda",
+          "meaning": "component of some female given names",
+          "class": "suffix",
+          "origin": "Latinized Germanic -lind or -linde",
+          "source_entry": "wiktionary_sense: -inda",
+          "family_id": "g_1974c4ee51456d5f",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_1974c4ee51456d5f",
+        "root": "-inda",
+        "meaning": "component of some female given names",
+        "withdrawn_examples": [
+          "Belinda"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This sense is explicitly limited to forming personal given names; exclude this ID and preserve homonymous forms with other senses.",
+        "evidence_urls": [
+          "https://www.international-journal-of-anglo-indian-studies.org/index.php/IJAIS/article/download/325/262",
+          "https://en.wiktionary.org/wiki/-inda"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_949df6260b0b06f9",
+          "root": "-lyn",
+          "source_form": "-lyn",
+          "meaning": "Suffix forming given names, usually female.",
+          "class": "suffix",
+          "origin": "English given name Lynn",
+          "source_entry": "wiktionary_sense: -lyn",
+          "family_id": "g_949df6260b0b06f9",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_949df6260b0b06f9",
+        "root": "-lyn",
+        "meaning": "Suffix forming given names, usually female.",
+        "withdrawn_examples": [
+          "Gracelyn"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This sense is explicitly limited to forming personal given names; exclude this ID and preserve homonymous forms with other senses.",
+        "evidence_urls": [
+          "https://nameberry.com/list/623/girl-names-ending-in-lyn",
+          "https://en.wiktionary.org/wiki/-lyn"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_c_lynn_name",
+          "root": "-lynn",
+          "source_form": "-lynn",
+          "meaning": "female given-name ending",
+          "class": "suffix",
+          "origin": "variant of personal-name element Lynn",
+          "source_entry": "-lynn",
+          "family_id": "g_pending20261126_c_lynn",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_c_lynn_name",
+        "root": "-lynn",
+        "meaning": "female given-name ending",
+        "withdrawn_examples": [
+          "Adalynn"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This sense is explicitly limited to forming personal given names; exclude this ID and preserve homonymous forms with other senses.",
+        "evidence_urls": [
+          "https://gombesavannahjournal.com/upload/Vol%2005%20No.%2002%2011.pdf",
+          "https://www.behindthename.com/name/adalynn"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_9e166835de4ed4fe",
+          "root": "-meister",
+          "source_form": "-meister",
+          "meaning": "playful or ironic title added to a personal name",
+          "class": "suffix",
+          "origin": "German Meister master, extended in English nickname formation",
+          "source_entry": "kaikki-suffix-00467-sense-03",
+          "family_id": "g_52ea499f0b5c6ec9",
+          "example": [],
+          "related_root_ids": [
+            "r_52ea499f0b5c6ec9"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_9e166835de4ed4fe",
+        "root": "-meister",
+        "meaning": "playful or ironic title added to a personal name",
+        "withdrawn_examples": [
+          "Richmeister"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This sense specifically attaches a title to a personal name; exclude this personal-name use only and preserve the independent general master/title sense under its separate records.",
+        "evidence_urls": [
+          "https://www.lel.ed.ac.uk/~pgc/archive/2009/abstracts/barrasetal.pdf",
+          "https://www.youtube.com/watch?v=h1Fk_mDem4o"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_b_son_patronymic",
+          "root": "-son",
+          "source_form": "-son",
+          "meaning": "son or descendant of the named parent, in surnames",
+          "class": "suffix",
+          "origin": "English son in patronymics",
+          "source_entry": "kaikki-suffix-00229-sense-01",
+          "family_id": "g_pending20261126_b_son_patronymic",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_b_son_patronymic",
+        "root": "-son",
+        "meaning": "son or descendant of the named parent, in surnames",
+        "withdrawn_examples": [
+          "Johnson"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://altogetherarchaeology.uk/wp-content/uploads/2024/11/patronymica_britannica_a_dictionary_of_t.pdf",
+          "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/6bdbd018-985d-47ef-a888-9e87406aac73/content"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_ebb8cb31a8bd5100",
+          "root": "-sson",
+          "source_form": "-sson",
+          "meaning": "Patronymic surname ending, an alternative form of -son (chiefly names of Scandinavian origin).",
+          "class": "suffix",
+          "origin": "Scandinavian genitive -s plus son",
+          "source_entry": "-sson",
+          "family_id": "g_ebb8cb31a8bd5100",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_ebb8cb31a8bd5100",
+        "root": "-sson",
+        "meaning": "Patronymic surname ending, an alternative form of -son (chiefly names of Scandinavian origin).",
+        "withdrawn_examples": [
+          "Jansson"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/-sson",
+          "https://rsc.byu.edu/legacy-sacrifice-missionaries-scandinavia-1872-94/parameters-preparing-work"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_4515f24e574456d8",
+          "root": "-stein",
+          "source_form": "-stein",
+          "meaning": "surname-forming element sometimes added to a personal name (patronymic or matronymic)",
+          "class": "suffix",
+          "origin": "German -stein",
+          "source_entry": "-stein",
+          "family_id": "g_4515f24e574456d8",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_4515f24e574456d8",
+        "root": "-stein",
+        "meaning": "surname-forming element sometimes added to a personal name (patronymic or matronymic)",
+        "withdrawn_examples": [
+          "Brandstein"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://api.pageplace.de/preview/DT0400.9783110962949_A22941990/preview-9783110962949_A22941990.pdf",
+          "https://www.ancestry.com/last-name-meaning/brandstein",
+          "https://en.wiktionary.org/wiki/-stein"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_b_ster_nickname",
+          "root": "-ster",
+          "source_form": "-ster",
+          "meaning": "playful or affectionate suffix attached to a personal name",
+          "class": "suffix",
+          "origin": "English nickname-forming use",
+          "source_entry": "kaikki-suffix-00330-sense-02",
+          "family_id": "g_9aec994d0711f36b",
+          "example": [],
+          "related_root_ids": [
+            "r_9aec994d0711f36b"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_b_ster_nickname",
+        "root": "-ster",
+        "meaning": "playful or affectionate suffix attached to a personal name",
+        "withdrawn_examples": [
+          "Mikester"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://www.arbormemorial.ca/en/marcotte/obituaries/jack-craig/65194.html",
+          "https://sonospot.com/2012/07/02/sonofiler-profiling-dr-michael-stone/"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_1286339fc13994e3",
+          "root": "-z",
+          "source_form": "-z",
+          "meaning": "forms an informal nickname from a personal name (nonstandard spelling)",
+          "class": "suffix",
+          "origin": "rhotic-to-z transformation in familiar names",
+          "source_entry": "wiktionary_alternative_sense: -z",
+          "family_id": "g_1286339fc13994e3",
+          "example": [],
+          "related_root_ids": [
+            "r_a19096527564fee7"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_1286339fc13994e3",
+        "root": "-z",
+        "meaning": "forms an informal nickname from a personal name (nonstandard spelling)",
+        "withdrawn_examples": [
+          "Baz"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://www.columbia.edu/~rmk7/PDF/HSP.pdf",
+          "https://coehuman.uodiyala.edu.iq/uploads/Coehuman%20library%20pdf/English%20library%D9%83%D8%AA%D8%A8%20%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A/linguistics/Kachr1405111852.pdf",
+          "https://en.wiktionary.org/wiki/-z"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_ab341db077e6be0a",
+          "root": "-zza",
+          "source_form": "-zza",
+          "meaning": "Forms nicknames, especially of personal names (originally Australian English).",
+          "class": "suffix",
+          "origin": "Australian English alteration of -er and -a",
+          "source_entry": "-zza",
+          "family_id": "g_ab341db077e6be0a",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_ab341db077e6be0a",
+        "root": "-zza",
+        "meaning": "Forms nicknames, especially of personal names (originally Australian English).",
+        "withdrawn_examples": [
+          "Gazza"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/-zza",
+          "https://commons.swinburne.edu.au/file/bdf4d7ae-36bf-497b-91d4-2a5eb6029741/1/2008_cg_pg_int.pdf"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_5bfe0672f953eb42",
+          "root": "De",
+          "source_form": "De-",
+          "meaning": "given-name formative used in African American naming",
+          "class": "combining_form",
+          "origin": "modern American personal naming",
+          "source_entry": "De- given-name formative used in African American naming",
+          "family_id": "g_5bfe0672f953eb42",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_5bfe0672f953eb42",
+        "root": "De",
+        "meaning": "given-name formative used in African American naming",
+        "withdrawn_examples": [
+          "DeAndre"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://ans-names.pitt.edu/ans/article/download/1457/1456/2916",
+          "https://www.behindthename.com/glossary/view/africanamerican_names"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_58507cca37c01143",
+          "root": "Mc",
+          "source_form": "Mc-",
+          "meaning": "forms humorous mock names from descriptive words",
+          "class": "prefix",
+          "origin": "play on Scottish and Irish Mc- surnames",
+          "source_entry": "kaikki-prefix-00622-sense-02",
+          "family_id": "g_7980d26d28303a6c",
+          "example": [],
+          "related_root_ids": [
+            "r_7980d26d28303a6c",
+            "r_7fa817de4933999d"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_58507cca37c01143",
+        "root": "Mc",
+        "meaning": "forms humorous mock names from descriptive words",
+        "withdrawn_examples": [
+          "McSteamy"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record is used to form personal names or biological taxon names, which the user excludes from this project’s root-and-affix scope. Other senses and independently useful roots remain unchanged; this does not assert that the name or its etymology is invalid. This specific source sense and its listed examples form personal names, surnames, nicknames, or biological taxon names; the user excludes this naming use from this collection. Preserve homonymous roots and general senses separately; this is a product-scope decision, not a claim that the historical form is invalid.",
+        "evidence_urls": [
+          "https://www.dictionary.com/culture/fictional-characters/mcsteamy",
+          "https://www.womenshealthmag.com/life/a23400940/greys-anatomy-quiz/"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_c_ex_brand",
+          "root": "-ex",
+          "source_form": "-ex",
+          "meaning": "brand-name forming suffix",
+          "class": "suffix",
+          "origin": "commercial name ending",
+          "source_entry": "-ex",
+          "family_id": "g_pending20261126_c_ex",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_c_ex_brand",
+        "root": "-ex",
+        "meaning": "brand-name forming suffix",
+        "withdrawn_examples": [
+          "Kleenex"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record forms a brand, website, game-character, or event name; the user excludes such named or platform-specific formations from the product root-and-affix scope. Other senses and independent roots remain unchanged. The entry is restricted to commercial brand-name formation, and Kleenex is an actual product brand. This is separate from inherited Latin ex- senses.",
+        "evidence_urls": [
+          "https://www.etymonline.com/word/Kleenex",
+          "https://ttabvue.uspto.gov/ttabvue/ttabvue-97673027-EXA-4.pdf"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_pending20261126_c_ly_brand",
+          "root": "-ly",
+          "source_form": "-ly",
+          "meaning": "brand-name forming element",
+          "class": "suffix",
+          "origin": "extension of English -ly",
+          "source_entry": "-ly",
+          "family_id": "g_pending20261126_c_ly_brand",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_pending20261126_c_ly_brand",
+        "root": "-ly",
+        "meaning": "brand-name forming element",
+        "withdrawn_examples": [
+          "Bookly"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record forms a brand, website, game-character, or event name; the user excludes such named or platform-specific formations from the product root-and-affix scope. Other senses and independent roots remain unchanged. 此义项明确用于构造品牌名称，唯一例词 Bookly 为品牌名称；按此前排除平台及品牌命名构词的口径，仅隔离该义项，保留其他 -ly 后缀义项。",
+        "evidence_urls": [
+          "https://en.wiktionary.org/wiki/-ly",
+          "https://ttabvue.uspto.gov/ttabvue/ttabvue-91297423-OPP-4.pdf",
+          "https://apps.apple.com/us/app/bookly-book-tracker/id1085047737"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_8916a6024a9a9427",
+          "root": "Mc",
+          "source_form": "Mc-",
+          "meaning": "forms names of McDonald’s products",
+          "class": "prefix",
+          "origin": "from the McDonald’s name",
+          "source_entry": "kaikki-prefix-00622-sense-03",
+          "family_id": "g_52bb9aa18966eccd",
+          "example": [],
+          "related_root_ids": [
+            "r_916d94720d8829c1"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_8916a6024a9a9427",
+        "root": "Mc",
+        "meaning": "forms names of McDonald’s products",
+        "withdrawn_examples": [
+          "McMuffin"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "This particular record forms a brand, website, game-character, or event name; the user excludes such named or platform-specific formations from the product root-and-affix scope. Other senses and independent roots remain unchanged. Mc- in the sole example McMuffin is a McDonald’s product-name element; exclude this brand-specific sense while preserving unrelated Mc- surname/other senses.",
+        "evidence_urls": [
+          "https://ttab-reading-room.uspto.gov/cms/rest/legal-proceeding/91178758/decision/OPP_299.PDF",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?from=FR&uri=CELEX%3A62013TJ0518"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
           "id": "r_25aa2024faf4705d",
           "root": "lit",
           "source_form": "lit",
@@ -21668,6 +22484,94 @@
           "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?from=FR&uri=CELEX%3A62013TJ0518"
         ],
         "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_26d827b82230bd20",
+          "root": "-off",
+          "source_form": "-off",
+          "meaning": "variant of -ov in surnames",
+          "class": "suffix",
+          "origin": "Russian surname -ov, via transliteration",
+          "source_entry": "kaikki-suffix-00442-sense-01",
+          "family_id": "g_26d827b82230bd20",
+          "example": [],
+          "related_root_ids": [],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_26d827b82230bd20",
+        "root": "-off",
+        "meaning": "variant of -ov in surnames",
+        "withdrawn_examples": [
+          "Romanoff"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+        "evidence_urls": [
+          "https://www.philol.uni-leipzig.de/fileadmin/Fakult%C3%A4t_Philo/Namenberatungsstelle/NBS_Webseite/Onomastica_Lipsiensia_Band06_Familiennamen_im_Deutschen_Teilband2_2011.pdf",
+          "https://www.rdatoolkit.org/archivedsite/docs/5rda-sec2349.pdf"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_7980d26d28303a6c",
+          "root": "Mac",
+          "source_form": "Mac-",
+          "meaning": "son of (Irish or Scottish patronymic surnames)",
+          "class": "prefix",
+          "origin": "Irish and Scottish Gaelic mac",
+          "source_entry": "Mac-",
+          "family_id": "g_7980d26d28303a6c",
+          "example": [],
+          "related_root_ids": [
+            "r_7fa817de4933999d"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_7980d26d28303a6c",
+        "root": "Mac",
+        "meaning": "son of (Irish or Scottish patronymic surnames)",
+        "withdrawn_examples": [
+          "Macdonald"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+        "evidence_urls": [
+          "https://www.scotlandspeople.gov.uk/help-and-support/guides/surnames",
+          "https://en.wiktionary.org/wiki/Mac-"
+        ],
+        "prior_scope_archive": null
+      },
+      {
+        "original": {
+          "id": "r_7fa817de4933999d",
+          "root": "Mc",
+          "source_form": "Mc-",
+          "meaning": "son of, in Scottish or Irish surnames",
+          "class": "prefix",
+          "origin": "Irish and Scottish Gaelic mac son",
+          "source_entry": "kaikki-prefix-00622-sense-01",
+          "family_id": "g_7980d26d28303a6c",
+          "example": [],
+          "related_root_ids": [
+            "r_7980d26d28303a6c"
+          ],
+          "pending_family_examples": 0
+        },
+        "published_root_id": "r_7fa817de4933999d",
+        "root": "Mc",
+        "meaning": "son of, in Scottish or Irish surnames",
+        "withdrawn_examples": [
+          "McNeill"
+        ],
+        "exclusion_outcome": "related_only",
+        "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+        "evidence_urls": [
+          "https://our-languages.canada.ca/en/writing-tips-plus/mac-mc-",
+          "https://surnames.ie/mac-and-mc"
+        ],
+        "prior_scope_archive": null
       }
     ],
     "family_id_migrations": [
@@ -23516,42 +24420,42 @@
         ]
       }
     ],
-    "new_root_evidence_count": 6198,
+    "new_root_evidence_count": 6195,
     "new_root_evidence_parts": [
       {
         "file": "json/root-evidence-001.json",
         "count": 1000,
-        "sha256": "a9ad9d048541047bb9ca61898ddf68394599fa238a95fe24ea9c181546f22a85"
+        "sha256": "b0d709f4b2535d85a54df3b6bc6ca8932a7809f5ee3c899ebabb2e985b637f0c"
       },
       {
         "file": "json/root-evidence-002.json",
         "count": 1000,
-        "sha256": "aa2a01532ee2f1df6d28960f8d882f9ba43ecf77e2eb0cc3c714c76ee2c90808"
+        "sha256": "277d0ddb96ad1074c244ecdf09a7eda9a5ec9de6c166c48773690cbd4391eaf4"
       },
       {
         "file": "json/root-evidence-003.json",
         "count": 1000,
-        "sha256": "fafd051538d436cc95084605711e3520f61381158b25e27f87f69f3010513346"
+        "sha256": "01fd0a4533ef64f9e3523e6a2229c257f1481394db4f042af01d54f45625be82"
       },
       {
         "file": "json/root-evidence-004.json",
         "count": 1000,
-        "sha256": "e601104e70660a031f3d5368145c398f4de7c03000bb65843a167ff0a28f133e"
+        "sha256": "742c218328e28299ab4d11d3373406e53fe9ad24fd34f251bf0b5830232c66fa"
       },
       {
         "file": "json/root-evidence-005.json",
         "count": 1000,
-        "sha256": "608fdaa3514ada41ff4bd0ea2be1ce96318616dbd4208512193377108bd979cc"
+        "sha256": "230b3c445008acfba441bc54ac5fbf8bdb1457b11095515ab9c29dd9ad118412"
       },
       {
         "file": "json/root-evidence-006.json",
         "count": 1000,
-        "sha256": "3f83e90042d7132de2a9a0e628e0004e65205294d028b8af7f1ea94614ef93c2"
+        "sha256": "f485c898ef6d486af0b05b9d869e695fba4cb29ee39f909e52cb280756d020cf"
       },
       {
         "file": "json/root-evidence-007.json",
-        "count": 198,
-        "sha256": "94694b81ee80550e8573f04d6775bbad0afb85eb8492b4bf91995b3384ec30ee"
+        "count": 195,
+        "sha256": "67694589f3d20b76bd21715e28541c89c517a337339daa21c724130313eb337b"
       }
     ]
   }

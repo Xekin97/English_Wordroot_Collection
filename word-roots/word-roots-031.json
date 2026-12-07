@@ -1,184 +1,4 @@
 {
-  "submariner": [
-    {
-      "id": "r_c8ea0c92c6186d8a",
-      "root": "mar",
-      "meaning": "sea",
-      "peers": [
-        "aeromarine",
-        "antisubmarine",
-        "aquamarine",
-        "mariculture",
-        "marigraph",
-        "marina",
-        "marinade",
-        "marinara",
-        "marinate",
-        "marinated",
-        "marination",
-        "marine",
-        "mariner",
-        "maritime",
-        "submarine",
-        "submariner",
-        "transmarine",
-        "ultramarine",
-        "supersubmarine"
-      ]
-    }
-  ],
-  "submaximal": [
-    {
-      "id": "r_183b0830b7237990",
-      "root": "maxi",
-      "meaning": "largest",
-      "peers": [
-        "maxim",
-        "maximal",
-        "maximize",
-        "maximum",
-        "maxiskirt",
-        "submaximal"
-      ]
-    },
-    {
-      "id": "r_9f2233eaa7533598",
-      "root": "maxim",
-      "meaning": "greatest, large",
-      "peers": [
-        "maxim",
-        "maximal",
-        "maximum",
-        "submaximal",
-        "maximally"
-      ]
-    },
-    {
-      "id": "r_e9ede687b469009c",
-      "root": "max",
-      "meaning": "maximum; greatest; to reach the limit",
-      "peers": [
-        "max",
-        "maximal",
-        "maximally",
-        "maximization",
-        "maximize",
-        "maximum",
-        "submaximal",
-        "Panamax",
-        "looksmax"
-      ]
-    }
-  ],
-  "submediant": [
-    {
-      "id": "r_7e8d0ef9803149ac",
-      "root": "medi",
-      "meaning": "middle",
-      "peers": [
-        "immediate",
-        "immediately",
-        "intermediary",
-        "intermediate",
-        "media",
-        "mediaeval",
-        "medial",
-        "median",
-        "mediant",
-        "mediate",
-        "mediation",
-        "mediator",
-        "medieval",
-        "mediocre",
-        "mediolateral",
-        "mediterranean",
-        "medium",
-        "multimedia",
-        "submediant"
-      ]
-    }
-  ],
-  "submerge": [
-    {
-      "id": "r_2a392c4738f76e0d",
-      "root": "sub",
-      "meaning": "under; below",
-      "peers": [
-        "subaqueous",
-        "subcategory",
-        "subclass",
-        "subcompact",
-        "subconscious",
-        "subcontract",
-        "subcontractor",
-        "subdivide",
-        "subdivision",
-        "subdue",
-        "subgroup",
-        "subject",
-        "subjugate",
-        "sublease",
-        "submission",
-        "subordinate",
-        "subscribe",
-        "subscript",
-        "subscription",
-        "substance",
-        "substandard",
-        "subterranean",
-        "subtopic",
-        "subversive",
-        "subway",
-        "submarine",
-        "submerge"
-      ]
-    },
-    {
-      "id": "r_c56bb259f4504c3c",
-      "root": "merg",
-      "meaning": "dip, plunge",
-      "peers": [
-        "demerge",
-        "emerge",
-        "emergence",
-        "emergency",
-        "emergent",
-        "emerging",
-        "immerge",
-        "immergence",
-        "merge",
-        "merged",
-        "merger",
-        "merging",
-        "reemerge",
-        "reemergence",
-        "submerge",
-        "submerged",
-        "submergence",
-        "submergible"
-      ]
-    },
-    {
-      "id": "r_d23da8e0269a24c5",
-      "root": "merge",
-      "meaning": "sink, dip, dive",
-      "peers": [
-        "demerge",
-        "emerge",
-        "emergence",
-        "emergency",
-        "emergent",
-        "immerge",
-        "immergence",
-        "merge",
-        "merger",
-        "reemerge",
-        "reemergence",
-        "submerge",
-        "submergence"
-      ]
-    }
-  ],
   "submerged": [
     {
       "id": "r_c56bb259f4504c3c",
@@ -56240,6 +56060,166 @@
         "tellurian",
         "telluride",
         "tellurite"
+      ]
+    }
+  ],
+  "tellurobismuthite": [
+    {
+      "id": "r_9ef13eafe422cb56",
+      "root": "telluro",
+      "meaning": "tellurium; related to tellurium",
+      "peers": [
+        "tellurobismuthite"
+      ]
+    }
+  ],
+  "tellurocracy": [
+    {
+      "id": "r_b20261126_a_telluro_earth",
+      "root": "telluro-",
+      "meaning": "land; earth",
+      "peers": [
+        "tellurocracy"
+      ]
+    }
+  ],
+  "telly": [
+    {
+      "id": "r_67aa7a636fdfb2c2",
+      "root": "y",
+      "meaning": "forming diminutives or familiar names",
+      "peers": [
+        "granny",
+        "baldy",
+        "telly",
+        "preppy"
+      ]
+    }
+  ],
+  "telocentric": [
+    {
+      "id": "r_28f6b5d3b84e5041",
+      "root": "centri",
+      "meaning": "center",
+      "peers": [
+        "acentric",
+        "acrocentric",
+        "anthropocentric",
+        "anthropocentrism",
+        "biocentric",
+        "biocentrism",
+        "centric",
+        "centrifugal",
+        "centrifuge",
+        "centripetal",
+        "centrism",
+        "centrist",
+        "concentric",
+        "eccentric",
+        "eccentrism",
+        "eccentrist",
+        "ecocentric",
+        "ecocentrism",
+        "ecocentrist",
+        "egocentric",
+        "egocentrism",
+        "geocentric",
+        "heliocentric",
+        "holocentric",
+        "metacentric",
+        "monocentric",
+        "orthocentric",
+        "polycentrism",
+        "technocentric",
+        "technocentrism",
+        "telocentric",
+        "centrifugal force",
+        "centripetal force"
+      ]
+    },
+    {
+      "id": "r_92c7c1a594a1468b",
+      "root": "centr",
+      "meaning": "center",
+      "peers": [
+        "acentric",
+        "acrocentric",
+        "anthropocentric",
+        "anthropocentrism",
+        "biocentric",
+        "biocentrism",
+        "central",
+        "centralism",
+        "centralist",
+        "centrality",
+        "centralization",
+        "centralize",
+        "centralized",
+        "centrally",
+        "centre",
+        "centric",
+        "centrifugal",
+        "centrifuge",
+        "centripetal",
+        "centrism",
+        "centrist",
+        "centroid",
+        "centromere",
+        "centromeric",
+        "centrosome",
+        "centrosphere",
+        "centrosymmetric",
+        "centrosymmetry",
+        "centrum",
+        "concentrate",
+        "concentrated",
+        "concentration",
+        "concentrative",
+        "concentrator",
+        "concentric",
+        "eccentric",
+        "eccentrically",
+        "eccentricity",
+        "ecocentric",
+        "ecocentrism",
+        "egocentric",
+        "egocentrism",
+        "epicentre",
+        "geocentric",
+        "heliocentric",
+        "holocentric",
+        "metacentric",
+        "monocentric",
+        "neocentromere",
+        "orthocentric",
+        "polycentrism",
+        "technocentric",
+        "telocentric",
+        "ecocentrist",
+        "technocentrism",
+        "eccentrism",
+        "centrifugal force",
+        "centripetal force"
+      ]
+    },
+    {
+      "id": "r_e5220ee76c48ae8b",
+      "root": "-centric",
+      "meaning": "centered on; having a specified center",
+      "peers": [
+        "egocentric",
+        "orthocentric",
+        "eccentric",
+        "acentric",
+        "technocentric",
+        "ecocentric",
+        "holocentric",
+        "anthropocentric",
+        "biocentric",
+        "metacentric",
+        "telocentric",
+        "monocentric",
+        "acrocentric"
       ]
     }
   ]

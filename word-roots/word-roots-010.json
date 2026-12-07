@@ -1,69 +1,4 @@
 {
-  "dichloride": [
-    {
-      "id": "r_1c760597d2312fac",
-      "root": "di",
-      "meaning": "two, double",
-      "peers": [
-        "diatomic",
-        "dioxide",
-        "diphthong",
-        "dipole",
-        "disyllable",
-        "distich",
-        "dichromatic",
-        "dilemma",
-        "dioecious",
-        "dichloride",
-        "diploid",
-        "dihedral",
-        "diploma",
-        "divalent",
-        "dichromate",
-        "dipterous",
-        "dicephalous",
-        "digamy",
-        "dicot",
-        "diode",
-        "digraph",
-        "dialetheism"
-      ]
-    }
-  ],
-  "dichloromethane": [
-    {
-      "id": "r_c55af5d5f34e3a91",
-      "root": "dichloro",
-      "meaning": "two chlorine substituents",
-      "peers": [
-        "dichloromethane"
-      ]
-    }
-  ],
-  "dichogamy": [
-    {
-      "id": "r_c61975a9f70c8f57",
-      "root": "dicho",
-      "meaning": "in two parts, paired",
-      "peers": [
-        "dichogamy",
-        "dichotomy",
-        "dichotic"
-      ]
-    }
-  ],
-  "dichotic": [
-    {
-      "id": "r_c61975a9f70c8f57",
-      "root": "dicho",
-      "meaning": "in two parts, paired",
-      "peers": [
-        "dichogamy",
-        "dichotomy",
-        "dichotic"
-      ]
-    }
-  ],
   "dichotomization": [
     {
       "id": "r_a75f63c40e270577",
@@ -67831,6 +67766,142 @@
     }
   ],
   "dual": [
+    {
+      "id": "r_ef4e6ca05d9e4a99",
+      "root": "du",
+      "meaning": "two",
+      "peers": [
+        "dual",
+        "dualism",
+        "dualist",
+        "dualistic",
+        "duality",
+        "dualize",
+        "duet",
+        "duettist",
+        "duo",
+        "duodecimal",
+        "duodecimo",
+        "duodenum",
+        "duologue",
+        "duopoly",
+        "duple",
+        "duplex",
+        "duplicate",
+        "duplicated",
+        "duplication",
+        "duplicator",
+        "duplicity",
+        "unduplicated",
+        "nonduality",
+        "duumviri",
+        "duumvirate"
+      ]
+    }
+  ],
+  "dualism": [
+    {
+      "id": "r_ef4e6ca05d9e4a99",
+      "root": "du",
+      "meaning": "two",
+      "peers": [
+        "dual",
+        "dualism",
+        "dualist",
+        "dualistic",
+        "duality",
+        "dualize",
+        "duet",
+        "duettist",
+        "duo",
+        "duodecimal",
+        "duodecimo",
+        "duodenum",
+        "duologue",
+        "duopoly",
+        "duple",
+        "duplex",
+        "duplicate",
+        "duplicated",
+        "duplication",
+        "duplicator",
+        "duplicity",
+        "unduplicated",
+        "nonduality",
+        "duumviri",
+        "duumvirate"
+      ]
+    }
+  ],
+  "dualist": [
+    {
+      "id": "r_ef4e6ca05d9e4a99",
+      "root": "du",
+      "meaning": "two",
+      "peers": [
+        "dual",
+        "dualism",
+        "dualist",
+        "dualistic",
+        "duality",
+        "dualize",
+        "duet",
+        "duettist",
+        "duo",
+        "duodecimal",
+        "duodecimo",
+        "duodenum",
+        "duologue",
+        "duopoly",
+        "duple",
+        "duplex",
+        "duplicate",
+        "duplicated",
+        "duplication",
+        "duplicator",
+        "duplicity",
+        "unduplicated",
+        "nonduality",
+        "duumviri",
+        "duumvirate"
+      ]
+    }
+  ],
+  "dualistic": [
+    {
+      "id": "r_ef4e6ca05d9e4a99",
+      "root": "du",
+      "meaning": "two",
+      "peers": [
+        "dual",
+        "dualism",
+        "dualist",
+        "dualistic",
+        "duality",
+        "dualize",
+        "duet",
+        "duettist",
+        "duo",
+        "duodecimal",
+        "duodecimo",
+        "duodenum",
+        "duologue",
+        "duopoly",
+        "duple",
+        "duplex",
+        "duplicate",
+        "duplicated",
+        "duplication",
+        "duplicator",
+        "duplicity",
+        "unduplicated",
+        "nonduality",
+        "duumviri",
+        "duumvirate"
+      ]
+    }
+  ],
+  "duality": [
     {
       "id": "r_ef4e6ca05d9e4a99",
       "root": "du",

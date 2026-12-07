@@ -1,5 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_31c43957911d0be4,league,league,alliance or association,root,English from French ligue and Italian lega,independent lexicographical correction,league | leaguer
 r_e5bfe02989ca8fde,leak,leak,leak; allow fluid or information to escape,root,English from Dutch or Old Norse,engra leak,leak | leakage | leaked | leaker | leaking | leaky
 r_7189775fa9172ae2,lean,lean,thin; having little fat,root,English from Old English hlæne,engra lean,leanness
 r_a8cc5f20ad169905,lean,lean,incline; rest against,root,English from Old English hlinian,engra lean,lean | leaning
@@ -231,7 +230,6 @@ r_0fabea89dc75463a,lyx,lyx-,related to lyxose,combining_form,lyxose,"Merriam-Web
 r_b508ebad1766eae0,lyxo,lyxo-,related to lyxose,combining_form,lyxose,"Merriam-Webster, Dictionary of Prefixes, Suffixes, and Combining Forms, mw-page33-line04540",lyxoflavin
 r_198215affa0a4132,lyz,lyz,"break down, disintegrate",root,Greek,lyz,analyzable | analyze | analyzer | paralyze | paralyzed | paralyzing
 r_6988ed90a486f405,m,m-,"meta- positional abbreviation in chemical names, as in 1,3-substitution on benzene",prefix,abbreviation of meta-,m-,m-xylene
-r_7980d26d28303a6c,Mac,Mac-,son of (Irish or Scottish patronymic surnames),prefix,Irish and Scottish Gaelic mac,Mac-,Macdonald
 r_6368f525b94437d1,machin,machin,machine; device,root,Latin,machin,machine | machined | machinery | machining | machinist
 r_a8ff802bf03ad76b,machine,machine,machine; mechanical device,root,English,machine,machine | machined | machinery | machinelike | machinist
 r_220e022e437ec650,macr,macr,long,root,Greek,macr,macrobiotic | macron
@@ -329,7 +327,6 @@ r_9f2233eaa7533598,maxim,maxim-,"greatest, large",root,Latin,maxi,maxim | maxima
 r_4d61eca4d3f5a496,mayor,mayor,mayor; chief municipal officer,root,Latin maior through French maire,mayor,mayor | mayoral | mayoralty | mayoress
 r_ac59c8016d19c8f4,maz,maz,confuse; bewilder; maze,root,"English maze/amaze family, deeper origin uncertain",engra maz,amaze | amazed | amazement | amazing | amazingly | maze | mazy
 r_a313702339acf457,mazo,mazo-,breast,combining_form,"Greek mazos, dialectal form of mastos",kaikki-prefix-02298-sense-01,mazopexy
-r_7fa817de4933999d,Mc,Mc-,"son of, in Scottish or Irish surnames",prefix,Irish and Scottish Gaelic mac son,kaikki-prefix-00622-sense-01,McNeill
 r_916d94720d8829c1,mc,mc-,"standardized, mass-produced or low-quality",prefix,"McDonald’s, by association",Merriam-Webster combining forms: mc-,McMansion
 r_dd371952afb13ffb,meal,meal,ground grain; coarse flour,root,"Old English melu, Germanic",engra meal,mealy | oatmeal
 r_37da7a2f590cd325,mean,-mean-,drive; lead; threaten,root,Latin minari via French mener and Old English spelling of demean,morphemes mean and generated-roots mean,demeanor | misdemeanor
@@ -999,3 +996,6 @@ r_af4d4cad0b17931f,orches,orches,dance,root,Greek,orches-,orchestra
 r_07e951e6b3e85496,ord,ord,begin; begin to weave,root,Latin ordiri,ord,primordial
 r_d2ce97b34a2f4663,ord,ord,"row, rank, order",root,Latin,"ord, ordin",coordinate | disorder | extraordinary | grandorder | infraorder | magnorder | mirorder | ordain | ordainment | order | orderly | ordinal | ordinance | ordinary | ordnance | parvorder | preordain | preorder | quasiorder | reordain | reorder | suborder | subordinate | superordain | superorder
 r_fd1b780a5b138abe,ordain,ordain,ordain; decree; appoint to religious office,root,English via French and Latin,ordain,ordain | preordain | preordained
+r_822fb562c4a56dd0,order,order,order; arrange; give a command,root,English via French and Latin,order,disorder | disordered | disorderly | order | ordered | ordering | orderliness | orderly | reorder | reordering | unordered
+r_3f17bdcd73bcbde2,ordin,ordin,"row, rank, order",root,Latin,"ord, ordin",co-ordinate | coordinal | coordinate | coordinated | coordinating | coordination | coordinator | extraordinaire | extraordinarily | extraordinary | incoordinate | incoordination | inordinate | inordinately | inordination | insubordinate | insubordination | ordinal | ordinance | ordinand | ordinariate | ordinarily | ordinariness | ordinary | ordinate | ordination | ordinative | preordination | reordination | subordinary | subordinate | subordinated | subordination | superordinate | superordination | uncoordinated
+r_9d9199c32b32f8a8,ore,ore-,mountain,combining_form,"Greek oros, mountain",Merriam-Webster combining forms: ore-,Oreamnos

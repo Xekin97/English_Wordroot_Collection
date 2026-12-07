@@ -1,71 +1,5 @@
 [
   {
-    "id": "r_1ed52f8bbbd9b6fa",
-    "root": "retro",
-    "source_form": "retro-",
-    "meaning": "backward in time; relating to an earlier time",
-    "class": "prefix",
-    "origin": "Latin retro backward or formerly",
-    "source_entry": "kaikki-prefix-00295-sense-04",
-    "family_id": "g_544738b237ca130f",
-    "example": [
-      "retroactive"
-    ],
-    "related_root_ids": [
-      "r_0edbfb6ed2423239",
-      "r_544738b237ca130f"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_544738b237ca130f",
-    "root": "retro",
-    "source_form": "retro",
-    "meaning": "back, backward, behind",
-    "class": "prefix",
-    "origin": "Latin",
-    "example": [
-      "retroactive",
-      "retrocede",
-      "retrofit",
-      "retroflex",
-      "retrograde",
-      "retrogress",
-      "retrorocket",
-      "retrorse",
-      "retrospect",
-      "retrospective",
-      "retrovirus",
-      "retroauricular"
-    ],
-    "family_id": "g_544738b237ca130f",
-    "related_root_ids": [
-      "r_0edbfb6ed2423239",
-      "r_1ed52f8bbbd9b6fa"
-    ],
-    "source_entry": "retro-",
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7b98789832642f5e",
-    "root": "rever",
-    "source_form": "rever",
-    "meaning": "stand in awe of",
-    "class": "root",
-    "origin": "Latin",
-    "example": [
-      "revere",
-      "reverence",
-      "reverend",
-      "revered",
-      "reverencer"
-    ],
-    "family_id": "g_7b98789832642f5e",
-    "related_root_ids": [],
-    "source_entry": "rever",
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_670fa451649a7a2c",
     "root": "rex",
     "source_form": "rex",
@@ -21043,6 +20977,63 @@
     "family_id": "g_447db98678610820",
     "example": [
       "tanystomous"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_899a20f6e2abd96f",
+    "root": "tap",
+    "source_form": "tap",
+    "meaning": "a spigot or plug; to draw liquid from a container",
+    "class": "root",
+    "origin": "Old English",
+    "source_entry": "tap",
+    "family_id": "g_1ce919dbb3744e36",
+    "example": [
+      "tap",
+      "tapped",
+      "untapped",
+      "wiretap",
+      "wiretapped",
+      "wiretapping",
+      "tapper",
+      "tapping"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_8e21f1729e05b62e",
+    "root": "tap",
+    "source_form": "tap",
+    "meaning": "to strike or touch lightly; a light blow",
+    "class": "root",
+    "origin": "English, likely imitative or via French",
+    "source_entry": "tap",
+    "family_id": "g_8d483fa0a3b524ee",
+    "example": [
+      "tap",
+      "tapped",
+      "tapper",
+      "tapping"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_1afa579e6c2cf264",
+    "root": "taper",
+    "source_form": "taper",
+    "meaning": "become gradually narrower or smaller",
+    "class": "root",
+    "origin": "English; Old English taper candle",
+    "source_entry": "taper",
+    "family_id": "g_19ac2a47bd2681a7",
+    "example": [
+      "taper",
+      "tapered",
+      "tapering"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0

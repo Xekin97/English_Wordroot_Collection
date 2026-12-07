@@ -1,110 +1,4 @@
 {
-  "seismometer": [
-    {
-      "id": "r_551fd27c1bdcf537",
-      "root": "seismo",
-      "meaning": "shake, earthquake",
-      "peers": [
-        "paleoseismology",
-        "seismogram",
-        "seismograph",
-        "seismology",
-        "seismometer",
-        "seismonasty"
-      ]
-    },
-    {
-      "id": "r_69246a88daa0409c",
-      "root": "seism",
-      "meaning": "shake, earthquake",
-      "peers": [
-        "aseismic",
-        "microseism",
-        "microseismic",
-        "paleoseismology",
-        "seism",
-        "seismic",
-        "seismogram",
-        "seismograph",
-        "seismology",
-        "seismometer",
-        "seismonasty",
-        "teleseism",
-        "teleseismic"
-      ]
-    }
-  ],
-  "seismonasty": [
-    {
-      "id": "r_551fd27c1bdcf537",
-      "root": "seismo",
-      "meaning": "shake, earthquake",
-      "peers": [
-        "paleoseismology",
-        "seismogram",
-        "seismograph",
-        "seismology",
-        "seismometer",
-        "seismonasty"
-      ]
-    },
-    {
-      "id": "r_69246a88daa0409c",
-      "root": "seism",
-      "meaning": "shake, earthquake",
-      "peers": [
-        "aseismic",
-        "microseism",
-        "microseismic",
-        "paleoseismology",
-        "seism",
-        "seismic",
-        "seismogram",
-        "seismograph",
-        "seismology",
-        "seismometer",
-        "seismonasty",
-        "teleseism",
-        "teleseismic"
-      ]
-    },
-    {
-      "id": "r_a305a1dc6f72e9d1",
-      "root": "-nasty",
-      "meaning": "Nastic movement",
-      "peers": [
-        "nyctinasty",
-        "seismonasty",
-        "thigmonasty"
-      ]
-    }
-  ],
-  "seize": [
-    {
-      "id": "r_2673af5663137bbb",
-      "root": "seize",
-      "meaning": "seize; take possession; grasp",
-      "peers": [
-        "seize",
-        "seized",
-        "seizing",
-        "seizure"
-      ]
-    }
-  ],
-  "seized": [
-    {
-      "id": "r_2673af5663137bbb",
-      "root": "seize",
-      "meaning": "seize; take possession; grasp",
-      "peers": [
-        "seize",
-        "seized",
-        "seizing",
-        "seizure"
-      ]
-    }
-  ],
   "seizing": [
     {
       "id": "r_2673af5663137bbb",
@@ -49031,6 +48925,147 @@
       "peers": [
         "somnambulism",
         "somnambulist"
+      ]
+    }
+  ],
+  "somnambulist": [
+    {
+      "id": "r_343f92cc8a4195ac",
+      "root": "somn",
+      "meaning": "sleep",
+      "peers": [
+        "insomnia",
+        "insomniac",
+        "somnambulate",
+        "somnambulist",
+        "somnifacient",
+        "somniferous",
+        "somnific",
+        "somniloquy",
+        "somnolence",
+        "somnolent"
+      ]
+    },
+    {
+      "id": "r_7a05856742af2a0a",
+      "root": "ambul",
+      "meaning": "walk",
+      "peers": [
+        "ambulance",
+        "ambulatory",
+        "funambulist",
+        "perambulate",
+        "perambulator",
+        "somnambulist",
+        "ambulant",
+        "ambulate",
+        "ambulation",
+        "circumambulate",
+        "circumambulation",
+        "preambulate"
+      ]
+    },
+    {
+      "id": "r_b7a6f7ef90d2272e",
+      "root": "somnambul",
+      "meaning": "sleepwalking; sleepwalker",
+      "peers": [
+        "somnambulism",
+        "somnambulist"
+      ]
+    },
+    {
+      "id": "r_d3909d2279a267c6",
+      "root": "-ambulist",
+      "meaning": "walker, one who walks",
+      "peers": [
+        "somnambulist"
+      ]
+    }
+  ],
+  "somnial": [
+    {
+      "id": "r_fb9d82d7bbb3d5f6",
+      "root": "somni",
+      "meaning": "dream; sleep",
+      "peers": [
+        "somnial",
+        "somniferous"
+      ]
+    }
+  ],
+  "somnifacient": [
+    {
+      "id": "r_030e8cabc10c157c",
+      "root": "-facient",
+      "meaning": "making; causing",
+      "peers": [
+        "somnifacient"
+      ]
+    },
+    {
+      "id": "r_343f92cc8a4195ac",
+      "root": "somn",
+      "meaning": "sleep",
+      "peers": [
+        "insomnia",
+        "insomniac",
+        "somnambulate",
+        "somnambulist",
+        "somnifacient",
+        "somniferous",
+        "somnific",
+        "somniloquy",
+        "somnolence",
+        "somnolent"
+      ]
+    }
+  ],
+  "somniferous": [
+    {
+      "id": "r_343f92cc8a4195ac",
+      "root": "somn",
+      "meaning": "sleep",
+      "peers": [
+        "insomnia",
+        "insomniac",
+        "somnambulate",
+        "somnambulist",
+        "somnifacient",
+        "somniferous",
+        "somnific",
+        "somniloquy",
+        "somnolence",
+        "somnolent"
+      ]
+    },
+    {
+      "id": "r_900d61afc334bea6",
+      "root": "-iferous",
+      "meaning": "producing, bearing, carrying",
+      "peers": [
+        "argentiferous",
+        "auriferous",
+        "calciferous",
+        "carboniferous",
+        "coniferous",
+        "floriferous",
+        "fructiferous",
+        "luminiferous",
+        "metalliferous",
+        "odoriferous",
+        "pestiferous",
+        "resiniferous",
+        "somniferous"
+      ]
+    },
+    {
+      "id": "r_fb9d82d7bbb3d5f6",
+      "root": "somni",
+      "meaning": "dream; sleep",
+      "peers": [
+        "somnial",
+        "somniferous"
       ]
     }
   ]

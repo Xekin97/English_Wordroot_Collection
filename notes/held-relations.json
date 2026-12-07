@@ -3737,7 +3737,7 @@
       ]
     }
   ],
-  "roots_sha256": "39c1f06e3db687a5b3cd06cd1710ec6ce6e7e09980d5042cd7914d672b1ef763",
+  "roots_sha256": "a4f883ddc1868550200b61314718896c4cf397e986cf2a5e71b6a483bf515cde",
   "sources": {
     "s_d80926857517979fbd99": {
       "project": "morphemes",
@@ -13025,6 +13025,94 @@
       "evidence_urls": [
         "https://ttab-reading-room.uspto.gov/cms/rest/legal-proceeding/91178758/decision/OPP_299.PDF",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?from=FR&uri=CELEX%3A62013TJ0518"
+      ],
+      "prior_scope_archive": null
+    },
+    {
+      "original": {
+        "id": "r_26d827b82230bd20",
+        "root": "-off",
+        "source_form": "-off",
+        "meaning": "variant of -ov in surnames",
+        "class": "suffix",
+        "origin": "Russian surname -ov, via transliteration",
+        "source_entry": "kaikki-suffix-00442-sense-01",
+        "family_id": "g_26d827b82230bd20",
+        "example": [],
+        "related_root_ids": [],
+        "pending_family_examples": 0
+      },
+      "published_root_id": "r_26d827b82230bd20",
+      "root": "-off",
+      "meaning": "variant of -ov in surnames",
+      "withdrawn_examples": [
+        "Romanoff"
+      ],
+      "exclusion_outcome": "related_only",
+      "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+      "evidence_urls": [
+        "https://www.philol.uni-leipzig.de/fileadmin/Fakult%C3%A4t_Philo/Namenberatungsstelle/NBS_Webseite/Onomastica_Lipsiensia_Band06_Familiennamen_im_Deutschen_Teilband2_2011.pdf",
+        "https://www.rdatoolkit.org/archivedsite/docs/5rda-sec2349.pdf"
+      ],
+      "prior_scope_archive": null
+    },
+    {
+      "original": {
+        "id": "r_7980d26d28303a6c",
+        "root": "Mac",
+        "source_form": "Mac-",
+        "meaning": "son of (Irish or Scottish patronymic surnames)",
+        "class": "prefix",
+        "origin": "Irish and Scottish Gaelic mac",
+        "source_entry": "Mac-",
+        "family_id": "g_7980d26d28303a6c",
+        "example": [],
+        "related_root_ids": [
+          "r_7fa817de4933999d"
+        ],
+        "pending_family_examples": 0
+      },
+      "published_root_id": "r_7980d26d28303a6c",
+      "root": "Mac",
+      "meaning": "son of (Irish or Scottish patronymic surnames)",
+      "withdrawn_examples": [
+        "Macdonald"
+      ],
+      "exclusion_outcome": "related_only",
+      "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+      "evidence_urls": [
+        "https://www.scotlandspeople.gov.uk/help-and-support/guides/surnames",
+        "https://en.wiktionary.org/wiki/Mac-"
+      ],
+      "prior_scope_archive": null
+    },
+    {
+      "original": {
+        "id": "r_7fa817de4933999d",
+        "root": "Mc",
+        "source_form": "Mc-",
+        "meaning": "son of, in Scottish or Irish surnames",
+        "class": "prefix",
+        "origin": "Irish and Scottish Gaelic mac son",
+        "source_entry": "kaikki-prefix-00622-sense-01",
+        "family_id": "g_7980d26d28303a6c",
+        "example": [],
+        "related_root_ids": [
+          "r_7980d26d28303a6c"
+        ],
+        "pending_family_examples": 0
+      },
+      "published_root_id": "r_7fa817de4933999d",
+      "root": "Mc",
+      "meaning": "son of, in Scottish or Irish surnames",
+      "withdrawn_examples": [
+        "McNeill"
+      ],
+      "exclusion_outcome": "related_only",
+      "reason": "The user excludes personal names and surnames as examples in this collection; this is a product-scope decision and does not assert that the words or their etymology are invalid.",
+      "evidence_urls": [
+        "https://our-languages.canada.ca/en/writing-tips-plus/mac-mc-",
+        "https://surnames.ie/mac-and-mc"
       ],
       "prior_scope_archive": null
     }

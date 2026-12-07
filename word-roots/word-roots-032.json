@@ -1,165 +1,4 @@
 {
-  "tellurobismuthite": [
-    {
-      "id": "r_9ef13eafe422cb56",
-      "root": "telluro",
-      "meaning": "tellurium; related to tellurium",
-      "peers": [
-        "tellurobismuthite"
-      ]
-    }
-  ],
-  "tellurocracy": [
-    {
-      "id": "r_b20261126_a_telluro_earth",
-      "root": "telluro-",
-      "meaning": "land; earth",
-      "peers": [
-        "tellurocracy"
-      ]
-    }
-  ],
-  "telly": [
-    {
-      "id": "r_67aa7a636fdfb2c2",
-      "root": "y",
-      "meaning": "forming diminutives or familiar names",
-      "peers": [
-        "granny",
-        "Andy",
-        "baldy",
-        "telly",
-        "preppy"
-      ]
-    }
-  ],
-  "telocentric": [
-    {
-      "id": "r_28f6b5d3b84e5041",
-      "root": "centri",
-      "meaning": "center",
-      "peers": [
-        "acentric",
-        "acrocentric",
-        "anthropocentric",
-        "anthropocentrism",
-        "biocentric",
-        "biocentrism",
-        "centric",
-        "centrifugal",
-        "centrifuge",
-        "centripetal",
-        "centrism",
-        "centrist",
-        "concentric",
-        "eccentric",
-        "eccentrism",
-        "eccentrist",
-        "ecocentric",
-        "ecocentrism",
-        "ecocentrist",
-        "egocentric",
-        "egocentrism",
-        "geocentric",
-        "heliocentric",
-        "holocentric",
-        "metacentric",
-        "monocentric",
-        "orthocentric",
-        "polycentrism",
-        "technocentric",
-        "technocentrism",
-        "telocentric",
-        "centrifugal force",
-        "centripetal force"
-      ]
-    },
-    {
-      "id": "r_92c7c1a594a1468b",
-      "root": "centr",
-      "meaning": "center",
-      "peers": [
-        "acentric",
-        "acrocentric",
-        "anthropocentric",
-        "anthropocentrism",
-        "biocentric",
-        "biocentrism",
-        "central",
-        "centralism",
-        "centralist",
-        "centrality",
-        "centralization",
-        "centralize",
-        "centralized",
-        "centrally",
-        "centre",
-        "centric",
-        "centrifugal",
-        "centrifuge",
-        "centripetal",
-        "centrism",
-        "centrist",
-        "centroid",
-        "centromere",
-        "centromeric",
-        "centrosome",
-        "centrosphere",
-        "centrosymmetric",
-        "centrosymmetry",
-        "centrum",
-        "concentrate",
-        "concentrated",
-        "concentration",
-        "concentrative",
-        "concentrator",
-        "concentric",
-        "eccentric",
-        "eccentrically",
-        "eccentricity",
-        "ecocentric",
-        "ecocentrism",
-        "egocentric",
-        "egocentrism",
-        "epicentre",
-        "geocentric",
-        "heliocentric",
-        "holocentric",
-        "metacentric",
-        "monocentric",
-        "neocentromere",
-        "orthocentric",
-        "polycentrism",
-        "technocentric",
-        "telocentric",
-        "ecocentrist",
-        "technocentrism",
-        "eccentrism",
-        "centrifugal force",
-        "centripetal force"
-      ]
-    },
-    {
-      "id": "r_e5220ee76c48ae8b",
-      "root": "-centric",
-      "meaning": "centered on; having a specified center",
-      "peers": [
-        "egocentric",
-        "orthocentric",
-        "eccentric",
-        "acentric",
-        "technocentric",
-        "ecocentric",
-        "holocentric",
-        "anthropocentric",
-        "biocentric",
-        "metacentric",
-        "telocentric",
-        "monocentric",
-        "acrocentric"
-      ]
-    }
-  ],
   "telomer": [
     {
       "id": "r_6494fdb500273200",
@@ -50216,6 +50055,58 @@
         "sincipital",
         "bicipital",
         "tricipital"
+      ]
+    }
+  ],
+  "trick": [
+    {
+      "id": "r_1de5bea1faf35ee0",
+      "root": "trick",
+      "meaning": "a deceptive act or ruse; to deceive",
+      "peers": [
+        "trick",
+        "trickery",
+        "trickster",
+        "tricky"
+      ]
+    }
+  ],
+  "trickery": [
+    {
+      "id": "r_1de5bea1faf35ee0",
+      "root": "trick",
+      "meaning": "a deceptive act or ruse; to deceive",
+      "peers": [
+        "trick",
+        "trickery",
+        "trickster",
+        "tricky"
+      ]
+    }
+  ],
+  "trickster": [
+    {
+      "id": "r_1de5bea1faf35ee0",
+      "root": "trick",
+      "meaning": "a deceptive act or ruse; to deceive",
+      "peers": [
+        "trick",
+        "trickery",
+        "trickster",
+        "tricky"
+      ]
+    }
+  ],
+  "tricky": [
+    {
+      "id": "r_1de5bea1faf35ee0",
+      "root": "trick",
+      "meaning": "a deceptive act or ruse; to deceive",
+      "peers": [
+        "trick",
+        "trickery",
+        "trickster",
+        "tricky"
       ]
     }
   ]

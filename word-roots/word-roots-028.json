@@ -1,192 +1,4 @@
 {
-  "revelation": [
-    {
-      "id": "r_1f9d2540597ec822",
-      "root": "vela",
-      "meaning": "cover, veil",
-      "peers": [
-        "revelation",
-        "revelator",
-        "velate"
-      ]
-    },
-    {
-      "id": "r_e4b34f4f4113ede7",
-      "root": "vel",
-      "meaning": "cover, veil",
-      "peers": [
-        "revelation",
-        "revelator",
-        "velate"
-      ]
-    }
-  ],
-  "revelator": [
-    {
-      "id": "r_1f9d2540597ec822",
-      "root": "vela",
-      "meaning": "cover, veil",
-      "peers": [
-        "revelation",
-        "revelator",
-        "velate"
-      ]
-    },
-    {
-      "id": "r_e4b34f4f4113ede7",
-      "root": "vel",
-      "meaning": "cover, veil",
-      "peers": [
-        "revelation",
-        "revelator",
-        "velate"
-      ]
-    }
-  ],
-  "revenge": [
-    {
-      "id": "r_323ed4de045b4cb6",
-      "root": "veng",
-      "meaning": "avenge, take revenge",
-      "peers": [
-        "avenge",
-        "avenger",
-        "avenging",
-        "revenge",
-        "revengeful",
-        "revengefully",
-        "unrevenged"
-      ]
-    },
-    {
-      "id": "r_964c0fcea062c739",
-      "root": "venge",
-      "meaning": "avenge, take revenge",
-      "peers": [
-        "avenger",
-        "revenge",
-        "revengeful",
-        "revengefully",
-        "revengefulness"
-      ]
-    }
-  ],
-  "revengeful": [
-    {
-      "id": "r_323ed4de045b4cb6",
-      "root": "veng",
-      "meaning": "avenge, take revenge",
-      "peers": [
-        "avenge",
-        "avenger",
-        "avenging",
-        "revenge",
-        "revengeful",
-        "revengefully",
-        "unrevenged"
-      ]
-    },
-    {
-      "id": "r_8e7eafaba7e19e15",
-      "root": "-ful",
-      "meaning": "full of",
-      "peers": [
-        "awful",
-        "beautiful",
-        "boastful",
-        "careful",
-        "cheerful",
-        "colorful",
-        "deceitful",
-        "delightful",
-        "disgraceful",
-        "disrespectful",
-        "doubtful",
-        "dutiful",
-        "faithful",
-        "fearful",
-        "flavorful",
-        "frightful",
-        "fruitful",
-        "gleeful",
-        "graceful",
-        "grateful",
-        "harmful",
-        "helpful",
-        "hopeful",
-        "insightful",
-        "joyful",
-        "meaningful",
-        "merciful",
-        "mournful",
-        "painful",
-        "peaceful",
-        "playful",
-        "plentiful",
-        "powerful",
-        "prayerful",
-        "purposeful",
-        "regretful",
-        "resentful",
-        "resourceful",
-        "respectful",
-        "scornful",
-        "skilful",
-        "skillful",
-        "sorrowful",
-        "stressful",
-        "successful",
-        "tactful",
-        "tasteful",
-        "tearful",
-        "thankful",
-        "thoughtful",
-        "trustful",
-        "uneventful",
-        "unmerciful",
-        "useful",
-        "wasteful",
-        "brimfull",
-        "spiteful",
-        "forceful",
-        "truthful",
-        "wishful",
-        "remorseful",
-        "hateful",
-        "reproachful",
-        "revengeful",
-        "untruthful",
-        "disdainful",
-        "mistrustful",
-        "eventful",
-        "artful",
-        "distasteful",
-        "distressful",
-        "healthful",
-        "ireful",
-        "needful",
-        "neglectful",
-        "restful",
-        "tuneful",
-        "watchful",
-        "wonderful",
-        "wrongful",
-        "sinful"
-      ]
-    },
-    {
-      "id": "r_964c0fcea062c739",
-      "root": "venge",
-      "meaning": "avenge, take revenge",
-      "peers": [
-        "avenger",
-        "revenge",
-        "revengeful",
-        "revengefully",
-        "revengefulness"
-      ]
-    }
-  ],
   "revengefully": [
     {
       "id": "r_323ed4de045b4cb6",
@@ -42640,6 +42452,112 @@
         "zymology",
         "Egyptology",
         "mixology"
+      ]
+    }
+  ],
+  "seismometer": [
+    {
+      "id": "r_551fd27c1bdcf537",
+      "root": "seismo",
+      "meaning": "shake, earthquake",
+      "peers": [
+        "paleoseismology",
+        "seismogram",
+        "seismograph",
+        "seismology",
+        "seismometer",
+        "seismonasty"
+      ]
+    },
+    {
+      "id": "r_69246a88daa0409c",
+      "root": "seism",
+      "meaning": "shake, earthquake",
+      "peers": [
+        "aseismic",
+        "microseism",
+        "microseismic",
+        "paleoseismology",
+        "seism",
+        "seismic",
+        "seismogram",
+        "seismograph",
+        "seismology",
+        "seismometer",
+        "seismonasty",
+        "teleseism",
+        "teleseismic"
+      ]
+    }
+  ],
+  "seismonasty": [
+    {
+      "id": "r_551fd27c1bdcf537",
+      "root": "seismo",
+      "meaning": "shake, earthquake",
+      "peers": [
+        "paleoseismology",
+        "seismogram",
+        "seismograph",
+        "seismology",
+        "seismometer",
+        "seismonasty"
+      ]
+    },
+    {
+      "id": "r_69246a88daa0409c",
+      "root": "seism",
+      "meaning": "shake, earthquake",
+      "peers": [
+        "aseismic",
+        "microseism",
+        "microseismic",
+        "paleoseismology",
+        "seism",
+        "seismic",
+        "seismogram",
+        "seismograph",
+        "seismology",
+        "seismometer",
+        "seismonasty",
+        "teleseism",
+        "teleseismic"
+      ]
+    },
+    {
+      "id": "r_a305a1dc6f72e9d1",
+      "root": "-nasty",
+      "meaning": "Nastic movement",
+      "peers": [
+        "nyctinasty",
+        "seismonasty",
+        "thigmonasty"
+      ]
+    }
+  ],
+  "seize": [
+    {
+      "id": "r_2673af5663137bbb",
+      "root": "seize",
+      "meaning": "seize; take possession; grasp",
+      "peers": [
+        "seize",
+        "seized",
+        "seizing",
+        "seizure"
+      ]
+    }
+  ],
+  "seized": [
+    {
+      "id": "r_2673af5663137bbb",
+      "root": "seize",
+      "meaning": "seize; take possession; grasp",
+      "peers": [
+        "seize",
+        "seized",
+        "seizing",
+        "seizure"
       ]
     }
   ]

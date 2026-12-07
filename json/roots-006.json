@@ -1,21 +1,5 @@
 [
   {
-    "id": "r_31c43957911d0be4",
-    "root": "league",
-    "source_form": "league",
-    "meaning": "alliance or association",
-    "class": "root",
-    "origin": "English from French ligue and Italian lega",
-    "source_entry": "independent lexicographical correction",
-    "family_id": "g_fb6ff9a6704e9838",
-    "example": [
-      "league",
-      "leaguer"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_e5bfe02989ca8fde",
     "root": "leak",
     "source_form": "leak",
@@ -5301,23 +5285,6 @@
     "pending_family_examples": 0
   },
   {
-    "id": "r_7980d26d28303a6c",
-    "root": "Mac",
-    "source_form": "Mac-",
-    "meaning": "son of (Irish or Scottish patronymic surnames)",
-    "class": "prefix",
-    "origin": "Irish and Scottish Gaelic mac",
-    "source_entry": "Mac-",
-    "family_id": "g_7980d26d28303a6c",
-    "example": [
-      "Macdonald"
-    ],
-    "related_root_ids": [
-      "r_7fa817de4933999d"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_6368f525b94437d1",
     "root": "machin",
     "source_form": "machin",
@@ -7441,23 +7408,6 @@
       "r_6794d4b431084012",
       "r_beb2a01ed1addf94",
       "r_bnew20261125_mast_breast"
-    ],
-    "pending_family_examples": 0
-  },
-  {
-    "id": "r_7fa817de4933999d",
-    "root": "Mc",
-    "source_form": "Mc-",
-    "meaning": "son of, in Scottish or Irish surnames",
-    "class": "prefix",
-    "origin": "Irish and Scottish Gaelic mac son",
-    "source_entry": "kaikki-prefix-00622-sense-01",
-    "family_id": "g_7980d26d28303a6c",
-    "example": [
-      "McNeill"
-    ],
-    "related_root_ids": [
-      "r_7980d26d28303a6c"
     ],
     "pending_family_examples": 0
   },
@@ -22532,6 +22482,101 @@
       "preordained"
     ],
     "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_822fb562c4a56dd0",
+    "root": "order",
+    "source_form": "order",
+    "meaning": "order; arrange; give a command",
+    "class": "root",
+    "origin": "English via French and Latin",
+    "source_entry": "order",
+    "family_id": "g_fdd828e1743636ff",
+    "example": [
+      "disorder",
+      "disordered",
+      "disorderly",
+      "order",
+      "ordered",
+      "ordering",
+      "orderliness",
+      "orderly",
+      "reorder",
+      "reordering",
+      "unordered"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_3f17bdcd73bcbde2",
+    "root": "ordin",
+    "source_form": "ordin",
+    "meaning": "row, rank, order",
+    "class": "root",
+    "origin": "Latin",
+    "example": [
+      "co-ordinate",
+      "coordinal",
+      "coordinate",
+      "coordinated",
+      "coordinating",
+      "coordination",
+      "coordinator",
+      "extraordinaire",
+      "extraordinarily",
+      "extraordinary",
+      "incoordinate",
+      "incoordination",
+      "inordinate",
+      "inordinately",
+      "inordination",
+      "insubordinate",
+      "insubordination",
+      "ordinal",
+      "ordinance",
+      "ordinand",
+      "ordinariate",
+      "ordinarily",
+      "ordinariness",
+      "ordinary",
+      "ordinate",
+      "ordination",
+      "ordinative",
+      "preordination",
+      "reordination",
+      "subordinary",
+      "subordinate",
+      "subordinated",
+      "subordination",
+      "superordinate",
+      "superordination",
+      "uncoordinated"
+    ],
+    "family_id": "g_7173594e859a3448",
+    "related_root_ids": [
+      "r_cf364277b76d697b",
+      "r_d2ce97b34a2f4663"
+    ],
+    "source_entry": "ord, ordin",
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_9d9199c32b32f8a8",
+    "root": "ore",
+    "source_form": "ore-",
+    "meaning": "mountain",
+    "class": "combining_form",
+    "origin": "Greek oros, mountain",
+    "source_entry": "Merriam-Webster combining forms: ore-",
+    "family_id": "g_7f28d1f5457dfebd",
+    "example": [
+      "Oreamnos"
+    ],
+    "related_root_ids": [
+      "r_7f28d1f5457dfebd"
+    ],
     "pending_family_examples": 0
   }
 ]

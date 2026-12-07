@@ -581,20 +581,6 @@
       ]
     }
   ],
-  "Andy": [
-    {
-      "id": "r_67aa7a636fdfb2c2",
-      "root": "y",
-      "meaning": "forming diminutives or familiar names",
-      "peers": [
-        "granny",
-        "Andy",
-        "baldy",
-        "telly",
-        "preppy"
-      ]
-    }
-  ],
   "Angeball": [
     {
       "id": "r_0d93ceb7c78e04c4",
@@ -5132,16 +5118,6 @@
       ]
     }
   ],
-  "Macdonald": [
-    {
-      "id": "r_7980d26d28303a6c",
-      "root": "Mac",
-      "meaning": "son of (Irish or Scottish patronymic surnames)",
-      "peers": [
-        "Macdonald"
-      ]
-    }
-  ],
   "Macrocystis": [
     {
       "id": "r_76633a645fb70afc",
@@ -5345,16 +5321,6 @@
       "meaning": "standardized, mass-produced or low-quality",
       "peers": [
         "McMansion"
-      ]
-    }
-  ],
-  "McNeill": [
-    {
-      "id": "r_7fa817de4933999d",
-      "root": "Mc",
-      "meaning": "son of, in Scottish or Irish surnames",
-      "peers": [
-        "McNeill"
       ]
     }
   ],
@@ -7481,16 +7447,6 @@
         "picturesque",
         "Romanesque",
         "statuesque"
-      ]
-    }
-  ],
-  "Romanoff": [
-    {
-      "id": "r_26d827b82230bd20",
-      "root": "-off",
-      "meaning": "variant of -ov in surnames",
-      "peers": [
-        "Romanoff"
       ]
     }
   ],
@@ -42365,6 +42321,238 @@
         "vindicated",
         "vindicator",
         "interdiction"
+      ]
+    }
+  ],
+  "addictive": [
+    {
+      "id": "r_4a07d0b359052c7d",
+      "root": "dict",
+      "meaning": "speak, declare",
+      "peers": [
+        "addict",
+        "addicted",
+        "addicting",
+        "addiction",
+        "addictive",
+        "benediction",
+        "benedictory",
+        "contradict",
+        "contradiction",
+        "contradictory",
+        "dictaphone",
+        "dictate",
+        "dictated",
+        "dictation",
+        "dictator",
+        "dictatorial",
+        "dictatorship",
+        "dictatory",
+        "diction",
+        "dictionary",
+        "dictum",
+        "edict",
+        "indict",
+        "indictable",
+        "indicted",
+        "indictee",
+        "indictment",
+        "indictor",
+        "interdict",
+        "interdiction",
+        "jurisdiction",
+        "malediction",
+        "predict",
+        "predictability",
+        "predictable",
+        "predictably",
+        "predicted",
+        "prediction",
+        "predictive",
+        "predictor",
+        "unpredictability",
+        "unpredictable",
+        "unpredictably",
+        "unpredicted",
+        "valediction",
+        "valedictorian",
+        "verdict",
+        "interdictory",
+        "maledictory",
+        "unindicted"
+      ]
+    }
+  ],
+  "addictology": [
+    {
+      "id": "r_f74ab249414830c6",
+      "root": "addicto",
+      "meaning": "addiction",
+      "peers": [
+        "addictology"
+      ]
+    }
+  ],
+  "adding": [
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
+      ]
+    }
+  ],
+  "addition": [
+    {
+      "id": "r_94f841adb5ced61a",
+      "root": "-ion",
+      "meaning": "the act, process, or result of",
+      "peers": [
+        "ablation",
+        "abrasion",
+        "accession",
+        "action",
+        "addiction",
+        "addition",
+        "admission",
+        "adoption",
+        "affection",
+        "affliction",
+        "aggression",
+        "ambition",
+        "attention",
+        "attraction",
+        "audition",
+        "cancellation",
+        "commission",
+        "commissioner",
+        "compassion",
+        "compassionate",
+        "conclusion",
+        "condition",
+        "confusion",
+        "congestion",
+        "construction",
+        "contagion",
+        "crenellation",
+        "diction",
+        "dictionary",
+        "direction",
+        "exclusion",
+        "expedition",
+        "fusion",
+        "illusion",
+        "immersion",
+        "incision",
+        "infection",
+        "inquisition",
+        "interaction",
+        "mission",
+        "nation",
+        "omission",
+        "passion",
+        "passionate",
+        "permission",
+        "prediction",
+        "prescription",
+        "question",
+        "reaction",
+        "reflection",
+        "rendition",
+        "revolution",
+        "satisfaction",
+        "section",
+        "session",
+        "solution",
+        "television",
+        "transaction",
+        "destruction",
+        "detection",
+        "digestion",
+        "digression",
+        "disaffection",
+        "disconnection",
+        "disinfection",
+        "dispossession",
+        "disruption",
+        "dissection",
+        "distortion",
+        "constriction",
+        "contortion",
+        "contradiction",
+        "conviction",
+        "counteraction",
+        "decompression",
+        "deduction",
+        "deflection",
+        "dejection",
+        "depiction",
+        "depression",
+        "abduction",
+        "assertion",
+        "bisection",
+        "circumvention",
+        "compression",
+        "connection",
+        "distraction",
+        "subjection"
+      ]
+    },
+    {
+      "id": "r_c0fa4879475301d7",
+      "root": "dit",
+      "meaning": "give, deliver, put forth",
+      "peers": [
+        "traditional",
+        "traditionalistic",
+        "extradition",
+        "traditionalist",
+        "editor",
+        "edited",
+        "editorially",
+        "editorialist",
+        "editorialize",
+        "traditionally",
+        "subeditor",
+        "unedited",
+        "traditionalism",
+        "untraditional",
+        "nontraditional",
+        "extraditable",
+        "edit",
+        "editing",
+        "editorship",
+        "tradition",
+        "addition",
+        "extradite",
+        "editorial",
+        "perdition",
+        "edition"
+      ]
+    },
+    {
+      "id": "r_c25f68bb5c2b7b79",
+      "root": "add",
+      "meaning": "join or put something with another; increase",
+      "peers": [
+        "additional",
+        "addition",
+        "addendum",
+        "adding",
+        "added",
+        "additionally",
+        "additive",
+        "addend",
+        "add"
       ]
     }
   ]

@@ -1487,21 +1487,6 @@
     "pending_family_examples": 1
   },
   {
-    "id": "r_26d827b82230bd20",
-    "root": "-off",
-    "source_form": "-off",
-    "meaning": "variant of -ov in surnames",
-    "class": "suffix",
-    "origin": "Russian surname -ov, via transliteration",
-    "source_entry": "kaikki-suffix-00442-sense-01",
-    "family_id": "g_26d827b82230bd20",
-    "example": [
-      "Romanoff"
-    ],
-    "related_root_ids": [],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_dd8de0abb59383d8",
     "root": "-off",
     "source_form": "-off",
@@ -20664,6 +20649,24 @@
     "related_root_ids": [
       "r_2bb7f0885a8eada2",
       "r_41995c0a2c526e1f"
+    ],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_2bb7f0885a8eada2",
+    "root": "amygdalo",
+    "source_form": "amygdalo-",
+    "meaning": "amygdala and (neuroanatomy)",
+    "class": "combining_form",
+    "origin": "Latin amygdala",
+    "source_entry": "en-amygdalo--en-prefix-E6VStv~E",
+    "family_id": "g_29a8d5fe94dbc47d",
+    "example": [
+      "amygdalohippocampal"
+    ],
+    "related_root_ids": [
+      "r_41995c0a2c526e1f",
+      "r_pending20261126_b_amygdal_tonsil"
     ],
     "pending_family_examples": 0
   }

@@ -1,140 +1,4 @@
 {
-  "dualism": [
-    {
-      "id": "r_ef4e6ca05d9e4a99",
-      "root": "du",
-      "meaning": "two",
-      "peers": [
-        "dual",
-        "dualism",
-        "dualist",
-        "dualistic",
-        "duality",
-        "dualize",
-        "duet",
-        "duettist",
-        "duo",
-        "duodecimal",
-        "duodecimo",
-        "duodenum",
-        "duologue",
-        "duopoly",
-        "duple",
-        "duplex",
-        "duplicate",
-        "duplicated",
-        "duplication",
-        "duplicator",
-        "duplicity",
-        "unduplicated",
-        "nonduality",
-        "duumviri",
-        "duumvirate"
-      ]
-    }
-  ],
-  "dualist": [
-    {
-      "id": "r_ef4e6ca05d9e4a99",
-      "root": "du",
-      "meaning": "two",
-      "peers": [
-        "dual",
-        "dualism",
-        "dualist",
-        "dualistic",
-        "duality",
-        "dualize",
-        "duet",
-        "duettist",
-        "duo",
-        "duodecimal",
-        "duodecimo",
-        "duodenum",
-        "duologue",
-        "duopoly",
-        "duple",
-        "duplex",
-        "duplicate",
-        "duplicated",
-        "duplication",
-        "duplicator",
-        "duplicity",
-        "unduplicated",
-        "nonduality",
-        "duumviri",
-        "duumvirate"
-      ]
-    }
-  ],
-  "dualistic": [
-    {
-      "id": "r_ef4e6ca05d9e4a99",
-      "root": "du",
-      "meaning": "two",
-      "peers": [
-        "dual",
-        "dualism",
-        "dualist",
-        "dualistic",
-        "duality",
-        "dualize",
-        "duet",
-        "duettist",
-        "duo",
-        "duodecimal",
-        "duodecimo",
-        "duodenum",
-        "duologue",
-        "duopoly",
-        "duple",
-        "duplex",
-        "duplicate",
-        "duplicated",
-        "duplication",
-        "duplicator",
-        "duplicity",
-        "unduplicated",
-        "nonduality",
-        "duumviri",
-        "duumvirate"
-      ]
-    }
-  ],
-  "duality": [
-    {
-      "id": "r_ef4e6ca05d9e4a99",
-      "root": "du",
-      "meaning": "two",
-      "peers": [
-        "dual",
-        "dualism",
-        "dualist",
-        "dualistic",
-        "duality",
-        "dualize",
-        "duet",
-        "duettist",
-        "duo",
-        "duodecimal",
-        "duodecimo",
-        "duodenum",
-        "duologue",
-        "duopoly",
-        "duple",
-        "duplex",
-        "duplicate",
-        "duplicated",
-        "duplication",
-        "duplicator",
-        "duplicity",
-        "unduplicated",
-        "nonduality",
-        "duumviri",
-        "duumvirate"
-      ]
-    }
-  ],
   "dualize": [
     {
       "id": "r_ef4e6ca05d9e4a99",
@@ -68782,6 +68646,97 @@
         "entoblast",
         "entoproct",
         "entozoan"
+      ]
+    }
+  ],
+  "entoptic": [
+    {
+      "id": "r_2890d5709e88551d",
+      "root": "ent",
+      "meaning": "within; inside",
+      "peers": [
+        "entoptic"
+      ]
+    }
+  ],
+  "entozoan": [
+    {
+      "id": "r_53d262b48e21cfdb",
+      "root": "ento-",
+      "meaning": "inside, within",
+      "peers": [
+        "entoblast",
+        "entoproct",
+        "entozoan"
+      ]
+    }
+  ],
+  "entozoic": [
+    {
+      "id": "r_d1780e34cd83405b",
+      "root": "-zoic",
+      "meaning": "animal; having a specified animal mode of existence",
+      "peers": [
+        "endozoic",
+        "entozoic",
+        "epizoic",
+        "holozoic",
+        "saprozoic"
+      ]
+    }
+  ],
+  "entozoon": [
+    {
+      "id": "r_f27643cc61f7bc22",
+      "root": "zo",
+      "meaning": "animal, life",
+      "peers": [
+        "anthozoan",
+        "anthrozoology",
+        "archeozoic",
+        "azoic",
+        "cenozoic",
+        "cryptozoology",
+        "ectozoon",
+        "entozoon",
+        "epizoon",
+        "epizootic",
+        "holozoic",
+        "hydrozoan",
+        "hylozoism",
+        "mesozoic",
+        "metazoa",
+        "paleozoic",
+        "proterozoic",
+        "protozoa",
+        "protozoan",
+        "saprozoic",
+        "spermatozoon",
+        "zoanthropy",
+        "zodiac",
+        "zoo",
+        "zoogeography",
+        "zoography",
+        "zooid",
+        "zoologic",
+        "zoology",
+        "zoomorphic",
+        "zoomorphism",
+        "zoon",
+        "zoonosis",
+        "zoophagous",
+        "zoophyte",
+        "zooplankton",
+        "zoospore",
+        "zooxanthella",
+        "eumetazoa",
+        "zoic",
+        "zoochore",
+        "zoogamete",
+        "zoophagy",
+        "zoopoetics",
+        "zootoxin",
+        "zoöid"
       ]
     }
   ]

@@ -1,7 +1,4 @@
 ﻿id,root,source_form,meaning,class,origin,source_entry,example
-r_899a20f6e2abd96f,tap,tap,a spigot or plug; to draw liquid from a container,root,Old English,tap,tap | tapped | untapped | wiretap | wiretapped | wiretapping | tapper | tapping
-r_8e21f1729e05b62e,tap,tap,to strike or touch lightly; a light blow,root,"English, likely imitative or via French",tap,tap | tapped | tapper | tapping
-r_1afa579e6c2cf264,taper,taper,become gradually narrower or smaller,root,English; Old English taper candle,taper,taper | tapered | tapering
 r_65def403d8fabcb8,tapet,tapet,carpet,historical_stem,Latin and Greek,tapet-,tapetum
 r_100a647237c87f49,taph,-taph,tomb,root,Greek,-taph,bibliotaph | cenotaph | epitaph
 r_05cf05076f59f89c,tapho,tapho-,grave; burial,combining_form,Greek,Wiktionary English prefix: tapho-,taphonomy
@@ -856,7 +853,7 @@ r_b20261126_b_xipho_process,xipho,xipho-,xiphoid process,combining_form,Greek xi
 r_f35f7ae03eb89381,xyl,xyl-,wood,root,Greek xylon,xyl,metaxylem | protoxylem | xylem | xylene | xylitol | xylocarp | xyloid | xylophagous | xylophobia | xylophone | xylosma | xylostroma | Xylocarpus
 r_376f08635860d178,xylo,xylo-,wood,root,Greek,xyl-,xylocarp | xylophagous | xylophobia | xylophone | xylostroma | xyloid | Xylocarpus
 r_39903d397bdad141,xyro,xyro-,razor,combining_form,Greek xyron,kaikki-prefix-02069-sense-01,xyrospasm
-r_67aa7a636fdfb2c2,y,-y,forming diminutives or familiar names,suffix,Scots and Middle English,kaikki-suffix-00035-sense-01,granny | Andy | baldy | telly | preppy
+r_67aa7a636fdfb2c2,y,-y,forming diminutives or familiar names,suffix,Scots and Middle English,kaikki-suffix-00035-sense-01,granny | baldy | telly | preppy
 r_5494780c72b6352f,yard,yard,enclosed ground; yard,root,Old English geard,yard,graveyard
 r_fee810d82bdd655e,yard,yard,unit of length; measuring rod,root,"Old English gerd, gierd",yard,yardstick
 r_693b2daafa77f2dd,yawn,yawn,open the mouth involuntarily; gape,root,Old English geonian,yawn,yawned | yawnful | yawning | yawningly | yawn

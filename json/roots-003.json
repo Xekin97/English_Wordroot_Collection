@@ -1,23 +1,5 @@
 [
   {
-    "id": "r_2bb7f0885a8eada2",
-    "root": "amygdalo",
-    "source_form": "amygdalo-",
-    "meaning": "amygdala and (neuroanatomy)",
-    "class": "combining_form",
-    "origin": "Latin amygdala",
-    "source_entry": "en-amygdalo--en-prefix-E6VStv~E",
-    "family_id": "g_29a8d5fe94dbc47d",
-    "example": [
-      "amygdalohippocampal"
-    ],
-    "related_root_ids": [
-      "r_41995c0a2c526e1f",
-      "r_pending20261126_b_amygdal_tonsil"
-    ],
-    "pending_family_examples": 0
-  },
-  {
     "id": "r_eb34361b6ffa552a",
     "root": "amyl",
     "source_form": "amyl",
@@ -21955,6 +21937,26 @@
       "thundercloud",
       "cloudiness",
       "cloud"
+    ],
+    "related_root_ids": [],
+    "pending_family_examples": 0
+  },
+  {
+    "id": "r_c73e43f7ebc72bf2",
+    "root": "clown",
+    "source_form": "clown",
+    "meaning": "a comic performer; act in a comical way",
+    "class": "root",
+    "origin": "English free noun and verb",
+    "source_entry": "clown",
+    "family_id": "g_51d3ad6d67c98337",
+    "example": [
+      "clownery",
+      "clowning",
+      "clownism",
+      "clownage",
+      "clownish",
+      "clown"
     ],
     "related_root_ids": [],
     "pending_family_examples": 0
