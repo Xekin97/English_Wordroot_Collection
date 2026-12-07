@@ -1,20 +1,27 @@
 # English Wordroot Collection
 
-英语词根、前缀、后缀及其他构词形式的数据集。每条记录提供英文含义和对应例词，可用于词根检索、词汇学习及选词。
+简体中文 | [English](README.en.md)
 
-数据共收录 **8,892 条词根及词缀记录**、**34,772 个不同例词或词组**和 **50,355 条词根与例词关系**。例词按大小写精确去重；同一单词出现在多个词根下时，在例词总数中只计一次。
+一个整理英语词根、前缀、后缀及其他构词形式的数据集。每条记录包含英文含义和对应例词，可用于词根检索、词汇学习和选词。
 
-本项目将来源中多个词根共用一组例词的记录，整理为每个词根写法对应自己的例词列表。同族变体可以共享例词；拼写相同但含义不同的词根分别记录，并用 `id` 区分。
+本项目将来源中多个词根共用一组例词的记录，整理为每个词根写法对应自己的例词列表。同族变体可以共享例词；拼写相同但含义不同的词根分别记录，并使用 `id` 区分。
+
+当前数据包含 **8,892 条词根及词缀记录**、**34,772 个不同例词或词组**和 **50,355 条词根—例词关系**。例词按大小写精确去重，同一例词关联多个词根时只计一次。
 
 ## 数据文件
 
-- [JSON](json/)：包含全部字段及同族关联。
-- [CSV](csv/)：包含常用字段，例词以 ` | ` 分隔；文件使用 UTF-8 BOM。
-- [单词到词根的反向索引](word-roots/)：通过单词或词组查找对应的词根、英文含义和同根例词。
+| 目录 | 内容 |
+| --- | --- |
+| [json/](json/) | 完整词根数据，包含同族关联。 |
+| [csv/](csv/) | 常用词根字段，文件使用 UTF-8 BOM。 |
+| [word-roots/](word-roots/) | 单词到词根的反向索引，包含词根含义和同根例词。 |
+| [notes/](notes/README.md) | 来源、许可和补充记录。 |
 
-词根 JSON 和 CSV 均按词根（忽略大小写）和 `id` 排序，依次编号为 `roots-001` 至 `roots-009`。每份最多 1,000 条，最后一份包含 892 条。按编号拼接 JSON 数组即可得到完整数据；合并 CSV 时只保留一份表头。
+词根 JSON 和 CSV 均按词根写法（忽略大小写）和 `id` 排序，编号为 `roots-001` 至 `roots-009`。每份最多 1,000 条，最后一份包含 892 条。CSV 中的例词以 ` | ` 分隔。按编号拼接 JSON 数组即可得到完整数据；合并 CSV 时只保留一份表头。
 
-下面的 Python 示例读取全部 JSON 分片，并查找展示写法为 `port` 的记录：
+## 按词根查找例词
+
+下面的示例读取所有 JSON 分片，查找展示写法为 `port` 的记录：
 
 ```python
 import json
@@ -29,20 +36,20 @@ for item in roots:
         print(item["id"], item["meaning"], item["example"])
 ```
 
-`root` 可以重复，例如 `port` 包含不同含义；保存或关联记录时请使用 `id`。
+`root` 可以重复，例如 `port` 有不同含义的记录；保存或关联记录时请使用 `id`。
 
-## 从单词查词根
+## 按单词查找词根
 
-反向索引将单词、词组或归并后的名称映射到词根记录列表。例如 `airport` 对应 `air` 和港口义的 `port`。一个词可以对应多个词根，也可以对应相同写法的不同义项。每条记录包含：
+[word-roots/](word-roots/) 将单词、词组或归并后的名称映射到词根记录列表。例如，`airport` 对应 `air` 和港口义的 `port`。一个词可以对应多个词根，也可以对应相同写法的不同义项。每条反向索引记录包含：
 
-- `id`：对应词根的 ID。
+- `id`：词根记录的 ID。
 - `root`：词根写法。
-- `meaning`：该词根的英文含义。
+- `meaning`：词根的英文含义。
 - `peers`：该词根的完整原始例词列表。
 
-索引保留大小写、空格和标点，不在索引或变体表中的词不会自动推断词根。少数含数字的名称或表达按词形归组，例如 `1,2-didehydrobenzene` 归为 `didehydrobenzene`，`50-burger` 归为 `burger`。[word-variants.json](word-roots/word-variants.json) 保存原始名称，`peers` 仍保留词根库里的原始例词。归组不表示不同数字对应同一个对象或含义。
+索引保留大小写、空格和标点，不会为未收录的词自动推断词根。少数带数字的名称或表达按词形归组，例如 `1,2-didehydrobenzene` 归为 `didehydrobenzene`，`50-burger` 归为 `burger`。[word-variants.json](word-roots/word-variants.json) 保存原始名称，`peers` 保留词根数据中的原始例词。归组不表示不同数字对应同一个对象或含义。
 
-索引共 35 个 JSON 分片，每份最多 1,000 个词；[manifest.json](word-roots/manifest.json) 记录各分片的词数、首尾词和校验值，首尾词按 Unicode 码点排序，可用于定位分片。下面的示例同时支持原始名称和归并后的名称：
+反向索引共 35 个 JSON 分片，每份最多 1,000 个词。[manifest.json](word-roots/manifest.json) 记录每个分片的词数、首尾词和校验值；首尾词按 Unicode 码点排序，可用于定位分片。下面的示例同时支持原始名称和归并后的名称：
 
 ```python
 import json
@@ -54,6 +61,7 @@ variants = json.loads((directory / manifest["variants_file"]["file"]).read_text(
 aliases = {name: key for key, names in variants.items() for name in names}
 word = "1,2-didehydrobenzene"
 key = aliases.get(word, word)
+
 for part in manifest["parts"]:
     if part["first_word"] <= key <= part["last_word"]:
         words = json.loads((directory / part["file"]).read_text(encoding="utf-8"))
@@ -62,9 +70,9 @@ for part in manifest["parts"]:
         break
 ```
 
-## JSON 字段
+## 词根 JSON 字段
 
-每个分片的顶层是数组，每个对象代表一条词根记录。
+每个 JSON 分片的顶层是数组，每个对象代表一条词根记录。
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
